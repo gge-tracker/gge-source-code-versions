@@ -871,15 +871,15 @@ and limitations under the License.
                 o.timeline =
                   null),
               (o._paused = !1));
-            var N = function () {
+            var B = function () {
               u &&
                 D() - b > 2e3 &&
                 ("hidden" !== (i || {}).visibilityState || !l.lagSmoothing()) &&
                 l.wake();
-              var e = setTimeout(N, 2e3);
+              var e = setTimeout(B, 2e3);
               e.unref && e.unref();
             };
-            (N(),
+            (B(),
               (o.play = function (e, t) {
                 return (
                   null != e && this.seek(e, t),
@@ -1148,11 +1148,11 @@ and limitations under the License.
                   this
                 );
               }));
-            var B = T("core.SimpleTimeline", function (e) {
+            var N = T("core.SimpleTimeline", function (e) {
               (R.call(this, 0, e),
                 (this.autoRemoveChildren = this.smoothChildTiming = !0));
             });
-            (((o = B.prototype = new R()).constructor = B),
+            (((o = N.prototype = new R()).constructor = N),
               (o.kill()._gc = !1),
               (o._first = o._last = o._recent = null),
               (o._sortChildren = !1),
@@ -1543,8 +1543,8 @@ and limitations under the License.
                 true: 1,
                 false: 0,
               },
-              z = (R._rootFramesTimeline = new B()),
-              Z = (R._rootTimeline = new B()),
+              z = (R._rootFramesTimeline = new N()),
+              Z = (R._rootTimeline = new N()),
               X = 30,
               Q = (H.lazyRender = function () {
                 var e,
@@ -2410,10 +2410,10 @@ and limitations under the License.
     t.JointStyle = b.JointStyle;
     var R = n(571);
     t.LineScaleMode = R.LineScaleMode;
-    var N = n(572);
-    t.InterpolationMethod = N.InterpolationMethod;
-    var B = n(573);
-    t.GradientType = B.GradientType;
+    var B = n(572);
+    t.InterpolationMethod = B.InterpolationMethod;
+    var N = n(573);
+    t.GradientType = N.GradientType;
     var P = n(227);
     t.PixelSnapping = P.PixelSnapping;
     var M = n(574);
@@ -4177,8 +4177,8 @@ and limitations under the License.
       D = n(727),
       b = n(293),
       R = n(306),
-      N = n(728),
-      B = y.getLogger("Tracking.TrackingCache"),
+      B = n(728),
+      N = y.getLogger("Tracking.TrackingCache"),
       P = (function () {
         function TrackingCache(e, t) {
           (void 0 === e && (e = new s.TrackingVerifier()),
@@ -4262,7 +4262,7 @@ and limitations under the License.
               ),
               this._currentCache.set(
                 i.TrackingEventIds.FACBOOK_USER_EMAIL,
-                new N.FacebookUserEmailTrackingEvent(n),
+                new B.FacebookUserEmailTrackingEvent(n),
               ),
               this._currentCache.set(
                 i.TrackingEventIds.SHOP_LOADED,
@@ -4289,7 +4289,7 @@ and limitations under the License.
           }),
           (TrackingCache.prototype.sendEvent = function (e) {
             if (!this.isInitialized)
-              return (B.warn("tracking cache is not initalized"), !1);
+              return (N.warn("tracking cache is not initalized"), !1);
             var t = this.prepareEvent(e),
               n = JSON.stringify(t);
             if (this.validateTests) {
@@ -4325,25 +4325,25 @@ and limitations under the License.
             return (
               t.eventId
                 ? e !== t.eventId &&
-                  B.warn(
+                  N.warn(
                     "Expected event with with eventId " +
                       e +
                       ", but found " +
                       t.eventId,
                   )
                 : ((t.eventId = e),
-                  B.warn("assigning ID to tracking event ", e)),
+                  N.warn("assigning ID to tracking event ", e)),
               (t.gameId = this._gameId),
               (t.networkId = this._networkId),
               (t.accountId = this._accountId),
               ((t.hasOwnProperty("playerId") &&
                 O.isNullOrUndefined(t.playerId)) ||
                 0 == t.playerId) &&
-                B.warn("we are sending an event without playerID", t),
+                N.warn("we are sending an event without playerID", t),
               this.currentInstance
                 ? ((t.instanceId = this.currentInstance.instanceId),
                   (t.zoneId = this.currentInstance.zoneId))
-                : (B.warn(
+                : (N.warn(
                     "sending tracking " +
                       e +
                       " but currentInstance is null will try to use networkCookie",
@@ -4360,7 +4360,7 @@ and limitations under the License.
             var t = function (t, n) {
               ((e.hasOwnProperty(t) && O.isNullOrUndefined(e[t])) ||
                 0 == e[t]) &&
-                (B.warn(
+                (N.warn(
                   "event " +
                     e.eventId +
                     ": autofilling property " +
@@ -6174,10 +6174,10 @@ PERFORMANCE OF THIS SOFTWARE.
     t.BasicCheckMaintenanceCommand = b.BasicCheckMaintenanceCommand;
     var R = n(36);
     t.BasicClientCommand = R.BasicClientCommand;
-    var N = n(410);
-    t.BasicConnectClientCommand = N.BasicConnectClientCommand;
-    var B = n(785);
-    t.BasicConnectToInstanceVOCommand = B.BasicConnectToInstanceVOCommand;
+    var B = n(410);
+    t.BasicConnectClientCommand = B.BasicConnectClientCommand;
+    var N = n(785);
+    t.BasicConnectToInstanceVOCommand = N.BasicConnectToInstanceVOCommand;
     var P = n(786);
     t.BasicConnectionFailedCommand = P.BasicConnectionFailedCommand;
     var M = n(787);
@@ -6296,11 +6296,11 @@ PERFORMANCE OF THIS SOFTWARE.
       be.BasicFacebookUserDataTrackingCommand;
     var Re = n(392);
     t.BasicInvitationTrackingCommand = Re.BasicInvitationTrackingCommand;
-    var Ne = n(393);
+    var Be = n(393);
     t.BasicPaymentShopClickTrackingCommand =
-      Ne.BasicPaymentShopClickTrackingCommand;
-    var Be = n(394);
-    t.BasicProfilingTrackingCommand = Be.BasicProfilingTrackingCommand;
+      Be.BasicPaymentShopClickTrackingCommand;
+    var Ne = n(394);
+    t.BasicProfilingTrackingCommand = Ne.BasicProfilingTrackingCommand;
     var Pe = n(395);
     t.BasicVerifyTrackingCommand = Pe.BasicVerifyTrackingCommand;
     var Me = n(397);
@@ -6411,11 +6411,11 @@ PERFORMANCE OF THIS SOFTWARE.
     t.ConcreteEnvironmentData = bt.ConcreteEnvironmentData;
     var Rt = n(456);
     t.ConcreteEnvironment = Rt.ConcreteEnvironment;
-    var Nt = n(836);
-    t.DevTestEnvironment = Nt.DevTestEnvironment;
-    var Bt = n(837);
+    var Bt = n(836);
+    t.DevTestEnvironment = Bt.DevTestEnvironment;
+    var Nt = n(837);
     t.FeatureBranchQualityAssuranceEnvironment =
-      Bt.FeatureBranchQualityAssuranceEnvironment;
+      Nt.FeatureBranchQualityAssuranceEnvironment;
     var Pt = n(186);
     t.LiveBranchingLiveEnvironment = Pt.LiveBranchingLiveEnvironment;
     var Mt = n(838);
@@ -6519,10 +6519,10 @@ PERFORMANCE OF THIS SOFTWARE.
     t.BasicSessionData = bn.BasicSessionData;
     var Rn = n(852);
     t.BasicSharedObject = Rn.BasicSharedObject;
-    var Nn = n(121);
-    t.BasicSmartfoxClient = Nn.BasicSmartfoxClient;
-    var Bn = n(329);
-    t.BasicUserData = Bn.BasicUserData;
+    var Bn = n(121);
+    t.BasicSmartfoxClient = Bn.BasicSmartfoxClient;
+    var Nn = n(329);
+    t.BasicUserData = Nn.BasicUserData;
     var Pn = n(853);
     t.BasicWodData = Pn.BasicWodData;
     var Mn = n(330);
@@ -6635,10 +6635,10 @@ PERFORMANCE OF THIS SOFTWARE.
     var Ri = n(409);
     t.BasicGGSTextFieldMouseOverBehaviour =
       Ri.BasicGGSTextFieldMouseOverBehaviour;
-    var Ni = n(867);
-    t.AnimatedSpeechTextField = Ni.AnimatedSpeechTextField;
-    var Bi = n(868);
-    t.AgeGateValidationVO = Bi.AgeGateValidationVO;
+    var Bi = n(867);
+    t.AnimatedSpeechTextField = Bi.AnimatedSpeechTextField;
+    var Ni = n(868);
+    t.AgeGateValidationVO = Ni.AgeGateValidationVO;
     var Pi = n(368);
     t.BasicDialogVO = Pi.BasicDialogVO;
     var Mi = n(869);
@@ -6747,10 +6747,10 @@ PERFORMANCE OF THIS SOFTWARE.
     t.ServerErrorLOFactory = bs.ServerErrorLOFactory;
     var Rs = n(488);
     t.SocketErrorLOFactory = Rs.SocketErrorLOFactory;
-    var Ns = n(287);
-    t.TrackingIOErrorLOFactory = Ns.TrackingIOErrorLOFactory;
-    var Bs = n(288);
-    t.TrackingSecurityErrorLOFactory = Bs.TrackingSecurityErrorLOFactory;
+    var Bs = n(287);
+    t.TrackingIOErrorLOFactory = Bs.TrackingIOErrorLOFactory;
+    var Ns = n(288);
+    t.TrackingSecurityErrorLOFactory = Ns.TrackingSecurityErrorLOFactory;
     var Ps = n(283);
     t.TrackingVerificationErrorLOFactory =
       Ps.TrackingVerificationErrorLOFactory;
@@ -6859,10 +6859,10 @@ PERFORMANCE OF THIS SOFTWARE.
     t.PrivateOfferStateEnum = ba.PrivateOfferStateEnum;
     var Ra = n(469);
     t.BasicOfferDescriptionFactory = Ra.BasicOfferDescriptionFactory;
-    var Na = n(470);
-    t.OfferDescriptionAutoAccept = Na.OfferDescriptionAutoAccept;
-    var Ba = n(471);
-    t.OfferDescriptionCostC1 = Ba.OfferDescriptionCostC1;
+    var Ba = n(470);
+    t.OfferDescriptionAutoAccept = Ba.OfferDescriptionAutoAccept;
+    var Na = n(471);
+    t.OfferDescriptionCostC1 = Na.OfferDescriptionCostC1;
     var Pa = n(472);
     t.OfferDescriptionCostC2 = Pa.OfferDescriptionCostC2;
     var Ma = n(913);
@@ -6980,10 +6980,10 @@ PERFORMANCE OF THIS SOFTWARE.
     t.InteractiveBitmapClipComponent = br.InteractiveBitmapClipComponent;
     var Rr = n(932);
     t.BitmapClipContainer = Rr.BitmapClipContainer;
-    var Nr = n(496);
-    t.DisplayObjectClipContainer = Nr.DisplayObjectClipContainer;
-    var Br = n(933);
-    t.ArraySignal = Br.ArraySignal;
+    var Br = n(496);
+    t.DisplayObjectClipContainer = Br.DisplayObjectClipContainer;
+    var Nr = n(933);
+    t.ArraySignal = Nr.ArraySignal;
     var Pr = n(934);
     t.BooleanSignal = Pr.BooleanSignal;
     var Mr = n(51);
@@ -7086,11 +7086,11 @@ PERFORMANCE OF THIS SOFTWARE.
     t.ClientFunnelPlayTimeController = bo.ClientFunnelPlayTimeController;
     var Ro = n(38);
     t.ClientFunnelGameStates = Ro.ClientFunnelGameStates;
-    var No = n(290);
-    t.ConnectionTrackingEvent = No.ConnectionTrackingEvent;
-    var Bo = n(296);
+    var Bo = n(290);
+    t.ConnectionTrackingEvent = Bo.ConnectionTrackingEvent;
+    var No = n(296);
     t.DesktopDeviceInformationTrackingEvent =
-      Bo.DesktopDeviceInformationTrackingEvent;
+      No.DesktopDeviceInformationTrackingEvent;
     var Po = n(306);
     t.BrowserStateFullscreenTrackingEvent =
       Po.BrowserStateFullscreenTrackingEvent;
@@ -7198,10 +7198,10 @@ PERFORMANCE OF THIS SOFTWARE.
     t.AValueComponent = bl.AValueComponent;
     var Rl = n(500);
     t.ButtonsValueComponent = Rl.ButtonsValueComponent;
-    var Nl = n(501);
-    t.InputTextfieldValueComponent = Nl.InputTextfieldValueComponent;
-    var Bl = n(502);
-    t.SliderValueComponent = Bl.SliderValueComponent;
+    var Bl = n(501);
+    t.InputTextfieldValueComponent = Bl.InputTextfieldValueComponent;
+    var Nl = n(502);
+    t.SliderValueComponent = Nl.SliderValueComponent;
     var Pl = n(972);
     t.ValueChangerController = Pl.ValueChangerController;
     var Ml = n(503);
@@ -8083,10 +8083,10 @@ PERFORMANCE OF THIS SOFTWARE.
     t.Sabotage = b;
     var R = n(679);
     t.UnitsDismissed = R;
-    var N = n(680);
-    t.UnitsStarving = N;
-    var B = n(681);
-    t.WishingWellCoins = B;
+    var B = n(680);
+    t.UnitsStarving = B;
+    var N = n(681);
+    t.WishingWellCoins = N;
     var P = n(682);
     t.ClientFunnel = P;
     var M = n(683);
@@ -15881,7 +15881,7 @@ PERFORMANCE OF THIS SOFTWARE.
                     ? "'"
                     : e.replace(/''/g, "'").slice(1, -1);
               },
-              N = function (e, t) {
+              B = function (e, t) {
                 if ("decimal" !== e && "percent" !== e)
                   throw new Error("Invalid style");
                 return t.main([
@@ -15890,7 +15890,7 @@ PERFORMANCE OF THIS SOFTWARE.
                   "standard",
                 ]);
               },
-              B = /^([^0]*)(0+)([^0]*)$/,
+              N = /^([^0]*)(0+)([^0]*)$/,
               P = function (e, t, n) {
                 var i;
                 return 0 === e
@@ -15924,7 +15924,7 @@ PERFORMANCE OF THIS SOFTWARE.
                     u(n),
                     n.on("get", l));
                   try {
-                    ((a = e.raw ? e.raw : N(e.style || "decimal", n)),
+                    ((a = e.raw ? e.raw : B(e.style || "decimal", n)),
                       (i = [(m = v(a, n, e))]));
                   } finally {
                     n.off("get", l);
@@ -15978,7 +15978,7 @@ PERFORMANCE OF THIS SOFTWARE.
                               L,
                               D,
                               b,
-                              N,
+                              B,
                               M;
                             return (
                               (c = t[2]),
@@ -16044,16 +16044,16 @@ PERFORMANCE OF THIS SOFTWARE.
                                         ? (e *= 100)
                                         : -1 !== C.indexOf("‰") && (e *= 1e3),
                                       a &&
-                                        ((N =
+                                        ((B =
                                           Math.abs(Math.floor(e)).toString()
                                             .length - 1),
-                                        (N = Math.min(N, a.maxExponent)) >= 3 &&
-                                          (O = a[N] && a[N].other),
+                                        (B = Math.min(B, a.maxExponent)) >= 3 &&
+                                          (O = a[B] && a[B].other),
                                         "0" === O
                                           ? (O = null)
                                           : O &&
                                             ((L = O.split("0").length - 1),
-                                            (b = N - (L - 1)),
+                                            (b = B - (L - 1)),
                                             (e /= Math.pow(10, b)))),
                                       (e = isNaN(m * u)
                                         ? (function (e, t, n, i, s, a) {
@@ -16119,8 +16119,8 @@ PERFORMANCE OF THIS SOFTWARE.
                                       a &&
                                         O &&
                                         ((M = n ? n(+e) : "other"),
-                                        (O = a[N][M] || O),
-                                        (D = O.match(B)),
+                                        (O = a[B][M] || O),
+                                        (D = O.match(N)),
                                         (i = function (e) {
                                           var t = [];
                                           return (
@@ -16324,7 +16324,7 @@ PERFORMANCE OF THIS SOFTWARE.
                           },
                         ]
                       );
-                    })(e.raw ? e.raw : N(e.style || "decimal", n), n, e)),
+                    })(e.raw ? e.raw : B(e.style || "decimal", n), n, e)),
                     n.off("get", l),
                     (s = (function (e) {
                       return function numberParser(t) {
@@ -16445,7 +16445,7 @@ PERFORMANCE OF THIS SOFTWARE.
               (t._createErrorUnsupportedFeature = h),
               (t._numberNumberingSystem = E),
               (t._numberNumberingSystemDigitsMap = C),
-              (t._numberPattern = N),
+              (t._numberPattern = B),
               (t._numberSymbol = S),
               (t._looseMatching = D),
               (t._removeLiteralQuotes = R),
@@ -17708,8 +17708,8 @@ PERFORMANCE OF THIS SOFTWARE.
             return t.toUpperCase();
           },
           R = /(?:Left|Right|Width)/i,
-          N = /(M11|M12|M21|M22)=[\d\-\.e]+/gi,
-          B = /progid\:DXImageTransform\.Microsoft\.Matrix\(.+?\)/i,
+          B = /(M11|M12|M21|M22)=[\d\-\.e]+/gi,
+          N = /progid\:DXImageTransform\.Microsoft\.Matrix\(.+?\)/i,
           P = /,(?=[^\)]*(?:\(|$))/gi,
           M = /[\s,\(]/i,
           U = Math.PI / 180,
@@ -17872,11 +17872,11 @@ PERFORMANCE OF THIS SOFTWARE.
             if ((t = t || Q(e, null)))
               if ((n = t.length))
                 for (; --n > -1;)
-                  (-1 !== (s = t[n]).indexOf("-transform") && Be !== s) ||
+                  (-1 !== (s = t[n]).indexOf("-transform") && Ne !== s) ||
                     (a[s.replace(L, b)] = t.getPropertyValue(s));
               else
                 for (n in t)
-                  (-1 !== n.indexOf("Transform") && Ne !== n) || (a[n] = t[n]);
+                  (-1 !== n.indexOf("Transform") && Be !== n) || (a[n] = t[n]);
             else if ((t = e.currentStyle || e.style))
               for (n in t)
                 "string" == typeof n &&
@@ -18375,8 +18375,8 @@ PERFORMANCE OF THIS SOFTWARE.
               D,
               b = n.split(", ").join(",").split(" "),
               R = i.split(", ").join(",").split(" "),
-              N = b.length,
-              B = !1 !== u;
+              B = b.length,
+              N = !1 !== u;
             for (
               (-1 === i.indexOf(",") && -1 === n.indexOf(",")) ||
                 (-1 !== (i + n).indexOf("rgb") || -1 !== (i + n).indexOf("hsl")
@@ -18384,13 +18384,13 @@ PERFORMANCE OF THIS SOFTWARE.
                     (R = R.join(" ").replace(P, ", ").split(" ")))
                   : ((b = b.join(" ").split(",").join(", ").split(" ")),
                     (R = R.join(" ").split(",").join(", ").split(" "))),
-                (N = b.length)),
-                N !== R.length && (N = (b = (r || "").split(" ")).length),
+                (B = b.length)),
+                B !== R.length && (B = (b = (r || "").split(" ")).length),
                 o.plugin = _,
                 o.setRatio = c,
                 he.lastIndex = 0,
                 m = 0;
-              m < N;
+              m < B;
               m++
             )
               if (((f = b[m]), (T = R[m] + ""), (y = parseFloat(f)) || 0 === y))
@@ -18399,7 +18399,7 @@ PERFORMANCE OF THIS SOFTWARE.
                   y,
                   oe(T, y),
                   T.replace(C, ""),
-                  !(!B || -1 === T.indexOf("px")) && Math.round,
+                  !(!N || -1 === T.indexOf("px")) && Math.round,
                   !0,
                 );
               else if (s && he.test(f))
@@ -18469,7 +18469,7 @@ PERFORMANCE OF THIS SOFTWARE.
                       Number(O),
                       oe(I[d], O),
                       "",
-                      !(!B || "px" !== f.substr(A + O.length, 2)) && Math.round,
+                      !(!N || "px" !== f.substr(A + O.length, 2)) && Math.round,
                       0 === d,
                     ),
                     (h = A + O.length));
@@ -18627,8 +18627,8 @@ PERFORMANCE OF THIS SOFTWARE.
             "scaleX,scaleY,scaleZ,x,y,z,skewX,skewY,rotation,rotationX,rotationY,perspective,xPercent,yPercent".split(
               ",",
             ),
-          Ne = X("transform"),
-          Be = z + "transform",
+          Be = X("transform"),
+          Ne = z + "transform",
           Pe = X("transformOrigin"),
           Me = null !== X("perspective"),
           Ue = (V.Transform = function () {
@@ -18659,7 +18659,7 @@ PERFORMANCE OF THIS SOFTWARE.
                 x: 100,
               })).getBoundingClientRect().width),
               (Le.style[Pe] = "50% 50%"),
-              (Le.style[Ne] = "scaleX(0.5)"),
+              (Le.style[Be] = "scaleX(0.5)"),
               (be = De === Le.getBoundingClientRect().width && !(m && Me)),
               ke.removeChild(Oe)),
             be),
@@ -18794,11 +18794,11 @@ PERFORMANCE OF THIS SOFTWARE.
               l = e._gsTransform || new Ue(),
               u = e.style;
             if (
-              (Ne
-                ? (i = $(e, Be, null, !0))
+              (Be
+                ? (i = $(e, Ne, null, !0))
                 : e.currentStyle &&
                   (i =
-                    (i = e.currentStyle.filter.match(N)) && 4 === i.length
+                    (i = e.currentStyle.filter.match(B)) && 4 === i.length
                       ? [
                           i[0].substr(4),
                           Number(i[2].substr(4)),
@@ -18809,20 +18809,20 @@ PERFORMANCE OF THIS SOFTWARE.
                         ].join(",")
                       : ""),
               (n = !i || "none" === i || "matrix(1, 0, 0, 1, 0, 0)" === i),
-              !Ne ||
+              !Be ||
                 (!(o = !Q(e) || "none" === Q(e).display) && e.parentNode) ||
                 (o && ((a = u.display), (u.display = "block")),
                 e.parentNode || ((r = 1), ke.appendChild(e)),
                 (n =
-                  !(i = $(e, Be, null, !0)) ||
+                  !(i = $(e, Ne, null, !0)) ||
                   "none" === i ||
                   "matrix(1, 0, 0, 1, 0, 0)" === i),
                 a ? (u.display = a) : o && Ze(u, "display"),
                 r && ke.removeChild(e)),
               (l.svg || (e.getCTM && He(e))) &&
                 (n &&
-                  -1 !== (u[Ne] + "").indexOf("matrix") &&
-                  ((i = u[Ne]), (n = 0)),
+                  -1 !== (u[Be] + "").indexOf("matrix") &&
+                  ((i = u[Be]), (n = 0)),
                 (s = e.getAttribute("transform")),
                 n &&
                   s &&
@@ -18897,35 +18897,35 @@ PERFORMANCE OF THIS SOFTWARE.
                   D = r[7],
                   b = r[8],
                   R = r[9],
-                  N = r[10],
-                  B = r[12],
+                  B = r[10],
+                  N = r[12],
                   P = r[13],
                   M = r[14],
                   U = r[11],
-                  F = Math.atan2(L, N);
+                  F = Math.atan2(L, B);
                 (m.zOrigin &&
-                  ((B = b * (M = -m.zOrigin) - r[12]),
+                  ((N = b * (M = -m.zOrigin) - r[12]),
                   (P = R * M - r[13]),
-                  (M = N * M + m.zOrigin - r[14])),
+                  (M = B * M + m.zOrigin - r[14])),
                   (m.rotationX = F * G),
                   F &&
                     ((g = A * (f = Math.cos(-F)) + b * (T = Math.sin(-F))),
                     (E = O * f + R * T),
-                    (C = L * f + N * T),
+                    (C = L * f + B * T),
                     (b = A * -T + b * f),
                     (R = O * -T + R * f),
-                    (N = L * -T + N * f),
+                    (B = L * -T + B * f),
                     (U = D * -T + U * f),
                     (A = g),
                     (O = E),
                     (L = C)),
-                  (F = Math.atan2(-y, N)),
+                  (F = Math.atan2(-y, B)),
                   (m.rotationY = F * G),
                   F &&
                     ((E = I * (f = Math.cos(-F)) - R * (T = Math.sin(-F))),
-                    (C = y * f - N * T),
+                    (C = y * f - B * T),
                     (R = I * T + R * f),
-                    (N = y * T + N * f),
+                    (B = y * T + B * f),
                     (U = v * T + U * f),
                     (S = g = S * f - b * T),
                     (I = E),
@@ -18952,7 +18952,7 @@ PERFORMANCE OF THIS SOFTWARE.
                   (m.scaleY =
                     ((1e5 * Math.sqrt(O * O + L * L) + 0.5) | 0) / 1e5),
                   (m.scaleZ =
-                    ((1e5 * Math.sqrt(b * b + R * R + N * N) + 0.5) | 0) / 1e5),
+                    ((1e5 * Math.sqrt(b * b + R * R + B * B) + 0.5) | 0) / 1e5),
                   (S /= m.scaleX),
                   (A /= m.scaleY),
                   (I /= m.scaleX),
@@ -18963,7 +18963,7 @@ PERFORMANCE OF THIS SOFTWARE.
                       "simple" !== m.skewType && (m.scaleY *= 1 / Math.cos(F)))
                     : (m.skewX = 0),
                   (m.perspective = U ? 1 / (U < 0 ? -U : U) : 0),
-                  (m.x = B),
+                  (m.x = N),
                   (m.y = P),
                   (m.z = M),
                   m.svg &&
@@ -19015,9 +19015,9 @@ PERFORMANCE OF THIS SOFTWARE.
               n &&
                 ((e._gsTransform = m),
                 m.svg &&
-                  (Ae && e.style[Ne]
+                  (Ae && e.style[Be]
                     ? i.default.delayedCall(0.001, function () {
-                        Ze(e.style, Ne);
+                        Ze(e.style, Be);
                       })
                     : !Ae &&
                       e.getAttribute("transform") &&
@@ -19072,7 +19072,7 @@ PERFORMANCE OF THIS SOFTWARE.
                     ")"
                   : ", sizingMethod='auto expand')"),
                 -1 !== t.indexOf("DXImageTransform.Microsoft.Matrix(")
-                  ? (_.filter = t.replace(B, C))
+                  ? (_.filter = t.replace(N, C))
                   : (_.filter = C + " " + t),
                 (0 !== e && 1 !== e) ||
                   (1 === r &&
@@ -19156,8 +19156,8 @@ PERFORMANCE OF THIS SOFTWARE.
                   D = y.scaleX,
                   b = y.scaleY,
                   R = y.scaleZ,
-                  N = y.x,
-                  B = y.y,
+                  B = y.x,
+                  N = y.y,
                   P = y.z,
                   M = y.svg,
                   G = y.perspective,
@@ -19199,21 +19199,21 @@ PERFORMANCE OF THIS SOFTWARE.
                           (n *= t = Math.sqrt(1 + t * t)),
                           (a *= t))),
                       M &&
-                        ((N +=
+                        ((B +=
                           y.xOrigin -
                           (y.xOrigin * n + y.yOrigin * i) +
                           y.xOffset),
-                        (B +=
+                        (N +=
                           y.yOrigin -
                           (y.xOrigin * a + y.yOrigin * r) +
                           y.yOffset),
                         Ae &&
                           (y.xPercent || y.yPercent) &&
                           ((g = this.t.getBBox()),
-                          (N += 0.01 * y.xPercent * g.width),
-                          (B += 0.01 * y.yPercent * g.height)),
-                        N < (g = 1e-6) && N > -g && (N = 0),
-                        B < g && B > -g && (B = 0)),
+                          (B += 0.01 * y.xPercent * g.width),
+                          (N += 0.01 * y.yPercent * g.height)),
+                        B < (g = 1e-6) && B > -g && (B = 0),
+                        N < g && N > -g && (N = 0)),
                       (T =
                         ((n * I) | 0) / I +
                         "," +
@@ -19223,13 +19223,13 @@ PERFORMANCE OF THIS SOFTWARE.
                         "," +
                         ((r * I) | 0) / I +
                         "," +
-                        N +
-                        "," +
                         B +
+                        "," +
+                        N +
                         ")"),
                       M && Ae
                         ? this.t.setAttribute("transform", "matrix(" + T)
-                        : (v[Ne] =
+                        : (v[Be] =
                             (y.xPercent || y.yPercent
                               ? "translate(" +
                                 y.xPercent +
@@ -19237,7 +19237,7 @@ PERFORMANCE OF THIS SOFTWARE.
                                 y.yPercent +
                                 "%) matrix("
                               : "matrix(") + T))
-                    : (v[Ne] =
+                    : (v[Be] =
                         (y.xPercent || y.yPercent
                           ? "translate(" +
                             y.xPercent +
@@ -19249,9 +19249,9 @@ PERFORMANCE OF THIS SOFTWARE.
                         ",0,0," +
                         b +
                         "," +
-                        N +
-                        "," +
                         B +
+                        "," +
+                        N +
                         ")");
                 else {
                   if (
@@ -19280,7 +19280,7 @@ PERFORMANCE OF THIS SOFTWARE.
                       (r = E));
                   else {
                     if (!(L || O || 1 !== R || G || M))
-                      return void (v[Ne] =
+                      return void (v[Be] =
                         (y.xPercent || y.yPercent
                           ? "translate(" +
                             y.xPercent +
@@ -19288,9 +19288,9 @@ PERFORMANCE OF THIS SOFTWARE.
                             y.yPercent +
                             "%) translate3d("
                           : "translate3d(") +
-                        N +
-                        "px," +
                         B +
+                        "px," +
+                        N +
                         "px," +
                         P +
                         "px)" +
@@ -19331,18 +19331,18 @@ PERFORMANCE OF THIS SOFTWARE.
                     1 !== b && ((i *= b), (r *= b), (u *= b), (d *= b)),
                     1 !== D && ((n *= D), (a *= D), (l *= D), (c *= D)),
                     (p || M) &&
-                      (p && ((N += s * -p), (B += o * -p), (P += _ * -p + p)),
+                      (p && ((B += s * -p), (N += o * -p), (P += _ * -p + p)),
                       M &&
-                        ((N +=
+                        ((B +=
                           y.xOrigin -
                           (y.xOrigin * n + y.yOrigin * i) +
                           y.xOffset),
-                        (B +=
+                        (N +=
                           y.yOrigin -
                           (y.xOrigin * a + y.yOrigin * r) +
                           y.yOffset)),
-                      N < g && N > -g && (N = "0"),
                       B < g && B > -g && (B = "0"),
+                      N < g && N > -g && (N = "0"),
                       P < g && P > -g && (P = 0)),
                     (T =
                       y.xPercent || y.yPercent
@@ -19383,8 +19383,8 @@ PERFORMANCE OF THIS SOFTWARE.
                           ","))
                       : (T += ",0,0,0,0,1,0,"),
                     (T +=
-                      N + "," + B + "," + P + "," + (G ? 1 + -P / G : 1) + ")"),
-                    (v[Ne] = T));
+                      B + "," + N + "," + P + "," + (G ? 1 + -P / G : 1) + ")"),
+                    (v[Be] = T));
                 }
               });
         (((l = Ue.prototype).x =
@@ -19436,9 +19436,9 @@ PERFORMANCE OF THIS SOFTWARE.
                   ((L.skewType = A.skewType || L.skewType || a.defaultSkewType),
                   (s._transform = L),
                   "rotationZ" in A && (A.rotation = A.rotationZ),
-                  D && "string" == typeof D && Ne)
+                  D && "string" == typeof D && Be)
                 )
-                  (((m = W.style)[Ne] = D),
+                  (((m = W.style)[Be] = D),
                     (m.display = "block"),
                     (m.position = "absolute"),
                     -1 !== D.indexOf("%") &&
@@ -19608,7 +19608,7 @@ PERFORMANCE OF THIS SOFTWARE.
                       ))),
                     (D = "0px 0px")),
                   (D || (Me && d && L.zOrigin)) &&
-                    (Ne
+                    (Be
                       ? ((h = !0),
                         (S = Pe),
                         (D = (D || $(e, S, n, !1, "50% 50%")) + ""),
@@ -20036,7 +20036,7 @@ PERFORMANCE OF THIS SOFTWARE.
                       : (n = "transformOrigin" === n ? Pe : o[n].p)),
                   Ze(r, n));
             s &&
-              (Ze(r, Ne),
+              (Ze(r, Be),
               (a = this.t._gsTransform) &&
                 (a.svg &&
                   (this.t.removeAttribute("data-svg-origin"),
@@ -20116,7 +20116,7 @@ PERFORMANCE OF THIS SOFTWARE.
             ) {
               for (
                 A = 3 === this._transformType,
-                  Ne
+                  Be
                     ? c &&
                       ((_ = !0),
                       "" === O.zIndex &&
@@ -20136,7 +20136,7 @@ PERFORMANCE OF THIS SOFTWARE.
                 C = C._next;
               ((v = new Ce(i, "transform", 0, 0, null, 2)),
                 this._linkCSSP(v, null, C),
-                (v.setRatio = Ne ? Ye : Ke),
+                (v.setRatio = Be ? Ye : Ke),
                 (v.data = this._transform || qe(i, n, !0)),
                 (v.tween = l),
                 (v.pr = -1),
@@ -24729,17 +24729,17 @@ PERFORMANCE OF THIS SOFTWARE.
                 }
                 if (O) {
                   ((S *= Math.abs(v.a)), (I *= Math.abs(v.d)));
-                  var N,
-                    B,
+                  var B,
+                    N,
                     P =
                       void 0 !== E.customCenterHittestArea
                         ? E.customCenterHittestArea
                         : a.defaultCenterHittestArea;
                   if (
-                    ((N = Math.abs(v.tx + 0.5 * S * Math.sign(v.a) - r)),
-                    (B = Math.abs(v.ty + 0.5 * I * Math.sign(v.d) - o)),
-                    (L = N < S * P && B < I * P),
-                    !(N < 0.5 * S && B < 0.5 * I))
+                    ((B = Math.abs(v.tx + 0.5 * S * Math.sign(v.a) - r)),
+                    (N = Math.abs(v.ty + 0.5 * I * Math.sign(v.d) - o)),
+                    (L = B < S * P && N < I * P),
+                    !(B < 0.5 * S && N < 0.5 * I))
                   )
                     continue;
                   if (
@@ -53683,7 +53683,7 @@ and limitations under the License.
         }),
         (InterfaceVersions.prototype.fill = function () {
           ((this.assets.CastleInterfaceElements =
-            "interface/CastleInterfaceElements/CastleInterfaceElements--1795089203528"),
+            "interface/CastleInterfaceElements/CastleInterfaceElements--1795616486551"),
             (this.assets.CastleStartscreen5 =
               "interface/CastleStartscreen5/CastleStartscreen5--1776346071201"),
             (this.assets.CastleStartscreen4 =
@@ -53734,6 +53734,178 @@ and limitations under the License.
         (ItemVersions.prototype.fill = function () {
           ((this.assets.Deco_Building_springBonfire =
             "itemassets/Building/Deco/Deco_Building_springBonfire/Deco_Building_springBonfire--1616681902168"),
+            (this.assets.Outpost_Mapobject_Special_WintertidePyramid =
+              "itemassets/Worldmap/WorldmapObjects/Outposts/Outpost_Mapobject_Special_WintertidePyramid/Outpost_Mapobject_Special_WintertidePyramid--1795697493149"),
+            (this.assets.Outpost_Mapobject_Special_SunforgeBeacon =
+              "itemassets/Worldmap/WorldmapObjects/Outposts/Outpost_Mapobject_Special_SunforgeBeacon/Outpost_Mapobject_Special_SunforgeBeacon--1795697493149"),
+            (this.assets.Skin_Mapmovement_WintertideChest_Eiland =
+              "itemassets/Worldmap/WorldmapObjects/Movements/Skins/Skin_Mapmovement_WintertideChest_Eiland/Skin_Mapmovement_WintertideChest_Eiland--1795697493149"),
+            (this.assets.Skin_Mapmovement_WintertideChest_Common =
+              "itemassets/Worldmap/WorldmapObjects/Movements/Skins/Skin_Mapmovement_WintertideChest_Common/Skin_Mapmovement_WintertideChest_Common--1795697493149"),
+            (this.assets.Metropol_Mapobject_Special_WintertidePyramid =
+              "itemassets/Worldmap/WorldmapObjects/Landmarks/Metropol_Mapobject_Special_WintertidePyramid/Metropol_Mapobject_Special_WintertidePyramid--1795697493149"),
+            (this.assets.Metropol_Mapobject_Special_SunforgeBeacon =
+              "itemassets/Worldmap/WorldmapObjects/Landmarks/Metropol_Mapobject_Special_SunforgeBeacon/Metropol_Mapobject_Special_SunforgeBeacon--1795697493149"),
+            (this.assets.Capital_Mapobject_SunforgeBeacon =
+              "itemassets/Worldmap/WorldmapObjects/Landmarks/Capital_Mapobject_SunforgeBeacon/Capital_Mapobject_SunforgeBeacon--1795697493149"),
+            (this.assets.Capital_Mapobject_Special_WintertidePyramid =
+              "itemassets/Worldmap/WorldmapObjects/Landmarks/Capital_Mapobject_Special_WintertidePyramid/Capital_Mapobject_Special_WintertidePyramid--1795697493149"),
+            (this.assets.Castle_Mapobject_Special_WintertidePyramid =
+              "itemassets/Worldmap/WorldmapObjects/Castles/Castle_Mapobject_Special_WintertidePyramid/Castle_Mapobject_Special_WintertidePyramid--1795697493149"),
+            (this.assets.Castle_Mapobject_Special_SunforgeBeacon =
+              "itemassets/Worldmap/WorldmapObjects/Castles/Castle_Mapobject_Special_SunforgeBeacon/Castle_Mapobject_Special_SunforgeBeacon--1795697493149"),
+            (this.assets.Item_Gem_Unique_586 =
+              "itemassets/Equipment/UniqueGems/Item_Gem_Unique_586/Item_Gem_Unique_586--1795697493149"),
+            (this.assets.Item_Gem_Unique_585 =
+              "itemassets/Equipment/UniqueGems/Item_Gem_Unique_585/Item_Gem_Unique_585--1795697493149"),
+            (this.assets.Item_Gem_Unique_584 =
+              "itemassets/Equipment/UniqueGems/Item_Gem_Unique_584/Item_Gem_Unique_584--1795697493149"),
+            (this.assets.Item_Gem_Unique_583 =
+              "itemassets/Equipment/UniqueGems/Item_Gem_Unique_583/Item_Gem_Unique_583--1795697493149"),
+            (this.assets.Item_Gem_Unique_582 =
+              "itemassets/Equipment/UniqueGems/Item_Gem_Unique_582/Item_Gem_Unique_582--1795697493149"),
+            (this.assets.Item_Gem_Unique_581 =
+              "itemassets/Equipment/UniqueGems/Item_Gem_Unique_581/Item_Gem_Unique_581--1795697493149"),
+            (this.assets.Item_Gem_Unique_580 =
+              "itemassets/Equipment/UniqueGems/Item_Gem_Unique_580/Item_Gem_Unique_580--1795697493149"),
+            (this.assets.Item_Gem_Unique_579 =
+              "itemassets/Equipment/UniqueGems/Item_Gem_Unique_579/Item_Gem_Unique_579--1795697493149"),
+            (this.assets.Item_Gem_Unique_578 =
+              "itemassets/Equipment/UniqueGems/Item_Gem_Unique_578/Item_Gem_Unique_578--1795697493149"),
+            (this.assets.Item_Gem_Unique_577 =
+              "itemassets/Equipment/UniqueGems/Item_Gem_Unique_577/Item_Gem_Unique_577--1795697493149"),
+            (this.assets.Item_Gem_Unique_576 =
+              "itemassets/Equipment/UniqueGems/Item_Gem_Unique_576/Item_Gem_Unique_576--1795697493149"),
+            (this.assets.Item_Gem_Unique_575 =
+              "itemassets/Equipment/UniqueGems/Item_Gem_Unique_575/Item_Gem_Unique_575--1795697493149"),
+            (this.assets.ConstructionItem_XmasStonemason =
+              "itemassets/ConstructionItems/ConstructionItem_XmasStonemason/ConstructionItem_XmasStonemason--1795697493149"),
+            (this.assets.ConstructionItem_XmasQuarry =
+              "itemassets/ConstructionItems/ConstructionItem_XmasQuarry/ConstructionItem_XmasQuarry--1795697493149"),
+            (this.assets.ConstructionItem_XmasMill =
+              "itemassets/ConstructionItems/ConstructionItem_XmasMill/ConstructionItem_XmasMill--1795697493149"),
+            (this.assets.ConstructionItem_XmasKeep =
+              "itemassets/ConstructionItems/ConstructionItem_XmasKeep/ConstructionItem_XmasKeep--1795697493149"),
+            (this.assets.ConstructionItem_XmasGuardhouse =
+              "itemassets/ConstructionItems/ConstructionItem_XmasGuardhouse/ConstructionItem_XmasGuardhouse--1795697493149"),
+            (this.assets.ConstructionItem_XmasBrewery =
+              "itemassets/ConstructionItems/ConstructionItem_XmasBrewery/ConstructionItem_XmasBrewery--1795697493149"),
+            (this.assets.Stonemason_Building_xmasStonemason =
+              "itemassets/Building/Stonemason/Stonemason_Building_xmasStonemason/Stonemason_Building_xmasStonemason--1795697493149"),
+            (this.assets.RelicBrewery_Building_xmasBrewery =
+              "itemassets/Building/RelicBrewery/RelicBrewery_Building_xmasBrewery/RelicBrewery_Building_xmasBrewery--1795697493149"),
+            (this.assets.Quarry_Building_xmasQuarry =
+              "itemassets/Building/Quarry/Quarry_Building_xmasQuarry/Quarry_Building_xmasQuarry--1795697493149"),
+            (this.assets.Mill_Building_xmasMill =
+              "itemassets/Building/Mill/Mill_Building_xmasMill/Mill_Building_xmasMill--1795697493149"),
+            (this.assets.LegendQuarry_Building_xmasQuarry =
+              "itemassets/Building/LegendQuarry/LegendQuarry_Building_xmasQuarry/LegendQuarry_Building_xmasQuarry--1795697493149"),
+            (this.assets.Keep_Building_xmasKeep =
+              "itemassets/Building/Keep/Keep_Building_xmasKeep/Keep_Building_xmasKeep--1795697493149"),
+            (this.assets.Guardpost_Building_xmasGuardhouse =
+              "itemassets/Building/Guardpost/Guardpost_Building_xmasGuardhouse/Guardpost_Building_xmasGuardhouse--1795697493149"),
+            (this.assets.Deco_Building_ExaltedRedStoneWolf =
+              "itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedRedStoneWolf/Deco_Building_ExaltedRedStoneWolf--1795697493149"),
+            (this.assets.Deco_Building_ExaltedRedStoneBull =
+              "itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedRedStoneBull/Deco_Building_ExaltedRedStoneBull--1795697493149"),
+            (this.assets.Deco_Building_ExaltedRedGuardianYeti =
+              "itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedRedGuardianYeti/Deco_Building_ExaltedRedGuardianYeti--1795697493149"),
+            (this.assets.Deco_Building_ExaltedRedFestiveYeti =
+              "itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedRedFestiveYeti/Deco_Building_ExaltedRedFestiveYeti--1795697493149"),
+            (this.assets.Deco_Building_ExaltedPurpleStoneWolf =
+              "itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedPurpleStoneWolf/Deco_Building_ExaltedPurpleStoneWolf--1795697493149"),
+            (this.assets.Deco_Building_ExaltedPurpleStoneBull =
+              "itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedPurpleStoneBull/Deco_Building_ExaltedPurpleStoneBull--1795697493149"),
+            (this.assets.Deco_Building_ExaltedPurpleGuardianYeti =
+              "itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedPurpleGuardianYeti/Deco_Building_ExaltedPurpleGuardianYeti--1795697493149"),
+            (this.assets.Deco_Building_ExaltedPurpleFestiveYeti =
+              "itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedPurpleFestiveYeti/Deco_Building_ExaltedPurpleFestiveYeti--1795697493149"),
+            (this.assets.Deco_Building_ExaltedGreenStoneWolf =
+              "itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedGreenStoneWolf/Deco_Building_ExaltedGreenStoneWolf--1795697493149"),
+            (this.assets.Deco_Building_ExaltedGreenStoneOwls =
+              "itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedGreenStoneOwls/Deco_Building_ExaltedGreenStoneOwls--1795697493149"),
+            (this.assets.Deco_Building_ExaltedGreenStoneBull =
+              "itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedGreenStoneBull/Deco_Building_ExaltedGreenStoneBull--1795697493149"),
+            (this.assets.Deco_Building_ExaltedGreenGuardianYeti =
+              "itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedGreenGuardianYeti/Deco_Building_ExaltedGreenGuardianYeti--1795697493149"),
+            (this.assets.Deco_Building_ExaltedGreenFestiveYeti =
+              "itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedGreenFestiveYeti/Deco_Building_ExaltedGreenFestiveYeti--1795697493149"),
+            (this.assets.EventStarterAnnouncementTeaser_134 =
+              "itemassets/Dialogs/EventAnnouncement/TeaserImages/EventStarterAnnouncementTeaser_134/EventStarterAnnouncementTeaser_134--1795687681602"),
+            (this.assets.Eventtool_Unit_JadeWarBanner3 =
+              "itemassets/Units/Eventtool/Eventtool_Unit_JadeWarBanner3/Eventtool_Unit_JadeWarBanner3--1795528377332"),
+            (this.assets.Eventtool_Unit_JadeWarBanner2 =
+              "itemassets/Units/Eventtool/Eventtool_Unit_JadeWarBanner2/Eventtool_Unit_JadeWarBanner2--1795528377332"),
+            (this.assets.Eventtool_Unit_JadeWarBanner1 =
+              "itemassets/Units/Eventtool/Eventtool_Unit_JadeWarBanner1/Eventtool_Unit_JadeWarBanner1--1795528377332"),
+            (this.assets.Eventtool_Unit_JadeShield3 =
+              "itemassets/Units/Eventtool/Eventtool_Unit_JadeShield3/Eventtool_Unit_JadeShield3--1795687681602"),
+            (this.assets.Eventtool_Unit_JadeShield2 =
+              "itemassets/Units/Eventtool/Eventtool_Unit_JadeShield2/Eventtool_Unit_JadeShield2--1795528377332"),
+            (this.assets.Eventtool_Unit_JadeShield1 =
+              "itemassets/Units/Eventtool/Eventtool_Unit_JadeShield1/Eventtool_Unit_JadeShield1--1795528377332"),
+            (this.assets.Eventtool_Unit_JadeRam3 =
+              "itemassets/Units/Eventtool/Eventtool_Unit_JadeRam3/Eventtool_Unit_JadeRam3--1795528377332"),
+            (this.assets.Eventtool_Unit_JadeRam2 =
+              "itemassets/Units/Eventtool/Eventtool_Unit_JadeRam2/Eventtool_Unit_JadeRam2--1795528377332"),
+            (this.assets.Eventtool_Unit_JadeRam1 =
+              "itemassets/Units/Eventtool/Eventtool_Unit_JadeRam1/Eventtool_Unit_JadeRam1--1795528377332"),
+            (this.assets.Eventtool_Unit_JadeLadder3 =
+              "itemassets/Units/Eventtool/Eventtool_Unit_JadeLadder3/Eventtool_Unit_JadeLadder3--1795528377332"),
+            (this.assets.Eventtool_Unit_JadeLadder2 =
+              "itemassets/Units/Eventtool/Eventtool_Unit_JadeLadder2/Eventtool_Unit_JadeLadder2--1795528377332"),
+            (this.assets.Eventtool_Unit_JadeLadder1 =
+              "itemassets/Units/Eventtool/Eventtool_Unit_JadeLadder1/Eventtool_Unit_JadeLadder1--1795528377332"),
+            (this.assets.Eventtool_Unit_JadeIdol3 =
+              "itemassets/Units/Eventtool/Eventtool_Unit_JadeIdol3/Eventtool_Unit_JadeIdol3--1795528377332"),
+            (this.assets.Eventtool_Unit_JadeIdol2 =
+              "itemassets/Units/Eventtool/Eventtool_Unit_JadeIdol2/Eventtool_Unit_JadeIdol2--1795528377332"),
+            (this.assets.Eventtool_Unit_JadeIdol1 =
+              "itemassets/Units/Eventtool/Eventtool_Unit_JadeIdol1/Eventtool_Unit_JadeIdol1--1795528377332"),
+            (this.assets.PivatePrimeDayDynamicDialog_TeaserImage_54 =
+              "itemassets/Dialogs/PrivateOffer/CastlePrivatePrimeDayDynamicDialog/TeaserImages/PivatePrimeDayDynamicDialog_TeaserImage_54/PivatePrimeDayDynamicDialog_TeaserImage_54--1795528377332"),
+            (this.assets.PivatePrimeDayDynamicDialog_TeaserImage_53 =
+              "itemassets/Dialogs/PrivateOffer/CastlePrivatePrimeDayDynamicDialog/TeaserImages/PivatePrimeDayDynamicDialog_TeaserImage_53/PivatePrimeDayDynamicDialog_TeaserImage_53--1795528377332"),
+            (this.assets.ConstructionItem_StatuetteWarden =
+              "itemassets/ConstructionItems/ConstructionItem_StatuetteWarden/ConstructionItem_StatuetteWarden--1795528377332"),
+            (this.assets.ConstructionItem_JadeHarvestHall =
+              "itemassets/ConstructionItems/ConstructionItem_JadeHarvestHall/ConstructionItem_JadeHarvestHall--1795528377332"),
+            (this.assets.ConstructionItem_JadeEmperorHall =
+              "itemassets/ConstructionItems/ConstructionItem_JadeEmperorHall/ConstructionItem_JadeEmperorHall--1795528377332"),
+            (this.assets.ConstructionItem_JadeDrillmaster =
+              "itemassets/ConstructionItems/ConstructionItem_JadeDrillmaster/ConstructionItem_JadeDrillmaster--1795528377332"),
+            (this.assets.ConstructionItem_FortressRaider =
+              "itemassets/ConstructionItems/ConstructionItem_FortressRaider/ConstructionItem_FortressRaider--1795528377332"),
+            (this.assets.RelicBrewery_Building_fortressRaider =
+              "itemassets/Building/RelicBrewery/RelicBrewery_Building_fortressRaider/RelicBrewery_Building_fortressRaider--1795528377332"),
+            (this.assets.RelicBeekeeper_Building_jadeEmperorHall =
+              "itemassets/Building/RelicBeekeeper/RelicBeekeeper_Building_jadeEmperorHall/RelicBeekeeper_Building_jadeEmperorHall--1795528377332"),
+            (this.assets.LegendFarm_Building_jadeHarvestHall =
+              "itemassets/Building/LegendFarm/LegendFarm_Building_jadeHarvestHall/LegendFarm_Building_jadeHarvestHall--1795528377332"),
+            (this.assets.Guardpost_Building_statuetteWarden =
+              "itemassets/Building/Guardpost/Guardpost_Building_statuetteWarden/Guardpost_Building_statuetteWarden--1795528377332"),
+            (this.assets.Farm_Building_jadeHarvestHall =
+              "itemassets/Building/Farm/Farm_Building_jadeHarvestHall/Farm_Building_jadeHarvestHall--1795528377332"),
+            (this.assets.Deco_Building_ExaltedRedJadeShrine =
+              "itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedRedJadeShrine/Deco_Building_ExaltedRedJadeShrine--1795528377332"),
+            (this.assets.Deco_Building_ExaltedRedJadeCaravanserai =
+              "itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedRedJadeCaravanserai/Deco_Building_ExaltedRedJadeCaravanserai--1795528377332"),
+            (this.assets.Deco_Building_ExaltedRedImperialJadePagoda =
+              "itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedRedImperialJadePagoda/Deco_Building_ExaltedRedImperialJadePagoda--1795528377332"),
+            (this.assets.Deco_Building_ExaltedPurpleJadeShrine =
+              "itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedPurpleJadeShrine/Deco_Building_ExaltedPurpleJadeShrine--1795528377332"),
+            (this.assets.Deco_Building_ExaltedPurpleJadeCaravanserai =
+              "itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedPurpleJadeCaravanserai/Deco_Building_ExaltedPurpleJadeCaravanserai--1795528377332"),
+            (this.assets.Deco_Building_ExaltedPurpleImperialJadePagoda =
+              "itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedPurpleImperialJadePagoda/Deco_Building_ExaltedPurpleImperialJadePagoda--1795528377332"),
+            (this.assets.Deco_Building_ExaltedGreenJadeShrine =
+              "itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedGreenJadeShrine/Deco_Building_ExaltedGreenJadeShrine--1795528377332"),
+            (this.assets.Deco_Building_ExaltedGreenJadeCaravanserai =
+              "itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedGreenJadeCaravanserai/Deco_Building_ExaltedGreenJadeCaravanserai--1795528377332"),
+            (this.assets.Deco_Building_ExaltedGreenImperialJadePagoda =
+              "itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedGreenImperialJadePagoda/Deco_Building_ExaltedGreenImperialJadePagoda--1795528377332"),
+            (this.assets.CattleFarm_Building_jadeDrillmaster =
+              "itemassets/Building/Cattlefarm/CattleFarm_Building_jadeDrillmaster/CattleFarm_Building_jadeDrillmaster--1795528377332"),
             (this.assets.Item_Unique_1707 =
               "itemassets/Equipment/Uniques/Item_Unique_1707/Item_Unique_1707--1795449845241"),
             (this.assets.Item_Unique_1706 =
@@ -53843,51 +54015,51 @@ and limitations under the License.
             (this.assets.Item_Unique_1654 =
               "itemassets/Equipment/Uniques/Item_Unique_1654/Item_Unique_1654--1795449845241"),
             (this.assets.Item_Unique_1653 =
-              "itemassets/Equipment/Uniques/Item_Unique_1653/Item_Unique_1653--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1653/Item_Unique_1653--1795697493149"),
             (this.assets.Item_Unique_1652 =
-              "itemassets/Equipment/Uniques/Item_Unique_1652/Item_Unique_1652--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1652/Item_Unique_1652--1795697493149"),
             (this.assets.Item_Unique_1651 =
-              "itemassets/Equipment/Uniques/Item_Unique_1651/Item_Unique_1651--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1651/Item_Unique_1651--1795697493149"),
             (this.assets.Item_Unique_1650 =
-              "itemassets/Equipment/Uniques/Item_Unique_1650/Item_Unique_1650--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1650/Item_Unique_1650--1795697493149"),
             (this.assets.Item_Unique_1649 =
               "itemassets/Equipment/Uniques/Item_Unique_1649/Item_Unique_1649--1795449845241"),
             (this.assets.Item_Unique_1648 =
               "itemassets/Equipment/Uniques/Item_Unique_1648/Item_Unique_1648--1795449845241"),
             (this.assets.Item_Unique_1647 =
-              "itemassets/Equipment/Uniques/Item_Unique_1647/Item_Unique_1647--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1647/Item_Unique_1647--1795697493149"),
             (this.assets.Item_Unique_1646 =
-              "itemassets/Equipment/Uniques/Item_Unique_1646/Item_Unique_1646--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1646/Item_Unique_1646--1795697493149"),
             (this.assets.Item_Unique_1645 =
-              "itemassets/Equipment/Uniques/Item_Unique_1645/Item_Unique_1645--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1645/Item_Unique_1645--1795697493149"),
             (this.assets.Item_Unique_1644 =
-              "itemassets/Equipment/Uniques/Item_Unique_1644/Item_Unique_1644--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1644/Item_Unique_1644--1795697493149"),
             (this.assets.Item_Unique_1643 =
-              "itemassets/Equipment/Uniques/Item_Unique_1643/Item_Unique_1643--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1643/Item_Unique_1643--1795697493149"),
             (this.assets.Item_Unique_1642 =
-              "itemassets/Equipment/Uniques/Item_Unique_1642/Item_Unique_1642--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1642/Item_Unique_1642--1795697493149"),
             (this.assets.Item_Unique_1641 =
-              "itemassets/Equipment/Uniques/Item_Unique_1641/Item_Unique_1641--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1641/Item_Unique_1641--1795697493149"),
             (this.assets.Item_Unique_1640 =
-              "itemassets/Equipment/Uniques/Item_Unique_1640/Item_Unique_1640--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1640/Item_Unique_1640--1795697493149"),
             (this.assets.Item_Unique_1639 =
-              "itemassets/Equipment/Uniques/Item_Unique_1639/Item_Unique_1639--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1639/Item_Unique_1639--1795697493149"),
             (this.assets.Item_Unique_1638 =
-              "itemassets/Equipment/Uniques/Item_Unique_1638/Item_Unique_1638--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1638/Item_Unique_1638--1795697493149"),
             (this.assets.Item_Unique_1637 =
-              "itemassets/Equipment/Uniques/Item_Unique_1637/Item_Unique_1637--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1637/Item_Unique_1637--1795697493149"),
             (this.assets.Item_Unique_1636 =
-              "itemassets/Equipment/Uniques/Item_Unique_1636/Item_Unique_1636--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1636/Item_Unique_1636--1795697493149"),
             (this.assets.Item_Unique_1635 =
-              "itemassets/Equipment/Uniques/Item_Unique_1635/Item_Unique_1635--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1635/Item_Unique_1635--1795697493149"),
             (this.assets.Item_Unique_1634 =
-              "itemassets/Equipment/Uniques/Item_Unique_1634/Item_Unique_1634--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1634/Item_Unique_1634--1795697493149"),
             (this.assets.Item_Unique_1633 =
-              "itemassets/Equipment/Uniques/Item_Unique_1633/Item_Unique_1633--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1633/Item_Unique_1633--1795697493149"),
             (this.assets.Item_Unique_1632 =
-              "itemassets/Equipment/Uniques/Item_Unique_1632/Item_Unique_1632--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1632/Item_Unique_1632--1795697493149"),
             (this.assets.Item_Unique_1631 =
-              "itemassets/Equipment/Uniques/Item_Unique_1631/Item_Unique_1631--1795449845241"),
+              "itemassets/Equipment/Uniques/Item_Unique_1631/Item_Unique_1631--1795697493149"),
             (this.assets.Item_Unique_1630 =
               "itemassets/Equipment/Uniques/Item_Unique_1630/Item_Unique_1630--1795449845241"),
             (this.assets.Item_Unique_1629 =
@@ -55159,9 +55331,9 @@ and limitations under the License.
             (this.assets.Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseRightWeak =
               "itemassets/Units/Eventtool/Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseRightWeak/Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseRightWeak--1776167986831"),
             (this.assets.Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseRightStrong =
-              "itemassets/Units/Eventtool/Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseRightStrong/Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseRightStrong--1776167986831"),
-            (this.assets.Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseRightNormal =
-              "itemassets/Units/Eventtool/Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseRightNormal/Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseRightNormal--1776167986831"),
+              "itemassets/Units/Eventtool/Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseRightStrong/Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseRightStrong--1776167986831"));
+          ((this.assets.Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseRightNormal =
+            "itemassets/Units/Eventtool/Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseRightNormal/Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseRightNormal--1776167986831"),
             (this.assets.Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseLeftWeak =
               "itemassets/Units/Eventtool/Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseLeftWeak/Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseLeftWeak--1776167986831"),
             (this.assets.Eventtool_Unit_ARELegendaryDragonWallDelayIncreaseLeftStrong =
@@ -55331,9 +55503,9 @@ and limitations under the License.
             (this.assets.InnerDistrict_Building_HoL8InnerDistrictNightTier1 =
               "itemassets/Building/InnerDistrict/InnerDistrict_Building_HoL8InnerDistrictNightTier1/InnerDistrict_Building_HoL8InnerDistrictNightTier1--1775656492819"),
             (this.assets.InnerDistrict_Building_HoL8InnerDistrictDayTier3 =
-              "itemassets/Building/InnerDistrict/InnerDistrict_Building_HoL8InnerDistrictDayTier3/InnerDistrict_Building_HoL8InnerDistrictDayTier3--1775656492819"));
-          ((this.assets.InnerDistrict_Building_HoL8InnerDistrictDayTier2 =
-            "itemassets/Building/InnerDistrict/InnerDistrict_Building_HoL8InnerDistrictDayTier2/InnerDistrict_Building_HoL8InnerDistrictDayTier2--1775656492819"),
+              "itemassets/Building/InnerDistrict/InnerDistrict_Building_HoL8InnerDistrictDayTier3/InnerDistrict_Building_HoL8InnerDistrictDayTier3--1775656492819"),
+            (this.assets.InnerDistrict_Building_HoL8InnerDistrictDayTier2 =
+              "itemassets/Building/InnerDistrict/InnerDistrict_Building_HoL8InnerDistrictDayTier2/InnerDistrict_Building_HoL8InnerDistrictDayTier2--1775656492819"),
             (this.assets.InnerDistrict_Building_HoL8InnerDistrictDayTier1 =
               "itemassets/Building/InnerDistrict/InnerDistrict_Building_HoL8InnerDistrictDayTier1/InnerDistrict_Building_HoL8InnerDistrictDayTier1--1775656492819"),
             (this.assets.FoodDistrict_Building_HoL8FoodDistrictNightTier3 =
@@ -56759,9 +56931,9 @@ and limitations under the License.
             (this.assets.ConstructionItem_TheBrokenEggDwelling =
               "itemassets/ConstructionItems/ConstructionItem_TheBrokenEggDwelling/ConstructionItem_TheBrokenEggDwelling--1742819556045"),
             (this.assets.Btn_EasterGacha =
-              "itemassets/StatusIcons/Btn_EasterGacha/Btn_EasterGacha--1742564443290"),
-            (this.assets.Rewards_Animation_EasterGacha =
-              "itemassets/Dialogs/SeasonGacha/EasterGacha/Rewards_Animation_EasterGacha/Rewards_Animation_EasterGacha--1742564443290"),
+              "itemassets/StatusIcons/Btn_EasterGacha/Btn_EasterGacha--1742564443290"));
+          ((this.assets.Rewards_Animation_EasterGacha =
+            "itemassets/Dialogs/SeasonGacha/EasterGacha/Rewards_Animation_EasterGacha/Rewards_Animation_EasterGacha--1742564443290"),
             (this.assets.GachaEventMain_Elements_EasterGacha =
               "itemassets/Dialogs/SeasonGacha/EasterGacha/GachaEventMain_Elements_EasterGacha/GachaEventMain_Elements_EasterGacha--1742564443290"),
             (this.assets.GachaEventMain_Animation_Idle_EasterGacha =
@@ -56931,9 +57103,9 @@ and limitations under the License.
             (this.assets.Metropol_Mapobject_Special_GrandIceDagger =
               "itemassets/Worldmap/WorldmapObjects/Landmarks/Metropol_Mapobject_Special_GrandIceDagger/Metropol_Mapobject_Special_GrandIceDagger--1737122885151"),
             (this.assets.Metropol_Mapobject_Special_GrandFeatherCrest =
-              "itemassets/Worldmap/WorldmapObjects/Landmarks/Metropol_Mapobject_Special_GrandFeatherCrest/Metropol_Mapobject_Special_GrandFeatherCrest--1737122885151"));
-          ((this.assets.Metropol_Mapobject_Special_GrandCloverEmblem =
-            "itemassets/Worldmap/WorldmapObjects/Landmarks/Metropol_Mapobject_Special_GrandCloverEmblem/Metropol_Mapobject_Special_GrandCloverEmblem--1737122885151"),
+              "itemassets/Worldmap/WorldmapObjects/Landmarks/Metropol_Mapobject_Special_GrandFeatherCrest/Metropol_Mapobject_Special_GrandFeatherCrest--1737122885151"),
+            (this.assets.Metropol_Mapobject_Special_GrandCloverEmblem =
+              "itemassets/Worldmap/WorldmapObjects/Landmarks/Metropol_Mapobject_Special_GrandCloverEmblem/Metropol_Mapobject_Special_GrandCloverEmblem--1737122885151"),
             (this.assets.Metropol_Mapobject_Special_GrandAmethystLotus =
               "itemassets/Worldmap/WorldmapObjects/Landmarks/Metropol_Mapobject_Special_GrandAmethystLotus/Metropol_Mapobject_Special_GrandAmethystLotus--1737122885151"),
             (this.assets.Capital_Mapobject_Special_GrandSapphireBrooch =
@@ -58359,9 +58531,9 @@ and limitations under the License.
             (this.assets.AttackScreen_Generals7 =
               "itemassets/Dialogs/AttackScreen_Generals7/AttackScreen_Generals7--1677087692016"),
             (this.assets.Deco_Building_xmasRollercoaster2 =
-              "itemassets/Building/Deco/xmasRollercoaster/Deco_Building_xmasRollercoaster2/Deco_Building_xmasRollercoaster2--1673949237703"),
-            (this.assets.Deco_Building_xmasRollercoaster =
-              "itemassets/Building/Deco/xmasRollercoaster/Deco_Building_xmasRollercoaster/Deco_Building_xmasRollercoaster--1673949237703"),
+              "itemassets/Building/Deco/xmasRollercoaster/Deco_Building_xmasRollercoaster2/Deco_Building_xmasRollercoaster2--1673949237703"));
+          ((this.assets.Deco_Building_xmasRollercoaster =
+            "itemassets/Building/Deco/xmasRollercoaster/Deco_Building_xmasRollercoaster/Deco_Building_xmasRollercoaster--1673949237703"),
             (this.assets.Animation_WinterBox2022 =
               "itemassets/Dialogs/RewardHub/MysteryBox/Animation_WinterBox2022/Animation_WinterBox2022--1673862659088"),
             (this.assets.Collectable_WinterBox2022 =
@@ -58531,9 +58703,9 @@ and limitations under the License.
             (this.assets.Guardpost_Building_SpookyGuardhouse =
               "itemassets/Building/Guardpost/Guardpost_Building_SpookyGuardhouse/Guardpost_Building_SpookyGuardhouse--1662989229831"),
             (this.assets.Deco_Building_PumpkinPlaza =
-              "itemassets/Building/Deco/Deco_Building_PumpkinPlaza/Deco_Building_PumpkinPlaza--1662989229831"));
-          ((this.assets.Deco_Building_DeathMask =
-            "itemassets/Building/Deco/Deco_Building_DeathMask/Deco_Building_DeathMask--1662989229831"),
+              "itemassets/Building/Deco/Deco_Building_PumpkinPlaza/Deco_Building_PumpkinPlaza--1662989229831"),
+            (this.assets.Deco_Building_DeathMask =
+              "itemassets/Building/Deco/Deco_Building_DeathMask/Deco_Building_DeathMask--1662989229831"),
             (this.assets.CollectorTeaserImage_small_Halloween_2021 =
               "itemassets/Dialogs/Events/CollectorEvent/Skins/CollectorTeaserImage_small_Halloween_2021/CollectorTeaserImage_small_Halloween_2021--1662978945441"),
             (this.assets.GeneralIntroductionCinematicsPlaylistExt =
@@ -59959,9 +60131,9 @@ and limitations under the License.
             (this.assets.Icon_Research_11 =
               "itemassets/Dialogs/Research/Icons/Icon_Research_11/Icon_Research_11--1626078187556"),
             (this.assets.Icon_Research_109 =
-              "itemassets/Dialogs/Research/Icons/Icon_Research_109/Icon_Research_109--1626078187556"),
-            (this.assets.Icon_Research_108 =
-              "itemassets/Dialogs/Research/Icons/Icon_Research_108/Icon_Research_108--1626078187556"),
+              "itemassets/Dialogs/Research/Icons/Icon_Research_109/Icon_Research_109--1626078187556"));
+          ((this.assets.Icon_Research_108 =
+            "itemassets/Dialogs/Research/Icons/Icon_Research_108/Icon_Research_108--1626078187556"),
             (this.assets.Icon_Research_107 =
               "itemassets/Dialogs/Research/Icons/Icon_Research_107/Icon_Research_107--1626078187556"),
             (this.assets.Icon_Research_106 =
@@ -60131,9 +60303,9 @@ and limitations under the License.
             (this.assets.LongTermPeHighScoreDialog_D =
               "itemassets/Dialogs/Events/LongTermPointEvent/HighScore/LongTermPeHighScoreDialog_D/LongTermPeHighScoreDialog_D--1619680926738"),
             (this.assets.CastleGenericHighscore_D =
-              "itemassets/Dialogs/Events/GenericHighscore/CastleGenericHighscore_D/CastleGenericHighscore_D--1620737354225"));
-          ((this.assets.Castle_Mapobject_Special_Underworld_6 =
-            "itemassets/Worldmap/WorldmapObjects/Castles/Underworld_Special/Castle_Mapobject_Special_Underworld_6/Castle_Mapobject_Special_Underworld_6--1619519310225"),
+              "itemassets/Dialogs/Events/GenericHighscore/CastleGenericHighscore_D/CastleGenericHighscore_D--1620737354225"),
+            (this.assets.Castle_Mapobject_Special_Underworld_6 =
+              "itemassets/Worldmap/WorldmapObjects/Castles/Underworld_Special/Castle_Mapobject_Special_Underworld_6/Castle_Mapobject_Special_Underworld_6--1619519310225"),
             (this.assets.Dworkshop_Building_tropicalSummerDefensiveWorkshop =
               "itemassets/Building/Dworkshop/Dworkshop_Building_tropicalSummerDefensiveWorkshop/Dworkshop_Building_tropicalSummerDefensiveWorkshop--1619080567508"),
             (this.assets.Outpost_Mapobject_Special_BaronDucky =
@@ -61559,9 +61731,9 @@ and limitations under the License.
             (this.assets.Achievement_331 =
               "itemassets/Achievements/Events/Achievement_331/Achievement_331--1573584429307"),
             (this.assets.Achievement_332 =
-              "itemassets/Achievements/Events/Achievement_332/Achievement_332--1573584429307"),
-            (this.assets.Achievement_333 =
-              "itemassets/Achievements/Events/Achievement_333/Achievement_333--1573584429307"),
+              "itemassets/Achievements/Events/Achievement_332/Achievement_332--1573584429307"));
+          ((this.assets.Achievement_333 =
+            "itemassets/Achievements/Events/Achievement_333/Achievement_333--1573584429307"),
             (this.assets.Achievement_334 =
               "itemassets/Achievements/Events/Achievement_334/Achievement_334--1573584429307"),
             (this.assets.Achievement_335 =
@@ -61731,9 +61903,9 @@ and limitations under the License.
             (this.assets.AllianceCity_DefenceWorkshop_Level2_ShopIcon =
               "itemassets/Building/AllianceCity/ShopIcons/AllianceCity_DefenceWorkshop_Level2_ShopIcon/AllianceCity_DefenceWorkshop_Level2_ShopIcon--1573584429307"),
             (this.assets.AllianceCity_Gate_Level1_ShopIcon =
-              "itemassets/Building/AllianceCity/ShopIcons/AllianceCity_Gate_Level1_ShopIcon/AllianceCity_Gate_Level1_ShopIcon--1573584429307"));
-          ((this.assets.AllianceCity_Gate_Level2_ShopIcon =
-            "itemassets/Building/AllianceCity/ShopIcons/AllianceCity_Gate_Level2_ShopIcon/AllianceCity_Gate_Level2_ShopIcon--1573584429307"),
+              "itemassets/Building/AllianceCity/ShopIcons/AllianceCity_Gate_Level1_ShopIcon/AllianceCity_Gate_Level1_ShopIcon--1573584429307"),
+            (this.assets.AllianceCity_Gate_Level2_ShopIcon =
+              "itemassets/Building/AllianceCity/ShopIcons/AllianceCity_Gate_Level2_ShopIcon/AllianceCity_Gate_Level2_ShopIcon--1573584429307"),
             (this.assets.AllianceCity_Gate_Royal_ShopIcon =
               "itemassets/Building/AllianceCity/ShopIcons/AllianceCity_Gate_Royal_ShopIcon/AllianceCity_Gate_Royal_ShopIcon--1573584429307"),
             (this.assets.AllianceCity_Keep_Level1_ShopIcon =
@@ -63159,9 +63331,9 @@ and limitations under the License.
             (this.assets.Offer_Building_Rubymine =
               "itemassets/Building/Offer/Offer_Building_Rubymine/Offer_Building_Rubymine--1573584429307"),
             (this.assets.Offer_Building_TimeChallenge =
-              "itemassets/Building/Offer/Offer_Building_TimeChallenge/Offer_Building_TimeChallenge--1573584429307"),
-            (this.assets.OfficersSchool_Building_Level1 =
-              "itemassets/Building/officersSchool/OfficersSchool_Building_Level1/OfficersSchool_Building_Level1--1573584429307"),
+              "itemassets/Building/Offer/Offer_Building_TimeChallenge/Offer_Building_TimeChallenge--1573584429307"));
+          ((this.assets.OfficersSchool_Building_Level1 =
+            "itemassets/Building/officersSchool/OfficersSchool_Building_Level1/OfficersSchool_Building_Level1--1573584429307"),
             (this.assets.Oilboost_Building_Level1 =
               "itemassets/Building/Oil/Oilboost_Building_Level1/Oilboost_Building_Level1--1573584429307"),
             (this.assets.Oilboost_Building_Level2 =
@@ -63331,9 +63503,9 @@ and limitations under the License.
             (this.assets.Stable_Building_Level3 =
               "itemassets/Building/Stable/Stable_Building_Level3/Stable_Building_Level3--1637749533631"),
             (this.assets.Stable_Building_piratesStable =
-              "itemassets/Building/Stable/Stable_Building_piratesStable/Stable_Building_piratesStable--1573584429307"));
-          ((this.assets.Stable_Building_transylvanianStables =
-            "itemassets/Building/Stable/Stable_Building_transylvanianStables/Stable_Building_transylvanianStables--1573584429307"),
+              "itemassets/Building/Stable/Stable_Building_piratesStable/Stable_Building_piratesStable--1573584429307"),
+            (this.assets.Stable_Building_transylvanianStables =
+              "itemassets/Building/Stable/Stable_Building_transylvanianStables/Stable_Building_transylvanianStables--1573584429307"),
             (this.assets.Stonemason_Building_elvenStonemason =
               "itemassets/Building/Stonemason/Stonemason_Building_elvenStonemason/Stonemason_Building_elvenStonemason--1573584429307"),
             (this.assets.Stonemason_Building_graniteRockStonemason =
@@ -64759,9 +64931,9 @@ and limitations under the License.
             (this.assets.CastleGiftSent =
               "itemassets/Dialogs/Events/Gift/CastleGiftSent/CastleGiftSent--1573584429307"),
             (this.assets.CastleGiftTraderExternal =
-              "itemassets/Dialogs/Events/Gift/CastleGiftTraderExternal/CastleGiftTraderExternal--1653906405313"),
-            (this.assets.CastlePlayerGiftMerchantBuyDialogExternal =
-              "itemassets/Dialogs/Events/Gift/CastlePlayerGiftMerchantBuyDialogExternal/CastlePlayerGiftMerchantBuyDialogExternal--1573584429307"),
+              "itemassets/Dialogs/Events/Gift/CastleGiftTraderExternal/CastleGiftTraderExternal--1653906405313"));
+          ((this.assets.CastlePlayerGiftMerchantBuyDialogExternal =
+            "itemassets/Dialogs/Events/Gift/CastlePlayerGiftMerchantBuyDialogExternal/CastlePlayerGiftMerchantBuyDialogExternal--1573584429307"),
             (this.assets.CastlePlayerGiftSelection =
               "itemassets/Dialogs/Events/Gift/CastlePlayerGiftSelection/CastlePlayerGiftSelection--1573584429307"),
             (this.assets.CastlePlayerGiftSent =
@@ -64931,9 +65103,9 @@ and limitations under the License.
             (this.assets.CastlePaymentRewardSpecialOfferBloodcrow =
               "itemassets/Dialogs/Events/PaymentReward/CastlePaymentRewardSpecialOfferBloodcrow/CastlePaymentRewardSpecialOfferBloodcrow--1573584429307"),
             (this.assets.CastlePaymentRewardSpecialOfferChristmas =
-              "itemassets/Dialogs/Events/PaymentReward/CastlePaymentRewardSpecialOfferChristmas/CastlePaymentRewardSpecialOfferChristmas--1573584429307"));
-          ((this.assets.CastlePaymentRewardSpecialOfferComponents =
-            "itemassets/Dialogs/Events/PaymentReward/CastlePaymentRewardSpecialOfferComponents/CastlePaymentRewardSpecialOfferComponents--1573584429307"),
+              "itemassets/Dialogs/Events/PaymentReward/CastlePaymentRewardSpecialOfferChristmas/CastlePaymentRewardSpecialOfferChristmas--1573584429307"),
+            (this.assets.CastlePaymentRewardSpecialOfferComponents =
+              "itemassets/Dialogs/Events/PaymentReward/CastlePaymentRewardSpecialOfferComponents/CastlePaymentRewardSpecialOfferComponents--1573584429307"),
             (this.assets.CastlePaymentRewardSpecialOfferDefense =
               "itemassets/Dialogs/Events/PaymentReward/CastlePaymentRewardSpecialOfferDefense/CastlePaymentRewardSpecialOfferDefense--1573584429307"),
             (this.assets.CastlePaymentRewardSpecialOfferEaster =
@@ -66359,9 +66531,9 @@ and limitations under the License.
             (this.assets.PivatePrimeDayDynamicDialog_TopEyeCatcher_1_de =
               "itemassets/Dialogs/PrivateOffer/CastlePrivatePrimeDayDynamicDialog/TopEyeCatcher/PivatePrimeDayDynamicDialog_TopEyeCatcher_1_de/PivatePrimeDayDynamicDialog_TopEyeCatcher_1_de--1573584429307"),
             (this.assets.PivatePrimeDayDynamicDialog_TopEyeCatcher_1_en =
-              "itemassets/Dialogs/PrivateOffer/CastlePrivatePrimeDayDynamicDialog/TopEyeCatcher/PivatePrimeDayDynamicDialog_TopEyeCatcher_1_en/PivatePrimeDayDynamicDialog_TopEyeCatcher_1_en--1573584429307"),
-            (this.assets.PivatePrimeDayDynamicDialog_TopEyeCatcher_1_es =
-              "itemassets/Dialogs/PrivateOffer/CastlePrivatePrimeDayDynamicDialog/TopEyeCatcher/PivatePrimeDayDynamicDialog_TopEyeCatcher_1_es/PivatePrimeDayDynamicDialog_TopEyeCatcher_1_es--1573584429307"),
+              "itemassets/Dialogs/PrivateOffer/CastlePrivatePrimeDayDynamicDialog/TopEyeCatcher/PivatePrimeDayDynamicDialog_TopEyeCatcher_1_en/PivatePrimeDayDynamicDialog_TopEyeCatcher_1_en--1573584429307"));
+          ((this.assets.PivatePrimeDayDynamicDialog_TopEyeCatcher_1_es =
+            "itemassets/Dialogs/PrivateOffer/CastlePrivatePrimeDayDynamicDialog/TopEyeCatcher/PivatePrimeDayDynamicDialog_TopEyeCatcher_1_es/PivatePrimeDayDynamicDialog_TopEyeCatcher_1_es--1573584429307"),
             (this.assets.PivatePrimeDayDynamicDialog_TopEyeCatcher_1_fr =
               "itemassets/Dialogs/PrivateOffer/CastlePrivatePrimeDayDynamicDialog/TopEyeCatcher/PivatePrimeDayDynamicDialog_TopEyeCatcher_1_fr/PivatePrimeDayDynamicDialog_TopEyeCatcher_1_fr--1573584429307"),
             (this.assets.PivatePrimeDayDynamicDialog_TopEyeCatcher_10_de =
@@ -66531,9 +66703,9 @@ and limitations under the License.
             (this.assets.SagaMapHighlights13 =
               "itemassets/Dialogs/Questbook/SagaMapHighlights13/SagaMapHighlights13--1573584429307"),
             (this.assets.SagaMapHighlights14 =
-              "itemassets/Dialogs/Questbook/SagaMapHighlights14/SagaMapHighlights14--1573584429307"));
-          ((this.assets.SagaMapHighlights15 =
-            "itemassets/Dialogs/Questbook/SagaMapHighlights15/SagaMapHighlights15--1573584429307"),
+              "itemassets/Dialogs/Questbook/SagaMapHighlights14/SagaMapHighlights14--1573584429307"),
+            (this.assets.SagaMapHighlights15 =
+              "itemassets/Dialogs/Questbook/SagaMapHighlights15/SagaMapHighlights15--1573584429307"),
             (this.assets.SagaMapHighlights16 =
               "itemassets/Dialogs/Questbook/SagaMapHighlights16/SagaMapHighlights16--1573584429307"),
             (this.assets.SagaMapHighlights17 =
@@ -67959,9 +68131,9 @@ and limitations under the License.
             (this.assets.Item_Unique_409 =
               "itemassets/Equipment/Uniques/Item_Unique_409/Item_Unique_409--1573584429307"),
             (this.assets.Item_Unique_41 =
-              "itemassets/Equipment/Uniques/Item_Unique_41/Item_Unique_41--1573584429307"),
-            (this.assets.Item_Unique_42 =
-              "itemassets/Equipment/Uniques/Item_Unique_42/Item_Unique_42--1573584429307"),
+              "itemassets/Equipment/Uniques/Item_Unique_41/Item_Unique_41--1573584429307"));
+          ((this.assets.Item_Unique_42 =
+            "itemassets/Equipment/Uniques/Item_Unique_42/Item_Unique_42--1573584429307"),
             (this.assets.Item_Unique_420 =
               "itemassets/Equipment/Uniques/Item_Unique_420/Item_Unique_420--1573584429307"),
             (this.assets.Item_Unique_421 =
@@ -68131,9 +68303,9 @@ and limitations under the License.
             (this.assets.Item_Unique_558 =
               "itemassets/Equipment/Uniques/Item_Unique_558/Item_Unique_558--1573584429307"),
             (this.assets.Item_Unique_559 =
-              "itemassets/Equipment/Uniques/Item_Unique_559/Item_Unique_559--1573584429307"));
-          ((this.assets.Item_Unique_56 =
-            "itemassets/Equipment/Uniques/Item_Unique_56/Item_Unique_56--1573584429307"),
+              "itemassets/Equipment/Uniques/Item_Unique_559/Item_Unique_559--1573584429307"),
+            (this.assets.Item_Unique_56 =
+              "itemassets/Equipment/Uniques/Item_Unique_56/Item_Unique_56--1573584429307"),
             (this.assets.Item_Unique_560 =
               "itemassets/Equipment/Uniques/Item_Unique_560/Item_Unique_560--1573584429307"),
             (this.assets.Item_Unique_561 =
@@ -69559,9 +69731,9 @@ and limitations under the License.
             (this.assets.Eventunit_Unit_Bluerange =
               "itemassets/Units/Eventunit/Eventunit_Unit_Bluerange/Eventunit_Unit_Bluerange--1573584429307"),
             (this.assets.Eventunit_Unit_Bonerattler =
-              "itemassets/Units/Eventunit/Eventunit_Unit_Bonerattler/Eventunit_Unit_Bonerattler--1573584429307"),
-            (this.assets.Eventunit_Unit_Bowviking =
-              "itemassets/Units/Eventunit/Eventunit_Unit_Bowviking/Eventunit_Unit_Bowviking--1573584429307"),
+              "itemassets/Units/Eventunit/Eventunit_Unit_Bonerattler/Eventunit_Unit_Bonerattler--1573584429307"));
+          ((this.assets.Eventunit_Unit_Bowviking =
+            "itemassets/Units/Eventunit/Eventunit_Unit_Bowviking/Eventunit_Unit_Bowviking--1573584429307"),
             (this.assets.Eventunit_Unit_Cowbowman =
               "itemassets/Units/Eventunit/Eventunit_Unit_Cowbowman/Eventunit_Unit_Cowbowman--1573584429307"),
             (this.assets.Eventunit_Unit_Cowhalberd =
@@ -69731,9 +69903,9 @@ and limitations under the License.
             (this.assets.Eventunit_Unit_Slingshotmarksman =
               "itemassets/Units/Eventunit/Eventunit_Unit_Slingshotmarksman/Eventunit_Unit_Slingshotmarksman--1573584429307"),
             (this.assets.Eventunit_Unit_Spearthrower =
-              "itemassets/Units/Eventunit/Eventunit_Unit_Spearthrower/Eventunit_Unit_Spearthrower--1573584429307"));
-          ((this.assets.Eventunit_Unit_StpatricksDefenderMelee =
-            "itemassets/Units/Eventunit/Eventunit_Unit_StpatricksDefenderMelee/Eventunit_Unit_StpatricksDefenderMelee--1573584429307"),
+              "itemassets/Units/Eventunit/Eventunit_Unit_Spearthrower/Eventunit_Unit_Spearthrower--1573584429307"),
+            (this.assets.Eventunit_Unit_StpatricksDefenderMelee =
+              "itemassets/Units/Eventunit/Eventunit_Unit_StpatricksDefenderMelee/Eventunit_Unit_StpatricksDefenderMelee--1573584429307"),
             (this.assets.Eventunit_Unit_StpatricksDefenderRange =
               "itemassets/Units/Eventunit/Eventunit_Unit_StpatricksDefenderRange/Eventunit_Unit_StpatricksDefenderRange--1573584429307"),
             (this.assets.Eventunit_Unit_Tentacle =
@@ -75259,14 +75431,14 @@ and limitations under the License.
       D = createjs.TextEvent,
       b = n(238),
       R = n(143),
-      N = n(605),
-      B = n(606),
+      B = n(605),
+      N = n(606),
       P = createjs.GlowFilter,
       M = createjs.DropShadowFilter,
       U = n(229),
       G = n(16),
       F = m.getLogger(G.TEXT_FIELDS_LOGGER);
-    N.insertInputFieldElementCSS();
+    B.insertInputFieldElementCSS();
     var k,
       w = 0;
     document.addEventListener("copy", function (e) {
@@ -75588,7 +75760,7 @@ and limitations under the License.
             var u = S._workingContext;
             return (
               u.save(),
-              (this._INTERNAL_currentLayout = B.calculateLatestLayoutType(
+              (this._INTERNAL_currentLayout = N.calculateLatestLayoutType(
                 u,
                 s,
                 e,
@@ -76197,7 +76369,7 @@ and limitations under the License.
                 (t.spellcheck = !1));
             }
             ((this._htmlTextFieldElement = t),
-              (t.className = N.HTML_TEXTFIELD_CLASS),
+              (t.className = B.HTML_TEXTFIELD_CLASS),
               (t.id = this.name + "_" + ++w),
               (t.style.textAlign = this.textFormat
                 ? this.textFormat.align
@@ -77251,13 +77423,13 @@ and limitations under the License.
           R[y] =
           R["[object WeakMap]"] =
             !1));
-      var N = "object" == typeof e && e && e.Object === Object && e,
-        B = "object" == typeof self && self && self.Object === Object && self,
-        P = N || B || Function("return this")(),
+      var B = "object" == typeof e && e && e.Object === Object && e,
+        N = "object" == typeof self && self && self.Object === Object && self,
+        P = B || N || Function("return this")(),
         M = "object" == typeof t && t && !t.nodeType && t,
         U = M && "object" == typeof n && n && !n.nodeType && n,
         G = U && U.exports === M,
-        F = G && N.process,
+        F = G && B.process,
         k = (function () {
           try {
             return F && F.binding && F.binding("util");
@@ -77490,9 +77662,9 @@ and limitations under the License.
                   var b = T && K.call(e, "__wrapped__"),
                     R = A && K.call(t, "__wrapped__");
                   if (b || R) {
-                    var N = b ? e.value() : e,
-                      B = R ? t.value() : t;
-                    return (o || (o = new Stack()), s(N, B, n, i, o));
+                    var B = b ? e.value() : e,
+                      N = R ? t.value() : t;
+                    return (o || (o = new Stack()), s(B, N, n, i, o));
                   }
                 }
                 if (!D) return !1;
@@ -78167,12 +78339,12 @@ and limitations under the License.
             var b = D.text,
               R = e.measureText(b).width;
             if (d && "number" == typeof _ && y + R > _) {
-              var N = b.split(/([ \t\n\x0B\f\r-])/);
-              ((N = N.filter(function (e) {
+              var B = b.split(/([ \t\n\x0B\f\r-])/);
+              ((B = B.filter(function (e) {
                 return "" != e;
               })),
                 o &&
-                  (N = N.reduce(function (t, n) {
+                  (B = B.reduce(function (t, n) {
                     if (e.measureText(n).width > _) {
                       var i = n.split("").reduce(function (e, t) {
                         return (
@@ -78186,8 +78358,8 @@ and limitations under the License.
                     } else t.push(n);
                     return t;
                   }, [])));
-              for (var B = 0, P = N; B < P.length; B++) {
-                var M = P[B],
+              for (var N = 0, P = B; N < P.length; N++) {
+                var M = P[N],
                   U = e.measureText(M).width;
                 y + U > _ && " " != M && ((S = []), I.push(S), (y = 0));
                 var G = { type: "plain", text: M, width: U };
@@ -83299,13 +83471,13 @@ and limitations under the License.
           )
             D[b] = m[b] + d[b] === u[b];
           for (
-            var R, N = DefenseConst.getIndicesOfMaxToMinSorting(I), B = 0;
-            B < 3 && ((R = N[B]), !(O <= 0));
-            B++
+            var R, B = DefenseConst.getIndicesOfMaxToMinSorting(I), N = 0;
+            N < 3 && ((R = B[N]), !(O <= 0));
+            N++
           )
             D[R] || (m[R]++, O--, (D[R] = m[R] + d[R] === u[R]));
-          N = DefenseConst.getIndicesOfMaxToMinSorting(v);
-          for (var P = 0; P < 3 && ((R = N[P]), !(L <= 0)); P++)
+          B = DefenseConst.getIndicesOfMaxToMinSorting(v);
+          for (var P = 0; P < 3 && ((R = B[P]), !(L <= 0)); P++)
             D[R] || (d[R]++, L--, (D[R] = m[R] + d[R] === u[R]));
           for (
             var M = 2 * n.getUnitTypeCount(),
@@ -83672,7 +83844,7 @@ and limitations under the License.
       (R.DUMMY_VALUE = 0),
       (t.EffectConst = R),
       (R.__class = "EffectConst"));
-    var N = (function () {
+    var B = (function () {
       function EquipmentConst() {}
       return (
         (EquipmentConst.SLOT_IDS_$LI$ = function () {
@@ -83816,80 +83988,80 @@ and limitations under the License.
         EquipmentConst
       );
     })();
-    ((N.NORMAL_CRAFT_COUNT = 3),
-      (N.SUPER_CRAFT_COUNT = 6),
-      (N.EQUIPMENT_SIZE_NORMAL = 400),
-      (N.EQUIPMENT_SIZE_MAX = 420),
-      (N.UNDEFINED_WEARER_ID = -1),
-      (N.BARON_WEARER_ID = 1),
-      (N.COMMANDER_WEARER_ID = 2),
-      (N.SLOT_ARMOR = 1),
-      (N.SLOT_WEAPON = 2),
-      (N.SLOT_HELMET = 3),
-      (N.SLOT_ARTIFACT = 4),
-      (N.SLOT_SKIN = 5),
-      (N.SLOT_HERO = 6),
-      (N.RARENESS_UNIQUE = 0),
-      (N.RARENESS_COMMON = 1),
-      (N.RARENESS_RARE = 2),
-      (N.RARENESS_EPIC = 3),
-      (N.RARENESS_LEGENDARY = 4),
-      (N.RARENESS_RELIC = 5),
-      (N.RARENESS_HERO_UNIQUE = 10),
-      (N.RARENESS_HERO_COMMON = 11),
-      (N.RARENESS_HERO_RARE = 12),
-      (N.RARENESS_HERO_EPIC = 13),
-      (N.RARENESS_HERO_LEGENDARY = 14),
-      (N.RARENESS_HERO_RELIC = 15),
-      (N.RARENESS_HERO_BEGINN = 10),
-      (N.PRICE_COMMON = 10),
-      (N.PRICE_TORARE = 25),
-      (N.PRICE_RARE = 500),
-      (N.PRICE_TOEPIC = 2500),
-      (N.PRICE_EPIC = 4e3),
-      (N.PRICE_TOLEGENDARY = 2e4),
-      (N.PRICE_LEGENDARY = 25e3),
-      (N.PICK_BARON_CLASSIC = 0),
-      (N.PICK_BARON_ICE = 1),
-      (N.PICK_BARON_DESERT = 2),
-      (N.PICK_BARON_VULCAN = 3),
-      (N.PICK_BARON_CAPITAL_CLASSIC = 4),
-      (N.PICK_BARON_FACTION = 5),
-      (N.PICK_BARON_A1 = 6),
-      (N.PICK_BARON_A2 = 7),
-      (N.PICK_BARON_A3 = 8),
-      (N.PICK_BARON_METROPOL = 9),
-      (N.PICK_BARON_CAPITAL_ICE = 10),
-      (N.PICK_BARON_CAPITAL_DESERT = 11),
-      (N.PICK_BARON_CAPITAL_VULCAN = 12),
-      (N.PICK_BARON_ISLAND = 13),
-      (N.BARON_BOSS_DUNGEON = -51),
-      (N.WOLFKING_BARON = -214),
-      (N.BARON_FACTION_RED = -101),
-      (N.BARON_FACTION_BLUE = -102),
-      (N.NO_ENCHANTMENT = 0),
-      (N.MAX_ENCHANTMENTLEVEL_COMMON = 3),
-      (N.MAX_ENCHANTMENTLEVEL_RARE = 8),
-      (N.MAX_ENCHANTMENTLEVEL_EPIC = 12),
-      (N.MAX_ENCHANTMENTLEVEL_LEGENDARY = 16),
-      (N.MAX_ENCHANTMENTLEVEL_UNIQUE = 20),
-      (N.MAX_ENCHANTMENTLEVEL_RELIC = 50),
-      (N.LORD_NAME_MIN_LENGTH = 3),
-      (N.LORD_NAME_MAX_LENGTH = 15),
-      (N.EQUIPMENT_TYPE_ID_GENERATED = 0),
-      (N.EQUIPMENT_TYPE_ID_UNIQUE = 1),
-      (N.EQUIPMENT_TYPE_ID_UNIQUE_TEMPORARY = 2),
-      (N.EQUIPMENT_TYPE_ID_RELIC = 3),
-      (t.EquipmentConst = N),
-      (N.__class = "EquipmentConst"));
-    var B = (function () {
+    ((B.NORMAL_CRAFT_COUNT = 3),
+      (B.SUPER_CRAFT_COUNT = 6),
+      (B.EQUIPMENT_SIZE_NORMAL = 400),
+      (B.EQUIPMENT_SIZE_MAX = 420),
+      (B.UNDEFINED_WEARER_ID = -1),
+      (B.BARON_WEARER_ID = 1),
+      (B.COMMANDER_WEARER_ID = 2),
+      (B.SLOT_ARMOR = 1),
+      (B.SLOT_WEAPON = 2),
+      (B.SLOT_HELMET = 3),
+      (B.SLOT_ARTIFACT = 4),
+      (B.SLOT_SKIN = 5),
+      (B.SLOT_HERO = 6),
+      (B.RARENESS_UNIQUE = 0),
+      (B.RARENESS_COMMON = 1),
+      (B.RARENESS_RARE = 2),
+      (B.RARENESS_EPIC = 3),
+      (B.RARENESS_LEGENDARY = 4),
+      (B.RARENESS_RELIC = 5),
+      (B.RARENESS_HERO_UNIQUE = 10),
+      (B.RARENESS_HERO_COMMON = 11),
+      (B.RARENESS_HERO_RARE = 12),
+      (B.RARENESS_HERO_EPIC = 13),
+      (B.RARENESS_HERO_LEGENDARY = 14),
+      (B.RARENESS_HERO_RELIC = 15),
+      (B.RARENESS_HERO_BEGINN = 10),
+      (B.PRICE_COMMON = 10),
+      (B.PRICE_TORARE = 25),
+      (B.PRICE_RARE = 500),
+      (B.PRICE_TOEPIC = 2500),
+      (B.PRICE_EPIC = 4e3),
+      (B.PRICE_TOLEGENDARY = 2e4),
+      (B.PRICE_LEGENDARY = 25e3),
+      (B.PICK_BARON_CLASSIC = 0),
+      (B.PICK_BARON_ICE = 1),
+      (B.PICK_BARON_DESERT = 2),
+      (B.PICK_BARON_VULCAN = 3),
+      (B.PICK_BARON_CAPITAL_CLASSIC = 4),
+      (B.PICK_BARON_FACTION = 5),
+      (B.PICK_BARON_A1 = 6),
+      (B.PICK_BARON_A2 = 7),
+      (B.PICK_BARON_A3 = 8),
+      (B.PICK_BARON_METROPOL = 9),
+      (B.PICK_BARON_CAPITAL_ICE = 10),
+      (B.PICK_BARON_CAPITAL_DESERT = 11),
+      (B.PICK_BARON_CAPITAL_VULCAN = 12),
+      (B.PICK_BARON_ISLAND = 13),
+      (B.BARON_BOSS_DUNGEON = -51),
+      (B.WOLFKING_BARON = -214),
+      (B.BARON_FACTION_RED = -101),
+      (B.BARON_FACTION_BLUE = -102),
+      (B.NO_ENCHANTMENT = 0),
+      (B.MAX_ENCHANTMENTLEVEL_COMMON = 3),
+      (B.MAX_ENCHANTMENTLEVEL_RARE = 8),
+      (B.MAX_ENCHANTMENTLEVEL_EPIC = 12),
+      (B.MAX_ENCHANTMENTLEVEL_LEGENDARY = 16),
+      (B.MAX_ENCHANTMENTLEVEL_UNIQUE = 20),
+      (B.MAX_ENCHANTMENTLEVEL_RELIC = 50),
+      (B.LORD_NAME_MIN_LENGTH = 3),
+      (B.LORD_NAME_MAX_LENGTH = 15),
+      (B.EQUIPMENT_TYPE_ID_GENERATED = 0),
+      (B.EQUIPMENT_TYPE_ID_UNIQUE = 1),
+      (B.EQUIPMENT_TYPE_ID_UNIQUE_TEMPORARY = 2),
+      (B.EQUIPMENT_TYPE_ID_RELIC = 3),
+      (t.EquipmentConst = B),
+      (B.__class = "EquipmentConst"));
+    var N = (function () {
       return function EventAutoScalingConst() {};
     })();
-    ((B.DIFFICULTY_NOT_SELECTED = -1),
-      (B.CLASSIC_EVENT_DIFFICULTY = 0),
-      (B.ANY_EVENT_DIFFICULTY = 1),
-      (t.EventAutoScalingConst = B),
-      (B.__class = "EventAutoScalingConst"));
+    ((N.DIFFICULTY_NOT_SELECTED = -1),
+      (N.CLASSIC_EVENT_DIFFICULTY = 0),
+      (N.ANY_EVENT_DIFFICULTY = 1),
+      (t.EventAutoScalingConst = N),
+      (N.__class = "EventAutoScalingConst"));
     var P = (function () {
       function EventConst() {}
       return (
@@ -87447,7 +87619,7 @@ and limitations under the License.
       (Re.CONTRIBUTION_TO_ALLIANCE_JADE = 22),
       (t.StatisticsConst = Re),
       (Re.__class = "StatisticsConst"));
-    var Ne = (function () {
+    var Be = (function () {
       function SubscriptionConst() {}
       return (
         (SubscriptionConst.PLAYER_TYPE_PACKAGES_$LI$ = function () {
@@ -87464,21 +87636,21 @@ and limitations under the License.
         SubscriptionConst
       );
     })();
-    ((Ne.PLAYER_SUBSCRIPTION_PACKAGE_TYPE_ID = 1),
-      (Ne.ALLIANCE_SUBSCRIPTION_PACKAGE_TYPE_ID = 2),
-      (Ne.PLAYER_SUBSCRIPTION_PREMIUM_PACKAGE_TYPE_ID = 3),
-      (Ne.PLAYER_SUBSCRIPTION_BARON_ADVISOR_PACKAGE_TYPE_ID = 4),
-      (t.SubscriptionConst = Ne),
-      (Ne.__class = "SubscriptionConst"));
-    var Be = (function () {
+    ((Be.PLAYER_SUBSCRIPTION_PACKAGE_TYPE_ID = 1),
+      (Be.ALLIANCE_SUBSCRIPTION_PACKAGE_TYPE_ID = 2),
+      (Be.PLAYER_SUBSCRIPTION_PREMIUM_PACKAGE_TYPE_ID = 3),
+      (Be.PLAYER_SUBSCRIPTION_BARON_ADVISOR_PACKAGE_TYPE_ID = 4),
+      (t.SubscriptionConst = Be),
+      (Be.__class = "SubscriptionConst"));
+    var Ne = (function () {
       return function SurveyConst() {};
     })();
-    ((Be.MAX_ANSWER_LENGTH = 1e3),
-      (Be.QUESTION_TYPE_TEXT = 0),
-      (Be.QUESTION_TYPE_RADIO = 1),
-      (Be.QUESTION_TYPE_CHECKBOX = 2),
-      (t.SurveyConst = Be),
-      (Be.__class = "SurveyConst"));
+    ((Ne.MAX_ANSWER_LENGTH = 1e3),
+      (Ne.QUESTION_TYPE_TEXT = 0),
+      (Ne.QUESTION_TYPE_RADIO = 1),
+      (Ne.QUESTION_TYPE_CHECKBOX = 2),
+      (t.SurveyConst = Ne),
+      (Ne.__class = "SurveyConst"));
     var Pe = (function () {
       function TaxConst() {}
       return (
@@ -92411,9 +92583,9 @@ and limitations under the License.
       A.LEVELS_KEEP_$LI$(),
       A.ITEMS_KEEP_$LI$(),
       b.COOLDOWN_$LI$(),
-      N.PER_TEN_THOUSAND_$LI$(),
-      N.SLOT_IDS_FOR_GEMS_$LI$(),
-      N.SLOT_IDS_$LI$(),
+      B.PER_TEN_THOUSAND_$LI$(),
+      B.SLOT_IDS_FOR_GEMS_$LI$(),
+      B.SLOT_IDS_$LI$(),
       P.QUEST_SKIP_AUTO_START_EVENTS_$LI$(),
       P.LUCKY_WHEEL_EVENT_TYPES_$LI$(),
       P.EVENT_TYPES_FOR_OFFICERS_SCHOOL_$LI$(),
@@ -92527,7 +92699,7 @@ and limitations under the License.
       be.SABOTAGE_PROTECTION_WINDOW_$LI$(),
       be.MAX_SABOTAGE_COOLDOWN_$LI$(),
       be.SPY_VALIDITY_$LI$(),
-      Ne.PLAYER_TYPE_PACKAGES_$LI$(),
+      Be.PLAYER_TYPE_PACKAGES_$LI$(),
       Pe.COLLECTOR_LOSS_$LI$(),
       Pe.START_COST_C1_PERC_$LI$(),
       Pe.START_COST_C2_$LI$(),
@@ -120537,10 +120709,10 @@ and limitations under the License.
                           R = function (e, t) {
                             return { key: e, val: t };
                           },
-                          N = function (e) {
+                          B = function (e) {
                             return e;
                           },
-                          B = "=",
+                          N = "=",
                           P = {
                             type: "literal",
                             value: "=",
@@ -120986,11 +121158,11 @@ and limitations under the License.
                               var t, n, s;
                               return (
                                 (t = Te),
-                                (n = peg$parseid()) !== i && (n = N(n)),
+                                (n = peg$parseid()) !== i && (n = B(n)),
                                 (t = n) === i &&
                                   ((t = Te),
                                   61 === e.charCodeAt(Te)
-                                    ? ((n = B), Te++)
+                                    ? ((n = N), Te++)
                                     : ((n = i), 0 === Ae && peg$fail(P)),
                                   n !== i && (s = peg$parsedigits()) !== i
                                     ? ((n = b(s)), (t = n))
@@ -122054,7 +122226,7 @@ and limitations under the License.
                 }
                 return s;
               },
-              N = function (e, t) {
+              B = function (e, t) {
                 var n,
                   i,
                   s,
@@ -122078,14 +122250,14 @@ and limitations under the License.
                 }
                 return s;
               },
-              B = function (e, t) {
+              N = function (e, t) {
                 var i,
                   a,
                   r,
                   o,
                   l,
                   u,
-                  _ = N;
+                  _ = B;
                 function combineDateTime(e, n, i) {
                   return s(
                     t.main(["dates/calendars/gregorian/dateTimeFormats", e]),
@@ -122530,7 +122702,7 @@ and limitations under the License.
                     n.on("get", validateRequiredCldr),
                     p && ((g = validateRequiredIana(p)), n.on("get", g)));
                   try {
-                    (validateOptionsSkeleton((o = B(e, n)), e.skeleton),
+                    (validateOptionsSkeleton((o = N(e, n)), e.skeleton),
                       (u = (function (e, t, n) {
                         var a = {
                             numberFormatters: {},
@@ -122987,7 +123159,7 @@ and limitations under the License.
                   try {
                     (n.on("get", validateRequiredCldr),
                       g && n.on("get", validateRequiredIana(g)),
-                      validateOptionsSkeleton((h = B(e, n)), e.skeleton),
+                      validateOptionsSkeleton((h = N(e, n)), e.skeleton),
                       (f = (function (e, t, n) {
                         var u,
                           _ = { pattern: r(e) },
@@ -124554,9 +124726,9 @@ and limitations under the License.
         D = /\.|\[(?:[^[\]]*|(["'])(?:(?!\1)[^\\]|\\.)*?\1)\]/,
         b = /^\w*$/,
         R = /^\./,
-        N =
+        B =
           /[^.[\]]+|\[(?:(-?\d+(?:\.\d+)?)|(["'])((?:(?!\2)[^\\]|\\.)*?)\2)\]|(?=(?:\.|\[\])(?:\.|\[\]|$))/g,
-        B = /^\s+|\s+$/g,
+        N = /^\s+|\s+$/g,
         P = /\\(\\)?/g,
         M = /^[-+]0x[0-9a-f]+$/i,
         U = /^0b[01]+$/i,
@@ -124811,9 +124983,9 @@ and limitations under the License.
                   var b = E && ne.call(e, "__wrapped__"),
                     R = C && ne.call(t, "__wrapped__");
                   if (b || R) {
-                    var N = b ? e.value() : e,
-                      B = R ? t.value() : t;
-                    return (a || (a = new Stack()), n(N, B, i, s, a));
+                    var B = b ? e.value() : e,
+                      N = R ? t.value() : t;
+                    return (a || (a = new Stack()), n(B, N, i, s, a));
                   }
                 }
                 if (!D) return !1;
@@ -125216,7 +125388,7 @@ and limitations under the License.
         var t = [];
         return (
           R.test(e) && t.push(""),
-          e.replace(N, function (e, n, i, s) {
+          e.replace(B, function (e, n, i, s) {
             t.push(i ? s.replace(P, "$1") : n || e);
           }),
           t
@@ -125270,7 +125442,7 @@ and limitations under the License.
                           e = isObject(t) ? t + "" : t;
                         }
                         if ("string" != typeof e) return 0 === e ? e : +e;
-                        e = e.replace(B, "");
+                        e = e.replace(N, "");
                         var n = U.test(e);
                         return n || F.test(e)
                           ? x(e.slice(2), n ? 2 : 8)
@@ -125724,8 +125896,8 @@ and limitations under the License.
       D = n(379),
       b = n(382),
       R = n(383),
-      N = n(384),
-      B = n(385),
+      B = n(384),
+      N = n(385),
       P = n(387),
       M = n(388),
       U = n(389),
@@ -125915,11 +126087,11 @@ and limitations under the License.
               ),
               h.CommandController.instance.registerCommand(
                 C.BasicController.COMMAND_CHECK_AGE_GATE_ACTIVITY,
-                N.BasicCheckAgeGateActivityCommand,
+                B.BasicCheckAgeGateActivityCommand,
               ),
               h.CommandController.instance.registerCommand(
                 C.BasicController.COMMAND_VALIDATE_AGE,
-                B.BasicValidateAgeCommand,
+                N.BasicValidateAgeCommand,
               ),
               h.CommandController.instance.registerCommand(
                 C.BasicController.COMMAND_TRACK_REGISTRATION_DATA,
@@ -144348,15 +144520,15 @@ and limitations under the License.
           }
         }));
       var R = A,
-        N = function pad(e, t) {
+        B = function pad(e, t) {
           var n = "000000000" + e;
           return n.substr(n.length - t);
         },
-        B = "object" == typeof window ? window : self,
+        N = "object" == typeof window ? window : self,
         P = 0;
-      for (var M in B) Object.hasOwnProperty.call(B, M) && P++;
+      for (var M in N) Object.hasOwnProperty.call(N, M) && P++;
       var U = navigator.mimeTypes ? navigator.mimeTypes.length : 0,
-        G = N(
+        G = B(
           (U + navigator.userAgent.length).toString(36) + P.toString(36),
           4,
         ),
@@ -144368,11 +144540,11 @@ and limitations under the License.
         x = 36,
         W = Math.pow(x, w);
       function randomBlock() {
-        return N(((Math.random() * W) << 0).toString(x), w);
+        return B(((Math.random() * W) << 0).toString(x), w);
       }
       function cuid() {
         var e = new Date().getTime().toString(x),
-          t = N(
+          t = B(
             (function safeCounter() {
               return ((k = k < W ? k : 0), ++k - 1);
             })().toString(x),
@@ -145026,15 +145198,15 @@ and limitations under the License.
                   "hashchange",
                   function (t) {
                     var n = t.oldURL
-                      ? { from: Ne(t.oldURL), to: Ne(t.newURL), state: Pe() }
-                      : { to: Ne(window.location.href) };
+                      ? { from: Be(t.oldURL), to: Be(t.newURL), state: Pe() }
+                      : { to: Be(window.location.href) };
                     e.leaveBreadcrumb("Hash changed", n, "navigation");
                   },
                   !0,
                 ),
                 window.history.replaceState &&
-                  Be(e, window.history, "replaceState"),
-                window.history.pushState && Be(e, window.history, "pushState"),
+                  Ne(e, window.history, "replaceState"),
+                window.history.pushState && Ne(e, window.history, "pushState"),
                 e.leaveBreadcrumb("Bugsnag loaded", {}, "navigation"));
             }
           },
@@ -145048,17 +145220,17 @@ and limitations under the License.
             },
           },
         },
-        Ne = function (e) {
+        Be = function (e) {
           var t = document.createElement("A");
           return ((t.href = e), "" + t.pathname + t.search + t.hash);
         },
-        Be = function (e, t, n) {
+        Ne = function (e, t, n) {
           var i = t[n];
           ((t[n] = function (s, a, r) {
             (e.leaveBreadcrumb(
               "History " + n,
               (function (e, t, n) {
-                var i = Ne(window.location.href);
+                var i = Be(window.location.href);
                 return {
                   title: t,
                   state: e,
@@ -147398,8 +147570,8 @@ and limitations under the License.
         D,
         b = i(e, n.alternateCommentMode || !1),
         R = b.next,
-        N = b.push,
-        B = b.peek,
+        B = b.push,
+        N = b.peek,
         P = b.skip,
         M = b.cmnt,
         U = !0,
@@ -147432,7 +147604,7 @@ and limitations under the License.
           t = [];
         do {
           if ('"' !== (e = R()) && "'" !== e) throw illegal(e);
-          (t.push(R()), P(e), (e = B()));
+          (t.push(R()), P(e), (e = N()));
         } while ('"' === e || "'" === e);
         return t.join("");
       }
@@ -147441,7 +147613,7 @@ and limitations under the License.
         switch (t) {
           case "'":
           case '"':
-            return (N(t), readString());
+            return (B(t), readString());
           case "true":
           case "TRUE":
             return !0;
@@ -147480,7 +147652,7 @@ and limitations under the License.
       function readRanges(e, t) {
         var n, i;
         do {
-          !t || ('"' !== (n = B()) && "'" !== n)
+          !t || ('"' !== (n = N()) && "'" !== n)
             ? e.push([(i = parseId(R())), P("to", !0) ? parseId(R()) : i])
             : e.push(readString());
         } while (P(",", !0));
@@ -147508,7 +147680,7 @@ and limitations under the License.
       }
       function parseImport() {
         var e,
-          t = B();
+          t = N();
         switch (t) {
           case "weak":
             ((e = O || (O = [])), R());
@@ -147577,7 +147749,7 @@ and limitations under the License.
                           (ifBlock(n, function parseOneOf_block(e) {
                             "option" === e
                               ? (parseOption(n, e), P(";"))
-                              : (N(e), parseField(n, "optional"));
+                              : (B(e), parseField(n, "optional"));
                           }),
                             e.add(n));
                         })(n, e);
@@ -147590,7 +147762,7 @@ and limitations under the License.
                         break;
                       default:
                         if (!G || !I.test(e)) throw illegal(e);
-                        (N(e), parseField(n, "optional"));
+                        (B(e), parseField(n, "optional"));
                     }
                 }),
                   e.add(n));
@@ -147686,7 +147858,7 @@ and limitations under the License.
                       break;
                     default:
                       if (!G || !I.test(t)) throw illegal(t);
-                      (N(t), parseField(e, "optional", n));
+                      (B(t), parseField(e, "optional", n));
                   }
                 });
               })(e, t),
@@ -147766,7 +147938,7 @@ and limitations under the License.
         (n &&
           (P(")"),
           (i = "(" + i + ")"),
-          (t = B()),
+          (t = N()),
           y.test(t) && ((i += t), R())),
           P("="),
           parseOptionValue(e, i));
@@ -147775,10 +147947,10 @@ and limitations under the License.
         if (P("{", !0))
           do {
             if (!S.test((D = R()))) throw illegal(D, "name");
-            ("{" === B()
+            ("{" === N()
               ? parseOptionValue(e, t + "." + D)
               : (P(":"),
-                "{" === B()
+                "{" === N()
                   ? parseOptionValue(e, t + "." + D)
                   : setOption(e, t + "." + D, readValue(!0))),
               P(",", !0));
@@ -147909,4 +148081,4 @@ and limitations under the License.
       }));
   },
 ]);
-//# sourceMappingURL=https://s3-eu-west-1.amazonaws.com/com.ggs-unicorns.sourcemaps/dll/ggs.dll.b0936cf830f96901fca8.js.map
+//# sourceMappingURL=https://s3-eu-west-1.amazonaws.com/com.ggs-unicorns.sourcemaps/dll/ggs.dll.1f38cd64732e9519fb9d.js.map
