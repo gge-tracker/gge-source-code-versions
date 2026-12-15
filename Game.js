@@ -11911,7 +11911,7 @@
               e.push(new u.RingMenuButtonGeneralsHub()),
               e.push(new d.RingMenuButtonGeneralsOverview()),
               e.push(new c.RingMenuButtonGacha()),
-              o.EnvGlobalsHandler.globals.isOnSpecialServer ||
+              o.EnvGlobalsHandler.globals.isOnTemporaryServer ||
                 e.push(new V.RingMenuButtonStore()),
               e
             );
@@ -166282,7 +166282,7 @@
   function (e) {
     e.exports = {
       name: "TranspilationEmpire",
-      version: "1.174.24",
+      version: "1.174.26",
       description: "Transpiled version of the Flash game",
       main: "index.js",
       repository:
@@ -721991,4 +721991,4 @@
     t.ModernStartscreenComponent = p;
   },
 ]);
-//# sourceMappingURL=https://s3-eu-west-1.amazonaws.com/com.ggs-unicorns.sourcemaps/Game.bundle.603644cc920eb6bbe6ca.js.map
+//# sourceMappingURL=https://s3-eu-west-1.amazonaws.com/com.ggs-unicorns.sourcemaps/Game.bundle.cf14677264afb818ef7b.js.map
