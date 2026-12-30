@@ -21,7 +21,8 @@
     "headline": "New currency: Chronicler's Token",
     "points": [
       {
-        "text": "New currency: Chronicler's Token",
+        "title": "New currency",
+        "text": "",
         "factIds": [
           "currency:new"
         ],
@@ -36,7 +37,25 @@
       "area": "Events",
       "kind": "new",
       "title": "New currency: Chronicler's Token",
+      "name": "New currency",
       "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyberimondadvisortoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Chronicler's Token",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A token from the Berimond Academy, sealed for those who fight for both Lions and Bears. Use it to activate the Berimond Advisor and chain consecutive attacks on enemy watchtowers, while a powerful morale bonus strengthens every troop in your camp.",
+            "note": null,
+            "art": "collectablecurrencyberimondadvisortoken"
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     }
@@ -469,5 +488,10 @@
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Characters/Big/QuestGiverBig_41/QuestGiverBig_41--1777974832784.png"
     }
   ],
+  "cover": {
+    "background": null,
+    "figure": "collectablecurrencyberimondadvisortoken"
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }

@@ -21,7 +21,8 @@
     "headline": "New troop: Cinder-Drake Archer",
     "points": [
       {
-        "text": "New troop: Cinder-Drake Archer",
+        "title": "Cinder-Drake Archer",
+        "text": "",
         "factIds": [
           "unit:new:cinder-drake-archer"
         ],
@@ -29,7 +30,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New troop: Cinder-Drake Sentinel",
+        "title": "Cinder-Drake Sentinel",
+        "text": "",
         "factIds": [
           "unit:new:cinder-drake-sentinel"
         ],
@@ -37,7 +39,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New equipment set: Equipment of the Bronze Dragon Hunter. 2 pieces: Instantly kills 250 Dormant Rift-Egg units from the enemy reserve.; 3 pieces: +380% flank unit limit in the Rift Raid Event",
+        "title": "Equipment of the Bronze Dragon Hunter",
+        "text": "",
         "factIds": [
           "set:new:1097"
         ],
@@ -45,7 +48,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New equipment set: Equipment of the Silver Dragon Slayer. 2 pieces: Instantly kills 500 Dormant Rift-Egg units from the enemy reserve.; 3 pieces: +600% flank unit limit in the Rift Raid Event",
+        "title": "Equipment of the Silver Dragon Slayer",
+        "text": "",
         "factIds": [
           "set:new:1098"
         ],
@@ -53,7 +57,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New currency: Rift Shard",
+        "title": "New currency",
+        "text": "",
         "factIds": [
           "currency:new"
         ],
@@ -61,7 +66,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New enemy general: RaidBoss3Full",
+        "title": "RaidBoss3Full",
+        "text": "",
         "factIds": [
           "general:new:134"
         ],
@@ -76,7 +82,43 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New troop: Cinder-Drake Archer",
+      "name": "Cinder-Drake Archer",
       "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitarelegendarydragonrangeddefender",
+      "view": {
+        "type": "unit",
+        "text": "Ranged dragonkin defender. Rains searing arrows from a distance.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee defense",
+            "value": "70",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "150",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -85,7 +127,43 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New troop: Cinder-Drake Sentinel",
+      "name": "Cinder-Drake Sentinel",
       "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitarelegendarydragonmeleedefender",
+      "view": {
+        "type": "unit",
+        "text": "Sturdy dragonkin defender. Crushes foes with heavy, fire-forged strikes.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee defense",
+            "value": "60",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "30",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -94,7 +172,39 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New troop: Dormant Rift-Egg",
+      "name": "Dormant Rift-Egg",
       "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitarelegendarydragonegg",
+      "view": {
+        "type": "unit",
+        "text": "Dormant dragon egg. Incubates into a Dormant Rift-Wyrmling over time.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee defense",
+            "value": "1",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "1",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "1",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -103,7 +213,39 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New troop: Dormant Rift-Wyrmling",
+      "name": "Dormant Rift-Wyrmling",
       "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitarelegendarydragonhatchling",
+      "view": {
+        "type": "unit",
+        "text": "Freshly emerged from the Dormant Rift-Egg. Aggressive but still developing its heat.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee defense",
+            "value": "1",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "1",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "1",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -112,7 +254,43 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New troop: Great Rift-Dragon (level 3)",
+      "name": "Great Rift-Dragon",
       "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitarelegendarydragonadult",
+      "view": {
+        "type": "unit",
+        "text": "Fully grown from a Lesser Rift-Dragon. Bombards enemies with devastating fire.",
+        "levels": "level 3",
+        "statsLevel": 3,
+        "stats": [
+          {
+            "label": "Melee defense",
+            "value": "550",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "850",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -121,7 +299,43 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New troop: Lesser Rift-Dragon (level 2)",
+      "name": "Lesser Rift-Dragon",
       "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitarelegendarydragonyoungling",
+      "view": {
+        "type": "unit",
+        "text": "Grown from a Dormant Rift-Wyrmling. A nimble and fierce melee defender.",
+        "levels": "level 2",
+        "statsLevel": 2,
+        "stats": [
+          {
+            "label": "Melee defense",
+            "value": "450",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "280",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -130,15 +344,252 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Equipment of the Bronze Dragon Hunter",
+      "name": "Equipment of the Bronze Dragon Hunter",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1511",
+      "view": {
+        "type": "set",
+        "family": "Equipment of the Dragon Hunter",
+        "tier": "bronze",
+        "pieces": [
+          {
+            "name": "Bronze Dragon Hunter Armor",
+            "art": "itemunique1511",
+            "lead": "+50% army return travel speed in the RIft Raid Event",
+            "effects": [
+              "+50% army return travel speed in the RIft Raid Event",
+              "+330% ranged units attack strength in the Rift Raid Event",
+              "+380% melee units attack strength in the Rift Raid Event",
+              "Instantly kills 400 Dormant Rift-Egg units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Dragon Hunter Weapon",
+            "art": "itemunique1512",
+            "lead": "+330% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+330% ranged units attack strength in the Rift Raid Event",
+              "+245% front attack combat strength in the Rift Raid Event",
+              "+50% army return travel speed in the RIft Raid Event",
+              "Instantly kills 400 Dormant Rift-Egg units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Dragon Hunter Helmet",
+            "art": "itemunique1513",
+            "lead": "+245% front attack combat strength in the Rift Raid Event",
+            "effects": [
+              "+245% front attack combat strength in the Rift Raid Event",
+              "+50% army travel speed in the Rift Raid Event",
+              "+380% flank attack combat strength in the Rift Raid Event",
+              "Instantly kills 400 Dormant Rift-Egg units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Dragon Hunter Artifact",
+            "art": "itemunique1514",
+            "lead": "+50% army travel speed in the Rift Raid Event",
+            "effects": [
+              "+50% army travel speed in the Rift Raid Event",
+              "+330% ranged units attack strength in the Rift Raid Event",
+              "+380% melee units attack strength in the Rift Raid Event",
+              "Instantly kills 400 Dormant Rift-Egg units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "9 piece ARE set - Legendary Dragon 1",
+            "art": null,
+            "lead": "+1 additional wave(s) in the Rift Raid Event",
+            "effects": [
+              "+1 additional wave(s) in the Rift Raid Event",
+              "+115% courtyard attack combat strength in the Rift Raid Event",
+              "+220% unit limit on the front in the RIft Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "Instantly kills 200 Dormant Rift-Egg units from the enemy reserve.",
+              "Instantly kills 40 Dormant Rift-Wyrmling units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Dragon Hunter Gemplate",
+            "art": "itemgemunique502",
+            "lead": "+3 seconds to left wall regeneration cooldown",
+            "effects": [
+              "+3 seconds to left wall regeneration cooldown",
+              "+55% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Dragon Hunter Shardblade",
+            "art": "itemgemunique503",
+            "lead": "+3 seconds to gate regeneration cooldown",
+            "effects": [
+              "+3 seconds to gate regeneration cooldown",
+              "+55% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Dragon Hunter Crownstone",
+            "art": "itemgemunique504",
+            "lead": "+3 seconds to right wall regeneration cooldown",
+            "effects": [
+              "+3 seconds to right wall regeneration cooldown",
+              "+55% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Dragon Hunter Relicstone",
+            "art": "itemgemunique505",
+            "lead": "+1 seconds to all flanks regeneration cooldown",
+            "effects": [
+              "+1 seconds to all flanks regeneration cooldown",
+              "+55% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "Instantly kills 250 Dormant Rift-Egg units from the enemy reserve."
+          },
+          {
+            "pieces": 3,
+            "text": "+380% flank unit limit in the Rift Raid Event"
+          },
+          {
+            "pieces": 4,
+            "text": "Instantly kills 250 Dormant Rift-Egg units from the enemy reserve."
+          },
+          {
+            "pieces": 5,
+            "text": "+500% ranged units attack strength in the Rift Raid Event"
+          },
+          {
+            "pieces": 6,
+            "text": "+5 seconds to all flanks regeneration cooldown"
+          },
+          {
+            "pieces": 7,
+            "text": "+380% melee units attack strength in the Rift Raid Event"
+          },
+          {
+            "pieces": 8,
+            "text": "+5 seconds to all flanks regeneration cooldown"
+          },
+          {
+            "pieces": 9,
+            "text": "+350% unit limit on the front in the RIft Raid Event"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: Instantly kills 250 Dormant Rift-Egg units from the enemy reserve.",
         "3 pieces: +380% flank unit limit in the Rift Raid Event",
         "4 pieces: Instantly kills 250 Dormant Rift-Egg units from the enemy reserve.",
         "5 pieces: +500% ranged units attack strength in the Rift Raid Event",
-        "6 pieces: +5 seconds to all flanks regeneration cooldown after breaching ….",
+        "6 pieces: +5 seconds to all flanks regeneration cooldown",
         "7 pieces: +380% melee units attack strength in the Rift Raid Event",
-        "8 pieces: +5 seconds to all flanks regeneration cooldown after breaching ….",
+        "8 pieces: +5 seconds to all flanks regeneration cooldown",
         "9 pieces: +350% unit limit on the front in the RIft Raid Event"
       ],
       "hiddenLines": 0
@@ -148,15 +599,252 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Equipment of the Silver Dragon Slayer",
+      "name": "Equipment of the Silver Dragon Slayer",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1516",
+      "view": {
+        "type": "set",
+        "family": "Equipment of the Dragon Slayer",
+        "tier": "silver",
+        "pieces": [
+          {
+            "name": "Silver Dragon Slayer Armor",
+            "art": "itemunique1516",
+            "lead": "+75% army return travel speed in the RIft Raid Event",
+            "effects": [
+              "+75% army return travel speed in the RIft Raid Event",
+              "+520% ranged units attack strength in the Rift Raid Event",
+              "+600% melee units attack strength in the Rift Raid Event",
+              "Instantly kills 800 Dormant Rift-Egg units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Dragon Slayer Weapon",
+            "art": "itemunique1517",
+            "lead": "+520% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+520% ranged units attack strength in the Rift Raid Event",
+              "+385% front attack combat strength in the Rift Raid Event",
+              "+75% army return travel speed in the RIft Raid Event",
+              "Instantly kills 800 Dormant Rift-Egg units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Dragon Slayer Helmet",
+            "art": "itemunique1518",
+            "lead": "+380% front attack combat strength in the Rift Raid Event",
+            "effects": [
+              "+380% front attack combat strength in the Rift Raid Event",
+              "+75% army travel speed in the Rift Raid Event",
+              "+600% flank attack combat strength in the Rift Raid Event",
+              "Instantly kills 800 Dormant Rift-Egg units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Dragon Slayer Artifact",
+            "art": "itemunique1519",
+            "lead": "+75% army travel speed in the Rift Raid Event",
+            "effects": [
+              "+75% army travel speed in the Rift Raid Event",
+              "+520% ranged units attack strength in the Rift Raid Event",
+              "+600% melee units attack strength in the Rift Raid Event",
+              "Instantly kills 800 Dormant Rift-Egg units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "9 piece ARE set - Legendary Dragon 2",
+            "art": null,
+            "lead": "+2 additional wave(s) in the Rift Raid Event",
+            "effects": [
+              "+2 additional wave(s) in the Rift Raid Event",
+              "+180% courtyard attack combat strength in the Rift Raid Event",
+              "+345% unit limit on the front in the RIft Raid Event",
+              "+125% army travel speed in the Rift Raid Event",
+              "Instantly kills 400 Dormant Rift-Egg units from the enemy reserve.",
+              "Instantly kills 80 Dormant Rift-Wyrmling units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Dragon Slayer Gemplate",
+            "art": "itemgemunique506",
+            "lead": "+6 seconds to left wall regeneration cooldown",
+            "effects": [
+              "+6 seconds to left wall regeneration cooldown",
+              "+90% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Dragon Slayer Shardblade",
+            "art": "itemgemunique507",
+            "lead": "+6 seconds to gate regeneration cooldown",
+            "effects": [
+              "+6 seconds to gate regeneration cooldown",
+              "+90% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Dragon Slayer Crownstone",
+            "art": "itemgemunique508",
+            "lead": "+6 seconds to right wall regeneration cooldown",
+            "effects": [
+              "+6 seconds to right wall regeneration cooldown",
+              "+90% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Dragon Slayer Relicstone",
+            "art": "itemgemunique509",
+            "lead": "+2 seconds to all flanks regeneration cooldown",
+            "effects": [
+              "+2 seconds to all flanks regeneration cooldown",
+              "+90% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "Instantly kills 500 Dormant Rift-Egg units from the enemy reserve."
+          },
+          {
+            "pieces": 3,
+            "text": "+600% flank unit limit in the Rift Raid Event"
+          },
+          {
+            "pieces": 4,
+            "text": "Instantly kills 500 Dormant Rift-Egg units from the enemy reserve."
+          },
+          {
+            "pieces": 5,
+            "text": "+790% ranged units attack strength in the Rift Raid Event"
+          },
+          {
+            "pieces": 6,
+            "text": "+10 seconds to all flanks regeneration cooldown"
+          },
+          {
+            "pieces": 7,
+            "text": "+600% melee units attack strength in the Rift Raid Event"
+          },
+          {
+            "pieces": 8,
+            "text": "+10 seconds to all flanks regeneration cooldown"
+          },
+          {
+            "pieces": 9,
+            "text": "+555% unit limit on the front in the RIft Raid Event"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: Instantly kills 500 Dormant Rift-Egg units from the enemy reserve.",
         "3 pieces: +600% flank unit limit in the Rift Raid Event",
         "4 pieces: Instantly kills 500 Dormant Rift-Egg units from the enemy reserve.",
         "5 pieces: +790% ranged units attack strength in the Rift Raid Event",
-        "6 pieces: +10 seconds to all flanks regeneration cooldown after breaching ….",
+        "6 pieces: +10 seconds to all flanks regeneration cooldown",
         "7 pieces: +600% melee units attack strength in the Rift Raid Event",
-        "8 pieces: +10 seconds to all flanks regeneration cooldown after breaching ….",
+        "8 pieces: +10 seconds to all flanks regeneration cooldown",
         "9 pieces: +555% unit limit on the front in the RIft Raid Event"
       ],
       "hiddenLines": 0
@@ -166,15 +854,252 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Equipment of the Gold Dragon Vanquisher",
+      "name": "Equipment of the Gold Dragon Vanquisher",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1521",
+      "view": {
+        "type": "set",
+        "family": "Equipment of the Dragon Vanquisher",
+        "tier": "gold",
+        "pieces": [
+          {
+            "name": "Gold Dragon Vanquisher Armor",
+            "art": "itemunique1521",
+            "lead": "+100% army return travel speed in the RIft Raid Event",
+            "effects": [
+              "+100% army return travel speed in the RIft Raid Event",
+              "+715% ranged units attack strength in the Rift Raid Event",
+              "+825% melee units attack strength in the Rift Raid Event",
+              "Instantly kills 1,200 Dormant Rift-Egg units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Dragon Vanquisher Weapon",
+            "art": "itemunique1522",
+            "lead": "+715% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+715% ranged units attack strength in the Rift Raid Event",
+              "+530% front attack combat strength in the Rift Raid Event",
+              "+100% army return travel speed in the RIft Raid Event",
+              "Instantly kills 1,200 Dormant Rift-Egg units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Dragon Vanquisher Helmet",
+            "art": "itemunique1523",
+            "lead": "+530% front attack combat strength in the Rift Raid Event",
+            "effects": [
+              "+530% front attack combat strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+825% flank attack combat strength in the Rift Raid Event",
+              "Instantly kills 1,200 Dormant Rift-Egg units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Dragon Vanquisher Artifact",
+            "art": "itemunique1524",
+            "lead": "+100% army travel speed in the Rift Raid Event",
+            "effects": [
+              "+100% army travel speed in the Rift Raid Event",
+              "+715% ranged units attack strength in the Rift Raid Event",
+              "+825% melee units attack strength in the Rift Raid Event",
+              "Instantly kills 1,200 Dormant Rift-Egg units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "9 piece ARE set - Legendary Dragon 3",
+            "art": null,
+            "lead": "+3 additional wave(s) in the Rift Raid Event",
+            "effects": [
+              "+3 additional wave(s) in the Rift Raid Event",
+              "+250% courtyard attack combat strength in the Rift Raid Event",
+              "+475% unit limit on the front in the RIft Raid Event",
+              "+150% army travel speed in the Rift Raid Event",
+              "Instantly kills 600 Dormant Rift-Egg units from the enemy reserve.",
+              "Instantly kills 120 Dormant Rift-Wyrmling units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Dragon Vanquisher Gemplate",
+            "art": "itemgemunique510",
+            "lead": "+9 seconds to left wall regeneration cooldown",
+            "effects": [
+              "+9 seconds to left wall regeneration cooldown",
+              "+125% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Dragon Vanquisher Shardblade",
+            "art": "itemgemunique511",
+            "lead": "+9 seconds to gate regeneration cooldown",
+            "effects": [
+              "+9 seconds to gate regeneration cooldown",
+              "+125% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Dragon Vanquisher Crownstone",
+            "art": "itemgemunique512",
+            "lead": "+9 seconds to right wall regeneration cooldown",
+            "effects": [
+              "+9 seconds to right wall regeneration cooldown",
+              "+125% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Dragon Vanquisher Relicstone",
+            "art": "itemgemunique513",
+            "lead": "+3 seconds to all flanks regeneration cooldown",
+            "effects": [
+              "+3 seconds to all flanks regeneration cooldown",
+              "+125% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "Instantly kills 750 Dormant Rift-Egg units from the enemy reserve."
+          },
+          {
+            "pieces": 3,
+            "text": "+825% flank unit limit in the Rift Raid Event"
+          },
+          {
+            "pieces": 4,
+            "text": "Instantly kills 750 Dormant Rift-Egg units from the enemy reserve."
+          },
+          {
+            "pieces": 5,
+            "text": "+1,080% ranged units attack strength in the Rift Raid Event"
+          },
+          {
+            "pieces": 6,
+            "text": "+15 seconds to all flanks regeneration cooldown"
+          },
+          {
+            "pieces": 7,
+            "text": "+825% melee units attack strength in the Rift Raid Event"
+          },
+          {
+            "pieces": 8,
+            "text": "+15 seconds to all flanks regeneration cooldown"
+          },
+          {
+            "pieces": 9,
+            "text": "+760% unit limit on the front in the RIft Raid Event"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: Instantly kills 750 Dormant Rift-Egg units from the enemy reserve.",
         "3 pieces: +825% flank unit limit in the Rift Raid Event",
         "4 pieces: Instantly kills 750 Dormant Rift-Egg units from the enemy reserve.",
-        "5 pieces: +1080% ranged units attack strength in the Rift Raid Event",
-        "6 pieces: +15 seconds to all flanks regeneration cooldown after breaching ….",
+        "5 pieces: +1,080% ranged units attack strength in the Rift Raid Event",
+        "6 pieces: +15 seconds to all flanks regeneration cooldown",
         "7 pieces: +825% melee units attack strength in the Rift Raid Event",
-        "8 pieces: +15 seconds to all flanks regeneration cooldown after breaching ….",
+        "8 pieces: +15 seconds to all flanks regeneration cooldown",
         "9 pieces: +760% unit limit on the front in the RIft Raid Event"
       ],
       "hiddenLines": 0
@@ -184,7 +1109,25 @@
       "area": "Events",
       "kind": "new",
       "title": "New currency: Rift Shard",
+      "name": "New currency",
       "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyriftshard",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rift Shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Rift Shards can be traded for valuable Equipment at the Master Blacksmith during the Rift Raid event. You can earn Rift Shards through selling unwanted Rift Raid equipment.",
+            "note": null,
+            "art": "collectablecurrencyriftshard"
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -193,7 +1136,26 @@
       "area": "Generals",
       "kind": "new",
       "title": "New enemy general: RaidBoss3Full",
+      "name": "RaidBoss3Full",
       "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait134",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": null,
+        "quote": null,
+        "story": null,
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -202,7 +1164,26 @@
       "area": "Generals",
       "kind": "new",
       "title": "New enemy general: RaidBoss3Mid",
+      "name": "RaidBoss3Mid",
       "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait135",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": null,
+        "quote": null,
+        "story": null,
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -211,7 +1192,26 @@
       "area": "Generals",
       "kind": "new",
       "title": "New enemy general: RaidBoss3Low",
+      "name": "RaidBoss3Low",
       "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait136",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": null,
+        "quote": null,
+        "story": null,
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -220,9 +1220,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Bronze Magmatic Chrono-Vial (All Sides)",
+      "name": "Bronze Magmatic Chrono-Vial (All Sides)",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonwalldelayincreaseallweak",
+      "view": {
+        "type": "unit",
+        "text": "Delays wall regeneration on all sides after breach, increasing damage time in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+30 seconds to all flanks regeneration cooldown"
+        ]
+      },
+      "about": null,
       "lines": [
-        "+30 seconds to all flanks regeneration cooldown after breaching …."
+        "+30 seconds to all flanks regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -231,9 +1250,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Bronze Magmatic Chrono-Vial (Gate)",
+      "name": "Bronze Magmatic Chrono-Vial (Gate)",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonwalldelayincreasefrontweak",
+      "view": {
+        "type": "unit",
+        "text": "Delays Gate wall regeneration after breach, increasing damage time in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+30 seconds to gate regeneration cooldown"
+        ]
+      },
+      "about": null,
       "lines": [
-        "+30 seconds to gate regeneration cooldown after breaching …."
+        "+30 seconds to gate regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -242,9 +1280,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Bronze Magmatic Chrono-Vial (Left)",
+      "name": "Bronze Magmatic Chrono-Vial (Left)",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonwalldelayincreaseleftweak",
+      "view": {
+        "type": "unit",
+        "text": "Delays left wall regeneration after breach, increasing damage time in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+30 seconds to left wall regeneration cooldown"
+        ]
+      },
+      "about": null,
       "lines": [
-        "+30 seconds to left wall regeneration cooldown after breaching …."
+        "+30 seconds to left wall regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -253,9 +1310,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Bronze Magmatic Chrono-Vial (Right)",
+      "name": "Bronze Magmatic Chrono-Vial (Right)",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonwalldelayincreaserightweak",
+      "view": {
+        "type": "unit",
+        "text": "Delays right wall regeneration after breach, increasing damage time in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+30 seconds to right wall regeneration cooldown"
+        ]
+      },
+      "about": null,
       "lines": [
-        "+30 seconds to right wall regeneration cooldown after breaching …."
+        "+30 seconds to right wall regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -264,9 +1340,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Bronze Magmatic Flintlock Gun",
+      "name": "Bronze Magmatic Flintlock Gun",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonhatchlingkillingtoolweak",
+      "view": {
+        "type": "unit",
+        "text": "Destroys a portion of the reserve Dormant Rift-Wyrmling in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "Instantly kills 1,000 Dormant Rift-Wyrmling units from the enemy reserve."
+        ]
+      },
+      "about": null,
       "lines": [
-        "Instantly kills 1000 Dormant Rift-Wyrmling units from the enemy reserve."
+        "Instantly kills 1,000 Dormant Rift-Wyrmling units from the enemy reserve."
       ],
       "hiddenLines": 0
     },
@@ -275,9 +1370,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Bronze Magmatic Grenade Flask",
+      "name": "Bronze Magmatic Grenade Flask",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragoneggkillingtoolweak",
+      "view": {
+        "type": "unit",
+        "text": "Destroys a portion of the reserve Dormant Rift-Egg in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "Instantly kills 5,000 Dormant Rift-Egg units from the enemy reserve."
+        ]
+      },
+      "about": null,
       "lines": [
-        "Instantly kills 5000 Dormant Rift-Egg units from the enemy reserve."
+        "Instantly kills 5,000 Dormant Rift-Egg units from the enemy reserve."
       ],
       "hiddenLines": 0
     },
@@ -286,7 +1400,26 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Bronze Obsidian Siege Shield",
+      "name": "Bronze Obsidian Siege Shield",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonweakeningtoolrangedweak",
+      "view": {
+        "type": "unit",
+        "text": "Reduces the combat strength of ranged defenders in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "-50% defense strength for melee defense units in the assigned wave when attacking …"
+        ]
+      },
+      "about": null,
       "lines": [
         "-50% defense strength for melee defense units in the assigned wave when attacking …"
       ],
@@ -297,7 +1430,26 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Bronze Obsidian Weighted Net",
+      "name": "Bronze Obsidian Weighted Net",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonweakeningtoolmeleeweak",
+      "view": {
+        "type": "unit",
+        "text": "Reduces the combat strength of melee defenders in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "-50% defense strength for melee defense units in the assigned wave when attacking …"
+        ]
+      },
+      "about": null,
       "lines": [
         "-50% defense strength for melee defense units in the assigned wave when attacking …"
       ],
@@ -308,9 +1460,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Gold Magmatic Chrono-Vial (All Sides)",
+      "name": "Gold Magmatic Chrono-Vial (All Sides)",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonwalldelayincreaseallstrong",
+      "view": {
+        "type": "unit",
+        "text": "Most powerful tool that delays wall regeneration on all sides after breach, increasing damage time in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+270 seconds to all flanks regeneration cooldown"
+        ]
+      },
+      "about": null,
       "lines": [
-        "+270 seconds to all flanks regeneration cooldown after breaching …."
+        "+270 seconds to all flanks regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -319,9 +1490,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Gold Magmatic Chrono-Vial (Gate)",
+      "name": "Gold Magmatic Chrono-Vial (Gate)",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonwalldelayincreasefrontstrong",
+      "view": {
+        "type": "unit",
+        "text": "Most powerful tool that delays gate wall regeneration after breach, increasing damage time in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+270 seconds to gate regeneration cooldown"
+        ]
+      },
+      "about": null,
       "lines": [
-        "+270 seconds to gate regeneration cooldown after breaching …."
+        "+270 seconds to gate regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -330,9 +1520,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Gold Magmatic Chrono-Vial (Left)",
+      "name": "Gold Magmatic Chrono-Vial (Left)",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonwalldelayincreaseleftstrong",
+      "view": {
+        "type": "unit",
+        "text": "Most powerful tool that delays left wall regeneration after breach, increasing damage time in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+270 seconds to left wall regeneration cooldown"
+        ]
+      },
+      "about": null,
       "lines": [
-        "+270 seconds to left wall regeneration cooldown after breaching …."
+        "+270 seconds to left wall regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -341,9 +1550,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Gold Magmatic Chrono-Vial (Right)",
+      "name": "Gold Magmatic Chrono-Vial (Right)",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonwalldelayincreaserightstrong",
+      "view": {
+        "type": "unit",
+        "text": "Most powerful tool that delays right wall regeneration after breach, increasing damage time in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+270 seconds to right wall regeneration cooldown"
+        ]
+      },
+      "about": null,
       "lines": [
-        "+270 seconds to right wall regeneration cooldown after breaching …."
+        "+270 seconds to right wall regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -352,9 +1580,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Gold Magmatic Flintlock Gun",
+      "name": "Gold Magmatic Flintlock Gun",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonhatchlingkillingtoolstrong",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful tool that destroys a large portion of the reserve Dormant Rift-Wyrmling in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "Instantly kills 50,000 Dormant Rift-Wyrmling units from the enemy reserve."
+        ]
+      },
+      "about": null,
       "lines": [
-        "Instantly kills 50000 Dormant Rift-Wyrmling units from the enemy reserve."
+        "Instantly kills 50,000 Dormant Rift-Wyrmling units from the enemy reserve."
       ],
       "hiddenLines": 0
     },
@@ -363,9 +1610,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Gold Magmatic Grenade Flask",
+      "name": "Gold Magmatic Grenade Flask",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragoneggkillingtoolstrong",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful tool that destroys a large portion of the reserve Dormant Rift-Egg in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "Instantly kills 250,000 Dormant Rift-Egg units from the enemy reserve."
+        ]
+      },
+      "about": null,
       "lines": [
-        "Instantly kills 250000 Dormant Rift-Egg units from the enemy reserve."
+        "Instantly kills 250,000 Dormant Rift-Egg units from the enemy reserve."
       ],
       "hiddenLines": 0
     },
@@ -374,7 +1640,26 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Gold Obsidian Siege Shield",
+      "name": "Gold Obsidian Siege Shield",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonweakeningtoolrangedstrong",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful tool that reduces the combat strength of ranged defenders in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "-500% defense strength for melee defense units in the assigned wave when attacking …"
+        ]
+      },
+      "about": null,
       "lines": [
         "-500% defense strength for melee defense units in the assigned wave when attacking …"
       ],
@@ -385,7 +1670,26 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Gold Obsidian Weighted Net",
+      "name": "Gold Obsidian Weighted Net",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonweakeningtoolmeleestrong",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful tool that reduces the combat strength of melee defenders in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "-500% defense strength for melee defense units in the assigned wave when attacking …"
+        ]
+      },
+      "about": null,
       "lines": [
         "-500% defense strength for melee defense units in the assigned wave when attacking …"
       ],
@@ -396,9 +1700,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Silver Magmatic Chrono-Vial (All Sides)",
+      "name": "Silver Magmatic Chrono-Vial (All Sides)",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonwalldelayincreaseallnormal",
+      "view": {
+        "type": "unit",
+        "text": "Powerful tool that delays wall regeneration on all sides after breach, increasing damage time in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+90 seconds to all flanks regeneration cooldown"
+        ]
+      },
+      "about": null,
       "lines": [
-        "+90 seconds to all flanks regeneration cooldown after breaching …."
+        "+90 seconds to all flanks regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -407,9 +1730,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Silver Magmatic Chrono-Vial (Gate)",
+      "name": "Silver Magmatic Chrono-Vial (Gate)",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonwalldelayincreasefrontnormal",
+      "view": {
+        "type": "unit",
+        "text": "Powerful tool that delays gate wall regeneration after breach, increasing damage time in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+90 seconds to gate regeneration cooldown"
+        ]
+      },
+      "about": null,
       "lines": [
-        "+90 seconds to gate regeneration cooldown after breaching …."
+        "+90 seconds to gate regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -418,9 +1760,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Silver Magmatic Chrono-Vial (Left)",
+      "name": "Silver Magmatic Chrono-Vial (Left)",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonwalldelayincreaseleftnormal",
+      "view": {
+        "type": "unit",
+        "text": "Powerful tool that delays left wall regeneration after breach, increasing damage time in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+90 seconds to left wall regeneration cooldown"
+        ]
+      },
+      "about": null,
       "lines": [
-        "+90 seconds to left wall regeneration cooldown after breaching …."
+        "+90 seconds to left wall regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -429,9 +1790,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Silver Magmatic Chrono-Vial (Right)",
+      "name": "Silver Magmatic Chrono-Vial (Right)",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonwalldelayincreaserightnormal",
+      "view": {
+        "type": "unit",
+        "text": "Powerful tool that delays right wall regeneration after breach, increasing damage time in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+90 seconds to right wall regeneration cooldown"
+        ]
+      },
+      "about": null,
       "lines": [
-        "+90 seconds to right wall regeneration cooldown after breaching …."
+        "+90 seconds to right wall regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -440,9 +1820,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Silver Magmatic Flintlock Gun",
+      "name": "Silver Magmatic Flintlock Gun",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonhatchlingkillingtoolmedium",
+      "view": {
+        "type": "unit",
+        "text": "Powerful tool that destroys a larger portion of the reserve Dormant Rift-Wyrmling in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "Instantly kills 10,000 Dormant Rift-Wyrmling units from the enemy reserve."
+        ]
+      },
+      "about": null,
       "lines": [
-        "Instantly kills 10000 Dormant Rift-Wyrmling units from the enemy reserve."
+        "Instantly kills 10,000 Dormant Rift-Wyrmling units from the enemy reserve."
       ],
       "hiddenLines": 0
     },
@@ -451,9 +1850,28 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Silver Magmatic Grenade Flask",
+      "name": "Silver Magmatic Grenade Flask",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragoneggkillingtoolmedium",
+      "view": {
+        "type": "unit",
+        "text": "Powerful tool that destroys a larger portion of the reserve Dormant Rift-Egg in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "Instantly kills 50,000 Dormant Rift-Egg units from the enemy reserve."
+        ]
+      },
+      "about": null,
       "lines": [
-        "Instantly kills 50000 Dormant Rift-Egg units from the enemy reserve."
+        "Instantly kills 50,000 Dormant Rift-Egg units from the enemy reserve."
       ],
       "hiddenLines": 0
     },
@@ -462,7 +1880,26 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Silver Obsidian Siege Shield",
+      "name": "Silver Obsidian Siege Shield",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonweakeningtoolrangedmedium",
+      "view": {
+        "type": "unit",
+        "text": "Powerful tool that reduces the combat strength of ranged defenders in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "-250% defense strength for melee defense units in the assigned wave when attacking …"
+        ]
+      },
+      "about": null,
       "lines": [
         "-250% defense strength for melee defense units in the assigned wave when attacking …"
       ],
@@ -473,7 +1910,26 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Silver Obsidian Weighted Net",
+      "name": "Silver Obsidian Weighted Net",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarelegendarydragonweakeningtoolmeleemedium",
+      "view": {
+        "type": "unit",
+        "text": "Powerful tool that reduces the combat strength of melee defenders in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "-250% defense strength for melee defense units in the assigned wave when attacking …"
+        ]
+      },
+      "about": null,
       "lines": [
         "-250% defense strength for melee defense units in the assigned wave when attacking …"
       ],
@@ -484,7 +1940,12 @@
       "area": "Mechanics",
       "kind": "new",
       "title": "10 new effects",
+      "name": "New effects",
       "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "… are added to reserve at each wall regeneration.",
         "Transforms …% of … units present in the reseve into … units",
@@ -504,7 +1965,12 @@
       "area": "Shops",
       "kind": "new",
       "title": "3 shops with new offers",
+      "name": "Shops with new offers",
       "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "ARE Blacksmith - Rift Coin Package (8 offers)",
         "ARE Blacksmith - Ruby Package (16 offers)",
@@ -516,51 +1982,61 @@
       "id": "equipments:bulk:sellriftshard",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "30 equipments changed: Sell Rift Shard",
+      "title": "30 equipments changed: Sale price (Rift Shards)",
+      "name": "30 equipments changed: Sale price (Rift Shards)",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Bronze Amethyst Armor, Sell Rift Shard: none → 3",
-        "Bronze Amethyst Halberd, Sell Rift Shard: none → 3",
-        "Bronze Amethyst Helmet, Sell Rift Shard: none → 3",
-        "Bronze Amethyst Book, Sell Rift Shard: none → 3",
-        "Radiant Soldier, Sell Rift Shard: none → 116",
-        "Silver Amethyst Armor, Sell Rift Shard: none → 30",
-        "Silver Amethyst Halberd, Sell Rift Shard: none → 30",
-        "Silver Amethyst Helmet, Sell Rift Shard: none → 30",
-        "Silver Amethyst Book, Sell Rift Shard: none → 30",
-        "Radiant Knight, Sell Rift Shard: none → 1,160",
-        "Gold Radiant Armor, Sell Rift Shard: none → 297",
-        "Gold Amethyst Halberd, Sell Rift Shard: none → 297",
-        "Gold Amethyst Helmet, Sell Rift Shard: none → 297",
-        "Gold Amethyst Book, Sell Rift Shard: none → 297",
-        "Radiant Warrior, Sell Rift Shard: none → 11,600",
-        "Bronze Sporeguard Armor, Sell Rift Shard: none → 1",
-        "Bronze Sporeguard Weapon, Sell Rift Shard: none → 1",
-        "Bronze Sporeguard Helmet, Sell Rift Shard: none → 1",
-        "Bronze Sporeguard Artifact, Sell Rift Shard: none → 1",
-        "Bronze Sporeguard Commander, Sell Rift Shard: none → 39"
+        "Bronze Amethyst Armor, Sale price (Rift Shards): none → 3",
+        "Bronze Amethyst Halberd, Sale price (Rift Shards): none → 3",
+        "Bronze Amethyst Helmet, Sale price (Rift Shards): none → 3",
+        "Bronze Amethyst Book, Sale price (Rift Shards): none → 3",
+        "Radiant Soldier, Sale price (Rift Shards): none → 116",
+        "Silver Amethyst Armor, Sale price (Rift Shards): none → 30",
+        "Silver Amethyst Halberd, Sale price (Rift Shards): none → 30",
+        "Silver Amethyst Helmet, Sale price (Rift Shards): none → 30",
+        "Silver Amethyst Book, Sale price (Rift Shards): none → 30",
+        "Radiant Knight, Sale price (Rift Shards): none → 1,160",
+        "Gold Radiant Armor, Sale price (Rift Shards): none → 297",
+        "Gold Amethyst Halberd, Sale price (Rift Shards): none → 297",
+        "Gold Amethyst Helmet, Sale price (Rift Shards): none → 297",
+        "Gold Amethyst Book, Sale price (Rift Shards): none → 297",
+        "Radiant Warrior, Sale price (Rift Shards): none → 11,600",
+        "Bronze Sporeguard Armor, Sale price (Rift Shards): none → 1",
+        "Bronze Sporeguard Weapon, Sale price (Rift Shards): none → 1",
+        "Bronze Sporeguard Helmet, Sale price (Rift Shards): none → 1",
+        "Bronze Sporeguard Artifact, Sale price (Rift Shards): none → 1",
+        "Bronze Sporeguard Commander, Sale price (Rift Shards): none → 39"
       ],
       "hiddenLines": 10
     },
     {
-      "id": "gemlevels:changed:gemlevel",
+      "id": "gemlevels:changed:gem-levels",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Gemlevel changed",
+      "title": "Gem levels changed",
+      "name": "Gem levels",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Removal Cost C2: 20,000 → 200",
-        "Removal Cost C2: 300 → 200",
-        "Removal Cost C2: 400 → 200",
-        "Removal Cost C2: 500 → 200",
-        "Removal Cost C2: 1,000 → 200",
-        "Removal Cost C2: 2,000 → 200",
-        "Removal Cost C2: 3,000 → 200",
-        "Removal Cost C2: 5,000 → 200",
-        "Removal Cost C2: 7,500 → 200",
-        "Removal Cost C2: 10,000 → 200",
-        "Removal Cost C2: 15,000 → 200",
-        "Removal Cost C2: 17,500 → 200"
+        "Removal cost (rubies): 20,000 → 200",
+        "Removal cost (rubies): 300 → 200",
+        "Removal cost (rubies): 400 → 200",
+        "Removal cost (rubies): 500 → 200",
+        "Removal cost (rubies): 1,000 → 200",
+        "Removal cost (rubies): 2,000 → 200",
+        "Removal cost (rubies): 3,000 → 200",
+        "Removal cost (rubies): 5,000 → 200",
+        "Removal cost (rubies): 7,500 → 200",
+        "Removal cost (rubies): 10,000 → 200",
+        "Removal cost (rubies): 15,000 → 200",
+        "Removal cost (rubies): 17,500 → 200"
       ],
       "hiddenLines": 0
     },
@@ -568,12 +2044,17 @@
       "id": "gems:bulk:sellc1-sellpriceoverride-sellriftshard",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "1 gems changed: Sell C1, Sell Price Override, Sell Rift Shard",
+      "title": "1 gems changed: Sale price (coins), Sell Price Override, Sale price (Rift Shards)",
+      "name": "1 gems changed: Sale price (coins), Sell Price Override, Sale price (Rift Shards)",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Gold Sporeguard Relicstone, Sell C1: 48 → none",
+        "Gold Sporeguard Relicstone, Sale price (coins): 48 → none",
         "Gold Sporeguard Relicstone, Sell Price Override: 48 → none",
-        "Gold Sporeguard Relicstone, Sell Rift Shard: none → 99"
+        "Gold Sporeguard Relicstone, Sale price (Rift Shards): none → 99"
       ],
       "hiddenLines": 0
     },
@@ -581,29 +2062,34 @@
       "id": "gems:bulk:sellc1-sellriftshard",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "23 gems changed: Sell C1, Sell Rift Shard",
+      "title": "23 gems changed: Sale price (coins), Sale price (Rift Shards)",
+      "name": "23 gems changed: Sale price (coins), Sale price (Rift Shards)",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Bronze Bastion Amethyst, Sell C1: 48 → none",
-        "Bronze Bastion Amethyst, Sell Rift Shard: none → 3",
-        "Bronze Vanguard Amethyst, Sell C1: 48 → none",
-        "Bronze Vanguard Amethyst, Sell Rift Shard: none → 3",
-        "Bronze Marksman Amethyst, Sell C1: 48 → none",
-        "Bronze Marksman Amethyst, Sell Rift Shard: none → 3",
-        "Bronze Courtyard Amethyst, Sell C1: 48 → none",
-        "Bronze Courtyard Amethyst, Sell Rift Shard: none → 3",
-        "Silver Bastion Amethyst, Sell C1: 48 → none",
-        "Silver Bastion Amethyst, Sell Rift Shard: none → 30",
-        "Silver Vanguard Amethyst, Sell C1: 48 → none",
-        "Silver Vanguard Amethyst, Sell Rift Shard: none → 30",
-        "Silver Marksman Amethyst, Sell C1: 48 → none",
-        "Silver Marksman Amethyst, Sell Rift Shard: none → 30",
-        "Silver Courtyard Amethyst, Sell C1: 48 → none",
-        "Silver Courtyard Amethyst, Sell Rift Shard: none → 30",
-        "Gold Bastion Amethyst, Sell C1: 48 → none",
-        "Gold Bastion Amethyst, Sell Rift Shard: none → 297",
-        "Gold Vanguard Amethyst, Sell C1: 48 → none",
-        "Gold Vanguard Amethyst, Sell Rift Shard: none → 297"
+        "Bronze Bastion Amethyst, Sale price (coins): 48 → none",
+        "Bronze Bastion Amethyst, Sale price (Rift Shards): none → 3",
+        "Bronze Vanguard Amethyst, Sale price (coins): 48 → none",
+        "Bronze Vanguard Amethyst, Sale price (Rift Shards): none → 3",
+        "Bronze Marksman Amethyst, Sale price (coins): 48 → none",
+        "Bronze Marksman Amethyst, Sale price (Rift Shards): none → 3",
+        "Bronze Courtyard Amethyst, Sale price (coins): 48 → none",
+        "Bronze Courtyard Amethyst, Sale price (Rift Shards): none → 3",
+        "Silver Bastion Amethyst, Sale price (coins): 48 → none",
+        "Silver Bastion Amethyst, Sale price (Rift Shards): none → 30",
+        "Silver Vanguard Amethyst, Sale price (coins): 48 → none",
+        "Silver Vanguard Amethyst, Sale price (Rift Shards): none → 30",
+        "Silver Marksman Amethyst, Sale price (coins): 48 → none",
+        "Silver Marksman Amethyst, Sale price (Rift Shards): none → 30",
+        "Silver Courtyard Amethyst, Sale price (coins): 48 → none",
+        "Silver Courtyard Amethyst, Sale price (Rift Shards): none → 30",
+        "Gold Bastion Amethyst, Sale price (coins): 48 → none",
+        "Gold Bastion Amethyst, Sale price (Rift Shards): none → 297",
+        "Gold Vanguard Amethyst, Sale price (coins): 48 → none",
+        "Gold Vanguard Amethyst, Sale price (Rift Shards): none → 297"
       ],
       "hiddenLines": 26
     }
@@ -706,5 +2192,10 @@
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AttackAdvisor/NomadAdvisorFailExt/NomadAdvisorFailExt--1757079158589.png"
     }
   ],
+  "cover": {
+    "background": null,
+    "figure": "generalportrait134"
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }

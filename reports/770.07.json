@@ -16,7 +16,8 @@
     "headline": "Bronze Victorious Artifact changed",
     "points": [
       {
-        "text": "Bronze Victorious Artifact changed. added +10% combat strength of units when attacking the front, Castle Lords only; added +10% combat strength of units when attacking flanks, Castle Lords only",
+        "title": "Bronze Victorious Artifact",
+        "text": "",
         "factIds": [
           "equipments:changed:bronze-victorious-artifact"
         ],
@@ -24,9 +25,10 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "Bronze Victorious Mace changed. added +10% combat strength of units when attacking the front, Castle Lords only; added +10% combat strength of units when attacking flanks, Castle Lords only",
+        "title": "Gold Victorious Artifact",
+        "text": "",
         "factIds": [
-          "equipments:changed:bronze-victorious-mace"
+          "equipments:changed:gold-victorious-artifact"
         ],
         "officialLine": null,
         "officialStatus": "unchecked"
@@ -39,12 +41,53 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Bronze Victorious Artifact changed",
+      "name": "Bronze Victorious Artifact",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1464",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Combat strength of units when attacking the front, Castle Lords only",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength of units when attacking flanks, Castle Lords only",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Seconds to gate regeneration cooldown",
+            "note": null,
+            "art": null,
+            "before": "+10",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Seconds to right wall regeneration cooldown",
+            "note": null,
+            "art": null,
+            "before": "+10",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "added +10% combat strength of units when attacking the front, Castle Lords only",
         "added +10% combat strength of units when attacking flanks, Castle Lords only",
-        "removed +10 seconds to gate regeneration cooldown after breaching ….",
-        "removed +10 seconds to right wall regeneration cooldown after breaching …."
+        "removed +10 seconds to gate regeneration cooldown",
+        "removed +10 seconds to right wall regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -53,12 +96,53 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Bronze Victorious Mace changed",
+      "name": "Bronze Victorious Mace",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1463",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Combat strength of units when attacking the front, Castle Lords only",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength of units when attacking flanks, Castle Lords only",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Seconds to gate regeneration cooldown",
+            "note": null,
+            "art": null,
+            "before": "+10",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Seconds to right wall regeneration cooldown",
+            "note": null,
+            "art": null,
+            "before": "+10",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "added +10% combat strength of units when attacking the front, Castle Lords only",
         "added +10% combat strength of units when attacking flanks, Castle Lords only",
-        "removed +10 seconds to gate regeneration cooldown after breaching ….",
-        "removed +10 seconds to right wall regeneration cooldown after breaching …."
+        "removed +10 seconds to gate regeneration cooldown",
+        "removed +10 seconds to right wall regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -67,12 +151,53 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Gold Victorious Artifact changed",
+      "name": "Gold Victorious Artifact",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1474",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Combat strength of units when attacking the front, Castle Lords only",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength of units when attacking flanks, Castle Lords only",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Seconds to gate regeneration cooldown",
+            "note": null,
+            "art": null,
+            "before": "+15",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Seconds to right wall regeneration cooldown",
+            "note": null,
+            "art": null,
+            "before": "+15",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "added +15% combat strength of units when attacking the front, Castle Lords only",
         "added +15% combat strength of units when attacking flanks, Castle Lords only",
-        "removed +15 seconds to gate regeneration cooldown after breaching ….",
-        "removed +15 seconds to right wall regeneration cooldown after breaching …."
+        "removed +15 seconds to gate regeneration cooldown",
+        "removed +15 seconds to right wall regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -81,12 +206,53 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Gold Victorious Mace changed",
+      "name": "Gold Victorious Mace",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1473",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Combat strength of units when attacking the front, Castle Lords only",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength of units when attacking flanks, Castle Lords only",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Seconds to gate regeneration cooldown",
+            "note": null,
+            "art": null,
+            "before": "+15",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Seconds to right wall regeneration cooldown",
+            "note": null,
+            "art": null,
+            "before": "+15",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "added +15% combat strength of units when attacking the front, Castle Lords only",
         "added +15% combat strength of units when attacking flanks, Castle Lords only",
-        "removed +15 seconds to gate regeneration cooldown after breaching ….",
-        "removed +15 seconds to right wall regeneration cooldown after breaching …."
+        "removed +15 seconds to gate regeneration cooldown",
+        "removed +15 seconds to right wall regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -95,12 +261,53 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Silver Victorious Artifact changed",
+      "name": "Silver Victorious Artifact",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1469",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Combat strength of units when attacking the front, Castle Lords only",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+13%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength of units when attacking flanks, Castle Lords only",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+13%",
+            "trend": "better"
+          },
+          {
+            "label": "Seconds to gate regeneration cooldown",
+            "note": null,
+            "art": null,
+            "before": "+13",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Seconds to right wall regeneration cooldown",
+            "note": null,
+            "art": null,
+            "before": "+13",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "added +13% combat strength of units when attacking the front, Castle Lords only",
         "added +13% combat strength of units when attacking flanks, Castle Lords only",
-        "removed +13 seconds to gate regeneration cooldown after breaching ….",
-        "removed +13 seconds to right wall regeneration cooldown after breaching …."
+        "removed +13 seconds to gate regeneration cooldown",
+        "removed +13 seconds to right wall regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -109,12 +316,53 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Silver Victorious Mace changed",
+      "name": "Silver Victorious Mace",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1468",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Combat strength of units when attacking the front, Castle Lords only",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+13%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength of units when attacking flanks, Castle Lords only",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+13%",
+            "trend": "better"
+          },
+          {
+            "label": "Seconds to gate regeneration cooldown",
+            "note": null,
+            "art": null,
+            "before": "+13",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Seconds to right wall regeneration cooldown",
+            "note": null,
+            "art": null,
+            "before": "+13",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "added +13% combat strength of units when attacking the front, Castle Lords only",
         "added +13% combat strength of units when attacking flanks, Castle Lords only",
-        "removed +13 seconds to gate regeneration cooldown after breaching ….",
-        "removed +13 seconds to right wall regeneration cooldown after breaching …."
+        "removed +13 seconds to gate regeneration cooldown",
+        "removed +13 seconds to right wall regeneration cooldown"
       ],
       "hiddenLines": 0
     }
@@ -145,5 +393,10 @@
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AttackAdvisor/AdvisorOverviewExt_2/AdvisorOverviewExt_2--1777890822952.png"
     }
   ],
+  "cover": {
+    "background": null,
+    "figure": "itemunique1464"
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }

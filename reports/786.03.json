@@ -13,17 +13,8 @@
   },
   "summary": {
     "source": "rules",
-    "headline": "Technical update, no visible game change",
-    "points": [
-      {
-        "text": "1 leaguetypeevent removed. Rift Raid point rewards, other entries remain",
-        "factIds": [
-          "leaguetypeevents:removed"
-        ],
-        "officialLine": null,
-        "officialStatus": "unchecked"
-      }
-    ]
+    "headline": "10 new images in the game files, plus 1 small technical change",
+    "points": []
   },
   "facts": [
     {
@@ -31,7 +22,12 @@
       "area": "Technical changes",
       "kind": "removed",
       "title": "1 leaguetypeevent removed",
+      "name": "1 leaguetypeevent removed",
       "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Rift Raid point rewards, other entries remain"
       ],
@@ -98,6 +94,20 @@
       "kind": "new",
       "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/FogOfWar/JadeFogOfWarCurls/JadeFogOfWarCurls--1789392689407.png",
       "previousUrl": null
+    }
+  ],
+  "cover": {
+    "background": "generalsbackground137",
+    "figure": "collectablecurrencyaeryntoken"
+  },
+  "showcase": [
+    {
+      "name": "Aeryn Token",
+      "art": "collectablecurrencyaeryntoken"
+    },
+    {
+      "name": "Shard Aeryn",
+      "art": "collectablecurrencyshardaeryn"
     }
   ],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."

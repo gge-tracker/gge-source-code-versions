@@ -18,18 +18,11 @@
   },
   "summary": {
     "source": "ai",
-    "headline": "Jade Desert: bigger storage, faster Siege Marshals and relic build items from level 31",
+    "headline": "Jade Desert: bigger storage, faster Siege Marshals and new relic levels",
     "points": [
       {
-        "text": "5 relic build items get levels from 31 up in the files, for attack strength and unit limits.",
-        "factIds": [
-          "build-item:levels"
-        ],
-        "officialLine": null,
-        "officialStatus": "not-found"
-      },
-      {
-        "text": "Secure storage boost: level 1 now protects 100000 instead of 10000, and level 2 protects 200000 instead of 20000.",
+        "title": "Secure storage protects far more",
+        "text": "The first levels of the alliance boost protect ten times more resources.",
         "factIds": [
           "alliance-boost:changed:34"
         ],
@@ -37,7 +30,8 @@
         "officialStatus": "covered"
       },
       {
-        "text": "Siege Marshal travel speed doubles in the Jade Desert: gold goes from 100% to 200%, silver from 75% to 150% and bronze from 50% to 100%.",
+        "title": "Siege Marshals travel twice as fast",
+        "text": "The travel speed bonus in the Jade Desert doubles for gold, silver and bronze.",
         "factIds": [
           "equipments:changed:gold-siege-marshal",
           "equipments:changed:silver-siege-marshal",
@@ -47,7 +41,17 @@
         "officialStatus": "covered"
       },
       {
-        "text": "The Statuette Warden, a new build item, appears in the files.",
+        "title": "Relic build items go further",
+        "text": "Higher levels for attack strength and unit limits appear in the files.",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "not-found"
+      },
+      {
+        "title": "A new build item: Statuette Warden",
+        "text": "It appears in the files.",
         "factIds": [
           "build-item:new"
         ],
@@ -62,13 +66,62 @@
       "area": "Alliance",
       "kind": "changed",
       "title": "Alliance boost: Secure storage capacity",
+      "name": "Secure storage capacity",
       "weight": 88,
+      "isMinor": false,
+      "art": "storehousebuildinglevel8",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Secure storage capacity in the Jade Desert",
+            "note": "Level 1",
+            "art": null,
+            "before": "+10,000",
+            "after": "+100,000",
+            "trend": "better"
+          },
+          {
+            "label": "Secure storage capacity in the Jade Desert",
+            "note": "Level 2",
+            "art": null,
+            "before": "+20,000",
+            "after": "+200,000",
+            "trend": "better"
+          },
+          {
+            "label": "Secure storage capacity in the Jade Desert",
+            "note": "Level 3",
+            "art": null,
+            "before": "+30,000",
+            "after": "+300,000",
+            "trend": "better"
+          },
+          {
+            "label": "Secure storage capacity in the Jade Desert",
+            "note": "Level 4",
+            "art": null,
+            "before": "+40,000",
+            "after": "+400,000",
+            "trend": "better"
+          },
+          {
+            "label": "Secure storage capacity in the Jade Desert",
+            "note": "Level 5",
+            "art": null,
+            "before": "+50,000",
+            "after": "+500,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Level 1: +10000 secure storage capacity in the Jade Desert → +100000 secure storage capacity in the Jade Desert",
-        "Level 2: +20000 secure storage capacity in the Jade Desert → +200000 secure storage capacity in the Jade Desert",
-        "Level 3: +30000 secure storage capacity in the Jade Desert → +300000 secure storage capacity in the Jade Desert",
-        "Level 4: +40000 secure storage capacity in the Jade Desert → +400000 secure storage capacity in the Jade Desert",
-        "Level 5: +50000 secure storage capacity in the Jade Desert → +500000 secure storage capacity in the Jade Desert"
+        "Level 1: +10,000 secure storage capacity in the Jade Desert → +100,000 secure storage capacity in the Jade Desert",
+        "Level 2: +20,000 secure storage capacity in the Jade Desert → +200,000 secure storage capacity in the Jade Desert",
+        "Level 3: +30,000 secure storage capacity in the Jade Desert → +300,000 secure storage capacity in the Jade Desert",
+        "Level 4: +40,000 secure storage capacity in the Jade Desert → +400,000 secure storage capacity in the Jade Desert",
+        "Level 5: +50,000 secure storage capacity in the Jade Desert → +500,000 secure storage capacity in the Jade Desert"
       ],
       "hiddenLines": 0
     },
@@ -77,7 +130,199 @@
       "area": "Build items",
       "kind": "new",
       "title": "5 build items with new levels",
+      "name": "Build items with new levels",
       "weight": 80,
+      "isMinor": false,
+      "art": "constructionitemattackunitamountflank",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic unit limit flanks attack build item",
+            "lead": "+75% flank unit limit when attacking",
+            "effects": [
+              "+75% flank unit limit when attacking",
+              "+30% combat strength on the flanks when attacking",
+              "+75% army travel speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 60"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 60,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 31 to 60",
+            "art": "constructionitemattackunitamountflank"
+          },
+          {
+            "name": "Relic unit limit front attack build item",
+            "lead": "+75% front unit limit when attacking",
+            "effects": [
+              "+75% front unit limit when attacking",
+              "+30% combat strength on the front when attacking",
+              "+75% army travel speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 60"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 60,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 31 to 60",
+            "art": "constructionitemattackunitamountfront"
+          },
+          {
+            "name": "Relic courtyard attack strength build item",
+            "lead": "+75% strength in courtyard when attacking",
+            "effects": [
+              "+75% strength in courtyard when attacking",
+              "+30 to troop capacity for final assault",
+              "+1 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 61"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 61,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 31 to 61",
+            "art": "constructionitemattackboostyard"
+          },
+          {
+            "name": "Relic melee unit attack strength build item",
+            "lead": "+45% melee unit strength when attacking",
+            "effects": [
+              "+45% melee unit strength when attacking",
+              "Supported by 105 Valkyrie ranger (level 11) in courtyard attacks"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 60"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 60,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 31 to 60",
+            "art": "constructionitemoffensivemeleebonus"
+          },
+          {
+            "name": "Relic ranged unit attack strength build item",
+            "lead": "+45% range unit strength when attacking",
+            "effects": [
+              "+45% range unit strength when attacking",
+              "Supported by 105 Shield-maiden (level 11) in courtyard attacks"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 60"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 60,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 31 to 60",
+            "art": "constructionitemoffensiverangebonus"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Relic unit limit flanks attack build item (levels 31 to 60)",
         "Relic unit limit front attack build item (levels 31 to 60)",
@@ -88,12 +333,546 @@
       "hiddenLines": 0
     },
     {
+      "id": "constructionItems:changed:relic-courtyard-attack-strength-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Relic courtyard attack strength build item changed",
+      "name": "Relic courtyard attack strength build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemattackboostyard",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Timber when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommontimber",
+            "before": "1,250 to 37,500",
+            "after": "310 to 9,375",
+            "trend": "worse"
+          },
+          {
+            "label": "Straw when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommonstraw",
+            "before": "940 to 28,200",
+            "after": "235 to 7,050",
+            "trend": "worse"
+          },
+          {
+            "label": "Nails when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrarenails",
+            "before": "625 to 18,750",
+            "after": "155 to 4,685",
+            "trend": "worse"
+          },
+          {
+            "label": "Glue when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrareglue",
+            "before": "315 to 9,450",
+            "after": "75 to 2,360",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Timber when disassembled: 1,250 → 310",
+        "Level 1, Straw when disassembled: 940 → 235",
+        "Level 1, Nails when disassembled: 625 → 155",
+        "Level 1, Glue when disassembled: 315 → 75",
+        "Level 2, Timber when disassembled: 2,500 → 625",
+        "Level 2, Straw when disassembled: 1,880 → 470",
+        "Level 2, Nails when disassembled: 1,250 → 310",
+        "Level 2, Glue when disassembled: 630 → 155",
+        "Level 3, Timber when disassembled: 3,750 → 935",
+        "Level 3, Straw when disassembled: 2,820 → 705",
+        "Level 3, Nails when disassembled: 1,875 → 465",
+        "Level 3, Glue when disassembled: 945 → 235",
+        "Level 4, Timber when disassembled: 5,000 → 1,250",
+        "Level 4, Straw when disassembled: 3,760 → 940",
+        "Level 4, Nails when disassembled: 2,500 → 625",
+        "Level 4, Glue when disassembled: 1,260 → 315",
+        "Level 5, Timber when disassembled: 6,250 → 1,560",
+        "Level 5, Straw when disassembled: 4,700 → 1,175",
+        "Level 5, Nails when disassembled: 3,125 → 780",
+        "Level 5, Glue when disassembled: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-melee-unit-attack-strength-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Relic melee unit attack strength build item changed",
+      "name": "Relic melee unit attack strength build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemoffensivemeleebonus",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Timber when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommontimber",
+            "before": "1,250 to 37,500",
+            "after": "310 to 9,375",
+            "trend": "worse"
+          },
+          {
+            "label": "Straw when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommonstraw",
+            "before": "940 to 28,200",
+            "after": "235 to 7,050",
+            "trend": "worse"
+          },
+          {
+            "label": "Nails when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrarenails",
+            "before": "625 to 18,750",
+            "after": "155 to 4,685",
+            "trend": "worse"
+          },
+          {
+            "label": "Glue when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrareglue",
+            "before": "315 to 9,450",
+            "after": "75 to 2,360",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Timber when disassembled: 1,250 → 310",
+        "Level 1, Straw when disassembled: 940 → 235",
+        "Level 1, Nails when disassembled: 625 → 155",
+        "Level 1, Glue when disassembled: 315 → 75",
+        "Level 2, Timber when disassembled: 2,500 → 625",
+        "Level 2, Straw when disassembled: 1,880 → 470",
+        "Level 2, Nails when disassembled: 1,250 → 310",
+        "Level 2, Glue when disassembled: 630 → 155",
+        "Level 3, Timber when disassembled: 3,750 → 935",
+        "Level 3, Straw when disassembled: 2,820 → 705",
+        "Level 3, Nails when disassembled: 1,875 → 465",
+        "Level 3, Glue when disassembled: 945 → 235",
+        "Level 4, Timber when disassembled: 5,000 → 1,250",
+        "Level 4, Straw when disassembled: 3,760 → 940",
+        "Level 4, Nails when disassembled: 2,500 → 625",
+        "Level 4, Glue when disassembled: 1,260 → 315",
+        "Level 5, Timber when disassembled: 6,250 → 1,560",
+        "Level 5, Straw when disassembled: 4,700 → 1,175",
+        "Level 5, Nails when disassembled: 3,125 → 780",
+        "Level 5, Glue when disassembled: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-ranged-unit-attack-strength-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Relic ranged unit attack strength build item changed",
+      "name": "Relic ranged unit attack strength build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemoffensiverangebonus",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Timber when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommontimber",
+            "before": "1,250 to 37,500",
+            "after": "310 to 9,375",
+            "trend": "worse"
+          },
+          {
+            "label": "Straw when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommonstraw",
+            "before": "940 to 28,200",
+            "after": "235 to 7,050",
+            "trend": "worse"
+          },
+          {
+            "label": "Nails when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrarenails",
+            "before": "625 to 18,750",
+            "after": "155 to 4,685",
+            "trend": "worse"
+          },
+          {
+            "label": "Glue when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrareglue",
+            "before": "315 to 9,450",
+            "after": "75 to 2,360",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Timber when disassembled: 1,250 → 310",
+        "Level 1, Straw when disassembled: 940 → 235",
+        "Level 1, Nails when disassembled: 625 → 155",
+        "Level 1, Glue when disassembled: 315 → 75",
+        "Level 2, Timber when disassembled: 2,500 → 625",
+        "Level 2, Straw when disassembled: 1,880 → 470",
+        "Level 2, Nails when disassembled: 1,250 → 310",
+        "Level 2, Glue when disassembled: 630 → 155",
+        "Level 3, Timber when disassembled: 3,750 → 935",
+        "Level 3, Straw when disassembled: 2,820 → 705",
+        "Level 3, Nails when disassembled: 1,875 → 465",
+        "Level 3, Glue when disassembled: 945 → 235",
+        "Level 4, Timber when disassembled: 5,000 → 1,250",
+        "Level 4, Straw when disassembled: 3,760 → 940",
+        "Level 4, Nails when disassembled: 2,500 → 625",
+        "Level 4, Glue when disassembled: 1,260 → 315",
+        "Level 5, Timber when disassembled: 6,250 → 1,560",
+        "Level 5, Straw when disassembled: 4,700 → 1,175",
+        "Level 5, Nails when disassembled: 3,125 → 780",
+        "Level 5, Glue when disassembled: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-unit-limit-flanks-attack-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Relic unit limit flanks attack build item changed",
+      "name": "Relic unit limit flanks attack build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemattackunitamountflank",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Timber when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommontimber",
+            "before": "1,250 to 37,500",
+            "after": "310 to 9,375",
+            "trend": "worse"
+          },
+          {
+            "label": "Straw when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommonstraw",
+            "before": "940 to 28,200",
+            "after": "235 to 7,050",
+            "trend": "worse"
+          },
+          {
+            "label": "Nails when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrarenails",
+            "before": "625 to 18,750",
+            "after": "155 to 4,685",
+            "trend": "worse"
+          },
+          {
+            "label": "Glue when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrareglue",
+            "before": "315 to 9,450",
+            "after": "75 to 2,360",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Timber when disassembled: 1,250 → 310",
+        "Level 1, Straw when disassembled: 940 → 235",
+        "Level 1, Nails when disassembled: 625 → 155",
+        "Level 1, Glue when disassembled: 315 → 75",
+        "Level 2, Timber when disassembled: 2,500 → 625",
+        "Level 2, Straw when disassembled: 1,880 → 470",
+        "Level 2, Nails when disassembled: 1,250 → 310",
+        "Level 2, Glue when disassembled: 630 → 155",
+        "Level 3, Timber when disassembled: 3,750 → 935",
+        "Level 3, Straw when disassembled: 2,820 → 705",
+        "Level 3, Nails when disassembled: 1,875 → 465",
+        "Level 3, Glue when disassembled: 945 → 235",
+        "Level 4, Timber when disassembled: 5,000 → 1,250",
+        "Level 4, Straw when disassembled: 3,760 → 940",
+        "Level 4, Nails when disassembled: 2,500 → 625",
+        "Level 4, Glue when disassembled: 1,260 → 315",
+        "Level 5, Timber when disassembled: 6,250 → 1,560",
+        "Level 5, Straw when disassembled: 4,700 → 1,175",
+        "Level 5, Nails when disassembled: 3,125 → 780",
+        "Level 5, Glue when disassembled: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-unit-limit-front-attack-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Relic unit limit front attack build item changed",
+      "name": "Relic unit limit front attack build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemattackunitamountfront",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Timber when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommontimber",
+            "before": "1,250 to 37,500",
+            "after": "310 to 9,375",
+            "trend": "worse"
+          },
+          {
+            "label": "Straw when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommonstraw",
+            "before": "940 to 28,200",
+            "after": "235 to 7,050",
+            "trend": "worse"
+          },
+          {
+            "label": "Nails when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrarenails",
+            "before": "625 to 18,750",
+            "after": "155 to 4,685",
+            "trend": "worse"
+          },
+          {
+            "label": "Glue when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrareglue",
+            "before": "315 to 9,450",
+            "after": "75 to 2,360",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Timber when disassembled: 1,250 → 310",
+        "Level 1, Straw when disassembled: 940 → 235",
+        "Level 1, Nails when disassembled: 625 → 155",
+        "Level 1, Glue when disassembled: 315 → 75",
+        "Level 2, Timber when disassembled: 2,500 → 625",
+        "Level 2, Straw when disassembled: 1,880 → 470",
+        "Level 2, Nails when disassembled: 1,250 → 310",
+        "Level 2, Glue when disassembled: 630 → 155",
+        "Level 3, Timber when disassembled: 3,750 → 935",
+        "Level 3, Straw when disassembled: 2,820 → 705",
+        "Level 3, Nails when disassembled: 1,875 → 465",
+        "Level 3, Glue when disassembled: 945 → 235",
+        "Level 4, Timber when disassembled: 5,000 → 1,250",
+        "Level 4, Straw when disassembled: 3,760 → 940",
+        "Level 4, Nails when disassembled: 2,500 → 625",
+        "Level 4, Glue when disassembled: 1,260 → 315",
+        "Level 5, Timber when disassembled: 6,250 → 1,560",
+        "Level 5, Straw when disassembled: 4,700 → 1,175",
+        "Level 5, Nails when disassembled: 3,125 → 780",
+        "Level 5, Glue when disassembled: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
       "id": "build-item:new",
       "area": "Build items",
       "kind": "new",
-      "title": "New build item: Statuette Warden (level 4)",
+      "title": "New build item: Statuette WardenOrdinary",
+      "name": "New build item",
       "weight": 65,
+      "isMinor": false,
+      "art": "guardpostbuildingstatuettewarden",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Statuette Warden",
+            "lead": "+15% Ancient Statuettes looted from castles and citadels",
+            "effects": [
+              "+15% Ancient Statuettes looted from castles and citadels",
+              "-35% currencies lost to attackers in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Ordinary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "From the guardpost, sharp-eyed sentries watch over the castle's statuettes and remember every raider who dares to come for them.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "common",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingstatuettewarden",
+            "note": "Ordinary",
+            "art": "constructionitemstatuettewarden"
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "4 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedscorpiontemple",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Scorpion Temple",
+            "lead": "+200% bonus production speed for all tools",
+            "effects": [
+              "+200% bonus production speed for all tools",
+              "Unlocks Wooden hoarding (level 10), Wooden hoarding (level 10)"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,250"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "930"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedscorpiontemple"
+          },
+          {
+            "name": "Exalted Kings Crypt",
+            "lead": "+200% bonus production speed for all tools",
+            "effects": [
+              "+200% bonus production speed for all tools",
+              "Unlocks Wooden hoarding (level 10), Wooden hoarding (level 10)"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,250"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "830"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedkingscrypt"
+          },
+          {
+            "name": "Exalted Saga of the Terror Bird",
+            "lead": "+200% bonus production speed for all tools",
+            "effects": [
+              "+200% bonus production speed for all tools",
+              "Unlocks Wooden hoarding (level 10), Wooden hoarding (level 10)"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,250"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "830"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedsagaoftheterrorbird"
+          },
+          {
+            "name": "Exalted Throne of the Community",
+            "lead": "+250% recruitment speed",
+            "effects": [
+              "+250% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,250"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "930"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedthroneofthecommunity"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Scorpion Temple (level 1)",
+        "Exalted Kings Crypt (level 1)",
+        "Exalted Saga of the Terror Bird",
+        "Exalted Throne of the Community (level 1)"
+      ],
       "hiddenLines": 0
     },
     {
@@ -101,7 +880,24 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Bronze Siege Marshal changed",
+      "name": "Bronze Siege Marshal",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1620",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Army travel speed in the Jade Desert",
+            "note": null,
+            "art": null,
+            "before": "+50%",
+            "after": "+100%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "+50% army travel speed in the Jade Desert → +100% army travel speed in the Jade Desert"
       ],
@@ -112,7 +908,24 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Gold Caravaneer Armor changed",
+      "name": "Gold Caravaneer Armor",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1704",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Army loot capacity for Oasis trades",
+            "note": null,
+            "art": null,
+            "before": "+25%",
+            "after": "+45%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "+25% army loot capacity for Oasis trades → +45% army loot capacity for Oasis trades"
       ],
@@ -123,7 +936,24 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Gold Caravaneer Ledger changed",
+      "name": "Gold Caravaneer Ledger",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1706",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Maximum army size for Oasis trades",
+            "note": null,
+            "art": null,
+            "before": "+25%",
+            "after": "+45%",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "+25% maximum army size for Oasis trades → +45% maximum army size for Oasis trades"
       ],
@@ -134,7 +964,24 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Gold Siege Marshal changed",
+      "name": "Gold Siege Marshal",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1630",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Army travel speed in the Jade Desert",
+            "note": null,
+            "art": null,
+            "before": "+100%",
+            "after": "+200%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "+100% army travel speed in the Jade Desert → +200% army travel speed in the Jade Desert"
       ],
@@ -145,7 +992,24 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Silver Caravaneer Armor changed",
+      "name": "Silver Caravaneer Armor",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1699",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Army loot capacity for Oasis trades",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+30%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "+20% army loot capacity for Oasis trades → +30% army loot capacity for Oasis trades"
       ],
@@ -156,7 +1020,24 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Silver Caravaneer Ledger changed",
+      "name": "Silver Caravaneer Ledger",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1701",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Maximum army size for Oasis trades",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+30%",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "+20% maximum army size for Oasis trades → +30% maximum army size for Oasis trades"
       ],
@@ -167,7 +1048,24 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Silver Siege Marshal changed",
+      "name": "Silver Siege Marshal",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1625",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Army travel speed in the Jade Desert",
+            "note": null,
+            "art": null,
+            "before": "+75%",
+            "after": "+150%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "+75% army travel speed in the Jade Desert → +150% army travel speed in the Jade Desert"
       ],
@@ -178,7 +1076,12 @@
       "area": "Troops and tools",
       "kind": "changed",
       "title": "14 units changed: Effects",
+      "name": "14 units changed: Effects",
       "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Jade Ladder I, +0.05% Ancient Jade Statuette looted from palace fortresses → +1% Ancient Jade Statuette looted from palace fortresses",
         "Jade Ladder II, +0.1% Ancient Jade Statuette looted from palace fortresses → +1% Ancient Jade Statuette looted from palace fortresses",
@@ -201,29 +1104,34 @@
       "id": "units:bulk:lootvalue",
       "area": "Troops and tools",
       "kind": "changed",
-      "title": "30 units changed: Loot Value",
+      "title": "30 units changed: Loot capacity",
+      "name": "30 units changed: Loot capacity",
       "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Jade Blade Warrior, Level 1, Loot Value: 50 → 40",
-        "Jade Blade Warrior, Level 2, Loot Value: 50 → 40",
-        "Jade Blade Warrior, Level 3, Loot Value: 50 → 40",
-        "Jade Blade Warrior, Level 4, Loot Value: 50 → 40",
-        "Jade Blade Warrior, Level 5, Loot Value: 50 → 40",
-        "Jade Blade Warrior, Level 6, Loot Value: 50 → 40",
-        "Jade Blade Warrior, Level 7, Loot Value: 50 → 40",
-        "Jade Blade Warrior, Level 8, Loot Value: 50 → 40",
-        "Jade Blade Warrior, Level 9, Loot Value: 50 → 40",
-        "Jade Blade Warrior, Level 10, Loot Value: 50 → 40",
-        "Jade Tip Archer, Level 1, Loot Value: 50 → 40",
-        "Jade Tip Archer, Level 2, Loot Value: 50 → 40",
-        "Jade Tip Archer, Level 3, Loot Value: 50 → 40",
-        "Jade Tip Archer, Level 4, Loot Value: 50 → 40",
-        "Jade Tip Archer, Level 5, Loot Value: 50 → 40",
-        "Jade Tip Archer, Level 6, Loot Value: 50 → 40",
-        "Jade Tip Archer, Level 7, Loot Value: 50 → 40",
-        "Jade Tip Archer, Level 8, Loot Value: 50 → 40",
-        "Jade Tip Archer, Level 9, Loot Value: 50 → 40",
-        "Jade Tip Archer, Level 10, Loot Value: 50 → 40"
+        "Jade Blade Warrior, Level 1, Loot capacity: 50 → 40",
+        "Jade Blade Warrior, Level 2, Loot capacity: 50 → 40",
+        "Jade Blade Warrior, Level 3, Loot capacity: 50 → 40",
+        "Jade Blade Warrior, Level 4, Loot capacity: 50 → 40",
+        "Jade Blade Warrior, Level 5, Loot capacity: 50 → 40",
+        "Jade Blade Warrior, Level 6, Loot capacity: 50 → 40",
+        "Jade Blade Warrior, Level 7, Loot capacity: 50 → 40",
+        "Jade Blade Warrior, Level 8, Loot capacity: 50 → 40",
+        "Jade Blade Warrior, Level 9, Loot capacity: 50 → 40",
+        "Jade Blade Warrior, Level 10, Loot capacity: 50 → 40",
+        "Jade Tip Archer, Level 1, Loot capacity: 50 → 40",
+        "Jade Tip Archer, Level 2, Loot capacity: 50 → 40",
+        "Jade Tip Archer, Level 3, Loot capacity: 50 → 40",
+        "Jade Tip Archer, Level 4, Loot capacity: 50 → 40",
+        "Jade Tip Archer, Level 5, Loot capacity: 50 → 40",
+        "Jade Tip Archer, Level 6, Loot capacity: 50 → 40",
+        "Jade Tip Archer, Level 7, Loot capacity: 50 → 40",
+        "Jade Tip Archer, Level 8, Loot capacity: 50 → 40",
+        "Jade Tip Archer, Level 9, Loot capacity: 50 → 40",
+        "Jade Tip Archer, Level 10, Loot capacity: 50 → 40"
       ],
       "hiddenLines": 10
     },
@@ -232,29 +1140,44 @@
       "area": "Rewards",
       "kind": "changed",
       "title": "26 other rewards changed",
+      "name": "26 other rewards changed",
       "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
     {
-      "id": "allianceBattleGroundPreBuiltCastles:changed:alliance-battle-ground-pre-built-castle",
+      "id": "allianceBattleGroundPreBuiltCastles:changed:beyond-the-horizon-starting-castles",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Alliance battle ground pre built castle changed",
+      "title": "Beyond the Horizon starting castles changed",
+      "name": "Beyond the Horizon starting castles",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
       "lines": [
-        "Quests To Finish changed"
+        "Quests To Finish: 84 of 2641 entries are new, 0 old ones are gone"
       ],
       "hiddenLines": 0
     },
     {
-      "id": "allianceBattleGroundSettings:changed:alliance-battle-ground-setting",
+      "id": "allianceBattleGroundSettings:changed:beyond-the-horizon-settings",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Alliance battle ground setting changed",
+      "title": "Beyond the Horizon settings changed",
+      "name": "Beyond the Horizon settings",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
       "lines": [
-        "Statuettes Visualization Thresholds changed"
+        "Statuettes Visualization Thresholds: 50, 250, 1250, 5000 → 500, 2500, 12500, 50000"
       ],
       "hiddenLines": 0
     },
@@ -263,7 +1186,12 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Alliance citadel changed",
+      "name": "Alliance citadel",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Level 1, Radius: 10 → 12",
         "Level 2, Radius: 15 → 17",
@@ -279,171 +1207,26 @@
       "hiddenLines": 0
     },
     {
-      "id": "constructionItems:changed:relic-courtyard-attack-strength-build-item",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Relic courtyard attack strength build item changed",
-      "weight": 20,
-      "lines": [
-        "Level 1, Gives Timber: 1,250 → 310",
-        "Level 1, Gives Straw: 940 → 235",
-        "Level 1, Gives Nails: 625 → 155",
-        "Level 1, Gives Glue: 315 → 75",
-        "Level 2, Gives Timber: 2,500 → 625",
-        "Level 2, Gives Straw: 1,880 → 470",
-        "Level 2, Gives Nails: 1,250 → 310",
-        "Level 2, Gives Glue: 630 → 155",
-        "Level 3, Gives Timber: 3,750 → 935",
-        "Level 3, Gives Straw: 2,820 → 705",
-        "Level 3, Gives Nails: 1,875 → 465",
-        "Level 3, Gives Glue: 945 → 235",
-        "Level 4, Gives Timber: 5,000 → 1,250",
-        "Level 4, Gives Straw: 3,760 → 940",
-        "Level 4, Gives Nails: 2,500 → 625",
-        "Level 4, Gives Glue: 1,260 → 315",
-        "Level 5, Gives Timber: 6,250 → 1,560",
-        "Level 5, Gives Straw: 4,700 → 1,175",
-        "Level 5, Gives Nails: 3,125 → 780",
-        "Level 5, Gives Glue: 1,575 → 390"
-      ],
-      "hiddenLines": 100
-    },
-    {
-      "id": "constructionItems:changed:relic-melee-unit-attack-strength-build-item",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Relic melee unit attack strength build item changed",
-      "weight": 20,
-      "lines": [
-        "Level 1, Gives Timber: 1,250 → 310",
-        "Level 1, Gives Straw: 940 → 235",
-        "Level 1, Gives Nails: 625 → 155",
-        "Level 1, Gives Glue: 315 → 75",
-        "Level 2, Gives Timber: 2,500 → 625",
-        "Level 2, Gives Straw: 1,880 → 470",
-        "Level 2, Gives Nails: 1,250 → 310",
-        "Level 2, Gives Glue: 630 → 155",
-        "Level 3, Gives Timber: 3,750 → 935",
-        "Level 3, Gives Straw: 2,820 → 705",
-        "Level 3, Gives Nails: 1,875 → 465",
-        "Level 3, Gives Glue: 945 → 235",
-        "Level 4, Gives Timber: 5,000 → 1,250",
-        "Level 4, Gives Straw: 3,760 → 940",
-        "Level 4, Gives Nails: 2,500 → 625",
-        "Level 4, Gives Glue: 1,260 → 315",
-        "Level 5, Gives Timber: 6,250 → 1,560",
-        "Level 5, Gives Straw: 4,700 → 1,175",
-        "Level 5, Gives Nails: 3,125 → 780",
-        "Level 5, Gives Glue: 1,575 → 390"
-      ],
-      "hiddenLines": 100
-    },
-    {
-      "id": "constructionItems:changed:relic-ranged-unit-attack-strength-build-item",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Relic ranged unit attack strength build item changed",
-      "weight": 20,
-      "lines": [
-        "Level 1, Gives Timber: 1,250 → 310",
-        "Level 1, Gives Straw: 940 → 235",
-        "Level 1, Gives Nails: 625 → 155",
-        "Level 1, Gives Glue: 315 → 75",
-        "Level 2, Gives Timber: 2,500 → 625",
-        "Level 2, Gives Straw: 1,880 → 470",
-        "Level 2, Gives Nails: 1,250 → 310",
-        "Level 2, Gives Glue: 630 → 155",
-        "Level 3, Gives Timber: 3,750 → 935",
-        "Level 3, Gives Straw: 2,820 → 705",
-        "Level 3, Gives Nails: 1,875 → 465",
-        "Level 3, Gives Glue: 945 → 235",
-        "Level 4, Gives Timber: 5,000 → 1,250",
-        "Level 4, Gives Straw: 3,760 → 940",
-        "Level 4, Gives Nails: 2,500 → 625",
-        "Level 4, Gives Glue: 1,260 → 315",
-        "Level 5, Gives Timber: 6,250 → 1,560",
-        "Level 5, Gives Straw: 4,700 → 1,175",
-        "Level 5, Gives Nails: 3,125 → 780",
-        "Level 5, Gives Glue: 1,575 → 390"
-      ],
-      "hiddenLines": 100
-    },
-    {
-      "id": "constructionItems:changed:relic-unit-limit-flanks-attack-build-item",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Relic unit limit flanks attack build item changed",
-      "weight": 20,
-      "lines": [
-        "Level 1, Gives Timber: 1,250 → 310",
-        "Level 1, Gives Straw: 940 → 235",
-        "Level 1, Gives Nails: 625 → 155",
-        "Level 1, Gives Glue: 315 → 75",
-        "Level 2, Gives Timber: 2,500 → 625",
-        "Level 2, Gives Straw: 1,880 → 470",
-        "Level 2, Gives Nails: 1,250 → 310",
-        "Level 2, Gives Glue: 630 → 155",
-        "Level 3, Gives Timber: 3,750 → 935",
-        "Level 3, Gives Straw: 2,820 → 705",
-        "Level 3, Gives Nails: 1,875 → 465",
-        "Level 3, Gives Glue: 945 → 235",
-        "Level 4, Gives Timber: 5,000 → 1,250",
-        "Level 4, Gives Straw: 3,760 → 940",
-        "Level 4, Gives Nails: 2,500 → 625",
-        "Level 4, Gives Glue: 1,260 → 315",
-        "Level 5, Gives Timber: 6,250 → 1,560",
-        "Level 5, Gives Straw: 4,700 → 1,175",
-        "Level 5, Gives Nails: 3,125 → 780",
-        "Level 5, Gives Glue: 1,575 → 390"
-      ],
-      "hiddenLines": 100
-    },
-    {
-      "id": "constructionItems:changed:relic-unit-limit-front-attack-build-item",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Relic unit limit front attack build item changed",
-      "weight": 20,
-      "lines": [
-        "Level 1, Gives Timber: 1,250 → 310",
-        "Level 1, Gives Straw: 940 → 235",
-        "Level 1, Gives Nails: 625 → 155",
-        "Level 1, Gives Glue: 315 → 75",
-        "Level 2, Gives Timber: 2,500 → 625",
-        "Level 2, Gives Straw: 1,880 → 470",
-        "Level 2, Gives Nails: 1,250 → 310",
-        "Level 2, Gives Glue: 630 → 155",
-        "Level 3, Gives Timber: 3,750 → 935",
-        "Level 3, Gives Straw: 2,820 → 705",
-        "Level 3, Gives Nails: 1,875 → 465",
-        "Level 3, Gives Glue: 945 → 235",
-        "Level 4, Gives Timber: 5,000 → 1,250",
-        "Level 4, Gives Straw: 3,760 → 940",
-        "Level 4, Gives Nails: 2,500 → 625",
-        "Level 4, Gives Glue: 1,260 → 315",
-        "Level 5, Gives Timber: 6,250 → 1,560",
-        "Level 5, Gives Straw: 4,700 → 1,175",
-        "Level 5, Gives Nails: 3,125 → 780",
-        "Level 5, Gives Glue: 1,575 → 390"
-      ],
-      "hiddenLines": 100
-    },
-    {
       "id": "craftingRecipes:changed:crafting-recipe",
       "area": "Technical changes",
       "kind": "changed",
       "title": "Crafting recipe changed",
+      "name": "Crafting recipe",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Level 1, Crafting Duration: 3,600 → 36,000",
+        "Level 1, Crafting time: 1 h → 10 h",
         "Level 1, Skip cost (rubies): 120 → 1,200",
         "Level 1, Rubies: 100 → 10,000",
         "Level 1, Raw Jadeite: 100 → 75,000",
         "Level 1, Varnish: 100 → 25,000",
-        "Level 1, Crafting Duration: 18,000 → 36,000",
+        "Level 1, Crafting time: 5 h → 10 h",
         "Level 1, Skip cost (rubies): 600 → 1,200",
         "Level 1, Raw Silk: 100 → 75,000",
-        "Level 1, Crafting Duration: 3,600 → 18,000",
+        "Level 1, Crafting time: 1 h → 5 h",
         "Level 1, Raw Jadeite: 100 → 100,000",
         "Level 1, Varnish: 100 → 100,000",
         "Level 1, Raw Silk: 100 → 100,000"
@@ -455,7 +1238,12 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Ancient Jade Statuette changed",
+      "name": "Ancient Jade Statuette",
       "weight": 20,
+      "isMinor": true,
+      "art": "collectablecurrencyancientjadestatuette",
+      "view": null,
+      "about": null,
       "lines": [
         "Currency Size: 100 → 250"
       ],
@@ -466,7 +1254,12 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Raw Jadeite changed",
+      "name": "Raw Jadeite",
       "weight": 20,
+      "isMinor": true,
+      "art": "collectablecurrencyrawjadeite",
+      "view": null,
+      "about": null,
       "lines": [
         "Currency Size: 3 → 1"
       ],
@@ -477,7 +1270,12 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Raw Silk changed",
+      "name": "Raw Silk",
       "weight": 20,
+      "isMinor": true,
+      "art": "collectablecurrencyrawsilk",
+      "view": null,
+      "about": null,
       "lines": [
         "Currency Size: 3 → 1"
       ],
@@ -488,7 +1286,12 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Varnish changed",
+      "name": "Varnish",
       "weight": 20,
+      "isMinor": true,
+      "art": "collectablecurrencyvarnish",
+      "view": null,
+      "about": null,
       "lines": [
         "Currency Size: 3 → 1"
       ],
@@ -499,9 +1302,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Coins plundered from Robber Barons changed",
+      "name": "Coins plundered from Robber Barons",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Is Pv E Fight: none → 1"
+        "Works against NPC targets: no → yes"
       ],
       "hiddenLines": 0
     },
@@ -510,9 +1318,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Gallantry points during the Battle for Berimond and the Berimond invasions changed",
+      "name": "Gallantry points during the Battle for Berimond and the Berimond invasions",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Is Pv E Fight: none → 1"
+        "Works against NPC targets: no → yes"
       ],
       "hiddenLines": 0
     },
@@ -521,9 +1334,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Loot from Storm Islands fortresses changed",
+      "name": "Loot from Storm Islands fortresses",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Is Pv E Fight: none → 1"
+        "Works against NPC targets: no → yes"
       ],
       "hiddenLines": 0
     },
@@ -532,7 +1350,12 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Quest changed",
+      "name": "Quest",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Hidden Battle Ground: none → 1",
         "Hidden Battle Ground: early → 1",
@@ -545,29 +1368,47 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Resource camp changed",
+      "name": "Resource camp",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Level 70, Loot Pool Capacity: 400,000 → 1,000,000",
-        "Level 70, Loot Pool Currency Multiplier changed",
+        "Level 70, Loot Pool Currency Multiplier: 95+0.2+20000, 93+0.0002+1500 → 95+0.14+33000, 93+0.000333+125",
         "Level 80, Loot Pool Capacity: 500,000 → 1,250,000",
-        "Level 80, Loot Pool Currency Multiplier changed",
+        "Level 80, Loot Pool Currency Multiplier: 95+0.2+25000, 93+0.00022+2000 → 95+0.175+40000, 93+0.00045875+150",
         "Level 90, Loot Pool Capacity: 600,000 → 1,500,000",
-        "Level 90, Loot Pool Currency Multiplier changed",
+        "Level 90, Loot Pool Currency Multiplier: 95+0.2+30000, 93+0.00024+2500 → 95+0.21+45000, 93+0.0006+175",
         "Level 100, Loot Pool Capacity: 600,000 → 1,500,000",
-        "Level 100, Loot Pool Currency Multiplier changed",
+        "Level 100, Loot Pool Currency Multiplier: 95+0.2+35000, 93+0.00026+3000 → 95+0.245+50000, 93+0.00075775+200",
         "Level 110, Loot Pool Capacity: 600,000 → 1,500,000",
-        "Level 110, Loot Pool Currency Multiplier changed",
+        "Level 110, Loot Pool Currency Multiplier: 95+.02+40000, 93+0.00028+4000 → 95+0.28+55000, 93+0.000934+250",
         "Level 120, Loot Pool Capacity: 600,000 → 1,500,000",
-        "Level 120, Loot Pool Currency Multiplier changed"
+        "Level 120, Loot Pool Currency Multiplier: 95+.02+40000, 93+0.0003+5000 → 95+0.35+60000, 93+0.00125+300",
+        "Level 70, Loot Pool Currency Multiplier: 97+0.2+20000, 93+0.0002+1500 → 97+0.14+33000, 93+0.000333+125",
+        "Level 80, Loot Pool Currency Multiplier: 97+0.2+25000, 93+0.00022+2000 → 97+0.175+40000, 93+0.00045875+150",
+        "Level 90, Loot Pool Currency Multiplier: 97+0.2+30000, 93+0.00024+2500 → 97+0.21+45000, 93+0.0006+175",
+        "Level 100, Loot Pool Currency Multiplier: 97+0.2+35000, 93+0.00026+3000 → 97+0.245+50000, 93+0.00075775+200",
+        "Level 110, Loot Pool Currency Multiplier: 97+.02+40000, 93+0.00028+4000 → 97+0.28+55000, 93+0.000934+250",
+        "Level 120, Loot Pool Currency Multiplier: 97+.02+40000, 93+0.0003+5000 → 97+0.35+60000, 93+0.00125+300",
+        "Level 70, Loot Pool Currency Multiplier: 98+0.2+20000, 93+0.0002+1500 → 98+0.14+33000, 93+0.000333+125",
+        "Level 80, Loot Pool Currency Multiplier: 98+0.2+25000, 93+0.00022+2000 → 98+0.175+40000, 93+0.00045875+150"
       ],
-      "hiddenLines": 0
+      "hiddenLines": 4
     },
     {
       "id": "trades:changed:trade",
       "area": "Technical changes",
       "kind": "changed",
       "title": "Trade changed",
+      "name": "Trade",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Raw Jadeite: 100 → 480",
         "Varnish: 60 → 320",
@@ -581,7 +1422,12 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Trading camp changed",
+      "name": "Trading camp",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Level 1, Resource Limit: 45,000 → 90,000",
         "Level 2, Resource Limit: 50,000 → 100,000",
@@ -1237,5 +2083,10 @@
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1653/Item_Unique_1653--1795449845241.png"
     }
   ],
+  "cover": {
+    "background": null,
+    "figure": "storehousebuildinglevel8"
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }

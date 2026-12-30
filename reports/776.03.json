@@ -21,7 +21,8 @@
     "headline": "New event: Rift Tournament",
     "points": [
       {
-        "text": "New event: Rift Tournament",
+        "title": "Rift Tournament",
+        "text": "",
         "factIds": [
           "event:new:137"
         ],
@@ -29,7 +30,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "2 new currencies. Rift Point; Rift Quest Ticket",
+        "title": "New currencies",
+        "text": "",
         "factIds": [
           "currency:new"
         ],
@@ -37,7 +39,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "16 new decorations. Bronze Riftsliver Relic; Silver Riftsliver Relic",
+        "title": "New decorations",
+        "text": "",
         "factIds": [
           "decoration:new"
         ],
@@ -45,7 +48,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New tool: Master Dominator Banner. +500% Rift Points earned in battle",
+        "title": "Master Dominator Banner",
+        "text": "",
         "factIds": [
           "unit:new:master-dominator-banner"
         ],
@@ -53,7 +57,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New tool: Master Rift Dominator Ladder. +3% Rift Points earned in battle",
+        "title": "Master Rift Dominator Ladder",
+        "text": "",
         "factIds": [
           "unit:new:master-rift-dominator-ladder"
         ],
@@ -61,9 +66,10 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "6 new effects. Rift Points earned in battle; Unboosted mead production per hour",
+        "title": "New castellan looks",
+        "text": "",
         "factIds": [
-          "effect:new"
+          "look:new:castellan"
         ],
         "officialLine": null,
         "officialStatus": "unchecked"
@@ -76,7 +82,21 @@
       "area": "Events",
       "kind": "new",
       "title": "New event: Rift Tournament",
+      "name": "Rift Tournament",
       "weight": 100,
+      "isMinor": false,
+      "art": "collectablecurrencyriftpoint",
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "70"
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -85,7 +105,34 @@
       "area": "Events",
       "kind": "new",
       "title": "2 new currencies",
+      "name": "New currencies",
       "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyriftpoint",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rift Point",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of outstanding performance in the Rift Raid event. Use it to unlock Boss Defeat Rewards and complete quests.",
+            "note": null,
+            "art": "collectablecurrencyriftpoint"
+          },
+          {
+            "name": "Rift Quest Ticket",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Rift Quest Tickets are needed to accept Rift Tournament quests. You can buy 1 extra per event. Bought tickets don’t carry over to future Rift Tournaments!",
+            "note": null,
+            "art": "collectablecurrencyriftquestticket"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Rift Point",
         "Rift Quest Ticket"
@@ -97,7 +144,459 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "16 new decorations",
+      "name": "New decorations",
       "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingbronzeriftshiver",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Bronze Riftsliver Relic",
+            "lead": "+8,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "8,000"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,580"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingbronzeriftshiver"
+          },
+          {
+            "name": "Silver Riftsliver Relic",
+            "lead": "+8,750 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "8,750"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,730"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingsilverriftshiver"
+          },
+          {
+            "name": "Gold Riftsliver Relic",
+            "lead": "+9,750 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "9,750"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,930"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinggoldriftshiver"
+          },
+          {
+            "name": "Diamond Riftsliver Relic",
+            "lead": "+10,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "10,000"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,980"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingdiamondriftshiver"
+          },
+          {
+            "name": "Bronze Riftsliver Bulwark",
+            "lead": "+100% castle wall reduction in the Rift Raid Event",
+            "effects": [
+              "+100% castle wall reduction in the Rift Raid Event",
+              "+100% gate reduction in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "9,200"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,820"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingredbronzeriftshiver"
+          },
+          {
+            "name": "Silver Riftsliver Bulwark",
+            "lead": "+1 additional wave(s)",
+            "effects": [
+              "+1 additional wave(s)",
+              "+150% castle wall reduction in the Rift Raid Event",
+              "+150% gate reduction in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "9,200"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,820"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingredsilverriftshiver"
+          },
+          {
+            "name": "Gold Riftsliver Bulwark",
+            "lead": "+1 additional wave(s)",
+            "effects": [
+              "+1 additional wave(s)",
+              "+200% castle wall reduction in the Rift Raid Event",
+              "+200% gate reduction in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "9,200"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,820"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingredgoldriftshiver"
+          },
+          {
+            "name": "Diamond Riftsliver Bulwark",
+            "lead": "+2 additional wave(s)",
+            "effects": [
+              "+2 additional wave(s)",
+              "+250% castle wall reduction in the Rift Raid Event",
+              "+250% gate reduction in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "9,200"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,820"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingreddiamondriftshiver"
+          },
+          {
+            "name": "Bronze Riftsliver Wellspring",
+            "lead": "+10,000 mead production per hour",
+            "effects": [
+              "+10,000 mead production per hour",
+              "+10,000 unboosted food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "9,200"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,820"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinggreenbronzeriftshiver"
+          },
+          {
+            "name": "Silver Riftsliver Wellspring",
+            "lead": "+30,000 mead production per hour",
+            "effects": [
+              "+30,000 mead production per hour",
+              "+30,000 unboosted food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "9,200"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,820"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinggreensilverriftshiver"
+          },
+          {
+            "name": "Gold Riftsliver Wellspring",
+            "lead": "+45,000 mead production per hour",
+            "effects": [
+              "+45,000 mead production per hour",
+              "+45,000 beef production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "9,200"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,820"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinggreengoldriftshiver"
+          },
+          {
+            "name": "Diamond Riftsliver Wellspring",
+            "lead": "+75,000 mead production per hour",
+            "effects": [
+              "+75,000 mead production per hour",
+              "+75,000 beef production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "9,200"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,820"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinggreendiamondriftshiver"
+          },
+          {
+            "name": "Bronze Riftsliver Nexus",
+            "lead": "+9,200 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "9,200"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,820"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingpurplebronzeriftshiver"
+          },
+          {
+            "name": "Silver Riftsliver Nexus",
+            "lead": "+9,200 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "9,200"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,820"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingpurplesilverriftshiver"
+          },
+          {
+            "name": "Gold Riftsliver Nexus",
+            "lead": "+9,200 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "9,200"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,820"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingpurplegoldriftshiver"
+          },
+          {
+            "name": "Diamond Riftsliver Nexus",
+            "lead": "+9,200 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "9,200"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "1,820"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingpurplediamondriftshiver"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Bronze Riftsliver Relic",
         "Silver Riftsliver Relic",
@@ -123,7 +622,26 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Master Dominator Banner",
+      "name": "Master Dominator Banner",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitareeventcurrencybooststrong",
+      "view": {
+        "type": "unit",
+        "text": "Massively increases Rift Points earned in battle. Can only be used in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+500% Rift Points earned in battle"
+        ]
+      },
+      "about": null,
       "lines": [
         "+500% Rift Points earned in battle"
       ],
@@ -134,7 +652,31 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Master Rift Dominator Ladder",
+      "name": "Master Rift Dominator Ladder",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarewalldebuffcurrencyboostpremium",
+      "view": {
+        "type": "unit",
+        "text": "Massively reduces wall protection and increases Rift Points earned. Can only be used in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "340%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+3% Rift Points earned in battle"
+        ]
+      },
+      "about": null,
       "lines": [
         "+3% Rift Points earned in battle"
       ],
@@ -145,7 +687,31 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Master Rift Dominator Ram",
+      "name": "Master Rift Dominator Ram",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitaregatedebuffcurrencyboostpremium",
+      "view": {
+        "type": "unit",
+        "text": "Massively reduces gate protection and increases Rift Points earned. Can only be used in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "340%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+3% Rift Points earned in battle"
+        ]
+      },
+      "about": null,
       "lines": [
         "+3% Rift Points earned in battle"
       ],
@@ -156,7 +722,26 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Raid Dominator Banner",
+      "name": "Raid Dominator Banner",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitareeventcurrencyboostweak",
+      "view": {
+        "type": "unit",
+        "text": "Increases Rift Points earned in battle. Can only be used in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+100% Rift Points earned in battle"
+        ]
+      },
+      "about": null,
       "lines": [
         "+100% Rift Points earned in battle"
       ],
@@ -167,7 +752,31 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Raid Dominator Ladder",
+      "name": "Raid Dominator Ladder",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarewalldebuffcurrencyboostnormal",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces wall protection and increases Rift Points earned. Can only be used in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "125%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+1% Rift Points earned in battle"
+        ]
+      },
+      "about": null,
       "lines": [
         "+1% Rift Points earned in battle"
       ],
@@ -178,7 +787,31 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Raid Dominator Ram",
+      "name": "Raid Dominator Ram",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitaregatedebuffcurrencyboostnormal",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces gate protection and increases Rift Points earned. Can only be used in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "125%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+1% Rift Points earned in battle"
+        ]
+      },
+      "about": null,
       "lines": [
         "+1% Rift Points earned in battle"
       ],
@@ -189,7 +822,26 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Veteran Dominator Banner",
+      "name": "Veteran Dominator Banner",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitareeventcurrencyboostmedium",
+      "view": {
+        "type": "unit",
+        "text": "Significantly increases Rift Points earned in battle. Can only be used in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+250% Rift Points earned in battle"
+        ]
+      },
+      "about": null,
       "lines": [
         "+250% Rift Points earned in battle"
       ],
@@ -200,7 +852,12 @@
       "area": "Mechanics",
       "kind": "new",
       "title": "6 new effects",
+      "name": "New effects",
       "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Rift Points earned in battle",
         "Unboosted mead production per hour",
@@ -212,34 +869,239 @@
       "hiddenLines": 0
     },
     {
-      "id": "castle-look:new",
-      "area": "Buildings and decorations",
-      "kind": "new",
-      "title": "8 new castle looks",
-      "weight": 50,
-      "lines": [
-        "ARME Bronze Commander",
-        "ARME Silver Commander",
-        "ARME Gold Commander",
-        "ARME Diamond Commander",
-        "ARME Bronze Castellan",
-        "ARME Silver Castellan",
-        "ARME Gold Castellan",
-        "ARME Diamond Castellan"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "equipment:new",
+      "id": "look:new:castellan",
       "area": "Equipment",
       "kind": "new",
-      "title": "8 new equipment pieces and gems",
-      "weight": 45,
+      "title": "4 new castellan looks",
+      "name": "New castellan looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialarmebronzecastellan",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Bronze Riftsliver Loop",
+            "lead": "+25% combat strength when defending the courtyard",
+            "effects": [
+              "+25% combat strength when defending the courtyard",
+              "+5% combat strength for all units stationed in main castles and townships"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "30 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialarmebronzecastellan"
+          },
+          {
+            "name": "Silver Riftsliver Loop",
+            "lead": "+30% combat strength when defending the courtyard",
+            "effects": [
+              "+30% combat strength when defending the courtyard",
+              "+10% combat strength for all units stationed in main castles and townships",
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "30 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialarmesilvercastellan"
+          },
+          {
+            "name": "Gold Riftsliver Loop",
+            "lead": "+35% combat strength when defending the courtyard",
+            "effects": [
+              "+35% combat strength when defending the courtyard",
+              "+15% combat strength for all units stationed in main castles and townships",
+              "+10% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "40 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialarmegoldcastellan"
+          },
+          {
+            "name": "Diamond Riftsliver Loop",
+            "lead": "+40% combat strength when defending the courtyard",
+            "effects": [
+              "+40% combat strength when defending the courtyard",
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+15% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "180 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialarmediamondcastellan"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Bronze Riftsliver Loop",
         "Silver Riftsliver Loop",
         "Gold Riftsliver Loop",
-        "Diamond Riftsliver Loop",
+        "Diamond Riftsliver Loop"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "4 new commander looks",
+      "name": "New commander looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1582",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Bronze Riftsliver Amulet",
+            "lead": "+4 additional wave(s)",
+            "effects": [
+              "+4 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "30 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1582"
+          },
+          {
+            "name": "Silver Riftsliver Amulet",
+            "lead": "+6 additional wave(s)",
+            "effects": [
+              "+6 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "40 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1583"
+          },
+          {
+            "name": "Gold Riftsliver Amulet",
+            "lead": "+7 additional wave(s)",
+            "effects": [
+              "+7 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "60 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1584"
+          },
+          {
+            "name": "Diamond Riftsliver Amulet",
+            "lead": "+6 additional wave(s)",
+            "effects": [
+              "+6 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1585"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
         "Bronze Riftsliver Amulet",
         "Silver Riftsliver Amulet",
         "Gold Riftsliver Amulet",
@@ -252,7 +1114,12 @@
       "area": "Shops",
       "kind": "new",
       "title": "2 shops with new offers",
+      "name": "Shops with new offers",
       "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "ARME Questboard QuestTry Purchase (1 offer)",
         "ARME Ducat Shop (15 offers)"
@@ -263,29 +1130,34 @@
       "id": "units:bulk:amountperwave",
       "area": "Troops and tools",
       "kind": "changed",
-      "title": "46 units changed: Amount Per Wave",
+      "title": "46 units changed: Limit per wave",
+      "name": "46 units changed: Limit per wave",
       "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Shrapnel bomb, Level 1, Amount Per Wave: none → 1",
-        "Shrapnel bomb, Level 2, Amount Per Wave: none → 1",
-        "Shrapnel bomb, Level 3, Amount Per Wave: none → 1",
-        "Shrapnel bomb, Level 4, Amount Per Wave: none → 1",
-        "Shrapnel bomb, Level 5, Amount Per Wave: none → 1",
-        "Shrapnel bomb, Level 6, Amount Per Wave: none → 1",
-        "Shrapnel bomb, Level 7, Amount Per Wave: none → 1",
-        "Shrapnel bomb, Level 8, Amount Per Wave: none → 1",
-        "Shrapnel bomb, Level 9, Amount Per Wave: none → 1",
-        "Shrapnel bomb, Level 10, Amount Per Wave: none → 1",
-        "Organ cannon, Level 1, Amount Per Wave: none → 1",
-        "Organ cannon, Level 2, Amount Per Wave: none → 1",
-        "Organ cannon, Level 3, Amount Per Wave: none → 1",
-        "Organ cannon, Level 4, Amount Per Wave: none → 1",
-        "Organ cannon, Level 5, Amount Per Wave: none → 1",
-        "Organ cannon, Level 6, Amount Per Wave: none → 1",
-        "Organ cannon, Level 7, Amount Per Wave: none → 1",
-        "Organ cannon, Level 8, Amount Per Wave: none → 1",
-        "Organ cannon, Level 9, Amount Per Wave: none → 1",
-        "Organ cannon, Level 10, Amount Per Wave: none → 1"
+        "Shrapnel bomb, Level 1, Limit per wave: none → 1",
+        "Shrapnel bomb, Level 2, Limit per wave: none → 1",
+        "Shrapnel bomb, Level 3, Limit per wave: none → 1",
+        "Shrapnel bomb, Level 4, Limit per wave: none → 1",
+        "Shrapnel bomb, Level 5, Limit per wave: none → 1",
+        "Shrapnel bomb, Level 6, Limit per wave: none → 1",
+        "Shrapnel bomb, Level 7, Limit per wave: none → 1",
+        "Shrapnel bomb, Level 8, Limit per wave: none → 1",
+        "Shrapnel bomb, Level 9, Limit per wave: none → 1",
+        "Shrapnel bomb, Level 10, Limit per wave: none → 1",
+        "Organ cannon, Level 1, Limit per wave: none → 1",
+        "Organ cannon, Level 2, Limit per wave: none → 1",
+        "Organ cannon, Level 3, Limit per wave: none → 1",
+        "Organ cannon, Level 4, Limit per wave: none → 1",
+        "Organ cannon, Level 5, Limit per wave: none → 1",
+        "Organ cannon, Level 6, Limit per wave: none → 1",
+        "Organ cannon, Level 7, Limit per wave: none → 1",
+        "Organ cannon, Level 8, Limit per wave: none → 1",
+        "Organ cannon, Level 9, Limit per wave: none → 1",
+        "Organ cannon, Level 10, Limit per wave: none → 1"
       ],
       "hiddenLines": 26
     },
@@ -293,29 +1165,34 @@
       "id": "units:bulk:amountperwave-deletetoolafterbattle",
       "area": "Troops and tools",
       "kind": "changed",
-      "title": "36 units changed: Amount Per Wave, Delete Tool After Battle",
+      "title": "36 units changed: Limit per wave, Used up after a battle",
+      "name": "36 units changed: Limit per wave, Used up after a battle",
       "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Bronze Sporeguard Chrono-Vial (Left), Amount Per Wave: none → 1",
-        "Bronze Sporeguard Chrono-Vial (Left), Delete Tool After Battle: 1 → 2",
-        "Bronze Sporeguard Chrono-Vial (Gate), Amount Per Wave: none → 1",
-        "Bronze Sporeguard Chrono-Vial (Gate), Delete Tool After Battle: 1 → 2",
-        "Bronze Sporeguard Chrono-Vial (Right), Amount Per Wave: none → 1",
-        "Bronze Sporeguard Chrono-Vial (Right), Delete Tool After Battle: 1 → 2",
-        "Bronze Sporeguard Chrono-Vial (All Sides), Amount Per Wave: none → 1",
-        "Bronze Sporeguard Chrono-Vial (All Sides), Delete Tool After Battle: 1 → 2",
-        "Silver Sporeguard Chrono-Vial (Left), Amount Per Wave: none → 1",
-        "Silver Sporeguard Chrono-Vial (Left), Delete Tool After Battle: 1 → 2",
-        "Silver Sporeguard Chrono-Vial (Gate), Amount Per Wave: none → 1",
-        "Silver Sporeguard Chrono-Vial (Gate), Delete Tool After Battle: 1 → 2",
-        "Silver Sporeguard Chrono-Vial (Right), Amount Per Wave: none → 1",
-        "Silver Sporeguard Chrono-Vial (Right), Delete Tool After Battle: 1 → 2",
-        "Silver Sporeguard Chrono-Vial (All Sides), Amount Per Wave: none → 1",
-        "Silver Sporeguard Chrono-Vial (All Sides), Delete Tool After Battle: 1 → 2",
-        "Gold Sporeguard Chrono-Vial (Left), Amount Per Wave: none → 1",
-        "Gold Sporeguard Chrono-Vial (Left), Delete Tool After Battle: 1 → 2",
-        "Gold Sporeguard Chrono-Vial (Gate), Amount Per Wave: none → 1",
-        "Gold Sporeguard Chrono-Vial (Gate), Delete Tool After Battle: 1 → 2"
+        "Bronze Sporeguard Chrono-Vial (Left), Limit per wave: none → 1",
+        "Bronze Sporeguard Chrono-Vial (Left), Used up after a battle: 1 → 2",
+        "Bronze Sporeguard Chrono-Vial (Gate), Limit per wave: none → 1",
+        "Bronze Sporeguard Chrono-Vial (Gate), Used up after a battle: 1 → 2",
+        "Bronze Sporeguard Chrono-Vial (Right), Limit per wave: none → 1",
+        "Bronze Sporeguard Chrono-Vial (Right), Used up after a battle: 1 → 2",
+        "Bronze Sporeguard Chrono-Vial (All Sides), Limit per wave: none → 1",
+        "Bronze Sporeguard Chrono-Vial (All Sides), Used up after a battle: 1 → 2",
+        "Silver Sporeguard Chrono-Vial (Left), Limit per wave: none → 1",
+        "Silver Sporeguard Chrono-Vial (Left), Used up after a battle: 1 → 2",
+        "Silver Sporeguard Chrono-Vial (Gate), Limit per wave: none → 1",
+        "Silver Sporeguard Chrono-Vial (Gate), Used up after a battle: 1 → 2",
+        "Silver Sporeguard Chrono-Vial (Right), Limit per wave: none → 1",
+        "Silver Sporeguard Chrono-Vial (Right), Used up after a battle: 1 → 2",
+        "Silver Sporeguard Chrono-Vial (All Sides), Limit per wave: none → 1",
+        "Silver Sporeguard Chrono-Vial (All Sides), Used up after a battle: 1 → 2",
+        "Gold Sporeguard Chrono-Vial (Left), Limit per wave: none → 1",
+        "Gold Sporeguard Chrono-Vial (Left), Used up after a battle: 1 → 2",
+        "Gold Sporeguard Chrono-Vial (Gate), Limit per wave: none → 1",
+        "Gold Sporeguard Chrono-Vial (Gate), Used up after a battle: 1 → 2"
       ],
       "hiddenLines": 52
     },
@@ -324,82 +1201,102 @@
       "area": "Rewards",
       "kind": "changed",
       "title": "57 other rewards changed",
+      "name": "57 other rewards changed",
       "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
     {
-      "id": "raidBossLevels:changed:raid-boss-level",
+      "id": "raidBossLevels:changed:rift-raid-boss-levels",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Raid boss level changed",
+      "title": "Rift Raid boss levels changed",
+      "name": "Rift Raid boss levels",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Level 2, Min Points For Boss Rewards: 1,500 → 700",
-        "Level 3, Min Points For Boss Rewards: 3,200 → 1,100",
-        "Level 4, Min Points For Boss Rewards: 6,000 → 1,500",
-        "Level 5, Min Points For Boss Rewards: 6,000 → 1,900",
-        "Level 6, Min Points For Boss Rewards: 8,500 → 2,300",
-        "Level 7, Min Points For Boss Rewards: 10,000 → 2,700",
-        "Level 8, Min Points For Boss Rewards: 10,000 → 3,100",
-        "Level 9, Min Points For Boss Rewards: 11,000 → 3,500",
-        "Level 10, Min Points For Boss Rewards: 13,000 → 3,900",
-        "Level 11, Min Points For Boss Rewards: 13,000 → 4,300",
-        "Level 12, Min Points For Boss Rewards: 25,000 → 4,700",
-        "Level 13, Min Points For Boss Rewards: 30,000 → 5,100",
-        "Level 14, Min Points For Boss Rewards: 35,000 → 5,500",
-        "Level 15, Min Points For Boss Rewards: 40,000 → 5,900",
-        "Level 16, Min Points For Boss Rewards: 45,000 → 6,300",
-        "Level 17, Min Points For Boss Rewards: 50,000 → 6,700",
-        "Level 18, Min Points For Boss Rewards: 50,000 → 7,100",
-        "Level 19, Min Points For Boss Rewards: 50,000 → 7,500",
-        "Level 20, Min Points For Boss Rewards: 50,000 → 7,900"
+        "Level 2, Points needed for the boss rewards: 1,500 → 700",
+        "Level 3, Points needed for the boss rewards: 3,200 → 1,100",
+        "Level 4, Points needed for the boss rewards: 6,000 → 1,500",
+        "Level 5, Points needed for the boss rewards: 6,000 → 1,900",
+        "Level 6, Points needed for the boss rewards: 8,500 → 2,300",
+        "Level 7, Points needed for the boss rewards: 10,000 → 2,700",
+        "Level 8, Points needed for the boss rewards: 10,000 → 3,100",
+        "Level 9, Points needed for the boss rewards: 11,000 → 3,500",
+        "Level 10, Points needed for the boss rewards: 13,000 → 3,900",
+        "Level 11, Points needed for the boss rewards: 13,000 → 4,300",
+        "Level 12, Points needed for the boss rewards: 25,000 → 4,700",
+        "Level 13, Points needed for the boss rewards: 30,000 → 5,100",
+        "Level 14, Points needed for the boss rewards: 35,000 → 5,500",
+        "Level 15, Points needed for the boss rewards: 40,000 → 5,900",
+        "Level 16, Points needed for the boss rewards: 45,000 → 6,300",
+        "Level 17, Points needed for the boss rewards: 50,000 → 6,700",
+        "Level 18, Points needed for the boss rewards: 50,000 → 7,100",
+        "Level 19, Points needed for the boss rewards: 50,000 → 7,500",
+        "Level 20, Points needed for the boss rewards: 50,000 → 7,900"
       ],
       "hiddenLines": 0
     },
     {
-      "id": "raidBossStages:changed:raid-boss-stage",
+      "id": "raidBossStages:changed:rift-raid-boss-stages",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Raid boss stage changed",
+      "title": "Rift Raid boss stages changed",
+      "name": "Rift Raid boss stages",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Courtyard Point Factor: 3,000 → 1,000",
-        "Wall Point Factor: 300 → 100",
-        "Courtyard Point Factor: 8,000 → 1,000",
-        "Wall Point Factor: 800 → 100",
-        "Courtyard Point Factor: 12,000 → 1,000",
-        "Wall Point Factor: 1,200 → 100",
-        "Courtyard Point Factor: 20,000 → 1,000",
-        "Wall Point Factor: 2,000 → 100",
-        "Courtyard Point Factor: 25,000 → 1,000",
-        "Wall Point Factor: 2,500 → 100",
-        "Courtyard Point Factor: 30,000 → 1,000",
-        "Wall Point Factor: 3,000 → 100",
-        "Courtyard Point Factor: 35,000 → 1,000",
-        "Wall Point Factor: 3,500 → 100",
-        "Courtyard Point Factor: 40,000 → 1,000",
-        "Wall Point Factor: 4,000 → 100",
-        "Courtyard Point Factor: 50,000 → 1,000",
-        "Wall Point Factor: 5,000 → 100",
-        "Courtyard Point Factor: 55,000 → 1,000",
-        "Wall Point Factor: 5,500 → 100"
+        "Points for courtyard fights (factor): 3,000 → 1,000",
+        "Points for wall fights (factor): 300 → 100",
+        "Points for courtyard fights (factor): 8,000 → 1,000",
+        "Points for wall fights (factor): 800 → 100",
+        "Points for courtyard fights (factor): 12,000 → 1,000",
+        "Points for wall fights (factor): 1,200 → 100",
+        "Points for courtyard fights (factor): 20,000 → 1,000",
+        "Points for wall fights (factor): 2,000 → 100",
+        "Points for courtyard fights (factor): 25,000 → 1,000",
+        "Points for wall fights (factor): 2,500 → 100",
+        "Points for courtyard fights (factor): 30,000 → 1,000",
+        "Points for wall fights (factor): 3,000 → 100",
+        "Points for courtyard fights (factor): 35,000 → 1,000",
+        "Points for wall fights (factor): 3,500 → 100",
+        "Points for courtyard fights (factor): 40,000 → 1,000",
+        "Points for wall fights (factor): 4,000 → 100",
+        "Points for courtyard fights (factor): 50,000 → 1,000",
+        "Points for wall fights (factor): 5,000 → 100",
+        "Points for courtyard fights (factor): 55,000 → 1,000",
+        "Points for wall fights (factor): 5,500 → 100"
       ],
       "hiddenLines": 2
     },
     {
-      "id": "sceatSkills:changed:sceat-skill",
+      "id": "sceatSkills:changed:hall-of-legends-skills",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Sceat skill changed",
+      "title": "Hall of Legends skills changed",
+      "name": "Hall of Legends skills",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Level 2, Enable Buildings: 3070 → Enable Buildings: 3068",
-        "Level 3, Enable Buildings: 3072 → Enable Buildings: 3068",
-        "Level 2, Enable Buildings: 3089 → Enable Buildings: 3083",
-        "Level 3, Enable Buildings: 3092 → Enable Buildings: 3083",
-        "Level 2, Enable Buildings: 3095 → Enable Buildings: 3093",
-        "Level 3, Enable Buildings: 3097 → Enable Buildings: 3093"
+        "Level 2, Enable Buildings: 3,070 → Enable Buildings: 3,068",
+        "Level 3, Enable Buildings: 3,072 → Enable Buildings: 3,068",
+        "Level 2, Enable Buildings: 3,089 → Enable Buildings: 3,083",
+        "Level 3, Enable Buildings: 3,092 → Enable Buildings: 3,083",
+        "Level 2, Enable Buildings: 3,095 → Enable Buildings: 3,093",
+        "Level 3, Enable Buildings: 3,097 → Enable Buildings: 3,093"
       ],
       "hiddenLines": 0
     }
@@ -622,5 +1519,10 @@
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/EventIcons/EventIcons--1761820580975.png"
     }
   ],
+  "cover": {
+    "background": null,
+    "figure": "collectablecurrencyriftpoint"
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }

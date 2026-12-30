@@ -21,7 +21,8 @@
     "headline": "5 build items with new levels",
     "points": [
       {
-        "text": "5 build items with new levels. Jungle estate (level 4); Jungle defense workshop (level 4)",
+        "title": "Build items with new levels",
+        "text": "",
         "factIds": [
           "build-item:levels"
         ],
@@ -29,7 +30,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "7 new build items. Pirate defense workshop (level 4); Pirate farm (level 4)",
+        "title": "New build items",
+        "text": "",
         "factIds": [
           "build-item:new"
         ],
@@ -37,7 +39,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "4 new decorations. Exalted Green Ox Oasis; Exalted Red Watermelon Swing",
+        "title": "New decorations",
+        "text": "",
         "factIds": [
           "decoration:new"
         ],
@@ -45,17 +48,10 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New chest reward pool: Summer Gacha 26 (July)",
+        "title": "New chest reward pool",
+        "text": "",
         "factIds": [
           "chest:new"
-        ],
-        "officialLine": null,
-        "officialStatus": "unchecked"
-      },
-      {
-        "text": "Shops with new offers: ARE Blacksmith Booster Tools (4 offers)",
-        "factIds": [
-          "shop:new"
         ],
         "officialLine": null,
         "officialStatus": "unchecked"
@@ -68,13 +64,177 @@
       "area": "Build items",
       "kind": "new",
       "title": "5 build items with new levels",
+      "name": "Build items with new levels",
       "weight": 80,
+      "isMinor": false,
+      "art": "estatebuildingtropicalsummerkiwiestate",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Jungle estate",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Hidden from prying eyes, your castellans survey the battlefield.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingtropicalsummerkiwiestate",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerkiwiestate"
+          },
+          {
+            "name": "Jungle defense workshop",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Thick foilage hides the workshop from enemy spies.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingtropicalsummerdefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerdefensiveworkshop"
+          },
+          {
+            "name": "Jungle encampment",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The many expeditions to the Storm Islands and Tangled Wilderness has left a mark on your commanders.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "militarycampbuildingtropicalsummermilitarycamp",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummermilitarycamp"
+          },
+          {
+            "name": "Jungle hall of legends",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "What forgotten wisdoms may await in this hidden temple...",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendtemplebuildingtropicalsummerbananalegendtemple",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerbananalegendtemple"
+          },
+          {
+            "name": "Kiwi king barracks",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Sweet kiwis motivate your soldiers to train even harder.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingtropicalsummerkiwibarracks",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerkiwibarracks"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Jungle estate (level 4)",
-        "Jungle defense workshop (level 4)",
-        "Jungle encampment (level 4)",
-        "Jungle hall of legends (level 4)",
-        "Kiwi king barracks (level 4)"
+        "Jungle estateLegendary",
+        "Jungle defense workshopLegendary",
+        "Jungle encampmentLegendary",
+        "Jungle hall of legendsLegendary",
+        "Kiwi king barracksLegendary"
       ],
       "hiddenLines": 0
     },
@@ -83,15 +243,253 @@
       "area": "Build items",
       "kind": "new",
       "title": "7 new build items",
+      "name": "New build items",
       "weight": 65,
+      "isMinor": false,
+      "art": "dworkshopbuildingpremiumpiratedefensiveworkshop",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirate defense workshop",
+            "lead": "+30% melee unit strength when attacking",
+            "effects": [
+              "+30% melee unit strength when attacking",
+              "+30% range unit strength when attacking",
+              "+100% army travel speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Shipwrights turned siege-smiths hammer out defenses from salvaged hulls, cannonballs, and good old pirate ingenuity.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingpremiumpiratedefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitempremiumpiratedefensiveworkshop"
+          },
+          {
+            "name": "Pirate farm",
+            "lead": "+5% food production increase",
+            "effects": [
+              "+5% food production increase",
+              "+7,500 honey production per hour",
+              "+25,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Even buccaneers need provisions. This farm grows hearty fare between anchor posts and barrels of well-watered soil.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingpremiumpiratefarm",
+            "note": "Legendary",
+            "art": "constructionitempremiumpiratefarm"
+          },
+          {
+            "name": "Pirate keep",
+            "lead": "+35% front unit limit when attacking",
+            "effects": [
+              "+35% front unit limit when attacking",
+              "+35% flank unit limit when attacking",
+              "+1 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "A keep flying the black flag, its halls stacked with plundered chests and its battlements manned by salty sea dogs.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingpremiumpiratekeep",
+            "note": "Legendary",
+            "art": "constructionitempremiumpiratekeep"
+          },
+          {
+            "name": "Pirate honey gardens",
+            "lead": "+35% melee unit strength when attacking",
+            "effects": [
+              "+35% melee unit strength when attacking",
+              "+35% range unit strength when attacking",
+              "+60% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Golden honey drips from hives guarded by the crew's fiercest, for nothing sweetens grog like contraband nectar.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "honeygardensbuildingpremiumpiratehoneygardens",
+            "note": "Legendary",
+            "art": "constructionitempremiumpiratehoneygardens"
+          },
+          {
+            "name": "Pirate offensive workshop",
+            "lead": "+50% front unit limit when attacking",
+            "effects": [
+              "+50% front unit limit when attacking",
+              "+50% flank unit limit when attacking",
+              "+2 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Cannons, cutlasses and powder kegs: everything a raiding crew needs, forged in the glow of a smuggler's lantern.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingpremiumpirateoffensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitempremiumpirateoffensiveworkshop"
+          },
+          {
+            "name": "Pirate tavern",
+            "lead": "+50% recruitment speed",
+            "effects": [
+              "+50% recruitment speed",
+              "+50% bonus production speed for all tools",
+              "+4,000 public order inside your main castle"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "The rowdiest tavern this side of the seven seas, where crews trade tales of treasure over overflowing tankards.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildingpremiumpiratetavern",
+            "note": "Legendary",
+            "art": "constructionitempremiumpiratetavern"
+          },
+          {
+            "name": "Jungle keep",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The mighty keep rises above the canopy, its watchtowers draped in flowering vines: a fortress grown from the jungle's own heart.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingtropicalsummerjunglekeep",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerjunglekeep"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Pirate defense workshop (level 4)",
-        "Pirate farm (level 4)",
-        "Pirate keep (level 4)",
-        "Pirate honey gardens (level 4)",
-        "Pirate offensive workshop (level 4)",
-        "Pirate tavern (level 4)",
-        "Jungle keep (level 4)"
+        "Pirate defense workshopLegendary",
+        "Pirate farmLegendary",
+        "Pirate keepLegendary",
+        "Pirate honey gardensLegendary",
+        "Pirate offensive workshopLegendary",
+        "Pirate tavernLegendary",
+        "Jungle keepLegendary"
       ],
       "hiddenLines": 0
     },
@@ -100,7 +498,126 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "4 new decorations",
+      "name": "New decorations",
       "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreenoxoasis",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Green Ox Oasis",
+            "lead": "+100,000 beef production per hour",
+            "effects": [
+              "+100,000 beef production per hour",
+              "+250,000 beef storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "20,000"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenoxoasis"
+          },
+          {
+            "name": "Exalted Red Watermelon Swing",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredwatermelonswing"
+          },
+          {
+            "name": "Exalted Purple Watermelon Swing",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplewatermelonswing"
+          },
+          {
+            "name": "Exalted Green Watermelon Swing",
+            "lead": "+200 honey production per hour",
+            "effects": [
+              "+200 honey production per hour",
+              "+1,500 castle's honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedgreenwatermelonswing"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Exalted Green Ox Oasis",
         "Exalted Red Watermelon Swing",
@@ -113,8 +630,107 @@
       "id": "chest:new",
       "area": "Chests",
       "kind": "new",
-      "title": "New chest reward pool: Summer Gacha 26 (July)",
+      "title": "New chest reward pool: Summer chest (July)",
+      "name": "New chest reward pool",
       "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlesummergacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Summer chest (July)",
+            "items": {
+              "title": "Rarest rewards, pull 50+",
+              "list": [
+                {
+                  "name": "Stalwart Champion",
+                  "art": "itemunique1537",
+                  "detail": "0.03%"
+                },
+                {
+                  "name": "Pirate defense workshop",
+                  "art": "dworkshopbuildingpremiumpiratedefensiveworkshop",
+                  "detail": "0.08%"
+                },
+                {
+                  "name": "Pirate keep",
+                  "art": "keepbuildingpremiumpiratekeep",
+                  "detail": "0.08%"
+                },
+                {
+                  "name": "Pirate farm",
+                  "art": "legendfarmbuildingpremiumpiratefarm",
+                  "detail": "0.10%"
+                },
+                {
+                  "name": "Pirate offensive workshop",
+                  "art": "workshopbuildingpremiumpirateoffensiveworkshop",
+                  "detail": "0.13%"
+                },
+                {
+                  "name": "Pirate honey gardens",
+                  "art": "honeygardensbuildingpremiumpiratehoneygardens",
+                  "detail": "0.18%"
+                },
+                {
+                  "name": "Pirate tavern",
+                  "art": "tavernbuildingpremiumpiratetavern",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Gold Stalwart Armor",
+                  "art": "itemunique1539",
+                  "detail": "0.25%"
+                },
+                {
+                  "name": "Gold Stalwart Artifact",
+                  "art": "itemunique1541",
+                  "detail": "0.25%"
+                },
+                {
+                  "name": "Gold Stalwart Heartstone",
+                  "art": "itemgemunique522",
+                  "detail": "0.25%"
+                },
+                {
+                  "name": "Gold Stalwart Oathshard",
+                  "art": "itemgemunique523",
+                  "detail": "0.25%"
+                },
+                {
+                  "name": "Gold Stalwart Valorplate",
+                  "art": "itemgemunique524",
+                  "detail": "0.25%"
+                },
+                {
+                  "name": "Gold Stalwart Knightseal",
+                  "art": "itemgemunique525",
+                  "detail": "0.25%"
+                },
+                {
+                  "name": "Gold Stalwart Helmet",
+                  "art": "itemunique1538",
+                  "detail": "0.25%"
+                },
+                {
+                  "name": "Gold Stalwart Mace",
+                  "art": "itemunique1540",
+                  "detail": "0.25%"
+                },
+                {
+                  "name": "Pirates' stable",
+                  "art": "stablebuildingpiratesstable",
+                  "detail": "0.50%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidlesummergacha"
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -123,7 +739,12 @@
       "area": "Shops",
       "kind": "new",
       "title": "Shops with new offers: ARE Blacksmith Booster Tools (4 offers)",
+      "name": "Shops with new offers",
       "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -132,9 +753,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Exalted Green Pineapple Ride changed",
+      "name": "Exalted Green Pineapple Ride",
       "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingexaltedgreenpineappleride",
+      "view": null,
+      "about": null,
       "lines": [
-        "Level 1, Deco Points: none → 4,450"
+        "Level 1, Public order: none → 4,450"
       ],
       "hiddenLines": 0
     },
@@ -143,9 +769,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Exalted Green Pirate Water Slide changed",
+      "name": "Exalted Green Pirate Water Slide",
       "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingexaltedgreenpiratewaterslide",
+      "view": null,
+      "about": null,
       "lines": [
-        "Level 1, Deco Points: none → 4,450"
+        "Level 1, Public order: none → 4,450"
       ],
       "hiddenLines": 0
     },
@@ -154,9 +785,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Exalted Purple Pineapple Ride changed",
+      "name": "Exalted Purple Pineapple Ride",
       "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingexaltedpurplepinneapleride",
+      "view": null,
+      "about": null,
       "lines": [
-        "Level 1, Deco Points: none → 4,450"
+        "Level 1, Public order: none → 4,450"
       ],
       "hiddenLines": 0
     },
@@ -165,9 +801,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Exalted Purple Pirate Water Slide changed",
+      "name": "Exalted Purple Pirate Water Slide",
       "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingexaltedpurplepiratewaterslide",
+      "view": null,
+      "about": null,
       "lines": [
-        "Level 1, Deco Points: none → 4,450"
+        "Level 1, Public order: none → 4,450"
       ],
       "hiddenLines": 0
     },
@@ -176,9 +817,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Exalted Red Pineapple Ride changed",
+      "name": "Exalted Red Pineapple Ride",
       "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingexaltedredpinneapleride",
+      "view": null,
+      "about": null,
       "lines": [
-        "Level 1, Deco Points: none → 4,450"
+        "Level 1, Public order: none → 4,450"
       ],
       "hiddenLines": 0
     },
@@ -187,9 +833,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Master Rift Dominator Ladder changed",
+      "name": "Master Rift Dominator Ladder",
       "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitarewalldebuffcurrencyboostpremium",
+      "view": null,
+      "about": null,
       "lines": [
-        "Delete Tool After Battle: none → 1"
+        "Used up after a battle: none → 1"
       ],
       "hiddenLines": 0
     },
@@ -198,9 +849,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Master Rift Dominator Ram changed",
+      "name": "Master Rift Dominator Ram",
       "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitaregatedebuffcurrencyboostpremium",
+      "view": null,
+      "about": null,
       "lines": [
-        "Delete Tool After Battle: none → 1"
+        "Used up after a battle: none → 1"
       ],
       "hiddenLines": 0
     },
@@ -209,9 +865,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Raid Dominator Ladder changed",
+      "name": "Raid Dominator Ladder",
       "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitarewalldebuffcurrencyboostnormal",
+      "view": null,
+      "about": null,
       "lines": [
-        "Delete Tool After Battle: none → 1"
+        "Used up after a battle: none → 1"
       ],
       "hiddenLines": 0
     },
@@ -220,9 +881,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Raid Dominator Ram changed",
+      "name": "Raid Dominator Ram",
       "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitaregatedebuffcurrencyboostnormal",
+      "view": null,
+      "about": null,
       "lines": [
-        "Delete Tool After Battle: none → 1"
+        "Used up after a battle: none → 1"
       ],
       "hiddenLines": 0
     }
@@ -241,5 +907,10 @@
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceMobilizationEvent/AllianceQuestTeaser/AllianceQuestTeaser_ARE/AllianceQuestTeaser_ARE--1781620033437.png"
     }
   ],
+  "cover": {
+    "background": null,
+    "figure": "gachaeventmainanimationidlesummergacha"
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }

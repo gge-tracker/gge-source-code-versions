@@ -21,7 +21,8 @@
     "headline": "11 build items with new levels",
     "points": [
       {
-        "text": "11 build items with new levels. Luxury Dwelling (level 4); Luxury Greenhouse (level 4)",
+        "title": "Build items with new levels",
+        "text": "",
         "factIds": [
           "build-item:levels"
         ],
@@ -29,7 +30,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New equipment set: Astrolabe Bronze Set. 2 pieces: +1000 to troop capacity for final assault against NPC targets; 3 pieces: +125% coins plundered from Robber Barons",
+        "title": "Astrolabe Bronze Set",
+        "text": "",
         "factIds": [
           "set:new:1103"
         ],
@@ -37,7 +39,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New equipment set: Astrolabe Silver Set. 2 pieces: +1250 to troop capacity for final assault against NPC targets; 3 pieces: +150% coins plundered from Robber Barons",
+        "title": "Astrolabe Silver Set",
+        "text": "",
         "factIds": [
           "set:new:1104"
         ],
@@ -45,7 +48,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "18 new decorations. Exalted Green Luxurious Market; Exalted Green Waterfall Pavilion",
+        "title": "New decorations",
+        "text": "",
         "factIds": [
           "decoration:new"
         ],
@@ -53,7 +57,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New levels: Fatal Flora Trap (levels 477 to 501)",
+        "title": "Fatal Flora Trap",
+        "text": "",
         "factIds": [
           "building:new:fatal-flora-trap"
         ],
@@ -61,7 +66,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "3 new chest reward pools. Black Friday Gacha 26 - PvE Commander; Black Friday Gacha 26 - PvP Commander",
+        "title": "New chest reward pools",
+        "text": "",
         "factIds": [
           "chest:new"
         ],
@@ -76,17 +82,377 @@
       "area": "Build items",
       "kind": "new",
       "title": "11 build items with new levels",
+      "name": "Build items with new levels",
       "weight": 80,
+      "isMinor": false,
+      "art": "pdwellingbuildingblackfridaydwelling",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Luxury Dwelling",
+            "lead": "+50% strength in courtyard when attacking",
+            "effects": [
+              "+50% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Golden beams gleam beneath a roof of midnight tiles, their glow flickering like embers in the dark. Laughter and chatter spill from within, where friends gather amid a glow of luxury, toasting to fortune beneath the golden light.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "pdwellingbuildingblackfridaydwelling",
+            "note": "Legendary",
+            "art": "constructionitemblackfridaydwelling"
+          },
+          {
+            "name": "Luxury Greenhouse",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Beneath a roof of midnight tiles and gilded beams, sunlight filters through glass to bathe the air in gentle warmth. Among the glow, life stirs, a sanctuary of calm where gold and green thrive in quiet harmony.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicfarmbuildingblackfridaygreenhouse",
+            "note": "Legendary",
+            "art": "constructionitemblackfridaygreenhouse"
+          },
+          {
+            "name": "Luxury Hall of Legends",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "What echoes of glory and golden triumph linger beneath the shadowed arches of this radiant hall…",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendtemplebuildingblackfridaylegend",
+            "note": "Legendary",
+            "art": "constructionitemblackfridaylegend"
+          },
+          {
+            "name": "Luxury Barracks",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Within these luxurious halls, the clash of steel resounds like music. Under a gilded glow, soldiers train with unwavering focus, their strength tempered into brilliance worthy of legend.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingblackfridaybarracks",
+            "note": "Legendary",
+            "art": "constructionitemblackfridaybarracks"
+          },
+          {
+            "name": "Luxury Estate",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "A lavish estate of refined design, where elegance shines in every corner and calm grandeur fills each room.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingblackfridayestate",
+            "note": "Legendary",
+            "art": "constructionitemblackfridayestate"
+          },
+          {
+            "name": "Luxury Bakery",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Golden light dances across counters and shelves, where the scent of pastries and sweet confections lingers, tempting all who pass with a taste of luxury.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingblackfridaybakery",
+            "note": "Legendary",
+            "art": "constructionitemblackfridaybakery"
+          },
+          {
+            "name": "Luxury Stonemason",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Golden accents gleam across arches and counters, where masterful stonemasons craft their art, transforming raw stone into treasures that bear the mark of elegance and skill.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stonemasonbuildingblackfridaystonemason",
+            "note": "Legendary",
+            "art": "constructionitemblackfridaystonemason"
+          },
+          {
+            "name": "Luxury Windmill",
+            "lead": "+5,000 honey production per hour",
+            "effects": [
+              "+5,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Sunlight glints along polished beams as the windmill’s sails rotate, their measured motion a quiet symphony of craftsmanship and enduring elegance.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "millbuildingblackfridaywindmill",
+            "note": "Legendary",
+            "art": "constructionitemblackfridaywindmill"
+          },
+          {
+            "name": "Luxury Quarry",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "A luxurious quarry where stone is shaped with precision, each block gleaming subtly under golden highlights, ready for grand construction.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "quarrybuildingblackfridayquarry",
+            "note": "Legendary",
+            "art": "constructionitemblackfridayquarry"
+          },
+          {
+            "name": "Food production build item",
+            "lead": "+1,250 food production per hour",
+            "effects": [
+              "+1,250 food production per hour",
+              "+2,300 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 5"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 5,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 5 to 10",
+            "art": "constructionitemunboostedfoodproduction"
+          },
+          {
+            "name": "Relic mead production build item",
+            "lead": "+12,500 mead production per hour",
+            "effects": [
+              "+12,500 mead production per hour",
+              "+2,300 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 5"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 5,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 5 to 10",
+            "art": "constructionitemunboostedmeadproduction"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Luxury Dwelling (level 4)",
-        "Luxury Greenhouse (level 4)",
-        "Luxury Hall of Legends (level 4)",
-        "Luxury Barracks (level 4)",
-        "Luxury Estate (level 4)",
-        "Luxury Bakery (level 4)",
-        "Luxury Stonemason (level 4)",
-        "Luxury Windmill (level 4)",
-        "Luxury Quarry (level 4)",
+        "Luxury DwellingLegendary",
+        "Luxury GreenhouseLegendary",
+        "Luxury Hall of LegendsLegendary",
+        "Luxury BarracksLegendary",
+        "Luxury EstateLegendary",
+        "Luxury BakeryLegendary",
+        "Luxury StonemasonLegendary",
+        "Luxury WindmillLegendary",
+        "Luxury QuarryLegendary",
         "Food production build item (levels 5 to 10)",
         "Relic mead production build item (levels 5 to 10)"
       ],
@@ -97,12 +463,246 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Astrolabe Bronze Set",
+      "name": "Astrolabe Bronze Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1595",
+      "view": {
+        "type": "set",
+        "family": "Astrolabe",
+        "tier": "bronze",
+        "pieces": [
+          {
+            "name": "Bronze Astrolabe Helmet",
+            "art": "itemunique1595",
+            "lead": "-140% wall protection of NPC targets",
+            "effects": [
+              "-140% wall protection of NPC targets",
+              "-140% gate protection of NPC targets",
+              "-90% enemy moat protection when attacking NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Astrolabe Armor",
+            "art": "itemunique1596",
+            "lead": "-140% wall protection of NPC targets",
+            "effects": [
+              "-140% wall protection of NPC targets",
+              "-140% gate protection of NPC targets",
+              "-90% enemy moat protection when attacking NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Astrolabe Sword",
+            "art": "itemunique1597",
+            "lead": "+10% combat strength of units when attacking the front of NPC targets",
+            "effects": [
+              "+10% combat strength of units when attacking the front of NPC targets",
+              "+10% combat strength of units when attacking flanks of NPC targets",
+              "+12% resources plundered when looting NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Astrolabe Artifact",
+            "art": "itemunique1598",
+            "lead": "+10% combat strength of units when attacking the front of NPC targets",
+            "effects": [
+              "+10% combat strength of units when attacking the front of NPC targets",
+              "+10% combat strength of units when attacking flanks of NPC targets",
+              "+12% resources plundered when looting NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Astrolabe Apprentice",
+            "art": "itemunique1599",
+            "lead": "+1 additional wave(s) against NPC targets",
+            "effects": [
+              "+1 additional wave(s) against NPC targets",
+              "+12% army return travel speed against NPC targets",
+              "+50% army travel speed against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Astrolabe Meridian",
+            "art": "itemgemunique526",
+            "lead": "+120% melee unit strength when attacking NPC targets",
+            "effects": [
+              "+120% melee unit strength when attacking NPC targets",
+              "+120% range unit strength when attacking NPC targets",
+              "+110% strength in courtyard of NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Astrolabe Zenith",
+            "art": "itemgemunique527",
+            "lead": "+120% melee unit strength when attacking NPC targets",
+            "effects": [
+              "+120% melee unit strength when attacking NPC targets",
+              "+120% range unit strength when attacking NPC targets",
+              "+110% strength in courtyard of NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Astrolabe Equinox",
+            "art": "itemgemunique528",
+            "lead": "+65% flank unit limit when attacking NPC targets",
+            "effects": [
+              "+65% flank unit limit when attacking NPC targets",
+              "+65% unit limit on the front when attacking NPC targets",
+              "+10% combat strength when attacking NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Astrolabe Solstice",
+            "art": "itemgemunique529",
+            "lead": "+65% flank unit limit when attacking NPC targets",
+            "effects": [
+              "+65% flank unit limit when attacking NPC targets",
+              "+65% unit limit on the front when attacking NPC targets",
+              "+10% combat strength when attacking NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+1,000 to troop capacity for final assault against NPC targets"
+          },
+          {
+            "pieces": 3,
+            "text": "+125% coins plundered from Robber Barons"
+          },
+          {
+            "pieces": 4,
+            "text": "+150% gallantry points during the Battle for Berimond and the Berimond invasions"
+          },
+          {
+            "pieces": 5,
+            "text": "+1,500% glory when attacking Alien and Bloodcrow camps"
+          },
+          {
+            "pieces": 6,
+            "text": "+150% Khan tablets earned when attacking NPC targets, +150% Samurai medals earned when attacking NPC targets"
+          },
+          {
+            "pieces": 7,
+            "text": "+125% loot from Storm Islands fortresses"
+          },
+          {
+            "pieces": 8,
+            "text": "-5% attack cooldown against kingdom NPC targets"
+          },
+          {
+            "pieces": 9,
+            "text": "+1 additional wave(s) against NPC targets"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "2 pieces: +1000 to troop capacity for final assault against NPC targets",
+        "2 pieces: +1,000 to troop capacity for final assault against NPC targets",
         "3 pieces: +125% coins plundered from Robber Barons",
         "4 pieces: +150% gallantry points during the Battle for Berimond and the Berimond invasions",
-        "5 pieces: +1500% glory when attacking Alien and Bloodcrow camps",
+        "5 pieces: +1,500% glory when attacking Alien and Bloodcrow camps",
         "6 pieces: +150% Khan tablets earned when attacking NPC targets, +150% Samurai medals earned when attacking NPC targets",
         "7 pieces: +125% loot from Storm Islands fortresses",
         "8 pieces: -5% attack cooldown against kingdom NPC targets",
@@ -115,12 +715,246 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Astrolabe Silver Set",
+      "name": "Astrolabe Silver Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1600",
+      "view": {
+        "type": "set",
+        "family": "Astrolabe",
+        "tier": "silver",
+        "pieces": [
+          {
+            "name": "Silver Astrolabe Helmet",
+            "art": "itemunique1600",
+            "lead": "-175% wall protection of NPC targets",
+            "effects": [
+              "-175% wall protection of NPC targets",
+              "-175% gate protection of NPC targets",
+              "-115% enemy moat protection when attacking NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Astrolabe Armor",
+            "art": "itemunique1601",
+            "lead": "-175% wall protection of NPC targets",
+            "effects": [
+              "-175% wall protection of NPC targets",
+              "-175% gate protection of NPC targets",
+              "-115% enemy moat protection when attacking NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Astrolabe Sword",
+            "art": "itemunique1602",
+            "lead": "+13% combat strength of units when attacking the front of NPC targets",
+            "effects": [
+              "+13% combat strength of units when attacking the front of NPC targets",
+              "+13% combat strength of units when attacking flanks of NPC targets",
+              "+25% resources plundered when looting NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Astrolabe Artifact",
+            "art": "itemunique1603",
+            "lead": "+13% combat strength of units when attacking the front of NPC targets",
+            "effects": [
+              "+13% combat strength of units when attacking the front of NPC targets",
+              "+13% combat strength of units when attacking flanks of NPC targets",
+              "+25% resources plundered when looting NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Astrolabe Scholar",
+            "art": "itemunique1604",
+            "lead": "+1 additional wave(s) against NPC targets",
+            "effects": [
+              "+1 additional wave(s) against NPC targets",
+              "+25% army return travel speed against NPC targets",
+              "+75% army travel speed against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Astrolabe Meridian",
+            "art": "itemgemunique530",
+            "lead": "+150% melee unit strength when attacking NPC targets",
+            "effects": [
+              "+150% melee unit strength when attacking NPC targets",
+              "+150% range unit strength when attacking NPC targets",
+              "+140% strength in courtyard of NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Astrolabe Zenith",
+            "art": "itemgemunique531",
+            "lead": "+150% melee unit strength when attacking NPC targets",
+            "effects": [
+              "+150% melee unit strength when attacking NPC targets",
+              "+150% range unit strength when attacking NPC targets",
+              "+140% strength in courtyard of NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Astrolabe Equinox",
+            "art": "itemgemunique532",
+            "lead": "+82% flank unit limit when attacking NPC targets",
+            "effects": [
+              "+82% flank unit limit when attacking NPC targets",
+              "+82% unit limit on the front when attacking NPC targets",
+              "+13% combat strength when attacking NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Astrolabe Solstice",
+            "art": "itemgemunique533",
+            "lead": "+82% flank unit limit when attacking NPC targets",
+            "effects": [
+              "+82% flank unit limit when attacking NPC targets",
+              "+82% unit limit on the front when attacking NPC targets",
+              "+13% combat strength when attacking NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+1,250 to troop capacity for final assault against NPC targets"
+          },
+          {
+            "pieces": 3,
+            "text": "+150% coins plundered from Robber Barons"
+          },
+          {
+            "pieces": 4,
+            "text": "+200% gallantry points during the Battle for Berimond and the Berimond invasions"
+          },
+          {
+            "pieces": 5,
+            "text": "+2,000% glory when attacking Alien and Bloodcrow camps"
+          },
+          {
+            "pieces": 6,
+            "text": "+200% Khan tablets earned when attacking NPC targets, +200% Samurai medals earned when attacking NPC targets"
+          },
+          {
+            "pieces": 7,
+            "text": "+150% loot from Storm Islands fortresses"
+          },
+          {
+            "pieces": 8,
+            "text": "-10% attack cooldown against kingdom NPC targets"
+          },
+          {
+            "pieces": 9,
+            "text": "+2 additional wave(s) against NPC targets"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "2 pieces: +1250 to troop capacity for final assault against NPC targets",
+        "2 pieces: +1,250 to troop capacity for final assault against NPC targets",
         "3 pieces: +150% coins plundered from Robber Barons",
         "4 pieces: +200% gallantry points during the Battle for Berimond and the Berimond invasions",
-        "5 pieces: +2000% glory when attacking Alien and Bloodcrow camps",
+        "5 pieces: +2,000% glory when attacking Alien and Bloodcrow camps",
         "6 pieces: +200% Khan tablets earned when attacking NPC targets, +200% Samurai medals earned when attacking NPC targets",
         "7 pieces: +150% loot from Storm Islands fortresses",
         "8 pieces: -10% attack cooldown against kingdom NPC targets",
@@ -133,12 +967,246 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Astrolabe Gold Set",
+      "name": "Astrolabe Gold Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1605",
+      "view": {
+        "type": "set",
+        "family": "Astrolabe",
+        "tier": "gold",
+        "pieces": [
+          {
+            "name": "Gold Astrolabe Helmet",
+            "art": "itemunique1605",
+            "lead": "-210% wall protection of NPC targets",
+            "effects": [
+              "-210% wall protection of NPC targets",
+              "-210% gate protection of NPC targets",
+              "-135% enemy moat protection when attacking NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Astrolabe Armor",
+            "art": "itemunique1606",
+            "lead": "-210% wall protection of NPC targets",
+            "effects": [
+              "-210% wall protection of NPC targets",
+              "-210% gate protection of NPC targets",
+              "-135% enemy moat protection when attacking NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Astrolabe Sword",
+            "art": "itemunique1607",
+            "lead": "+15% combat strength of units when attacking the front of NPC targets",
+            "effects": [
+              "+15% combat strength of units when attacking the front of NPC targets",
+              "+15% combat strength of units when attacking flanks of NPC targets",
+              "+38% resources plundered when looting NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Astrolabe Artifact",
+            "art": "itemunique1608",
+            "lead": "+15% combat strength of units when attacking the front of NPC targets",
+            "effects": [
+              "+15% combat strength of units when attacking the front of NPC targets",
+              "+15% combat strength of units when attacking flanks of NPC targets",
+              "+38% resources plundered when looting NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Astrolabe Sage",
+            "art": "itemunique1609",
+            "lead": "+1 additional wave(s) against NPC targets",
+            "effects": [
+              "+1 additional wave(s) against NPC targets",
+              "+38% army return travel speed against NPC targets",
+              "+100% army travel speed against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Astrolabe Meridian",
+            "art": "itemgemunique534",
+            "lead": "+180% melee unit strength when attacking NPC targets",
+            "effects": [
+              "+180% melee unit strength when attacking NPC targets",
+              "+180% range unit strength when attacking NPC targets",
+              "+165% strength in courtyard of NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Astrolabe Zenith",
+            "art": "itemgemunique535",
+            "lead": "+180% melee unit strength when attacking NPC targets",
+            "effects": [
+              "+180% melee unit strength when attacking NPC targets",
+              "+180% range unit strength when attacking NPC targets",
+              "+165% strength in courtyard of NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Astrolabe Equinox",
+            "art": "itemgemunique536",
+            "lead": "+98% flank unit limit when attacking NPC targets",
+            "effects": [
+              "+98% flank unit limit when attacking NPC targets",
+              "+98% unit limit on the front when attacking NPC targets",
+              "+15% combat strength when attacking NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Astrolabe Solstice",
+            "art": "itemgemunique537",
+            "lead": "+98% flank unit limit when attacking NPC targets",
+            "effects": [
+              "+98% flank unit limit when attacking NPC targets",
+              "+98% unit limit on the front when attacking NPC targets",
+              "+15% combat strength when attacking NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+1,500 to troop capacity for final assault against NPC targets"
+          },
+          {
+            "pieces": 3,
+            "text": "+175% coins plundered from Robber Barons"
+          },
+          {
+            "pieces": 4,
+            "text": "+350% gallantry points during the Battle for Berimond and the Berimond invasions"
+          },
+          {
+            "pieces": 5,
+            "text": "+3,500% glory when attacking Alien and Bloodcrow camps"
+          },
+          {
+            "pieces": 6,
+            "text": "+350% Khan tablets earned when attacking NPC targets, +350% Samurai medals earned when attacking NPC targets"
+          },
+          {
+            "pieces": 7,
+            "text": "+175% loot from Storm Islands fortresses"
+          },
+          {
+            "pieces": 8,
+            "text": "-15% attack cooldown against kingdom NPC targets"
+          },
+          {
+            "pieces": 9,
+            "text": "+3 additional wave(s) against NPC targets"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "2 pieces: +1500 to troop capacity for final assault against NPC targets",
+        "2 pieces: +1,500 to troop capacity for final assault against NPC targets",
         "3 pieces: +175% coins plundered from Robber Barons",
         "4 pieces: +350% gallantry points during the Battle for Berimond and the Berimond invasions",
-        "5 pieces: +3500% glory when attacking Alien and Bloodcrow camps",
+        "5 pieces: +3,500% glory when attacking Alien and Bloodcrow camps",
         "6 pieces: +350% Khan tablets earned when attacking NPC targets, +350% Samurai medals earned when attacking NPC targets",
         "7 pieces: +175% loot from Storm Islands fortresses",
         "8 pieces: -15% attack cooldown against kingdom NPC targets",
@@ -151,7 +1219,546 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "18 new decorations",
+      "name": "New decorations",
       "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreenluxuriousmarket",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Green Luxurious Market",
+            "lead": "+137,500 mead production per hour",
+            "effects": [
+              "+137,500 mead production per hour",
+              "+13,750 food production per hour",
+              "+13,750 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,660"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenluxuriousmarket"
+          },
+          {
+            "name": "Exalted Green Waterfall Pavilion",
+            "lead": "+137,500 mead production per hour",
+            "effects": [
+              "+137,500 mead production per hour",
+              "+13,750 food production per hour",
+              "+13,750 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,660"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenwaterfallpavilion"
+          },
+          {
+            "name": "Exalted Red Luxurious Market",
+            "lead": "+43,750 to troop capacity in courtyard defense",
+            "effects": [
+              "+43,750 to troop capacity in courtyard defense",
+              "+40% to troop capacity on wall defense",
+              "+33% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,660"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredluxuriousmarket"
+          },
+          {
+            "name": "Exalted Red Waterfall Pavilion",
+            "lead": "+43,750 to troop capacity in courtyard defense",
+            "effects": [
+              "+43,750 to troop capacity in courtyard defense",
+              "+40% to troop capacity on wall defense",
+              "+33% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,660"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredwaterfallpavilion"
+          },
+          {
+            "name": "Exalted Purple Luxurious Market",
+            "lead": "+1,125% recruitment speed",
+            "effects": [
+              "+1,125% recruitment speed",
+              "+112% bonus production speed for all tools",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,660"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleluxuriousmarket"
+          },
+          {
+            "name": "Exalted Purple Waterfall Pavilion",
+            "lead": "+1,125% recruitment speed",
+            "effects": [
+              "+1,125% recruitment speed",
+              "+112% bonus production speed for all tools",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,660"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplewaterfallpavilion"
+          },
+          {
+            "name": "Exalted Green Shield Knight",
+            "lead": "+68,750 mead production per hour",
+            "effects": [
+              "+68,750 mead production per hour",
+              "+6,875 food production per hour",
+              "+6,875 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,430"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenshieldknight"
+          },
+          {
+            "name": "Exalted Green Sword Knight",
+            "lead": "+68,750 mead production per hour",
+            "effects": [
+              "+68,750 mead production per hour",
+              "+6,875 food production per hour",
+              "+6,875 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,430"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenswordknight"
+          },
+          {
+            "name": "Exalted Red Shield Knight",
+            "lead": "+21,875 to troop capacity in courtyard defense",
+            "effects": [
+              "+21,875 to troop capacity in courtyard defense",
+              "+20% to troop capacity on wall defense",
+              "+16% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,430"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredshieldknight"
+          },
+          {
+            "name": "Exalted Red Sword Knight",
+            "lead": "+21,875 to troop capacity in courtyard defense",
+            "effects": [
+              "+21,875 to troop capacity in courtyard defense",
+              "+20% to troop capacity on wall defense",
+              "+16% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,430"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredswordknight"
+          },
+          {
+            "name": "Exalted Purple Shield Knight",
+            "lead": "+560% recruitment speed",
+            "effects": [
+              "+560% recruitment speed",
+              "+56% bonus production speed for all tools",
+              "+2% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,430"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleshieldknight"
+          },
+          {
+            "name": "Exalted Purple Sword Knight",
+            "lead": "+560% recruitment speed",
+            "effects": [
+              "+560% recruitment speed",
+              "+56% bonus production speed for all tools",
+              "+2% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,430"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleswordknight"
+          },
+          {
+            "name": "Exalted Green Knightly Feast Court",
+            "lead": "+100,000 beef production per hour",
+            "effects": [
+              "+100,000 beef production per hour",
+              "+250,000 beef storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "20,000"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,980"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenknightlyfeastcourt"
+          },
+          {
+            "name": "Exalted Red Fallen Colossus",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredfallencolossus"
+          },
+          {
+            "name": "Exalted Purple Fallen Colossus",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplefallencolossus"
+          },
+          {
+            "name": "Exalted Green Fallen Colossus",
+            "lead": "+200 honey production per hour",
+            "effects": [
+              "+200 honey production per hour",
+              "+1,500 castle's honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedgreenfallencolossus"
+          },
+          {
+            "name": "Exalted Green Spring of elation",
+            "lead": "+1,875 food production per hour",
+            "effects": [
+              "+1,875 food production per hour",
+              "+1,875 honey production per hour",
+              "+18,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenspringofelation"
+          },
+          {
+            "name": "Fallen Colossus",
+            "lead": "+4,450 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingfallencolossus"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Exalted Green Luxurious Market",
         "Exalted Green Waterfall Pavilion",
@@ -179,7 +1786,38 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "New levels: Fatal Flora Trap (levels 477 to 501)",
+      "name": "Fatal Flora Trap",
       "weight": 60,
+      "isMinor": false,
+      "art": "decodistrict2x2buildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Flora Trap",
+            "note": "Levels 477 to 501",
+            "art": "decodistrict2x2buildinglevel1",
+            "lead": "+4,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,000"
+              },
+              {
+                "label": "Might",
+                "value": "2,200,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -188,11 +1826,290 @@
       "area": "Chests",
       "kind": "new",
       "title": "3 new chest reward pools",
+      "name": "New chest reward pools",
       "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidleblackfridaygacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Black Friday chest: PvE Commander",
+            "items": {
+              "title": "Rarest rewards, pull 77+",
+              "list": [
+                {
+                  "name": "Astrolabe Sage",
+                  "art": "itemunique1609",
+                  "detail": "0.01%"
+                },
+                {
+                  "name": "Gold Astrolabe Artifact",
+                  "art": "itemunique1608",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Astrolabe Armor",
+                  "art": "itemunique1606",
+                  "detail": "0.14%"
+                },
+                {
+                  "name": "Gold Astrolabe Sword",
+                  "art": "itemunique1607",
+                  "detail": "0.14%"
+                },
+                {
+                  "name": "Gold Astrolabe Meridian",
+                  "art": "itemgemunique534",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Gold Astrolabe Zenith",
+                  "art": "itemgemunique535",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Gold Astrolabe Equinox",
+                  "art": "itemgemunique536",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Gold Astrolabe Solstice",
+                  "art": "itemgemunique537",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Gold Astrolabe Helmet",
+                  "art": "itemunique1605",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Demon scepter",
+                  "art": "itemunique54",
+                  "detail": "0.68%"
+                },
+                {
+                  "name": "Luxury Banner",
+                  "art": "itemunique1383",
+                  "detail": "0.86%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "0.91%"
+                },
+                {
+                  "name": "Cloudmaker",
+                  "art": "itemunique95",
+                  "detail": "0.98%"
+                },
+                {
+                  "name": "Astrolabe Knight",
+                  "art": "itemunique1615",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "10,000 generals XP",
+                  "art": "collectablecurrencygenxp10000",
+                  "detail": "0.98%"
+                },
+                {
+                  "name": "12,500 generals XP",
+                  "art": "collectablecurrencygenxp12500",
+                  "detail": "0.98%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidleblackfridaygacha"
+          },
+          {
+            "name": "Black Friday chest: PvP Commander",
+            "items": {
+              "title": "Rarest rewards, pull 77+",
+              "list": [
+                {
+                  "name": "Gold Victorious Artifact",
+                  "art": "itemunique1474",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Victorious Armor",
+                  "art": "itemunique1472",
+                  "detail": "0.14%"
+                },
+                {
+                  "name": "Gold Victorious Mace",
+                  "art": "itemunique1473",
+                  "detail": "0.14%"
+                },
+                {
+                  "name": "Gold Victorious Heartstone",
+                  "art": "itemgemunique498",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Gold Victorious Oathshard",
+                  "art": "itemgemunique499",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Gold Victorious Valorplate",
+                  "art": "itemgemunique500",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Gold Victorious Knightseal",
+                  "art": "itemgemunique501",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Gold Victorious Helmet",
+                  "art": "itemunique1471",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Demon scepter",
+                  "art": "itemunique54",
+                  "detail": "0.68%"
+                },
+                {
+                  "name": "Luxury Banner",
+                  "art": "itemunique1383",
+                  "detail": "0.86%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "0.91%"
+                },
+                {
+                  "name": "Cloudmaker",
+                  "art": "itemunique95",
+                  "detail": "0.98%"
+                },
+                {
+                  "name": "Astrolabe Knight",
+                  "art": "itemunique1615",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "10,000 generals XP",
+                  "art": "collectablecurrencygenxp10000",
+                  "detail": "0.98%"
+                },
+                {
+                  "name": "12,500 generals XP",
+                  "art": "collectablecurrencygenxp12500",
+                  "detail": "0.98%"
+                },
+                {
+                  "name": "Luxury Dwelling",
+                  "art": "pdwellingbuildingblackfridaydwelling",
+                  "detail": "1.14%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidleblackfridaygacha"
+          },
+          {
+            "name": "Black Friday chest: PvP Castellan",
+            "items": {
+              "title": "Rarest rewards, pull 77+",
+              "list": [
+                {
+                  "name": "Stalwart Marshal",
+                  "art": "itemunique1542",
+                  "detail": "0.01%"
+                },
+                {
+                  "name": "Gold Stalwart Artifact",
+                  "art": "itemunique1541",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Stalwart Armor",
+                  "art": "itemunique1539",
+                  "detail": "0.14%"
+                },
+                {
+                  "name": "Gold Stalwart Mace",
+                  "art": "itemunique1540",
+                  "detail": "0.14%"
+                },
+                {
+                  "name": "Gold Stalwart Heartstone",
+                  "art": "itemgemunique522",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Gold Stalwart Oathshard",
+                  "art": "itemgemunique523",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Gold Stalwart Valorplate",
+                  "art": "itemgemunique524",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Gold Stalwart Knightseal",
+                  "art": "itemgemunique525",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Gold Stalwart Helmet",
+                  "art": "itemunique1538",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "Demon scepter",
+                  "art": "itemunique54",
+                  "detail": "0.68%"
+                },
+                {
+                  "name": "Luxury Banner",
+                  "art": "itemunique1383",
+                  "detail": "0.86%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "0.91%"
+                },
+                {
+                  "name": "Cloudmaker",
+                  "art": "itemunique95",
+                  "detail": "0.98%"
+                },
+                {
+                  "name": "Astrolabe Knight",
+                  "art": "itemunique1615",
+                  "detail": "0.23%"
+                },
+                {
+                  "name": "10,000 generals XP",
+                  "art": "collectablecurrencygenxp10000",
+                  "detail": "0.98%"
+                },
+                {
+                  "name": "12,500 generals XP",
+                  "art": "collectablecurrencygenxp12500",
+                  "detail": "0.98%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidleblackfridaygacha"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Black Friday Gacha 26 - PvE Commander",
-        "Black Friday Gacha 26 - PvP Commander",
-        "Black Friday Gacha 26 - PvP Castellan"
+        "Black Friday chest: PvE Commander",
+        "Black Friday chest: PvP Commander",
+        "Black Friday chest: PvP Castellan"
       ],
       "hiddenLines": 0
     },
@@ -201,7 +2118,32 @@
       "area": "Buildings and decorations",
       "kind": "changed",
       "title": "Exalted Pool of the Berimond kings changed",
+      "name": "Exalted Pool of the Berimond kings",
       "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingpoolofberimondkings",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Recruitment speed",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+250%",
+            "trend": "better"
+          },
+          {
+            "label": "Recruitment speed",
+            "note": "Level 1",
+            "art": null,
+            "before": "+250%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Level 1, added +250% recruitment speed",
         "Level 1, removed +250% recruitment speed"
@@ -213,7 +2155,12 @@
       "area": "Mechanics",
       "kind": "new",
       "title": "23 new effects",
+      "name": "New effects",
       "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Melee unit strength when attacking NPC targets",
         "Range unit strength when attacking NPC targets",
@@ -239,14 +2186,109 @@
       "hiddenLines": 3
     },
     {
-      "id": "castle-look:new",
-      "area": "Buildings and decorations",
+      "id": "look:new:castellan",
+      "area": "Equipment",
       "kind": "new",
-      "title": "3 new castle looks",
+      "title": "New castellan look: Luxurious Market",
+      "name": "New castellan look",
       "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialluxuriousmarket",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Luxurious Market",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialluxuriousmarket"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new commander looks",
+      "name": "New commander looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1593",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Travelling Stall",
+            "lead": "+8 additional wave(s)",
+            "effects": [
+              "+8 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1593"
+          },
+          {
+            "name": "Astrolabe Knight",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1612"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Travelling Stall",
-        "Luxurious Market",
         "Astrolabe Knight"
       ],
       "hiddenLines": 0
@@ -255,14 +2297,77 @@
       "id": "equipment:new",
       "area": "Equipment",
       "kind": "new",
-      "title": "6 new equipment pieces and gems",
+      "title": "3 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
       "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1383",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Luxury Banner",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1383"
+          },
+          {
+            "name": "Luxury Stone",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1384"
+          },
+          {
+            "name": "Astrolabe Lodestone",
+            "lead": "+20% unit limit on the front when attacking NPC targets",
+            "effects": [
+              "+20% unit limit on the front when attacking NPC targets",
+              "+20% flank unit limit when attacking NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemgemunique538"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Travelling Stall",
-        "Luxurious Market",
         "Luxury Banner",
         "Luxury Stone",
-        "Astrolabe Knight",
         "Astrolabe Lodestone"
       ],
       "hiddenLines": 0
@@ -272,7 +2377,12 @@
       "area": "Shops",
       "kind": "new",
       "title": "Shops with new offers: Gacha Recycling (1 offer)",
+      "name": "Shops with new offers",
       "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -281,7 +2391,12 @@
       "area": "Rewards",
       "kind": "changed",
       "title": "104 other rewards changed",
+      "name": "104 other rewards changed",
       "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -290,44 +2405,19 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Training grounds changed",
+      "name": "Training grounds",
       "weight": 20,
+      "isMinor": true,
+      "art": "factionbarracksbuildinglevel1",
+      "view": null,
+      "about": null,
       "lines": [
-        "Level 7, Stack Size: 150 → 200",
-        "Level 8, Stack Size: 190 → 320",
-        "Level 9, Stack Size: 230 → 500",
-        "Level 10, Stack Size: 255 → 800"
+        "Level 7, Units per queue slot: 150 → 200",
+        "Level 8, Units per queue slot: 190 → 320",
+        "Level 9, Units per queue slot: 230 → 500",
+        "Level 10, Units per queue slot: 255 → 800"
       ],
       "hiddenLines": 0
-    },
-    {
-      "id": "equipments:bulk:canslotgem",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "48 equipments changed: Can Slot Gem",
-      "weight": 20,
-      "lines": [
-        "Stone shifter, Can Slot Gem: none → 0",
-        "Sundial of the Just, Can Slot Gem: none → 0",
-        "Horn of splendor, Can Slot Gem: none → 0",
-        "Kilt of freedom, Can Slot Gem: none → 0",
-        "Cloudmaker, Can Slot Gem: none → 0",
-        "Winter magic, Can Slot Gem: none → 0",
-        "Leprechaun mask, Can Slot Gem: none → 0",
-        "Rabbit's trinket, Can Slot Gem: none → 0",
-        "Wand of disguise, Can Slot Gem: none → 0",
-        "Sir Ducky, Can Slot Gem: none → 0",
-        "Summer elixir, Can Slot Gem: none → 0",
-        "Rosewood bud, Can Slot Gem: none → 0",
-        "Ringtail hat, Can Slot Gem: none → 0",
-        "Tropical gold, Can Slot Gem: none → 0",
-        "Melon seed, Can Slot Gem: none → 0",
-        "Cowbell of confusion, Can Slot Gem: none → 0",
-        "Sand of the end times, Can Slot Gem: none → 0",
-        "Demon scepter, Can Slot Gem: none → 0",
-        "Soul trap, Can Slot Gem: none → 0",
-        "Reinforced soul trap, Can Slot Gem: none → 0"
-      ],
-      "hiddenLines": 12
     }
   ],
   "images": [
@@ -572,5 +2662,10 @@
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/Events/WorldmapAssets_Classic_Jade/WorldmapAssets_Classic_Jade--1787815489315.png"
     }
   ],
+  "cover": {
+    "background": null,
+    "figure": "gachaeventmainanimationidleblackfridaygacha"
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }

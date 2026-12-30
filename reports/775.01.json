@@ -16,7 +16,8 @@
     "headline": "8 build items with new levels",
     "points": [
       {
-        "text": "8 build items with new levels. Food production build item (levels 5 to 10); Pirates' brewery (level 10)",
+        "title": "Build items with new levels",
+        "text": "",
         "factIds": [
           "build-item:levels"
         ],
@@ -24,7 +25,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New equipment set: Stalwart Bronze Set. 2 pieces: +5% combat strength for defense units against Castle Lords; 3 pieces: Get supported by 2500 Valkyrie sniper (level 11) in courtyard defense against Castle Lords",
+        "title": "Stalwart Bronze Set",
+        "text": "",
         "factIds": [
           "set:new:1100"
         ],
@@ -32,7 +34,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New equipment set: Stalwart Silver Set. 2 pieces: +7% combat strength for defense units against Castle Lords; 3 pieces: Get supported by 5000 Valkyrie sniper (level 11) in courtyard defense against Castle Lords",
+        "title": "Stalwart Silver Set",
+        "text": "",
         "factIds": [
           "set:new:1101"
         ],
@@ -40,7 +43,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "20 new decorations. Exalted Green Orange Tea Party Ride; Exalted Green Starfruit Rotating Swing",
+        "title": "New decorations",
+        "text": "",
         "factIds": [
           "decoration:new"
         ],
@@ -48,17 +52,10 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New chest reward pool: Summer Gacha 26",
+        "title": "New chest reward pool",
+        "text": "",
         "factIds": [
           "chest:new"
-        ],
-        "officialLine": null,
-        "officialStatus": "unchecked"
-      },
-      {
-        "text": "18 new effects. Wall protection when defending against Castle Lords; Combat strength for defense units of the front against Castle Lords",
-        "factIds": [
-          "effect:new"
         ],
         "officialLine": null,
         "officialStatus": "unchecked"
@@ -71,16 +68,282 @@
       "area": "Build items",
       "kind": "new",
       "title": "8 build items with new levels",
+      "name": "Build items with new levels",
       "weight": 80,
+      "isMinor": false,
+      "art": "constructionitemfooddistrict",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Food production build item",
+            "lead": "+12,500 mead production per hour",
+            "effects": [
+              "+12,500 mead production per hour",
+              "+2,300 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 5"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 5,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 5 to 10",
+            "art": "constructionitemfooddistrict"
+          },
+          {
+            "name": "Pirates' brewery",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Built from shipwreck scraps, this brewery bubbles with sea-soaked brews and rogue spirit, as pirates toast to storms weathered and treasures won.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicbrewerybuildingpiratesbrewery",
+            "note": "Legendary",
+            "art": "constructionitempiratesbrewery"
+          },
+          {
+            "name": "Pirates' honey garden",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Golden honey drips from barrels as parrots chatter and bees buzz through tangled vines. Peg-legged gardeners tend sweet blooms, brewing nectar fit for the rowdiest crew on the high seas.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "honeygardensbuildingpirateshoneygarden",
+            "note": "Legendary",
+            "art": "constructionitempirateshoneygarden"
+          },
+          {
+            "name": "Pirates' siege workshop",
+            "lead": "+30% strength in courtyard when attacking",
+            "effects": [
+              "+30% strength in courtyard when attacking",
+              "+15% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The pirates of the Blade Coast never let a sunken ship go to waste.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingpiratesworkshop",
+            "note": "Legendary",
+            "art": "constructionitempiratesworkshop"
+          },
+          {
+            "name": "Pirates' defense workshop",
+            "lead": "+25% flank unit limit when attacking",
+            "effects": [
+              "+25% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Even the roughest of seas can't weaken the hulls, masts and sails produced in this workshop.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingpiratesdefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitempiratesdefensiveworkshop"
+          },
+          {
+            "name": "Pirates' keep",
+            "lead": "+80,000 mead production per hour",
+            "effects": [
+              "+80,000 mead production per hour",
+              "+8,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The captain never leaves his ship even if it is grounded.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingpirateskeep",
+            "note": "Legendary",
+            "art": "constructionitempirateskeep"
+          },
+          {
+            "name": "Majestic anniversary keep",
+            "lead": "+80,000 mead production per hour",
+            "effects": [
+              "+80,000 mead production per hour",
+              "+8,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The Great Empire celebrates its anniversary. No costs were held back to make this a memorable occasion.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildinggenericanniversarykeep",
+            "note": "Legendary",
+            "art": "constructionitemgenericanniversarykeep"
+          },
+          {
+            "name": "Oktoberfest Market",
+            "lead": "+80,000 mead production per hour",
+            "effects": [
+              "+80,000 mead production per hour",
+              "+8,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Let's trade beers and compliments between traditional dresses!",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "marketbuildingoctoberfestmarket",
+            "note": "Legendary",
+            "art": "constructionitemoctoberfestmarket"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Food production build item (levels 5 to 10)",
-        "Pirates' brewery (level 10)",
-        "Pirates' honey garden (level 10)",
-        "Pirates' siege workshop (level 5)",
-        "Pirates' defense workshop (level 5)",
-        "Pirates' keep (level 4)",
-        "Majestic anniversary keep (level 4)",
-        "Oktoberfest Market (level 4)"
+        "Pirates' breweryLegendary",
+        "Pirates' honey gardenLegendary",
+        "Pirates' siege workshopLegendary",
+        "Pirates' defense workshopLegendary",
+        "Pirates' keepLegendary",
+        "Majestic anniversary keepLegendary",
+        "Oktoberfest MarketLegendary"
       ],
       "hiddenLines": 0
     },
@@ -89,16 +352,250 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Stalwart Bronze Set",
+      "name": "Stalwart Bronze Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1528",
+      "view": {
+        "type": "set",
+        "family": "Stalwart",
+        "tier": "bronze",
+        "pieces": [
+          {
+            "name": "Bronze Stalwart Helmet",
+            "art": "itemunique1528",
+            "lead": "+140% wall protection when defending against Castle Lords",
+            "effects": [
+              "+140% wall protection when defending against Castle Lords",
+              "+140% gate protection when defending against Castle Lords",
+              "+90% moat protection against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Stalwart Armor",
+            "art": "itemunique1529",
+            "lead": "+140% wall protection when defending against Castle Lords",
+            "effects": [
+              "+140% wall protection when defending against Castle Lords",
+              "+140% gate protection when defending against Castle Lords",
+              "+90% moat protection against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Stalwart Mace",
+            "art": "itemunique1530",
+            "lead": "+10% combat strength for defense units of the front against Castle Lords",
+            "effects": [
+              "+10% combat strength for defense units of the front against Castle Lords",
+              "+10% combat strength for defense units of the flanks against Castle Lords",
+              "+65% wall unit limit when defending against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Stalwart Artifact",
+            "art": "itemunique1531",
+            "lead": "+10% combat strength for defense units of the front against Castle Lords",
+            "effects": [
+              "+10% combat strength for defense units of the front against Castle Lords",
+              "+10% combat strength for defense units of the flanks against Castle Lords",
+              "+65% wall unit limit when defending against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Stalwart Sentinel",
+            "art": "itemunique1532",
+            "lead": "+160% earlier attack warning when defending against Castle Lords",
+            "effects": [
+              "+160% earlier attack warning when defending against Castle Lords",
+              "-50% resources lost after being looted by the Castle Lords",
+              "+10 public order bonus"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Stalwart Heartstone",
+            "art": "itemgemunique514",
+            "lead": "+120% melee unit strength when defending against Castle Lords",
+            "effects": [
+              "+120% melee unit strength when defending against Castle Lords",
+              "+120% range unit strength when defending against Castle Lords",
+              "+110% strength in courtyard when defending against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Stalwart Oathshard",
+            "art": "itemgemunique515",
+            "lead": "+120% melee unit strength when defending against Castle Lords",
+            "effects": [
+              "+120% melee unit strength when defending against Castle Lords",
+              "+120% range unit strength when defending against Castle Lords",
+              "+110% strength in courtyard when defending against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Stalwart Valorplate",
+            "art": "itemgemunique516",
+            "lead": "+12% strength when defending main castle and townships against Castle Lords",
+            "effects": [
+              "+12% strength when defending main castle and townships against Castle Lords",
+              "+12% strength for units stationed in outposts & landmarks against Castle Lords",
+              "+1% combat strength for defense units against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Stalwart Knightseal",
+            "art": "itemgemunique517",
+            "lead": "+12% strength when defending main castle and townships against Castle Lords",
+            "effects": [
+              "+12% strength when defending main castle and townships against Castle Lords",
+              "+12% strength for units stationed in outposts & landmarks against Castle Lords",
+              "+1% combat strength for defense units against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+5% combat strength for defense units against Castle Lords"
+          },
+          {
+            "pieces": 3,
+            "text": "Get supported by 2,500 Valkyrie sniper (level 11) in courtyard defense against Castle Lords"
+          },
+          {
+            "pieces": 4,
+            "text": "+5% mead production increase in castle"
+          },
+          {
+            "pieces": 5,
+            "text": "+25,000 to troop capacity in courtyard defense against Castle Lords"
+          },
+          {
+            "pieces": 6,
+            "text": "+10% combat strength for defense units against Castle Lords"
+          },
+          {
+            "pieces": 7,
+            "text": "Get supported by 7,500 Valkyrie sniper (level 11) in courtyard defense against Castle Lords"
+          },
+          {
+            "pieces": 8,
+            "text": "+20% mead production increase in castle"
+          },
+          {
+            "pieces": 9,
+            "text": "+75,000 to troop capacity in courtyard defense against Castle Lords"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: +5% combat strength for defense units against Castle Lords",
-        "3 pieces: Get supported by 2500 Valkyrie sniper (level 11) in courtyard defense against Castle Lords",
+        "3 pieces: Get supported by 2,500 Valkyrie sniper (level 11) in courtyard defense against Castle Lords",
         "4 pieces: +5% mead production increase in castle",
-        "5 pieces: +25000 to troop capacity in courtyard defense against Castle Lords",
+        "5 pieces: +25,000 to troop capacity in courtyard defense against Castle Lords",
         "6 pieces: +10% combat strength for defense units against Castle Lords",
-        "7 pieces: Get supported by 7500 Valkyrie sniper (level 11) in courtyard defense against Castle Lords",
+        "7 pieces: Get supported by 7,500 Valkyrie sniper (level 11) in courtyard defense against Castle Lords",
         "8 pieces: +20% mead production increase in castle",
-        "9 pieces: +75000 to troop capacity in courtyard defense against Castle Lords"
+        "9 pieces: +75,000 to troop capacity in courtyard defense against Castle Lords"
       ],
       "hiddenLines": 0
     },
@@ -107,16 +604,250 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Stalwart Silver Set",
+      "name": "Stalwart Silver Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1533",
+      "view": {
+        "type": "set",
+        "family": "Stalwart",
+        "tier": "silver",
+        "pieces": [
+          {
+            "name": "Silver Stalwart Helmet",
+            "art": "itemunique1533",
+            "lead": "+175% wall protection when defending against Castle Lords",
+            "effects": [
+              "+175% wall protection when defending against Castle Lords",
+              "+175% gate protection when defending against Castle Lords",
+              "+112% moat protection against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Stalwart Armor",
+            "art": "itemunique1534",
+            "lead": "+175% wall protection when defending against Castle Lords",
+            "effects": [
+              "+175% wall protection when defending against Castle Lords",
+              "+175% gate protection when defending against Castle Lords",
+              "+112% moat protection against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Stalwart Mace",
+            "art": "itemunique1535",
+            "lead": "+12% combat strength for defense units of the front against Castle Lords",
+            "effects": [
+              "+12% combat strength for defense units of the front against Castle Lords",
+              "+12% combat strength for defense units of the flanks against Castle Lords",
+              "+76% wall unit limit when defending against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Stalwart Artifact",
+            "art": "itemunique1536",
+            "lead": "+12% combat strength for defense units of the front against Castle Lords",
+            "effects": [
+              "+12% combat strength for defense units of the front against Castle Lords",
+              "+12% combat strength for defense units of the flanks against Castle Lords",
+              "+76% wall unit limit when defending against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Stalwart Champion",
+            "art": "itemunique1537",
+            "lead": "+170% earlier attack warning when defending against Castle Lords",
+            "effects": [
+              "+170% earlier attack warning when defending against Castle Lords",
+              "-59% resources lost after being looted by the Castle Lords",
+              "+13 public order bonus"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Stalwart Heartstone",
+            "art": "itemgemunique518",
+            "lead": "+141% melee unit strength when defending against Castle Lords",
+            "effects": [
+              "+141% melee unit strength when defending against Castle Lords",
+              "+141% range unit strength when defending against Castle Lords",
+              "+129% strength in courtyard when defending against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Stalwart Oathshard",
+            "art": "itemgemunique519",
+            "lead": "+141% melee unit strength when defending against Castle Lords",
+            "effects": [
+              "+141% melee unit strength when defending against Castle Lords",
+              "+141% range unit strength when defending against Castle Lords",
+              "+129% strength in courtyard when defending against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Stalwart Valorplate",
+            "art": "itemgemunique520",
+            "lead": "+15% strength when defending main castle and townships against Castle Lords",
+            "effects": [
+              "+15% strength when defending main castle and townships against Castle Lords",
+              "+15% strength for units stationed in outposts & landmarks against Castle Lords",
+              "+3% combat strength for defense units against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Stalwart Knightseal",
+            "art": "itemgemunique521",
+            "lead": "+15% strength when defending main castle and townships against Castle Lords",
+            "effects": [
+              "+15% strength when defending main castle and townships against Castle Lords",
+              "+15% strength for units stationed in outposts & landmarks against Castle Lords",
+              "+3% combat strength for defense units against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+7% combat strength for defense units against Castle Lords"
+          },
+          {
+            "pieces": 3,
+            "text": "Get supported by 5,000 Valkyrie sniper (level 11) in courtyard defense against Castle Lords"
+          },
+          {
+            "pieces": 4,
+            "text": "+10% mead production increase in castle"
+          },
+          {
+            "pieces": 5,
+            "text": "+50,000 to troop capacity in courtyard defense against Castle Lords"
+          },
+          {
+            "pieces": 6,
+            "text": "+12% combat strength for defense units against Castle Lords"
+          },
+          {
+            "pieces": 7,
+            "text": "Get supported by 7,500 Valkyrie sniper (level 11) in courtyard defense against Castle Lords"
+          },
+          {
+            "pieces": 8,
+            "text": "+20% mead production increase in castle"
+          },
+          {
+            "pieces": 9,
+            "text": "+75,000 to troop capacity in courtyard defense against Castle Lords"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: +7% combat strength for defense units against Castle Lords",
-        "3 pieces: Get supported by 5000 Valkyrie sniper (level 11) in courtyard defense against Castle Lords",
+        "3 pieces: Get supported by 5,000 Valkyrie sniper (level 11) in courtyard defense against Castle Lords",
         "4 pieces: +10% mead production increase in castle",
-        "5 pieces: +50000 to troop capacity in courtyard defense against Castle Lords",
+        "5 pieces: +50,000 to troop capacity in courtyard defense against Castle Lords",
         "6 pieces: +12% combat strength for defense units against Castle Lords",
-        "7 pieces: Get supported by 7500 Valkyrie sniper (level 11) in courtyard defense against Castle Lords",
+        "7 pieces: Get supported by 7,500 Valkyrie sniper (level 11) in courtyard defense against Castle Lords",
         "8 pieces: +20% mead production increase in castle",
-        "9 pieces: +75000 to troop capacity in courtyard defense against Castle Lords"
+        "9 pieces: +75,000 to troop capacity in courtyard defense against Castle Lords"
       ],
       "hiddenLines": 0
     },
@@ -125,16 +856,250 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Stalwart Gold Set",
+      "name": "Stalwart Gold Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1538",
+      "view": {
+        "type": "set",
+        "family": "Stalwart",
+        "tier": "gold",
+        "pieces": [
+          {
+            "name": "Gold Stalwart Helmet",
+            "art": "itemunique1538",
+            "lead": "+210% wall protection when defending against Castle Lords",
+            "effects": [
+              "+210% wall protection when defending against Castle Lords",
+              "+210% gate protection when defending against Castle Lords",
+              "+135% moat protection against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Stalwart Armor",
+            "art": "itemunique1539",
+            "lead": "+210% wall protection when defending against Castle Lords",
+            "effects": [
+              "+210% wall protection when defending against Castle Lords",
+              "+210% gate protection when defending against Castle Lords",
+              "+135% moat protection against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Stalwart Mace",
+            "art": "itemunique1540",
+            "lead": "+14% combat strength for defense units of the front against Castle Lords",
+            "effects": [
+              "+14% combat strength for defense units of the front against Castle Lords",
+              "+14% combat strength for defense units of the flanks against Castle Lords",
+              "+88% wall unit limit when defending against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Stalwart Artifact",
+            "art": "itemunique1541",
+            "lead": "+14% combat strength for defense units of the front against Castle Lords",
+            "effects": [
+              "+14% combat strength for defense units of the front against Castle Lords",
+              "+14% combat strength for defense units of the flanks against Castle Lords",
+              "+88% wall unit limit when defending against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Stalwart Marshal",
+            "art": "itemunique1542",
+            "lead": "+180% earlier attack warning when defending against Castle Lords",
+            "effects": [
+              "+180% earlier attack warning when defending against Castle Lords",
+              "-68% resources lost after being looted by the Castle Lords",
+              "+15 public order bonus"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Stalwart Heartstone",
+            "art": "itemgemunique522",
+            "lead": "+162% melee unit strength when defending against Castle Lords",
+            "effects": [
+              "+162% melee unit strength when defending against Castle Lords",
+              "+162% range unit strength when defending against Castle Lords",
+              "+149% strength in courtyard when defending against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Stalwart Oathshard",
+            "art": "itemgemunique523",
+            "lead": "+162% melee unit strength when defending against Castle Lords",
+            "effects": [
+              "+162% melee unit strength when defending against Castle Lords",
+              "+162% range unit strength when defending against Castle Lords",
+              "+149% strength in courtyard when defending against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Stalwart Valorplate",
+            "art": "itemgemunique524",
+            "lead": "+17% strength when defending main castle and townships against Castle Lords",
+            "effects": [
+              "+17% strength when defending main castle and townships against Castle Lords",
+              "+17% strength for units stationed in outposts & landmarks against Castle Lords",
+              "+5% combat strength for defense units against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Stalwart Knightseal",
+            "art": "itemgemunique525",
+            "lead": "+17% strength when defending main castle and townships against Castle Lords",
+            "effects": [
+              "+17% strength when defending main castle and townships against Castle Lords",
+              "+17% strength for units stationed in outposts & landmarks against Castle Lords",
+              "+5% combat strength for defense units against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+10% combat strength for defense units against Castle Lords"
+          },
+          {
+            "pieces": 3,
+            "text": "Get supported by 6,000 Valkyrie sniper (level 11) in courtyard defense against Castle Lords"
+          },
+          {
+            "pieces": 4,
+            "text": "+15% mead production increase in castle"
+          },
+          {
+            "pieces": 5,
+            "text": "+60,000 to troop capacity in courtyard defense against Castle Lords"
+          },
+          {
+            "pieces": 6,
+            "text": "+18% combat strength for defense units against Castle Lords"
+          },
+          {
+            "pieces": 7,
+            "text": "Get supported by 9,000 Valkyrie sniper (level 11) in courtyard defense against Castle Lords"
+          },
+          {
+            "pieces": 8,
+            "text": "+20% mead production increase in castle"
+          },
+          {
+            "pieces": 9,
+            "text": "+90,000 to troop capacity in courtyard defense against Castle Lords"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: +10% combat strength for defense units against Castle Lords",
-        "3 pieces: Get supported by 6000 Valkyrie sniper (level 11) in courtyard defense against Castle Lords",
+        "3 pieces: Get supported by 6,000 Valkyrie sniper (level 11) in courtyard defense against Castle Lords",
         "4 pieces: +15% mead production increase in castle",
-        "5 pieces: +60000 to troop capacity in courtyard defense against Castle Lords",
+        "5 pieces: +60,000 to troop capacity in courtyard defense against Castle Lords",
         "6 pieces: +18% combat strength for defense units against Castle Lords",
-        "7 pieces: Get supported by 9000 Valkyrie sniper (level 11) in courtyard defense against Castle Lords",
+        "7 pieces: Get supported by 9,000 Valkyrie sniper (level 11) in courtyard defense against Castle Lords",
         "8 pieces: +20% mead production increase in castle",
-        "9 pieces: +90000 to troop capacity in courtyard defense against Castle Lords"
+        "9 pieces: +90,000 to troop capacity in courtyard defense against Castle Lords"
       ],
       "hiddenLines": 0
     },
@@ -143,7 +1108,531 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "20 new decorations",
+      "name": "New decorations",
       "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreenorangeteapartyride",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Green Orange Tea Party Ride",
+            "lead": "+137,500 mead production per hour",
+            "effects": [
+              "+137,500 mead production per hour",
+              "+13,750 food production per hour",
+              "+13,750 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenorangeteapartyride"
+          },
+          {
+            "name": "Exalted Green Starfruit Rotating Swing",
+            "lead": "+137,500 mead production per hour",
+            "effects": [
+              "+137,500 mead production per hour",
+              "+13,750 food production per hour",
+              "+13,750 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenstarfruitrotatingswing"
+          },
+          {
+            "name": "Exalted Red Orange Tea Party Ride",
+            "lead": "+43,750 to troop capacity in courtyard defense",
+            "effects": [
+              "+43,750 to troop capacity in courtyard defense",
+              "+40% to troop capacity on wall defense",
+              "+33% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredorangeteapartyride"
+          },
+          {
+            "name": "Exalted Red Starfruit Rotating Swing",
+            "lead": "+43,750 to troop capacity in courtyard defense",
+            "effects": [
+              "+43,750 to troop capacity in courtyard defense",
+              "+40% to troop capacity on wall defense",
+              "+33% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredstarfruitrotatingswing"
+          },
+          {
+            "name": "Exalted Purple Orange Tea Party Ride",
+            "lead": "+1,125% recruitment speed",
+            "effects": [
+              "+1,125% recruitment speed",
+              "+112% bonus production speed for all tools",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleorangeteapartyride"
+          },
+          {
+            "name": "Exalted Purple Starfruit Rotating Swing",
+            "lead": "+1,125% recruitment speed",
+            "effects": [
+              "+1,125% recruitment speed",
+              "+112% bonus production speed for all tools",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplestarfruitrotatingswing"
+          },
+          {
+            "name": "Exalted Green Kiwi Rollercoaster",
+            "lead": "+68,750 mead production per hour",
+            "effects": [
+              "+68,750 mead production per hour",
+              "+6,875 food production per hour",
+              "+6,875 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenkiwirollercoaster"
+          },
+          {
+            "name": "Exalted Green Watermelon Rollercoaster",
+            "lead": "+68,750 mead production per hour",
+            "effects": [
+              "+68,750 mead production per hour",
+              "+6,875 food production per hour",
+              "+6,875 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenwatermelonrollercoaster"
+          },
+          {
+            "name": "Exalted Red Kiwi Rollercoaster",
+            "lead": "+21,875 to troop capacity in courtyard defense",
+            "effects": [
+              "+21,875 to troop capacity in courtyard defense",
+              "+20% to troop capacity on wall defense",
+              "+16% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredkiwirollercoaster"
+          },
+          {
+            "name": "Exalted Red Watermelon Rollercoaster",
+            "lead": "+21,875 to troop capacity in courtyard defense",
+            "effects": [
+              "+21,875 to troop capacity in courtyard defense",
+              "+20% to troop capacity on wall defense",
+              "+16% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredwatermelonrollercoaster"
+          },
+          {
+            "name": "Exalted Purple Kiwi Rollercoaster",
+            "lead": "+560% recruitment speed",
+            "effects": [
+              "+560% recruitment speed",
+              "+56% bonus production speed for all tools",
+              "+2% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplekiwirollercoaster"
+          },
+          {
+            "name": "Exalted Purple Watermelon Rollercoaster",
+            "lead": "+560% recruitment speed",
+            "effects": [
+              "+560% recruitment speed",
+              "+56% bonus production speed for all tools",
+              "+2% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplewatermelonrollercoaster"
+          },
+          {
+            "name": "Exalted Red Pineapple Ride",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredpinneapleride"
+          },
+          {
+            "name": "Exalted Purple Pineapple Ride",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplepinneapleride"
+          },
+          {
+            "name": "Exalted Green Pineapple Ride",
+            "lead": "+200 honey production per hour",
+            "effects": [
+              "+200 honey production per hour",
+              "+1,500 castle's honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedgreenpineappleride"
+          },
+          {
+            "name": "Exalted Green Pirate Water Slide",
+            "lead": "+1,875 food production per hour",
+            "effects": [
+              "+1,875 food production per hour",
+              "+1,875 honey production per hour",
+              "+18,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenpiratewaterslide"
+          },
+          {
+            "name": "Exalted Purple Pirate Water Slide",
+            "lead": "XP earned in battle: +15%",
+            "effects": [
+              "XP earned in battle: +15%",
+              "+15% xP earned by buildings construction",
+              "+5% market barrows capacity"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedpurplepiratewaterslide"
+          },
+          {
+            "name": "Shipwreck Cove",
+            "lead": "+4,350 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,350"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingshipwreckcove"
+          },
+          {
+            "name": "Anniversary party celebration",
+            "lead": "+4,350 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,350"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversaryparty"
+          },
+          {
+            "name": "Oktoberfest beer garden",
+            "lead": "+4,350 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,350"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingoctoberfestparty"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Exalted Green Orange Tea Party Ride",
         "Exalted Green Starfruit Rotating Swing",
@@ -172,8 +1661,107 @@
       "id": "chest:new",
       "area": "Chests",
       "kind": "new",
-      "title": "New chest reward pool: Summer Gacha 26",
+      "title": "New chest reward pool: Summer chest",
+      "name": "New chest reward pool",
       "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlesummergacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Summer chest",
+            "items": {
+              "title": "Rarest rewards, pull 50+",
+              "list": [
+                {
+                  "name": "Stalwart Champion",
+                  "art": "itemunique1537",
+                  "detail": "0.02%"
+                },
+                {
+                  "name": "Gold Stalwart Heartstone",
+                  "art": "itemgemunique522",
+                  "detail": "0.24%"
+                },
+                {
+                  "name": "Gold Stalwart Oathshard",
+                  "art": "itemgemunique523",
+                  "detail": "0.24%"
+                },
+                {
+                  "name": "Gold Stalwart Valorplate",
+                  "art": "itemgemunique524",
+                  "detail": "0.24%"
+                },
+                {
+                  "name": "Gold Stalwart Knightseal",
+                  "art": "itemgemunique525",
+                  "detail": "0.24%"
+                },
+                {
+                  "name": "Gold Stalwart Helmet",
+                  "art": "itemunique1538",
+                  "detail": "0.24%"
+                },
+                {
+                  "name": "Gold Stalwart Armor",
+                  "art": "itemunique1539",
+                  "detail": "0.24%"
+                },
+                {
+                  "name": "Gold Stalwart Mace",
+                  "art": "itemunique1540",
+                  "detail": "0.24%"
+                },
+                {
+                  "name": "Gold Stalwart Artifact",
+                  "art": "itemunique1541",
+                  "detail": "0.24%"
+                },
+                {
+                  "name": "15,000 generals XP",
+                  "art": "collectablecurrencygenxp15000",
+                  "detail": "0.24%"
+                },
+                {
+                  "name": "Pirates' sawmill",
+                  "art": "lumbermillbuildingpiratessawmill",
+                  "detail": "0.62%"
+                },
+                {
+                  "name": "Pirates' woodcutter",
+                  "art": "legendwoodcutterbuildingpirateswoodcutter",
+                  "detail": "0.62%"
+                },
+                {
+                  "name": "Citrus Fortress",
+                  "art": "itemunique1273",
+                  "detail": "0.78%"
+                },
+                {
+                  "name": "Warband of the citrus monster",
+                  "art": "itemunique1272",
+                  "detail": "0.78%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "0.78%"
+                },
+                {
+                  "name": "Bucket of endless sands",
+                  "art": "itemunique693",
+                  "detail": "0.84%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidlesummergacha"
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -182,7 +1770,12 @@
       "area": "Mechanics",
       "kind": "new",
       "title": "18 new effects",
+      "name": "New effects",
       "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Wall protection when defending against Castle Lords",
         "Combat strength for defense units of the front against Castle Lords",
@@ -206,27 +1799,303 @@
       "hiddenLines": 0
     },
     {
-      "id": "castle-look:new",
-      "area": "Buildings and decorations",
+      "id": "look:new:castellan",
+      "area": "Equipment",
       "kind": "new",
-      "title": "2 new castle looks",
+      "title": "New castellan look: Kiwi Keep Castellan",
+      "name": "New castellan look",
       "weight": 50,
-      "lines": [
-        "Starfruit Commander",
-        "Kiwi Keep Castellan"
-      ],
+      "isMinor": false,
+      "art": "castlemapobjectspecialkiwikeepcastellan",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Kiwi Keep Castellan",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialkiwikeepcastellan"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Starfruit Commander",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1526",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Starfruit Commander",
+            "lead": "+8 additional wave(s)",
+            "effects": [
+              "+8 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1526"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
       "hiddenLines": 0
     },
     {
       "id": "equipment:new",
       "area": "Equipment",
       "kind": "new",
-      "title": "11 new equipment pieces and gems",
+      "title": "9 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
       "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1083",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "General Melon",
+            "lead": "+8 additional wave(s) in the Rift Raid Event",
+            "effects": [
+              "+8 additional wave(s) in the Rift Raid Event",
+              "+25% courtyard attack combat strength in the Rift Raid Event",
+              "+10% flank unit limit in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1083"
+          },
+          {
+            "name": "Warband of the citrus monster",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1272"
+          },
+          {
+            "name": "Citrus Fortress",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1273"
+          },
+          {
+            "name": "Pirate Steering Wheel",
+            "lead": "+15% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+15% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength when defending the courtyard",
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "30 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1279"
+          },
+          {
+            "name": "Baron Ballon",
+            "lead": "+15% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+15% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength when defending the courtyard",
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "30 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1280"
+          },
+          {
+            "name": "Baron Pretzel",
+            "lead": "+15% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+15% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength when defending the courtyard",
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "30 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1281"
+          },
+          {
+            "name": "Lost anchor",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique733"
+          },
+          {
+            "name": "Anniversary Party Cannon",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique926"
+          },
+          {
+            "name": "Beer barrel",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique742"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "General Melon",
-        "Starfruit Commander",
-        "Kiwi Keep Castellan",
         "Warband of the citrus monster",
         "Citrus Fortress",
         "Pirate Steering Wheel",
@@ -243,7 +2112,12 @@
       "area": "Shops",
       "kind": "new",
       "title": "3 shops with new offers",
+      "name": "Shops with new offers",
       "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "July Long-Term Point Event Shop - 2026 (81 offers)",
         "August Long-Term Point Event Shop - 2026 (81 offers)",
@@ -256,7 +2130,12 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Donation item changed",
+      "name": "Donation item",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Ratio: 12 → 13",
         "Max Point Limit: 575 → 600",
@@ -281,7 +2160,12 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Donation reward changed",
+      "name": "Donation reward",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Min Points: 25 → 20",
         "Min Points: 70 → 65",
@@ -357,5 +2241,10 @@
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Messages/CastleBattleLogMessageAdvanced_APR25/CastleBattleLogMessageAdvanced_APR25--1777889111384.png"
     }
   ],
+  "cover": {
+    "background": null,
+    "figure": "gachaeventmainanimationidlesummergacha"
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }

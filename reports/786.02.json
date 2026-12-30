@@ -16,7 +16,8 @@
     "headline": "12 new build items",
     "points": [
       {
-        "text": "12 new build items. Rift Honey Gardens (level 4); Riftforged Honey Gardens (level 4)",
+        "title": "New build items",
+        "text": "",
         "factIds": [
           "build-item:new"
         ],
@@ -24,17 +25,10 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "6 new decorations. Exalted Green Oktoberfest Beer Mill; Exalted Red Oktoberfest Beer Mill",
+        "title": "New decorations",
+        "text": "",
         "factIds": [
           "decoration:new"
-        ],
-        "officialLine": null,
-        "officialStatus": "unchecked"
-      },
-      {
-        "text": "6 new effects. Seconds to left wall regeneration cooldown in the Rift Raid Event; Seconds to gate regeneration cooldown in the Rift Raid Event",
-        "factIds": [
-          "effect:new"
         ],
         "officialLine": null,
         "officialStatus": "unchecked"
@@ -47,20 +41,425 @@
       "area": "Build items",
       "kind": "new",
       "title": "12 new build items",
+      "name": "New build items",
       "weight": 65,
+      "isMinor": false,
+      "art": "honeygardensbuildingrifthoneygardens",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rift Honey Gardens",
+            "lead": "+50% combat strength on the front when attacking",
+            "effects": [
+              "+50% combat strength on the front when attacking",
+              "+50% combat strength on the flanks when attacking",
+              "-25% of zombie infection rate"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Hives cling to rift scarred trellises, their honey glowing with borrowed light. What the bees gather here steadies every hand that marches on the rift. Can only be used in the Rift Raid Event.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "honeygardensbuildingrifthoneygardens",
+            "note": "Legendary",
+            "art": "constructionitemrifthoneygardens"
+          },
+          {
+            "name": "Riftforged Honey Gardens",
+            "lead": "+85% combat strength on the front when attacking",
+            "effects": [
+              "+85% combat strength on the front when attacking",
+              "+85% combat strength on the flanks when attacking",
+              "-50% of zombie infection rate"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Every hive here was rebuilt from rift glass, and the swarm inside answers to no season. The honey runs thick and bright, and the host that drinks it does not tire before the walls fall. Can only be used in the Rift Raid Event.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "honeygardensbuildingrifthoneygardenspremium",
+            "note": "Legendary",
+            "art": "constructionitemrifthoneygardenspremium"
+          },
+          {
+            "name": "Rift Greenhouse",
+            "lead": "+1 seconds to left wall regeneration cooldown in the Rift Raid Event",
+            "effects": [
+              "+1 seconds to left wall regeneration cooldown in the Rift Raid Event",
+              "+1 seconds to right wall regeneration cooldown in the Rift Raid Event",
+              "+1 seconds to gate regeneration cooldown in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Under panes veined with rift crystal, strange shoots drink the pale glow. Their sap slows the healing of any wall that dares stand against the raid. Can only be used in the Rift Raid Event.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicfarmbuildingriftgreenhouse",
+            "note": "Legendary",
+            "art": "constructionitemriftgreenhouse"
+          },
+          {
+            "name": "Riftforged Greenhouse",
+            "lead": "+2 seconds to left wall regeneration cooldown in the Rift Raid Event",
+            "effects": [
+              "+2 seconds to left wall regeneration cooldown in the Rift Raid Event",
+              "+2 seconds to right wall regeneration cooldown in the Rift Raid Event",
+              "+2 seconds to gate regeneration cooldown in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Panes of solid rift crystal hold a garden that never sleeps. What grows behind them rots mortar from the inside, and no wall it touches mends itself again. Can only be used in the Rift Raid Event.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicfarmbuildingriftgreenhousepremium",
+            "note": "Legendary",
+            "art": "constructionitemriftgreenhousepremium"
+          },
+          {
+            "name": "Rift Barrel Workshop",
+            "lead": "+50% melee unit strength when attacking",
+            "effects": [
+              "+50% melee unit strength when attacking",
+              "+50% range unit strength when attacking",
+              "+50% army travel speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Staves are bound with rift iron and sealed against the corruption. Every barrel rolled from this yard keeps the raiders swift and sure. Can only be used in the Rift Raid Event.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barrelworkshopbuildingriftbarrelworkshop",
+            "note": "Legendary",
+            "art": "constructionitemriftbarrelworkshop"
+          },
+          {
+            "name": "Riftforged Barrel Workshop",
+            "lead": "+85% melee unit strength when attacking",
+            "effects": [
+              "+85% melee unit strength when attacking",
+              "+85% range unit strength when attacking",
+              "+100% army travel speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Rift iron is folded into every stave until the wood forgets how to break. Barrels leave this yard sealed for a march no ordinary cask would survive. Can only be used in the Rift Raid Event.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barrelworkshopbuildingriftbarrelworkshoppremium",
+            "note": "Legendary",
+            "art": "constructionitemriftbarrelworkshoppremium"
+          },
+          {
+            "name": "Rift Hunting Lodge",
+            "lead": "+50% front unit limit when attacking",
+            "effects": [
+              "+50% front unit limit when attacking",
+              "+50% flank unit limit when attacking",
+              "+1 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Trophies of things that crawled out of the rift line these walls. Hunters gather here in ever greater numbers, eager for the next wave. Can only be used in the Rift Raid Event.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hunterbuildingrifthuntinglodge",
+            "note": "Legendary",
+            "art": "constructionitemrifthuntinglodge"
+          },
+          {
+            "name": "Riftforged Hunting Lodge",
+            "lead": "+85% front unit limit when attacking",
+            "effects": [
+              "+85% front unit limit when attacking",
+              "+85% flank unit limit when attacking",
+              "+2 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "The walls are hung with things the rift only ever birthed once. Hunters ride in from every camp to see them, and they stay to march. Can only be used in the Rift Raid Event.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hunterbuildingrifthuntinglodgepremium",
+            "note": "Legendary",
+            "art": "constructionitemrifthuntinglodgepremium"
+          },
+          {
+            "name": "Rift Stables",
+            "lead": "-150% wall protection in the Rift Raid Event",
+            "effects": [
+              "-150% wall protection in the Rift Raid Event",
+              "-150% gate protection in the Rift Raid Event",
+              "+1 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Horses bred in the rift's shadow stamp behind blackened gates, unshaken by ruin. They carry siege crews to the walls faster than any defence can answer. Can only be used in the Rift Raid Event.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildingriftstables",
+            "note": "Legendary",
+            "art": "constructionitemriftstables"
+          },
+          {
+            "name": "Riftforged Stables",
+            "lead": "-250% wall protection in the Rift Raid Event",
+            "effects": [
+              "-250% wall protection in the Rift Raid Event",
+              "-250% gate protection in the Rift Raid Event",
+              "+2 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "These horses were foaled inside the breach and broken to its noise. Nothing on the field turns them, and the siege they pull arrives before the alarm does. Can only be used in the Rift Raid Event.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildingriftstablespremium",
+            "note": "Legendary",
+            "art": "constructionitemriftstablespremium"
+          },
+          {
+            "name": "Rift Stronghold",
+            "lead": "+50% melee unit strength when attacking",
+            "effects": [
+              "+50% melee unit strength when attacking",
+              "+50% range unit strength when attacking",
+              "+1 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Raised from stone the rift itself cracked open, this stronghold musters wave after wave, every blade sharpened in its yard biting deeper. Can only be used in the Rift Raid Event.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "strongholdbuildingriftstronghold",
+            "note": "Legendary",
+            "art": "constructionitemriftstronghold"
+          },
+          {
+            "name": "Riftforged Stronghold",
+            "lead": "+85% melee unit strength when attacking",
+            "effects": [
+              "+85% melee unit strength when attacking",
+              "+85% range unit strength when attacking",
+              "+2 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Cut from the rift's deepest stone and raised by hands that never left it. Wave on wave musters in its yard, and every blade that leaves bites deeper than the last. Can only be used in the Rift Raid Event.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "strongholdbuildingriftstrongholdpremium",
+            "note": "Legendary",
+            "art": "constructionitemriftstrongholdpremium"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Rift Honey Gardens (level 4)",
-        "Riftforged Honey Gardens (level 4)",
-        "Rift Greenhouse (level 4)",
-        "Riftforged Greenhouse (level 4)",
-        "Rift Barrel Workshop (level 4)",
-        "Riftforged Barrel Workshop (level 4)",
-        "Rift Hunting Lodge (level 4)",
-        "Riftforged Hunting Lodge (level 4)",
-        "Rift Stables (level 4)",
-        "Riftforged Stables (level 4)",
-        "Rift Stronghold (level 4)",
-        "Riftforged Stronghold (level 4)"
+        "Rift Honey GardensLegendary",
+        "Riftforged Honey GardensLegendary",
+        "Rift GreenhouseLegendary",
+        "Riftforged GreenhouseLegendary",
+        "Rift Barrel WorkshopLegendary",
+        "Riftforged Barrel WorkshopLegendary",
+        "Rift Hunting LodgeLegendary",
+        "Riftforged Hunting LodgeLegendary",
+        "Rift StablesLegendary",
+        "Riftforged StablesLegendary",
+        "Rift StrongholdLegendary",
+        "Riftforged StrongholdLegendary"
       ],
       "hiddenLines": 0
     },
@@ -69,7 +468,196 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "6 new decorations",
+      "name": "New decorations",
       "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreenoktoberfestbeermill",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Green Oktoberfest Beer Mill",
+            "lead": "+412,500 mead production per hour",
+            "effects": [
+              "+412,500 mead production per hour",
+              "+41,250 food production per hour",
+              "+41,250 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "7,340"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenoktoberfestbeermill"
+          },
+          {
+            "name": "Exalted Red Oktoberfest Beer Mill",
+            "lead": "+131,250 to troop capacity in courtyard defense",
+            "effects": [
+              "+131,250 to troop capacity in courtyard defense",
+              "+120% to troop capacity on wall defense",
+              "+99% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "7,340"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredoktoberfestbeermill"
+          },
+          {
+            "name": "Exalted Purple Oktoberfest Beer Mill",
+            "lead": "+3,375% recruitment speed",
+            "effects": [
+              "+3,375% recruitment speed",
+              "+336% bonus production speed for all tools",
+              "+15% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "7,340"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleoktoberfestbeermill"
+          },
+          {
+            "name": "Exalted Green Oktoberfest Swing Ride",
+            "lead": "+206,250 mead production per hour",
+            "effects": [
+              "+206,250 mead production per hour",
+              "+20,625 food production per hour",
+              "+20,625 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "34,500"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "6,880"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenoktoberfestswingride"
+          },
+          {
+            "name": "Exalted Red Oktoberfest Swing Ride",
+            "lead": "+65,625 to troop capacity in courtyard defense",
+            "effects": [
+              "+65,625 to troop capacity in courtyard defense",
+              "+60% to troop capacity on wall defense",
+              "+49% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "34,500"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "6,880"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredoktoberfestswingride"
+          },
+          {
+            "name": "Exalted Purple Oktoberfest Swing Ride",
+            "lead": "+1,687% recruitment speed",
+            "effects": [
+              "+1,687% recruitment speed",
+              "+168% bonus production speed for all tools",
+              "+7% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "34,500"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "6,880"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleoktoberfestswingride"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Exalted Green Oktoberfest Beer Mill",
         "Exalted Red Oktoberfest Beer Mill",
@@ -85,7 +673,12 @@
       "area": "Mechanics",
       "kind": "new",
       "title": "6 new effects",
+      "name": "New effects",
       "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Seconds to left wall regeneration cooldown in the Rift Raid Event",
         "Seconds to gate regeneration cooldown in the Rift Raid Event",
@@ -101,9 +694,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Gacha Recycling changed",
+      "name": "Gacha Recycling",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Min Level: none → 70"
+        "Minimum level: none → 70"
       ],
       "hiddenLines": 0
     },
@@ -112,9 +710,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Master Blacksmith - Donation Token Shop changed",
+      "name": "Master Blacksmith - Donation Token Shop",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Min Level: none → 70"
+        "Minimum level: none → 70"
       ],
       "hiddenLines": 0
     },
@@ -123,9 +726,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Quest changed",
+      "name": "Quest",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Conditions changed",
+        "Conditions: gainLTPEPoints+1503 → gainLTPEPoints+6000",
         "Payment Doppler: 1 → none",
         "Gives Baron Advisor Token: none → 1"
       ],
@@ -338,5 +946,10 @@
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundEvent_Blue/CastleAllianceBattleGroundEvent_Blue--1788532317338.png"
     }
   ],
+  "cover": {
+    "background": null,
+    "figure": "honeygardensbuildingrifthoneygardens"
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }

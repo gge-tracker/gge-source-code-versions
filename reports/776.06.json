@@ -13,25 +13,8 @@
   },
   "summary": {
     "source": "rules",
-    "headline": "Technical update, no visible game change",
-    "points": [
-      {
-        "text": "57 other rewards changed",
-        "factIds": [
-          "reward:changed"
-        ],
-        "officialLine": null,
-        "officialStatus": "unchecked"
-      },
-      {
-        "text": "Raid boss level changed. Level 1, Reward IDs: 9,402 → 20,355; Level 2, Reward IDs: 9,403 → 20,356",
-        "factIds": [
-          "raidBossLevels:changed:raid-boss-level"
-        ],
-        "officialLine": null,
-        "officialStatus": "unchecked"
-      }
-    ]
+    "headline": "Only 2 small technical changes",
+    "points": []
   },
   "facts": [
     {
@@ -39,41 +22,56 @@
       "area": "Rewards",
       "kind": "changed",
       "title": "57 other rewards changed",
+      "name": "57 other rewards changed",
       "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
     {
-      "id": "raidBossLevels:changed:raid-boss-level",
+      "id": "raidBossLevels:changed:rift-raid-boss-levels",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Raid boss level changed",
+      "title": "Rift Raid boss levels changed",
+      "name": "Rift Raid boss levels",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Level 1, Reward IDs: 9,402 → 20,355",
-        "Level 2, Reward IDs: 9,403 → 20,356",
-        "Level 3, Reward IDs: 9,404 → 20,357",
-        "Level 4, Reward IDs: 9,405 → 20,358",
-        "Level 5, Reward IDs: 9,406 → 20,359",
-        "Level 6, Reward IDs: 9,407 → 20,360",
-        "Level 7, Reward IDs: 9,408 → 20,361",
-        "Level 8, Reward IDs: 9,409 → 20,362",
-        "Level 9, Reward IDs: 9,410 → 20,363",
-        "Level 10, Reward IDs: 9,411 → 20,364",
-        "Level 11, Reward IDs: 9,629 → 20,365",
-        "Level 12, Reward IDs: 9,738 → 20,366",
-        "Level 13, Reward IDs: 9,739 → 20,367",
-        "Level 14, Reward IDs: 9,740 → 20,368",
-        "Level 15, Reward IDs: 9,741 → 20,369",
-        "Level 16, Reward IDs: 9,742 → 20,370",
-        "Level 17, Reward IDs: 9,743 → 20,371",
-        "Level 18, Reward IDs: 9,744 → 20,372",
-        "Level 19, Reward IDs: 9,745 → 20,373",
-        "Level 20, Reward IDs: 9,746 → 20,374"
+        "Level 1, Reward numbers: 9,402 → 20,355",
+        "Level 2, Reward numbers: 9,403 → 20,356",
+        "Level 3, Reward numbers: 9,404 → 20,357",
+        "Level 4, Reward numbers: 9,405 → 20,358",
+        "Level 5, Reward numbers: 9,406 → 20,359",
+        "Level 6, Reward numbers: 9,407 → 20,360",
+        "Level 7, Reward numbers: 9,408 → 20,361",
+        "Level 8, Reward numbers: 9,409 → 20,362",
+        "Level 9, Reward numbers: 9,410 → 20,363",
+        "Level 10, Reward numbers: 9,411 → 20,364",
+        "Level 11, Reward numbers: 9,629 → 20,365",
+        "Level 12, Reward numbers: 9,738 → 20,366",
+        "Level 13, Reward numbers: 9,739 → 20,367",
+        "Level 14, Reward numbers: 9,740 → 20,368",
+        "Level 15, Reward numbers: 9,741 → 20,369",
+        "Level 16, Reward numbers: 9,742 → 20,370",
+        "Level 17, Reward numbers: 9,743 → 20,371",
+        "Level 18, Reward numbers: 9,744 → 20,372",
+        "Level 19, Reward numbers: 9,745 → 20,373",
+        "Level 20, Reward numbers: 9,746 → 20,374"
       ],
       "hiddenLines": 40
     }
   ],
   "images": [],
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }

@@ -13,29 +13,44 @@
   },
   "summary": {
     "source": "rules",
-    "headline": "Technical update, no visible game change",
-    "points": [
-      {
-        "text": "Specialcamp changed. Count Victories changed",
-        "factIds": [
-          "specialcamps:changed:specialcamp"
-        ],
-        "officialLine": null,
-        "officialStatus": "unchecked"
-      }
-    ]
+    "headline": "71 new images and 8 updated images in the game files, plus 1 small technical change",
+    "points": []
   },
   "facts": [
     {
-      "id": "specialcamps:changed:specialcamp",
+      "id": "specialcamps:changed:battle-for-berimond-camps",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Specialcamp changed",
+      "title": "Battle for Berimond camps changed",
+      "name": "Battle for Berimond camps",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
       "lines": [
-        "Count Victories changed"
+        "Level 54, Victory counter numbers: -2, -1002 → -303, -304",
+        "Level 57, Victory counter numbers: -3, -1003 → -305, -306",
+        "Level 61, Victory counter numbers: -4, -1004 → -307, -308",
+        "Level 64, Victory counter numbers: -5, -6 → -309, -310",
+        "Level 67, Victory counter numbers: -7, -8 → -311, -312",
+        "Level 70, Victory counter numbers: -9, -10 → -313, -314",
+        "Level 74, Victory counter numbers: -11, -12 → -315, -316",
+        "Level 78, Victory counter numbers: -13, -14, -15 → -317, -318, -319",
+        "Level 82, Victory counter numbers: -16, -17, -18 → -320, -321, -322",
+        "Level 87, Victory counter numbers: -19, -20, -21 → -323, -324, -325",
+        "Level 93, Victory counter numbers: -22, -23, -24, -25 → -326, -327, -328, -329",
+        "Level 99, Victory counter numbers: -26, -27, -28, -29 → -330, -331, -332, -333",
+        "Level 106, Victory counter numbers: -30, -31, -32, -33 → -334, -335, -336, -337",
+        "Level 114, Victory counter numbers: -34, -35, -36, -37, -38 → -338, -339, -340, -341, -342",
+        "Level 120, Victory counter numbers: -39, -40, -41, -42, -43 → -343, -344, -345, -346, -347",
+        "Level 54, Victory counter numbers: -132, -1132 → -403, -404",
+        "Level 57, Victory counter numbers: -133, -1133 → -405, -406",
+        "Level 61, Victory counter numbers: -134, -1134 → -407, -408",
+        "Level 64, Victory counter numbers: -135, -136 → -409, -410",
+        "Level 67, Victory counter numbers: -137, -138 → -411, -412"
       ],
-      "hiddenLines": 0
+      "hiddenLines": 10
     }
   ],
   "images": [
@@ -512,6 +527,44 @@
       "kind": "changed",
       "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/ModernOkBigBlue/ModernOkBigBlue--1792688157156.png",
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/ModernOkBigBlue/ModernOkBigBlue--1791464590995.png"
+    }
+  ],
+  "cover": {
+    "background": null,
+    "figure": "outpostmapobjectspecialluxuriousmarket"
+  },
+  "showcase": [
+    {
+      "name": "Luxurious Market",
+      "art": "outpostmapobjectspecialluxuriousmarket"
+    },
+    {
+      "name": "Fallen Colossus",
+      "art": "decobuildingfallencolossus"
+    },
+    {
+      "name": "Exalted Red Knightly Feast Court",
+      "art": "decobuildingexaltedredknightlyfeastcourt"
+    },
+    {
+      "name": "Exalted Red Shield Knight",
+      "art": "decobuildingexaltedredshieldknight"
+    },
+    {
+      "name": "Exalted Red Sword Knight",
+      "art": "decobuildingexaltedredswordknight"
+    },
+    {
+      "name": "Exalted Red Waterfall Pavilion",
+      "art": "decobuildingexaltedredwaterfallpavilion"
+    },
+    {
+      "name": "Astrolabe Knight",
+      "art": "skinmapmovementastrolabeknighteiland"
+    },
+    {
+      "name": "Travelling Stall",
+      "art": "skinmapmovementtravellingstalleiland"
     }
   ],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."

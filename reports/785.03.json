@@ -18,12 +18,13 @@
   },
   "summary": {
     "source": "rules",
-    "headline": "1 package removed",
+    "headline": "Event taken out of the files: Rift Tournament",
     "points": [
       {
-        "text": "1 package removed. ARME Questboard QuestTry Purchase",
+        "title": "Rift Tournament",
+        "text": "",
         "factIds": [
-          "packages:removed"
+          "event:removed:137"
         ],
         "officialLine": null,
         "officialStatus": "unchecked"
@@ -32,11 +33,39 @@
   },
   "facts": [
     {
+      "id": "event:removed:137",
+      "area": "Events",
+      "kind": "removed",
+      "title": "Event taken out of the files: Rift Tournament",
+      "name": "Rift Tournament",
+      "weight": 72,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "70"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
       "id": "packages:removed",
       "area": "Shops",
       "kind": "removed",
       "title": "1 package removed",
+      "name": "1 package removed",
       "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "ARME Questboard QuestTry Purchase"
       ],
@@ -47,67 +76,82 @@
       "area": "Rewards",
       "kind": "changed",
       "title": "57 other rewards changed",
+      "name": "57 other rewards changed",
       "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
     {
-      "id": "raidBossLevels:changed:raid-boss-level",
+      "id": "raidBossLevels:changed:rift-raid-boss-levels",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Raid boss level changed",
+      "title": "Rift Raid boss levels changed",
+      "name": "Rift Raid boss levels",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Level 1, Reward IDs: 20,355 → 9,402",
-        "Level 1, Min Points For Boss Rewards: 300 → 5",
-        "Level 2, Reward IDs: 20,356 → 9,403",
-        "Level 2, Min Points For Boss Rewards: 700 → 15",
-        "Level 3, Reward IDs: 20,357 → 9,404",
-        "Level 3, Min Points For Boss Rewards: 1,100 → 60",
-        "Level 4, Reward IDs: 20,358 → 9,405",
-        "Level 4, Min Points For Boss Rewards: 1,500 → 140",
-        "Level 5, Reward IDs: 20,359 → 9,406",
-        "Level 5, Min Points For Boss Rewards: 1,900 → 220",
-        "Level 6, Reward IDs: 20,360 → 9,407",
-        "Level 6, Min Points For Boss Rewards: 2,300 → 330",
-        "Level 7, Reward IDs: 20,361 → 9,408",
-        "Level 7, Min Points For Boss Rewards: 2,700 → 450",
-        "Level 8, Reward IDs: 20,362 → 9,409",
-        "Level 8, Min Points For Boss Rewards: 3,100 → 590",
-        "Level 9, Reward IDs: 20,363 → 9,410",
-        "Level 9, Min Points For Boss Rewards: 3,500 → 850",
-        "Level 10, Reward IDs: 20,364 → 9,411",
-        "Level 10, Min Points For Boss Rewards: 3,900 → 1,030"
+        "Level 1, Reward numbers: 20,355 → 9,402",
+        "Level 1, Points needed for the boss rewards: 300 → 5",
+        "Level 2, Reward numbers: 20,356 → 9,403",
+        "Level 2, Points needed for the boss rewards: 700 → 15",
+        "Level 3, Reward numbers: 20,357 → 9,404",
+        "Level 3, Points needed for the boss rewards: 1,100 → 60",
+        "Level 4, Reward numbers: 20,358 → 9,405",
+        "Level 4, Points needed for the boss rewards: 1,500 → 140",
+        "Level 5, Reward numbers: 20,359 → 9,406",
+        "Level 5, Points needed for the boss rewards: 1,900 → 220",
+        "Level 6, Reward numbers: 20,360 → 9,407",
+        "Level 6, Points needed for the boss rewards: 2,300 → 330",
+        "Level 7, Reward numbers: 20,361 → 9,408",
+        "Level 7, Points needed for the boss rewards: 2,700 → 450",
+        "Level 8, Reward numbers: 20,362 → 9,409",
+        "Level 8, Points needed for the boss rewards: 3,100 → 590",
+        "Level 9, Reward numbers: 20,363 → 9,410",
+        "Level 9, Points needed for the boss rewards: 3,500 → 850",
+        "Level 10, Reward numbers: 20,364 → 9,411",
+        "Level 10, Points needed for the boss rewards: 3,900 → 1,030"
       ],
       "hiddenLines": 98
     },
     {
-      "id": "raidBossStages:changed:raid-boss-stage",
+      "id": "raidBossStages:changed:rift-raid-boss-stages",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Raid boss stage changed",
+      "title": "Rift Raid boss stages changed",
+      "name": "Rift Raid boss stages",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Courtyard Point Factor: 1,000 → 10",
-        "Wall Point Factor: 100 → 5",
-        "Courtyard Point Factor: 1,000 → 23",
-        "Wall Point Factor: 100 → 12",
-        "Courtyard Point Factor: 1,000 → 62",
-        "Wall Point Factor: 100 → 31",
-        "Courtyard Point Factor: 1,000 → 155",
-        "Wall Point Factor: 100 → 78",
-        "Courtyard Point Factor: 1,000 → 249",
-        "Wall Point Factor: 100 → 125",
-        "Courtyard Point Factor: 1,000 → 364",
-        "Wall Point Factor: 100 → 182",
-        "Courtyard Point Factor: 1,000 → 500",
-        "Wall Point Factor: 100 → 250",
-        "Courtyard Point Factor: 1,000 → 657",
-        "Wall Point Factor: 100 → 329",
-        "Courtyard Point Factor: 1,000 → 939",
-        "Wall Point Factor: 100 → 470",
-        "Courtyard Point Factor: 1,000 → 1,149",
-        "Wall Point Factor: 100 → 575"
+        "Points for courtyard fights (factor): 1,000 → 10",
+        "Points for wall fights (factor): 100 → 5",
+        "Points for courtyard fights (factor): 1,000 → 23",
+        "Points for wall fights (factor): 100 → 12",
+        "Points for courtyard fights (factor): 1,000 → 62",
+        "Points for wall fights (factor): 100 → 31",
+        "Points for courtyard fights (factor): 1,000 → 155",
+        "Points for wall fights (factor): 100 → 78",
+        "Points for courtyard fights (factor): 1,000 → 249",
+        "Points for wall fights (factor): 100 → 125",
+        "Points for courtyard fights (factor): 1,000 → 364",
+        "Points for wall fights (factor): 100 → 182",
+        "Points for courtyard fights (factor): 1,000 → 500",
+        "Points for wall fights (factor): 100 → 250",
+        "Points for courtyard fights (factor): 1,000 → 657",
+        "Points for wall fights (factor): 100 → 329",
+        "Points for courtyard fights (factor): 1,000 → 939",
+        "Points for wall fights (factor): 100 → 470",
+        "Points for courtyard fights (factor): 1,000 → 1,149",
+        "Points for wall fights (factor): 100 → 575"
       ],
       "hiddenLines": 96
     },
@@ -116,7 +160,12 @@
       "area": "Technical changes",
       "kind": "removed",
       "title": "2,256 alliance quests removed",
+      "name": "2,256 alliance quests removed",
       "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Alliance quest, other entries remain"
       ],
@@ -127,7 +176,12 @@
       "area": "Technical changes",
       "kind": "removed",
       "title": "1 currency removed",
+      "name": "1 currency removed",
       "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Rift Quest Ticket"
       ],
@@ -138,7 +192,12 @@
       "area": "Technical changes",
       "kind": "removed",
       "title": "5 currency clear compensations removed",
+      "name": "5 currency clear compensations removed",
       "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Currency clear compensation, other entries remain"
       ],
@@ -149,20 +208,14 @@
       "area": "Technical changes",
       "kind": "removed",
       "title": "1 currency hidden list removed",
+      "name": "1 currency hidden list removed",
       "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Currency hidden list, other entries remain"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "events:removed",
-      "area": "Technical changes",
-      "kind": "removed",
-      "title": "1 event removed",
-      "weight": 15,
-      "lines": [
-        "Rift Tournament"
       ],
       "hiddenLines": 0
     },
@@ -171,7 +224,12 @@
       "area": "Technical changes",
       "kind": "removed",
       "title": "12 leaguetypeevents removed",
+      "name": "12 leaguetypeevents removed",
       "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Rift Tournament point rewards"
       ],
@@ -182,7 +240,12 @@
       "area": "Technical changes",
       "kind": "removed",
       "title": "2,256 quests removed",
+      "name": "2,256 quests removed",
       "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Quest, other entries remain"
       ],
@@ -431,5 +494,10 @@
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/Events/WorldmapAssets_Classic_Jade/WorldmapAssets_Classic_Jade--1787049958841.png"
     }
   ],
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }

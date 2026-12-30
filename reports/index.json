@@ -11,9 +11,21 @@
       "changed": 48,
       "removed": 0
     },
-    "headline": "Jade Desert ranking rewards corrected: the best ranks now get the best items",
+    "headline": "Jade Desert ranking rewards fixed: the best ranks get the best items",
     "factCount": 2,
-    "imageCount": 0
+    "imageCount": 0,
+    "cover": {
+      "background": null,
+      "figure": "relicbrewerybuildingfortressraider"
+    },
+    "previews": [
+      "relicbrewerybuildingfortressraider",
+      "legendfarmbuildingjadeharvesthall"
+    ],
+    "keywords": [
+      "Beyond the Horizon, alliance ranking",
+      "Beyond the Horizon, player ranking"
+    ]
   },
   {
     "version": "791.03",
@@ -32,9 +44,93 @@
       "changed": 500,
       "removed": 41
     },
-    "headline": "Jade Desert: cheaper citadel boosts and new chest odds, plus the Christmas content",
-    "factCount": 42,
-    "imageCount": 19
+    "headline": "Cheaper citadel boosts, better Jade chest odds and the Christmas content",
+    "factCount": 44,
+    "imageCount": 19,
+    "cover": {
+      "background": "loadingscreenjade",
+      "figure": "general139animated"
+    },
+    "previews": [
+      "gachaeventmainanimationidlejadegacha",
+      "alliancecitywallroyalshopicon",
+      "alliancecitygateroyalshopicon",
+      "alliancecitymoatroyalshopicon",
+      "alliancecitykeeplevel2shopicon",
+      "collectablecurrencyancientjadestatuette"
+    ],
+    "keywords": [
+      "Beyond the Horizon chest (Phase 1)",
+      "Beyond the Horizon chest (Phase 2)",
+      "Citadel wall protection",
+      "Citadel gate protection",
+      "Citadel moat protection",
+      "Unit limit on the walls of your alliance's citadels",
+      "Combat strength when defending the courtyards of your alliance's citadels",
+      "Ancient Statuettes from fortresses",
+      "Restored Statuettes from Oasis trades",
+      "Units returned from Oasis trades",
+      "Secure storage capacity",
+      "Raw Jadeite looted from palace fortresses",
+      "Varnish looted from palace fortresses",
+      "Raw Silk looted from palace fortresses",
+      "Build items with new levels",
+      "Wintertide Bakery",
+      "Wintertide siege workshop",
+      "Wintertide defense workshop",
+      "Christmas Dwelling",
+      "Winter market",
+      "Winter research tower",
+      "Winter keep",
+      "Winter farm",
+      "Sunforge",
+      "Bram",
+      "New build items",
+      "Wintertide Keep",
+      "Wintertide Brewery",
+      "Wintertide Flour Mill",
+      "Wintertide Guardhouse",
+      "Wintertide Quarry",
+      "Wintertide Stonemason",
+      "Jade Harvest Hall",
+      "New decorations",
+      "Exalted Green Guardian Yeti",
+      "Exalted Green Festive Yeti",
+      "Exalted Red Guardian Yeti",
+      "Exalted Red Festive Yeti",
+      "Exalted Purple Guardian Yeti",
+      "Exalted Purple Festive Yeti",
+      "Exalted Green Stone Bull",
+      "Exalted Green Stone Wolf",
+      "Exalted Red Stone Bull",
+      "Exalted Red Stone Wolf",
+      "Exalted Purple Stone Bull",
+      "Exalted Purple Stone Wolf",
+      "Exalted Green Stone Owls",
+      "Exalted Red Christmas Stall",
+      "Exalted Purple Christmas Pyramid",
+      "Exalted Green Christmas Present Stash",
+      "Exalted Green Taming of the wild",
+      "Winter fountain",
+      "New chest reward pools",
+      "Christmas chest: PvE",
+      "Christmas chest: PvP",
+      "Fortress Raider",
+      "Warden Bronze Set",
+      "Warden Gold Set",
+      "Warden Silver Set",
+      "Jade War Banner I",
+      "Jade War Banner II",
+      "Jade War Banner III",
+      "New castellan looks",
+      "Wintertide Pyramid",
+      "Sunforge Beacon",
+      "New commander look",
+      "Wintertide Chest",
+      "New equipment pieces and gems",
+      "Frosty Snowman",
+      "Frosty Carrots"
+    ]
   },
   {
     "version": "790.09",
@@ -53,9 +149,44 @@
       "changed": 765,
       "removed": 0
     },
-    "headline": "Jade Desert: bigger storage, faster Siege Marshals and relic build items from level 31",
-    "factCount": 33,
-    "imageCount": 107
+    "headline": "Jade Desert: bigger storage, faster Siege Marshals and new relic levels",
+    "factCount": 34,
+    "imageCount": 107,
+    "cover": {
+      "background": null,
+      "figure": "storehousebuildinglevel8"
+    },
+    "previews": [
+      "storehousebuildinglevel8",
+      "constructionitemattackunitamountflank",
+      "constructionitemattackunitamountfront",
+      "constructionitemattackboostyard",
+      "constructionitemoffensivemeleebonus",
+      "constructionitemoffensiverangebonus"
+    ],
+    "keywords": [
+      "Secure storage capacity",
+      "Build items with new levels",
+      "Relic unit limit flanks attack build item",
+      "Relic unit limit front attack build item",
+      "Relic courtyard attack strength build item",
+      "Relic melee unit attack strength build item",
+      "Relic ranged unit attack strength build item",
+      "New build item",
+      "Statuette Warden",
+      "New decorations",
+      "Exalted Scorpion Temple",
+      "Exalted Kings Crypt",
+      "Exalted Saga of the Terror Bird",
+      "Exalted Throne of the Community",
+      "Bronze Siege Marshal",
+      "Gold Caravaneer Armor",
+      "Gold Caravaneer Ledger",
+      "Gold Siege Marshal",
+      "Silver Caravaneer Armor",
+      "Silver Caravaneer Ledger",
+      "Silver Siege Marshal"
+    ]
   },
   {
     "version": "790.06",
@@ -71,7 +202,19 @@
     },
     "headline": "Better odds for the gold pieces of the Black Friday chests",
     "factCount": 3,
-    "imageCount": 128
+    "imageCount": 128,
+    "cover": {
+      "background": null,
+      "figure": "gachaeventmainanimationidleblackfridaygacha"
+    },
+    "previews": [
+      "gachaeventmainanimationidleblackfridaygacha"
+    ],
+    "keywords": [
+      "Black Friday chest: PvE Commander",
+      "Black Friday chest: PvP Castellan",
+      "Black Friday chest: PvP Commander"
+    ]
   },
   {
     "version": "790.03",
@@ -85,9 +228,25 @@
       "changed": 22,
       "removed": 0
     },
-    "headline": "Chest odds changed: Black Friday Gacha 26 - PvP Castellan",
+    "headline": "Chest odds changed: Black Friday chest: PvP Castellan",
     "factCount": 4,
-    "imageCount": 8
+    "imageCount": 8,
+    "cover": {
+      "background": null,
+      "figure": "gachaeventmainanimationidleblackfridaygacha"
+    },
+    "previews": [
+      "gachaeventmainanimationidleblackfridaygacha",
+      "itemunique1595",
+      "itemunique1605",
+      "itemunique1600"
+    ],
+    "keywords": [
+      "Black Friday chest: PvP Castellan",
+      "Astrolabe Bronze Set",
+      "Astrolabe Gold Set",
+      "Astrolabe Silver Set"
+    ]
   },
   {
     "version": "790.02",
@@ -103,7 +262,25 @@
     },
     "headline": "The new relic build item levels are taken out of the files again",
     "factCount": 6,
-    "imageCount": 0
+    "imageCount": 0,
+    "cover": {
+      "background": null,
+      "figure": "constructionitemattackboostyard"
+    },
+    "previews": [
+      "constructionitemattackboostyard",
+      "constructionitemoffensivemeleebonus",
+      "constructionitemoffensiverangebonus",
+      "constructionitemattackunitamountflank",
+      "constructionitemattackunitamountfront"
+    ],
+    "keywords": [
+      "Relic courtyard attack strength build item",
+      "Relic melee unit attack strength build item",
+      "Relic ranged unit attack strength build item",
+      "Relic unit limit flanks attack build item",
+      "Relic unit limit front attack build item"
+    ]
   },
   {
     "version": "790.01",
@@ -124,7 +301,81 @@
     },
     "headline": "The Jade Desert arrives with new troops, equipment sets and its own chest",
     "factCount": 43,
-    "imageCount": 36
+    "imageCount": 36,
+    "cover": {
+      "background": "generalsbackground138",
+      "figure": "general138animated"
+    },
+    "previews": [
+      "gachaeventmainanimationidlejadegacha",
+      "gachaeventmainanimationidleblackfridaygacha",
+      "eventunitunitbthgatherer",
+      "eventunitunitbthmeleeattacker",
+      "eventunitunitbthrangeattacker",
+      "eventunitunitbthmeleedefender"
+    ],
+    "keywords": [
+      "Jade Guardian's Chest",
+      "Black Friday chest: PvP Commander",
+      "Dune Carrier",
+      "Jade Blade Warrior",
+      "Jade Tip Archer",
+      "Silk Coat Guardian",
+      "Silk Veiled Marksman",
+      "Stone Archer",
+      "Stone Warrior",
+      "Build items with new levels",
+      "Relic unit limit flanks attack build item",
+      "Relic unit limit front attack build item",
+      "Relic courtyard attack strength build item",
+      "Relic melee unit attack strength build item",
+      "Relic ranged unit attack strength build item",
+      "Conqueror",
+      "Warden",
+      "Fortress Breaker",
+      "Caravaneer",
+      "New currencies",
+      "Ancient Jade Statuette",
+      "Restored Jade Statuette",
+      "Raw Jadeite",
+      "Jade Arrowheads",
+      "Jade Blades",
+      "Varnish",
+      "Raw Silk",
+      "Silk Veil",
+      "Silk Coat",
+      "Caravan Ingot",
+      "Jade Stones",
+      "Jade Talisman",
+      "The Jade Sentinel",
+      "Shield-maiden",
+      "New build items",
+      "Jade Drillmaster",
+      "Fortress Raider",
+      "Jade Emperor's Hall",
+      "New decorations",
+      "Unnamed decoration",
+      "Exalted Red Imperial Jade Pagoda",
+      "Exalted Green Imperial Jade Pagoda",
+      "Exalted Purple Imperial Jade Pagoda",
+      "Exalted Green Jade Caravanserai",
+      "Exalted Red Jade Caravanserai",
+      "Exalted Purple Jade Caravanserai",
+      "Exalted Green Jade Shrine",
+      "Exalted Red Jade Shrine",
+      "Exalted Purple Jade Shrine",
+      "New chest reward pools",
+      "Beyond the Horizon chest (Phase 1)",
+      "Beyond the Horizon chest (Phase 2)",
+      "Battering ram",
+      "Fire trap",
+      "Mantlet",
+      "Scaling ladder",
+      "Star-spangled banner",
+      "War horn",
+      "Warwagon",
+      "Wooden hoarding"
+    ]
   },
   {
     "version": "789.02",
@@ -145,7 +396,68 @@
     },
     "headline": "11 build items with new levels",
     "factCount": 15,
-    "imageCount": 40
+    "imageCount": 40,
+    "cover": {
+      "background": null,
+      "figure": "gachaeventmainanimationidleblackfridaygacha"
+    },
+    "previews": [
+      "pdwellingbuildingblackfridaydwelling",
+      "relicfarmbuildingblackfridaygreenhouse",
+      "itemunique1595",
+      "itemunique1600",
+      "itemunique1605",
+      "decobuildingexaltedgreenluxuriousmarket"
+    ],
+    "keywords": [
+      "Build items with new levels",
+      "Luxury Dwelling",
+      "Luxury Greenhouse",
+      "Luxury Hall of Legends",
+      "Luxury Barracks",
+      "Luxury Estate",
+      "Luxury Bakery",
+      "Luxury Stonemason",
+      "Luxury Windmill",
+      "Luxury Quarry",
+      "Food production build item",
+      "Relic mead production build item",
+      "Astrolabe",
+      "New decorations",
+      "Exalted Green Luxurious Market",
+      "Exalted Green Waterfall Pavilion",
+      "Exalted Red Luxurious Market",
+      "Exalted Red Waterfall Pavilion",
+      "Exalted Purple Luxurious Market",
+      "Exalted Purple Waterfall Pavilion",
+      "Exalted Green Shield Knight",
+      "Exalted Green Sword Knight",
+      "Exalted Red Shield Knight",
+      "Exalted Red Sword Knight",
+      "Exalted Purple Shield Knight",
+      "Exalted Purple Sword Knight",
+      "Exalted Green Knightly Feast Court",
+      "Exalted Red Fallen Colossus",
+      "Exalted Purple Fallen Colossus",
+      "Exalted Green Fallen Colossus",
+      "Exalted Green Spring of elation",
+      "Fallen Colossus",
+      "Fatal Flora Trap",
+      "New chest reward pools",
+      "Black Friday chest: PvE Commander",
+      "Black Friday chest: PvP Commander",
+      "Black Friday chest: PvP Castellan",
+      "Exalted Pool of the Berimond kings",
+      "New castellan look",
+      "Luxurious Market",
+      "New commander looks",
+      "Travelling Stall",
+      "Astrolabe Knight",
+      "New equipment pieces and gems",
+      "Luxury Banner",
+      "Luxury Stone",
+      "Astrolabe Lodestone"
+    ]
   },
   {
     "version": "788.03",
@@ -159,9 +471,22 @@
       "changed": 30,
       "removed": 0
     },
-    "headline": "Technical update, no visible game change",
+    "headline": "71 new images and 8 updated images in the game files, plus 1 small technical change",
     "factCount": 1,
-    "imageCount": 79
+    "imageCount": 79,
+    "cover": {
+      "background": null,
+      "figure": "outpostmapobjectspecialluxuriousmarket"
+    },
+    "previews": [
+      "outpostmapobjectspecialluxuriousmarket",
+      "decobuildingfallencolossus",
+      "decobuildingexaltedredknightlyfeastcourt",
+      "decobuildingexaltedredshieldknight",
+      "decobuildingexaltedredswordknight",
+      "decobuildingexaltedredwaterfallpavilion"
+    ],
+    "keywords": []
   },
   {
     "version": "788.02",
@@ -182,7 +507,44 @@
     },
     "headline": "Hunter's camp changed",
     "factCount": 38,
-    "imageCount": 17
+    "imageCount": 17,
+    "cover": {
+      "background": null,
+      "figure": "factionhuntertentbuildinglevel5"
+    },
+    "previews": [
+      "factionhuntertentbuildinglevel5",
+      "factionpunittentbuildinglevel4",
+      "factionunittentbuildinglevel4",
+      "barracksunitscaleshardmarksman",
+      "barracksunitmeadranger",
+      "decobuildingpoolofberimondkings"
+    ],
+    "keywords": [
+      "Hunter's camp",
+      "Large tents",
+      "Small tents",
+      "Scaleshard Marksman",
+      "Valkyrie ranger",
+      "New decoration",
+      "Exalted Pool of the Berimond kings",
+      "Auxiliaries' headquarters",
+      "Faction Moat",
+      "Faction P Moat",
+      "Gate",
+      "Palisades",
+      "Training grounds",
+      "Crested Berimond Shield",
+      "Crested Claw",
+      "Crested Fanged Bridge",
+      "Crested Paw Ladder",
+      "Crowned Berimond Shield",
+      "Crowned Claw",
+      "Crowned Fanged Bridge",
+      "Crowned Paw Ladder",
+      "Faction Armory",
+      "Faction Fieldkitchen"
+    ]
   },
   {
     "version": "787.03",
@@ -202,8 +564,80 @@
       "removed": 0
     },
     "headline": "New general: Aeryn",
-    "factCount": 22,
-    "imageCount": 70
+    "factCount": 17,
+    "imageCount": 70,
+    "cover": {
+      "background": "generalsbackground137",
+      "figure": "general137animated"
+    },
+    "previews": [
+      "generalportrait137",
+      "eventunitunitforlornsniper",
+      "eventunitunitforsakenprotector",
+      "guardpostbuildingspookyguardhouse",
+      "keepbuildingwitchesmanor",
+      "collectablecurrencyaeryntoken"
+    ],
+    "keywords": [
+      "Aeryn",
+      "Forlorn Sniper",
+      "Forsaken Protector",
+      "Build items with new levels",
+      "Spooky guardhouse",
+      "Witches' manor",
+      "Transylvanian farmhouse",
+      "Spooky Hunting Lodge",
+      "Halloween Farmhouse",
+      "Halloween Keep",
+      "Halloween Stables",
+      "Halloween Storage",
+      "Halloween Guardhouse",
+      "Halloween Bakery",
+      "Halloween Estate",
+      "Halloween Hunting Lodge",
+      "Food production build item",
+      "Relic mead production build item",
+      "New currencies",
+      "Aeryn's Offering to Beatrice",
+      "Aeryn's general shard",
+      "New build items",
+      "Cursed Apiary",
+      "Cursed Drillground",
+      "Cursed Encampment",
+      "Cursed Flour Mill",
+      "Cursed Sawmill",
+      "Cursed Dwelling",
+      "Haunted Sawmill",
+      "Haunted Drillground",
+      "Haunted Encampment",
+      "Haunted Flour Mill",
+      "Haunted Apiary",
+      "Haunted Dwelling",
+      "New decorations",
+      "Exalted Green Halloween Cauldron",
+      "Exalted Red Halloween Cauldron",
+      "Exalted Purple Halloween Cauldron",
+      "Exalted Green Halloween Cemetery",
+      "Exalted Red Halloween Cemetery",
+      "Exalted Purple Halloween Cemetery",
+      "Exalted Green Halloween Mausoleum",
+      "Exalted Red Halloween Scarecrow Shrine",
+      "Exalted Purple Halloween Scarecrow Shrine",
+      "Exalted Green Halloween Scarecrow Shrine",
+      "Exalted Green Halloween Scarecrow Vigil",
+      "Exalted Green Halloween Scarecrow Effigy",
+      "Exalted Green Rocky horror",
+      "Death's fountain",
+      "Fatal Flora Trap",
+      "New chest reward pools",
+      "Halloween chest: Commander",
+      "Halloween chest: Castellan",
+      "Royal coin case",
+      "New castellan look",
+      "Forsaken Warden Crest",
+      "New commander look",
+      "Forsaken Warlord Crest"
+    ]
   },
   {
     "version": "786.03",
@@ -217,9 +651,18 @@
       "changed": 0,
       "removed": 1
     },
-    "headline": "Technical update, no visible game change",
+    "headline": "10 new images in the game files, plus 1 small technical change",
     "factCount": 1,
-    "imageCount": 10
+    "imageCount": 10,
+    "cover": {
+      "background": "generalsbackground137",
+      "figure": "collectablecurrencyaeryntoken"
+    },
+    "previews": [
+      "collectablecurrencyaeryntoken",
+      "collectablecurrencyshardaeryn"
+    ],
+    "keywords": []
   },
   {
     "version": "786.02",
@@ -235,7 +678,39 @@
     },
     "headline": "12 new build items",
     "factCount": 6,
-    "imageCount": 34
+    "imageCount": 34,
+    "cover": {
+      "background": null,
+      "figure": "honeygardensbuildingrifthoneygardens"
+    },
+    "previews": [
+      "honeygardensbuildingrifthoneygardens",
+      "honeygardensbuildingrifthoneygardenspremium",
+      "decobuildingexaltedgreenoktoberfestbeermill",
+      "decobuildingexaltedredoktoberfestbeermill"
+    ],
+    "keywords": [
+      "New build items",
+      "Rift Honey Gardens",
+      "Riftforged Honey Gardens",
+      "Rift Greenhouse",
+      "Riftforged Greenhouse",
+      "Rift Barrel Workshop",
+      "Riftforged Barrel Workshop",
+      "Rift Hunting Lodge",
+      "Riftforged Hunting Lodge",
+      "Rift Stables",
+      "Riftforged Stables",
+      "Rift Stronghold",
+      "Riftforged Stronghold",
+      "New decorations",
+      "Exalted Green Oktoberfest Beer Mill",
+      "Exalted Red Oktoberfest Beer Mill",
+      "Exalted Purple Oktoberfest Beer Mill",
+      "Exalted Green Oktoberfest Swing Ride",
+      "Exalted Red Oktoberfest Swing Ride",
+      "Exalted Purple Oktoberfest Swing Ride"
+    ]
   },
   {
     "version": "785.03",
@@ -254,9 +729,17 @@
       "changed": 572,
       "removed": 4533
     },
-    "headline": "1 package removed",
+    "headline": "Event taken out of the files: Rift Tournament",
     "factCount": 11,
-    "imageCount": 40
+    "imageCount": 40,
+    "cover": {
+      "background": null,
+      "figure": null
+    },
+    "previews": [],
+    "keywords": [
+      "Rift Tournament"
+    ]
   },
   {
     "version": "783.01",
@@ -278,8 +761,89 @@
       "removed": 0
     },
     "headline": "New event: Raidboss Shop Event",
-    "factCount": 35,
-    "imageCount": 76
+    "factCount": 28,
+    "imageCount": 76,
+    "cover": {
+      "background": null,
+      "figure": "gachaeventmainanimationidleanniversarygacha"
+    },
+    "previews": [
+      "legendtemplebuildinganniversaryhol2",
+      "constructionitemanniversarytradedistrictprimary",
+      "itemunique431",
+      "itemunique607",
+      "itemunique553",
+      "itemunique379"
+    ],
+    "keywords": [
+      "Raidboss Shop Event",
+      "Build items with new levels",
+      "Anniversary Hall of Legends",
+      "Food production build item",
+      "Relic mead production build item",
+      "Wall capacity build item",
+      "Base food production build item",
+      "Food storage build item",
+      "Rift Armor of Yoshiro",
+      "Rift Regalia of the Eastern Raiders",
+      "Rift Relics of the House of Gerbrandt",
+      "Rift Treasures of the Bloodcrow Caesar",
+      "New build items",
+      "Anniversary Military District",
+      "Anniversary Cattle Farm",
+      "Anniversary Granary",
+      "Anniversary Tavern",
+      "Anniversary Stables",
+      "Anniversary Barracks",
+      "Anniversary Keep",
+      "New decorations",
+      "Exalted Green Fireworks Spire",
+      "Exalted Red Fireworks Spire",
+      "Exalted Purple Fireworks Spire",
+      "Exalted Green Garden Spire",
+      "Exalted Red Garden Spire",
+      "Exalted Purple Garden Spire",
+      "Exalted Green Triumphal Arch",
+      "Exalted Red Vintage Pavilion",
+      "Exalted Purple Vintage Pavilion",
+      "Exalted Green Vintage Pavilion",
+      "Exalted Green Sweet Surprise Cake",
+      "The Once and Future Kings",
+      "Anniversary Gateway",
+      "Exalted Red Anniversary Gateway",
+      "Exalted Green Anniversary Gateway",
+      "Exalted Purple Anniversary Gateway",
+      "New chest reward pools",
+      "Anniversary chest: Commander",
+      "Anniversary chest: Castellan",
+      "New castellan look",
+      "Anniversary Warden's Bulwark",
+      "New commander look",
+      "Anniversary War Aegis",
+      "New equipment pieces and gems",
+      "Lamellar armor of the Eastern Raiders",
+      "Blade of the Eastern Raiders",
+      "Toortsog of the Eastern Raiders",
+      "Tablet of the Warlord",
+      "9 piece ARE set Nomad",
+      "Muramasa dou",
+      "Sai of Yoshiro",
+      "Ornamental Kabuto of the Muramasa",
+      "Face of Okami",
+      "9 piece ARE set Samurai",
+      "Breastplate of the Golden Lion",
+      "Blade of Gerbrandt",
+      "Helmet of the Golden Lion",
+      "Crown of the wilderness",
+      "9 piece ARE set Berimond",
+      "Blood gilded breastplate",
+      "Crow mace",
+      "Blood winged galea",
+      "Talon of fate",
+      "9 piece ARE set Glory",
+      "Festive Chest",
+      "Festive Cake"
+    ]
   },
   {
     "version": "778.01",
@@ -300,7 +864,42 @@
     },
     "headline": "5 build items with new levels",
     "factCount": 14,
-    "imageCount": 2
+    "imageCount": 2,
+    "cover": {
+      "background": null,
+      "figure": "gachaeventmainanimationidlesummergacha"
+    },
+    "previews": [
+      "estatebuildingtropicalsummerkiwiestate",
+      "dworkshopbuildingtropicalsummerdefensiveworkshop",
+      "dworkshopbuildingpremiumpiratedefensiveworkshop",
+      "legendfarmbuildingpremiumpiratefarm",
+      "decobuildingexaltedgreenoxoasis",
+      "decobuildingexaltedredwatermelonswing"
+    ],
+    "keywords": [
+      "Build items with new levels",
+      "Jungle estate",
+      "Jungle defense workshop",
+      "Jungle encampment",
+      "Jungle hall of legends",
+      "Kiwi king barracks",
+      "New build items",
+      "Pirate defense workshop",
+      "Pirate farm",
+      "Pirate keep",
+      "Pirate honey gardens",
+      "Pirate offensive workshop",
+      "Pirate tavern",
+      "Jungle keep",
+      "New decorations",
+      "Exalted Green Ox Oasis",
+      "Exalted Red Watermelon Swing",
+      "Exalted Purple Watermelon Swing",
+      "Exalted Green Watermelon Swing",
+      "New chest reward pool",
+      "Summer chest (July)"
+    ]
   },
   {
     "version": "776.06",
@@ -314,9 +913,15 @@
       "changed": 120,
       "removed": 0
     },
-    "headline": "Technical update, no visible game change",
+    "headline": "Only 2 small technical changes",
     "factCount": 2,
-    "imageCount": 0
+    "imageCount": 0,
+    "cover": {
+      "background": null,
+      "figure": null
+    },
+    "previews": [],
+    "keywords": []
   },
   {
     "version": "776.03",
@@ -337,7 +942,59 @@
     },
     "headline": "New event: Rift Tournament",
     "factCount": 20,
-    "imageCount": 36
+    "imageCount": 36,
+    "cover": {
+      "background": null,
+      "figure": "collectablecurrencyriftpoint"
+    },
+    "previews": [
+      "collectablecurrencyriftpoint",
+      "collectablecurrencyriftquestticket",
+      "decobuildingbronzeriftshiver",
+      "decobuildingsilverriftshiver",
+      "eventtoolunitareeventcurrencybooststrong",
+      "eventtoolunitarewalldebuffcurrencyboostpremium"
+    ],
+    "keywords": [
+      "Rift Tournament",
+      "New currencies",
+      "Rift Point",
+      "Rift Quest Ticket",
+      "New decorations",
+      "Bronze Riftsliver Relic",
+      "Silver Riftsliver Relic",
+      "Gold Riftsliver Relic",
+      "Diamond Riftsliver Relic",
+      "Bronze Riftsliver Bulwark",
+      "Silver Riftsliver Bulwark",
+      "Gold Riftsliver Bulwark",
+      "Diamond Riftsliver Bulwark",
+      "Bronze Riftsliver Wellspring",
+      "Silver Riftsliver Wellspring",
+      "Gold Riftsliver Wellspring",
+      "Diamond Riftsliver Wellspring",
+      "Bronze Riftsliver Nexus",
+      "Silver Riftsliver Nexus",
+      "Gold Riftsliver Nexus",
+      "Diamond Riftsliver Nexus",
+      "Master Dominator Banner",
+      "Master Rift Dominator Ladder",
+      "Master Rift Dominator Ram",
+      "Raid Dominator Banner",
+      "Raid Dominator Ladder",
+      "Raid Dominator Ram",
+      "Veteran Dominator Banner",
+      "New castellan looks",
+      "Bronze Riftsliver Loop",
+      "Silver Riftsliver Loop",
+      "Gold Riftsliver Loop",
+      "Diamond Riftsliver Loop",
+      "New commander looks",
+      "Bronze Riftsliver Amulet",
+      "Silver Riftsliver Amulet",
+      "Gold Riftsliver Amulet",
+      "Diamond Riftsliver Amulet"
+    ]
   },
   {
     "version": "775.02",
@@ -353,7 +1010,28 @@
     },
     "headline": "Exalted Red Kiwi Rollercoaster changed",
     "factCount": 7,
-    "imageCount": 69
+    "imageCount": 69,
+    "cover": {
+      "background": null,
+      "figure": "decobuildingexaltedredkiwirollercoaster"
+    },
+    "previews": [
+      "decobuildingexaltedredkiwirollercoaster",
+      "decobuildingexaltedredorangeteapartyride",
+      "decobuildingexaltedredstarfruitrotatingswing",
+      "decobuildingexaltedredwatermelonrollercoaster",
+      "itemunique1537",
+      "itemunique1542"
+    ],
+    "keywords": [
+      "Exalted Red Kiwi Rollercoaster",
+      "Exalted Red Orange Tea Party Ride",
+      "Exalted Red Starfruit Rotating Swing",
+      "Exalted Red Watermelon Rollercoaster",
+      "Stalwart Champion",
+      "Stalwart Marshal",
+      "Stalwart Sentinel"
+    ]
   },
   {
     "version": "775.01",
@@ -368,8 +1046,69 @@
       "removed": 0
     },
     "headline": "8 build items with new levels",
-    "factCount": 12,
-    "imageCount": 8
+    "factCount": 13,
+    "imageCount": 8,
+    "cover": {
+      "background": null,
+      "figure": "gachaeventmainanimationidlesummergacha"
+    },
+    "previews": [
+      "constructionitemfooddistrict",
+      "relicbrewerybuildingpiratesbrewery",
+      "itemunique1528",
+      "itemunique1533",
+      "itemunique1538",
+      "decobuildingexaltedgreenorangeteapartyride"
+    ],
+    "keywords": [
+      "Build items with new levels",
+      "Food production build item",
+      "Pirates' brewery",
+      "Pirates' honey garden",
+      "Pirates' siege workshop",
+      "Pirates' defense workshop",
+      "Pirates' keep",
+      "Majestic anniversary keep",
+      "Oktoberfest Market",
+      "Stalwart",
+      "New decorations",
+      "Exalted Green Orange Tea Party Ride",
+      "Exalted Green Starfruit Rotating Swing",
+      "Exalted Red Orange Tea Party Ride",
+      "Exalted Red Starfruit Rotating Swing",
+      "Exalted Purple Orange Tea Party Ride",
+      "Exalted Purple Starfruit Rotating Swing",
+      "Exalted Green Kiwi Rollercoaster",
+      "Exalted Green Watermelon Rollercoaster",
+      "Exalted Red Kiwi Rollercoaster",
+      "Exalted Red Watermelon Rollercoaster",
+      "Exalted Purple Kiwi Rollercoaster",
+      "Exalted Purple Watermelon Rollercoaster",
+      "Exalted Red Pineapple Ride",
+      "Exalted Purple Pineapple Ride",
+      "Exalted Green Pineapple Ride",
+      "Exalted Green Pirate Water Slide",
+      "Exalted Purple Pirate Water Slide",
+      "Shipwreck Cove",
+      "Anniversary party celebration",
+      "Oktoberfest beer garden",
+      "New chest reward pool",
+      "Summer chest",
+      "New castellan look",
+      "Kiwi Keep Castellan",
+      "New commander look",
+      "Starfruit Commander",
+      "New equipment pieces and gems",
+      "General Melon",
+      "Warband of the citrus monster",
+      "Citrus Fortress",
+      "Pirate Steering Wheel",
+      "Baron Ballon",
+      "Baron Pretzel",
+      "Lost anchor",
+      "Anniversary Party Cannon",
+      "Beer barrel"
+    ]
   },
   {
     "version": "774.01",
@@ -390,7 +1129,18 @@
     },
     "headline": "New currency: Chronicler's Token",
     "factCount": 1,
-    "imageCount": 71
+    "imageCount": 71,
+    "cover": {
+      "background": null,
+      "figure": "collectablecurrencyberimondadvisortoken"
+    },
+    "previews": [
+      "collectablecurrencyberimondadvisortoken"
+    ],
+    "keywords": [
+      "New currency",
+      "Chronicler's Token"
+    ]
   },
   {
     "version": "772.01",
@@ -411,7 +1161,18 @@
     },
     "headline": "New currency: Offering Shard",
     "factCount": 15,
-    "imageCount": 9
+    "imageCount": 9,
+    "cover": {
+      "background": null,
+      "figure": "collectablecurrencyofferingshard"
+    },
+    "previews": [
+      "collectablecurrencyofferingshard"
+    ],
+    "keywords": [
+      "New currency",
+      "Offering Shard"
+    ]
   },
   {
     "version": "770.07",
@@ -427,7 +1188,27 @@
     },
     "headline": "Bronze Victorious Artifact changed",
     "factCount": 6,
-    "imageCount": 4
+    "imageCount": 4,
+    "cover": {
+      "background": null,
+      "figure": "itemunique1464"
+    },
+    "previews": [
+      "itemunique1464",
+      "itemunique1463",
+      "itemunique1474",
+      "itemunique1473",
+      "itemunique1469",
+      "itemunique1468"
+    ],
+    "keywords": [
+      "Bronze Victorious Artifact",
+      "Bronze Victorious Mace",
+      "Gold Victorious Artifact",
+      "Gold Victorious Mace",
+      "Silver Victorious Artifact",
+      "Silver Victorious Mace"
+    ]
   },
   {
     "version": "770.06",
@@ -448,6 +1229,58 @@
     },
     "headline": "New troop: Cinder-Drake Archer",
     "factCount": 43,
-    "imageCount": 16
+    "imageCount": 16,
+    "cover": {
+      "background": null,
+      "figure": "generalportrait134"
+    },
+    "previews": [
+      "eventunitunitarelegendarydragonrangeddefender",
+      "eventunitunitarelegendarydragonmeleedefender",
+      "eventunitunitarelegendarydragonegg",
+      "eventunitunitarelegendarydragonhatchling",
+      "eventunitunitarelegendarydragonadult",
+      "eventunitunitarelegendarydragonyoungling"
+    ],
+    "keywords": [
+      "Cinder-Drake Archer",
+      "Cinder-Drake Sentinel",
+      "Dormant Rift-Egg",
+      "Dormant Rift-Wyrmling",
+      "Great Rift-Dragon",
+      "Lesser Rift-Dragon",
+      "Equipment of the Dragon Hunter",
+      "Equipment of the Dragon Slayer",
+      "Equipment of the Dragon Vanquisher",
+      "New currency",
+      "Rift Shard",
+      "RaidBoss3Full",
+      "RaidBoss3Mid",
+      "RaidBoss3Low",
+      "Bronze Magmatic Chrono-Vial (All Sides)",
+      "Bronze Magmatic Chrono-Vial (Gate)",
+      "Bronze Magmatic Chrono-Vial (Left)",
+      "Bronze Magmatic Chrono-Vial (Right)",
+      "Bronze Magmatic Flintlock Gun",
+      "Bronze Magmatic Grenade Flask",
+      "Bronze Obsidian Siege Shield",
+      "Bronze Obsidian Weighted Net",
+      "Gold Magmatic Chrono-Vial (All Sides)",
+      "Gold Magmatic Chrono-Vial (Gate)",
+      "Gold Magmatic Chrono-Vial (Left)",
+      "Gold Magmatic Chrono-Vial (Right)",
+      "Gold Magmatic Flintlock Gun",
+      "Gold Magmatic Grenade Flask",
+      "Gold Obsidian Siege Shield",
+      "Gold Obsidian Weighted Net",
+      "Silver Magmatic Chrono-Vial (All Sides)",
+      "Silver Magmatic Chrono-Vial (Gate)",
+      "Silver Magmatic Chrono-Vial (Left)",
+      "Silver Magmatic Chrono-Vial (Right)",
+      "Silver Magmatic Flintlock Gun",
+      "Silver Magmatic Grenade Flask",
+      "Silver Obsidian Siege Shield",
+      "Silver Obsidian Weighted Net"
+    ]
   }
 ]

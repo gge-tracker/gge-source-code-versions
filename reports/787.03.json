@@ -21,7 +21,8 @@
     "headline": "New general: Aeryn",
     "points": [
       {
-        "text": "New general: Aeryn",
+        "title": "Aeryn",
+        "text": "",
         "factIds": [
           "general:new:137"
         ],
@@ -29,7 +30,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New troop: Forlorn Sniper (level 10)",
+        "title": "Forlorn Sniper",
+        "text": "",
         "factIds": [
           "unit:new:forlorn-sniper"
         ],
@@ -37,7 +39,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New troop: Forsaken Protector (level 10)",
+        "title": "Forsaken Protector",
+        "text": "",
         "factIds": [
           "unit:new:forsaken-protector"
         ],
@@ -45,7 +48,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "14 build items with new levels. Spooky guardhouse (level 4); Witches' manor (level 4)",
+        "title": "Build items with new levels",
+        "text": "",
         "factIds": [
           "build-item:levels"
         ],
@@ -53,7 +57,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "2 new currencies. Aeryn's Offering to Beatrice; Aeryn's general shard",
+        "title": "New currencies",
+        "text": "",
         "factIds": [
           "currency:new"
         ],
@@ -61,7 +66,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "12 new build items. Cursed Apiary (level 4); Cursed Drillground (level 4)",
+        "title": "New build items",
+        "text": "",
         "factIds": [
           "build-item:new"
         ],
@@ -76,7 +82,466 @@
       "area": "Generals",
       "kind": "new",
       "title": "New general: Aeryn",
+      "name": "Aeryn",
       "weight": 95,
+      "isMinor": false,
+      "art": "generalportrait137",
+      "view": {
+        "type": "general",
+        "isEnemy": false,
+        "rarity": "legendary",
+        "summary": "Common-born voice of the ranks and keeper of the fallen",
+        "quote": "\"I carry no blade, only the stories that keep you standing when your sword arm falls.\"",
+        "story": "Aeryn was born in the mud of a mercenary camp, between the cook fires and the wounded, and never once trained as a fighter. While the sellswords sharpened their blades, Aeryn learned the names of the fallen, the songs of their home villages and the small details that made each of them more than a body in a ditch. When a company came back thinned and silent, it was Aeryn who spoke until the survivors could stand again. No title, no heritage, no banner. Aeryn carries only a voice, and a voice reaches where swords cannot. Soldiers who would not obey a lord in polished armor follow a commoner who remembers their brother's name.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          },
+          {
+            "label": "Highest level",
+            "value": "100"
+          },
+          {
+            "label": "Highest star rating",
+            "value": "10"
+          }
+        ],
+        "tree": [
+          {
+            "tier": 1,
+            "needs": null,
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Towering Shield",
+                "art": "generalsabilitygroup1015",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 3,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "-10% combat strength for ranged defenders when calculating attacker casualties. Activates every 3 waves.",
+                    "defense": "-10% combat strength for ranged attackers when calculating defender casualties. Activates every 3 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "-12% combat strength for ranged defenders when calculating attacker casualties. Activates every 3 waves.",
+                    "defense": "-12% combat strength for ranged attackers when calculating defender casualties. Activates every 3 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "-14% combat strength for ranged defenders when calculating attacker casualties. Activates every 3 waves.",
+                    "defense": "-14% combat strength for ranged attackers when calculating defender casualties. Activates every 3 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Aspect Of The Dragon",
+                "art": "generalsabilitygroup1020",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 1,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Reduce combat strength of defense units. Scales 1% for every 1% difference between average combat strength of the attackers and defenders. Activates every 2 waves.",
+                    "defense": "Reduce combat strength of attack units. Scales 1.2% for every 1% difference between average combat strength of the defenders and attackers. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Reduce combat strength of defense units. Scales 1.3% for every 1% difference between average combat strength of the attackers and defenders. Activates every 2 waves.",
+                    "defense": "Reduce combat strength of attack units. Scales 1.5% for every 1% difference between average combat strength of the defenders and attackers. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Reduce combat strength of defense units. Scales 1.6% for every 1% difference between average combat strength of the attackers and defenders. Activates every 2 waves.",
+                    "defense": "Reduce combat strength of attack units. Scales 1.8% for every 1% difference between average combat strength of the defenders and attackers. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Rise To The Task",
+                "art": "generalsabilitygroup1002",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 2,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Increase attack units' combat strength by 35% of the power difference between attackers and defenders in each wall section. Activates every 2 waves.",
+                    "defense": "Increase defense units' defense power by 35% of the power difference between attackers and defenders in each wall section. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Increase attack units' combat strength by 45% of the power difference between attackers and defenders in each wall section. Activates every 2 waves.",
+                    "defense": "Increase defense units' defense power by 45% of the power difference between attackers and defenders in each wall section. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Increase attack units' combat strength by 55% of the power difference between attackers and defenders in each wall section. Activates every 2 waves.",
+                    "defense": "Increase defense units' defense power by 55% of the power difference between attackers and defenders in each wall section. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Sending The Reserves",
+                "art": "effecticon20",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+200 to troop capacity for final assault"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+2,400 to troop capacity for final assault"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Breaking The Barricades",
+                "art": "effectgroupiconattackboostyardgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+2% combat strength when attacking enemy courtyards"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+24% combat strength when attacking enemy courtyards"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 2,
+            "needs": "10 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Tool Foul Up",
+                "art": "generalsabilitygroup1013",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 4,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Reduces combat effects of defender's tools on the walls by 20%. Activates every 3 waves.",
+                    "defense": "Reduces combat effects of attacker's tools used against the walls by 20%. Activates every 3 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Reduces combat effects of defender's tools on the walls by 25%. Activates every 3 waves.",
+                    "defense": "Reduces combat effects of attacker's tools used against the walls by 25%. Activates every 3 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Reduces combat effects of defender's tools on the walls by 30%. Activates every 3 waves.",
+                    "defense": "Reduces combat effects of attacker's tools used against the walls by 30%. Activates every 3 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Vengeance",
+                "art": "generalsabilitygroup1030",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 3,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+0.3% attack units combat strength in the courtyard battle for every 100 attack units lost during the wall fight. Capped at 30%.",
+                    "defense": "+0.3% defense units combat strength in the courtyard battle for every 100 defense units lost during the wall fight. Capped at 30%."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "+0.5% attack units combat strength in the courtyard battle for every 100 attack units lost during the wall fight. Capped at 30%.",
+                    "defense": "+0.5% defense units combat strength in the courtyard battle for every 100 defense units lost during the wall fight. Capped at 30%."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "+0.7% attack units combat strength in the courtyard battle for every 100 attack units lost during the wall fight. Capped at 30%.",
+                    "defense": "+0.7% defense units combat strength in the courtyard battle for every 100 defense units lost during the wall fight. Capped at 30%."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Sneaky Attack",
+                "art": "constructionitemattackunitamountflank",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+5% unit limit on the flanks when attacking"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+60% unit limit on the flanks when attacking"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Shielded Ramparts",
+                "art": "effectgroupicondefensebonusgroup",
+                "maxLevel": 24,
+                "points": 24,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+1% combat strength on the flanks when defending"
+                  },
+                  {
+                    "level": 24,
+                    "defense": "+24% combat strength on the flanks when defending"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 3,
+            "needs": "35 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Way Of Perfection",
+                "art": "generalsabilitygroup1029",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 3,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Increase attack units' combat strength by 30% if the amount of units and tools in a wave match the previous wave exactly.",
+                    "defense": "Increase defense units' combat strength by 30% if the defending unit type in a wave matches the previous wave exactly."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Increase attack units' combat strength by 40% if the amount of units and tools in a wave match the previous wave exactly.",
+                    "defense": "Increase defense units' combat strength by 40% if the defending unit type in a wave matches the previous wave exactly."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Increase attack units' combat strength by 50% if the amount of units and tools in a wave match the previous wave exactly.",
+                    "defense": "Increase defense units' combat strength by 50% if the defending unit type in a wave matches the previous wave exactly."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Your Cut",
+                "art": "generalsabilitygroup1027",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 1,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Increase combat strength for attack units in a wave by 0.3% of their average loot capacity. Activates every 2 waves. Capped at 30%.",
+                    "defense": "Increase combat strength for defense units in a wave by 0.3% of their average loot capacity. Activates every 2 waves. Capped at 30%."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Increase combat strength for attack units in a wave by 0.5% of their average loot capacity. Activates every 2 waves. Capped at 30%.",
+                    "defense": "Increase combat strength for defense units in a wave by 0.5% of their average loot capacity. Activates every 2 waves. Capped at 30%."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Increase combat strength for attack units in a wave by 0.7% of their average loot capacity. Activates every 2 waves. Capped at 30%.",
+                    "defense": "Increase combat strength for defense units in a wave by 0.7% of their average loot capacity. Activates every 2 waves. Capped at 30%."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Head-On Charge",
+                "art": "effectgroupiconattackboostfrontgroup",
+                "maxLevel": 24,
+                "points": 24,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+1% combat strength on the front when attacking"
+                  },
+                  {
+                    "level": 24,
+                    "attack": "+24% combat strength on the front when attacking"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Pincer Attack",
+                "art": "effectgroupiconattackboostflankgroup",
+                "maxLevel": 24,
+                "points": 24,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+1% combat strength on the flanks when attacking"
+                  },
+                  {
+                    "level": 24,
+                    "attack": "+24% combat strength on the flanks when attacking"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 4,
+            "needs": "70 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Giant Slayer",
+                "art": "generalsabilitygroup1003",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 4,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Gain a bonus to the attacker courtyard combat strength equal to 5% of the defending units' total courtyard combat strength. Cap: 3 times of attackers' strength.",
+                    "defense": "Gain a bonus to the defender courtyard combat strength equal to 5% of the attacking units' total courtyard combat strength. Cap: 3 times of defenders' strength."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Gain a bonus to the attacker courtyard combat strength equal to 7% of the defending units' total courtyard combat strength. Cap: 3 times of attackers' strength.",
+                    "defense": "Gain a bonus to the defender courtyard combat strength equal to 7% of the attacking units' total courtyard combat strength. Cap: 3 times of defenders' strength."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Gain a bonus to the attacker courtyard combat strength equal to 9% of the defending units' total courtyard combat strength. Cap: 3 times of attackers' strength.",
+                    "defense": "Gain a bonus to the defender courtyard combat strength equal to 9% of the attacking units' total courtyard combat strength. Cap: 3 times of defenders' strength."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Ambush",
+                "art": "generalsabilitygroup1022",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 2,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "If total number of wall attackers outnumbers wall defenders, kill 5% of wall defenders. Casualties are not replenished from the courtyard.",
+                    "defense": "Kills 5% of attacking units each wave from the attacking army before they reach your castle walls."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "If total number of wall attackers outnumbers wall defenders, kill 6% of wall defenders. Casualties are not replenished from the courtyard.",
+                    "defense": "Kills 6% of attacking units each wave from the attacking army before they reach your castle walls."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "If total number of wall attackers outnumbers wall defenders, kill 7% of wall defenders. Casualties are not replenished from the courtyard.",
+                    "defense": "Kills 7% of attacking units each wave from the attacking army before they reach your castle walls."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Unwavering Front",
+                "art": "effectgroupicondefensebonusgroup",
+                "maxLevel": 24,
+                "points": 24,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+1% combat strength on the front when defending"
+                  },
+                  {
+                    "level": 24,
+                    "defense": "+24% combat strength on the front when defending"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Leading The Charge",
+                "art": "constructionitemattackunitamountfront",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+6.5% front unit limit when attacking"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+78% front unit limit when attacking"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 5,
+            "needs": "90 skill points in the previous tiers and star rating 10",
+            "skills": [
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Relentless Attack",
+                "art": "effecticon20",
+                "maxLevel": 1,
+                "points": 10,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+1 wave when attacking"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -85,7 +550,48 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New troop: Forlorn Sniper (level 10)",
+      "name": "Forlorn Sniper",
       "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitforlornsniper",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged defender",
+        "levels": "level 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "55",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "138",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "357",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "15"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -94,7 +600,48 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New troop: Forsaken Protector (level 10)",
+      "name": "Forsaken Protector",
       "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitforsakenprotector",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee defender",
+        "levels": "level 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "41",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "368",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "147",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "15"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -103,20 +650,489 @@
       "area": "Build items",
       "kind": "new",
       "title": "14 build items with new levels",
+      "name": "Build items with new levels",
       "weight": 80,
+      "isMinor": false,
+      "art": "guardpostbuildingspookyguardhouse",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Spooky guardhouse",
+            "lead": "+350% recruitment speed",
+            "effects": [
+              "+350% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Ice-cold fog surrounds this guardhouse, and cries of pain and cruel laughter can be heard from miles away.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingspookyguardhouse",
+            "note": "Legendary",
+            "art": "constructionitemspookyguardhouse"
+          },
+          {
+            "name": "Witches' manor",
+            "lead": "+5,000 honey production per hour",
+            "effects": [
+              "+5,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Many people enter the manor, never to be seen again.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingwitchesmanor",
+            "note": "Legendary",
+            "art": "constructionitemwitchesmanor"
+          },
+          {
+            "name": "Transylvanian farmhouse",
+            "lead": "+25% range unit strength when attacking",
+            "effects": [
+              "+25% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "There is no hope beneath the pale sun; only a sinister harvest.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingtransylvanianfarmhouse",
+            "note": "Legendary",
+            "art": "constructionitemtransylvanianfarmhouse"
+          },
+          {
+            "name": "Spooky Hunting Lodge",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Terrible beasts stalk through the foggy autumn forests... only the most courageous hunters dare to face them.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hunterbuildinghalloweenhunter",
+            "note": "Legendary",
+            "art": "constructionitemhalloweenhunter"
+          },
+          {
+            "name": "Halloween Farmhouse",
+            "lead": "+5% food production increase",
+            "effects": [
+              "+5% food production increase",
+              "+7,500 honey production per hour",
+              "+25,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Shrouded in violet haze, the farmhouse stands firm, sheltering life and echoing softly with clucks.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingpremiumhalloweenfarmhouse",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenfarmhouse"
+          },
+          {
+            "name": "Halloween Keep",
+            "lead": "+35% front unit limit when attacking",
+            "effects": [
+              "+35% front unit limit when attacking",
+              "+35% flank unit limit when attacking",
+              "+1 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Keeps your treasures safe within, shrouded by swirling purple mists and the watchful veil of witch’s smoke.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingpremiumhalloweenkeep",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenkeep"
+          },
+          {
+            "name": "Halloween Stables",
+            "lead": "+35% front unit limit when attacking",
+            "effects": [
+              "+35% front unit limit when attacking",
+              "+35% flank unit limit when attacking",
+              "+1 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "The wings of shadowed bats stir the purple mists as the stable waits, silent under the Halloween moon.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildingpremiumhalloweenstables",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenstables"
+          },
+          {
+            "name": "Halloween Storage",
+            "lead": "+35% front unit limit when attacking",
+            "effects": [
+              "+35% front unit limit when attacking",
+              "+35% flank unit limit when attacking",
+              "+1 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Webs weave through every corner, guarding the stored treasures in their silent, eight-legged watch",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingpremiumhalloweenstorage",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenstorage"
+          },
+          {
+            "name": "Halloween Guardhouse",
+            "lead": "+35% melee unit strength when attacking",
+            "effects": [
+              "+35% melee unit strength when attacking",
+              "+35% range unit strength when attacking",
+              "+60% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Purple fog drifts low as the guardhouse burns bright with the wicked smiles of countless pumpkins.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingpremiumhalloweenguardhouse",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenguardhouse"
+          },
+          {
+            "name": "Halloween Bakery",
+            "lead": "+5% food production increase",
+            "effects": [
+              "+5% food production increase",
+              "+7,500 honey production per hour",
+              "+25,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "In the bakery, pumpkins roast and spice drifts on the purple mist, filling the air with a warm, mischievous sweetness that beckons all who wander near.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingpremiumhalloweenbakery",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenbakery"
+          },
+          {
+            "name": "Halloween Estate",
+            "lead": "+50% bonus production speed for all tools",
+            "effects": [
+              "+50% bonus production speed for all tools",
+              "+50% recruitment speed",
+              "+4,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "This skull-adorned estate stands solemn amidst swirling purple mists, a quiet place to ponder the mysteries of Halloween night.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingpremiumhalloweenestate",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenestate"
+          },
+          {
+            "name": "Halloween Hunting Lodge",
+            "lead": "+35% melee unit strength when attacking",
+            "effects": [
+              "+35% melee unit strength when attacking",
+              "+35% range unit strength when attacking",
+              "+60% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "The lodge rises among twisted trees, adorned with skulls and snares, a base for those who brave the Halloween night.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hunterbuildingpremiumhalloweenhunter",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenhunter"
+          },
+          {
+            "name": "Food production build item",
+            "lead": "+1,250 food production per hour",
+            "effects": [
+              "+1,250 food production per hour",
+              "+2,300 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 5"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 5,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 5 to 10",
+            "art": "constructionitemunboostedfoodproduction"
+          },
+          {
+            "name": "Relic mead production build item",
+            "lead": "+12,500 mead production per hour",
+            "effects": [
+              "+12,500 mead production per hour",
+              "+2,300 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 5"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 5,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 5 to 10",
+            "art": "constructionitemunboostedmeadproduction"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Spooky guardhouse (level 4)",
-        "Witches' manor (level 4)",
-        "Transylvanian farmhouse (level 4)",
-        "Spooky Hunting Lodge (level 4)",
-        "Halloween Farmhouse (level 4)",
-        "Halloween Keep (level 4)",
-        "Halloween Stables (level 4)",
-        "Halloween Storage (level 4)",
-        "Halloween Guardhouse (level 4)",
-        "Halloween Bakery (level 4)",
-        "Halloween Estate (level 4)",
-        "Halloween Hunting Lodge (level 4)",
+        "Spooky guardhouseLegendary",
+        "Witches' manorLegendary",
+        "Transylvanian farmhouseLegendary",
+        "Spooky Hunting LodgeLegendary",
+        "Halloween FarmhouseLegendary",
+        "Halloween KeepLegendary",
+        "Halloween StablesLegendary",
+        "Halloween StorageLegendary",
+        "Halloween GuardhouseLegendary",
+        "Halloween BakeryLegendary",
+        "Halloween EstateLegendary",
+        "Halloween Hunting LodgeLegendary",
         "Food production build item (levels 5 to 10)",
         "Relic mead production build item (levels 5 to 10)"
       ],
@@ -127,7 +1143,34 @@
       "area": "Events",
       "kind": "new",
       "title": "2 new currencies",
+      "name": "New currencies",
       "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyaeryntoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Aeryn's Offering to Beatrice",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Exchange with Princess Beatrice in the Generals' Inn to get very valuable rewards. Reward draws always includes shards for Aeryn. Exchanging Aeryn's offering can only be done for a limited time!",
+            "note": null,
+            "art": "collectablecurrencyaeryntoken"
+          },
+          {
+            "name": "Aeryn's general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of Aeryn's hold over the hearts of the ranks. Use it to unlock or enhance the star rating of General Aeryn.",
+            "note": null,
+            "art": "collectablecurrencyshardaeryn"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Aeryn's Offering to Beatrice",
         "Aeryn's general shard"
@@ -139,20 +1182,413 @@
       "area": "Build items",
       "kind": "new",
       "title": "12 new build items",
+      "name": "New build items",
       "weight": 65,
+      "isMinor": false,
+      "art": "relicbeekeeperbuildingcursedapiary",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Cursed Apiary",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The hives hum with something other than bees, and the honey they yield is black as a moonless night.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicbeekeeperbuildingcursedapiary",
+            "note": "Legendary",
+            "art": "constructionitemcursedapiary"
+          },
+          {
+            "name": "Cursed Drillground",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Recruits drill beneath a sky of crows, called to order by a sergeant nobody remembers hiring.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "drillgroundbuildingcurseddrillground",
+            "note": "Legendary",
+            "art": "constructionitemcurseddrillground"
+          },
+          {
+            "name": "Cursed Encampment",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The tents never empty and the fires never die, yet no one has seen a soldier come or go.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "militarycampbuildingcursedencampment",
+            "note": "Legendary",
+            "art": "constructionitemcursedencampment"
+          },
+          {
+            "name": "Cursed Flour Mill",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The sails turn without wind, grinding a harvest that was never sown.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "millbuildingcursedflourmill",
+            "note": "Legendary",
+            "art": "constructionitemcursedflourmill"
+          },
+          {
+            "name": "Cursed Sawmill",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The blades bite timber from a grove that grows back overnight, every ring a year of sorrow.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "lumbermillbuildingcursedsawmill",
+            "note": "Legendary",
+            "art": "constructionitemcursedsawmill"
+          },
+          {
+            "name": "Cursed Dwelling",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Candles burn in every window, lit by hands that left this house long ago.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "pdwellingbuildingcurseddwelling",
+            "note": "Legendary",
+            "art": "constructionitemcurseddwelling"
+          },
+          {
+            "name": "Haunted Sawmill",
+            "lead": "-40% beef consumption per hour",
+            "effects": [
+              "-40% beef consumption per hour",
+              "+35% front unit limit when attacking",
+              "+1 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": "Timber cut beneath the harvest moon feeds the siege and asks little in return.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "lumbermillbuildinghauntedsawmill",
+            "note": "Legendary",
+            "art": "constructionitemhauntedsawmill"
+          },
+          {
+            "name": "Haunted Drillground",
+            "lead": "-20% mead consumption per hour",
+            "effects": [
+              "-20% mead consumption per hour",
+              "+35% flank unit limit when attacking",
+              "+1 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": "The drums beat all night, and the ranks on the flanks swell with every beat.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "drillgroundbuildinghaunteddrillground",
+            "note": "Legendary",
+            "art": "constructionitemhaunteddrillground"
+          },
+          {
+            "name": "Haunted Encampment",
+            "lead": "-5% food consumption per hour",
+            "effects": [
+              "-5% food consumption per hour",
+              "+35% melee unit strength when attacking",
+              "+35% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": "Camped among the graves, the host marches out sharper than it went in.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "militarycampbuildinghauntedencampment",
+            "note": "Legendary",
+            "art": "constructionitemhauntedencampment"
+          },
+          {
+            "name": "Haunted Flour Mill",
+            "lead": "Unlocks Forsaken maiden (level 10)",
+            "effects": [
+              "Unlocks Forsaken maiden (level 10)",
+              "+100% recruitment speed",
+              "+4,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": "Flour from cursed grain musters the Forsaken maiden faster than any baker could knead.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "millbuildinghauntedflourmill",
+            "note": "Legendary",
+            "art": "constructionitemhauntedflourmill"
+          },
+          {
+            "name": "Haunted Apiary",
+            "lead": "Unlocks Forlorn ranger (level 10)",
+            "effects": [
+              "Unlocks Forlorn ranger (level 10)",
+              "+100% recruitment speed",
+              "+4,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": "Arrows fletched beside the black hives fly for the Forlorn ranger, who answers at once.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicbeekeeperbuildinghauntedapiary",
+            "note": "Legendary",
+            "art": "constructionitemhauntedapiary"
+          },
+          {
+            "name": "Haunted Dwelling",
+            "lead": "+35% melee unit strength when attacking",
+            "effects": [
+              "+35% melee unit strength when attacking",
+              "+35% range unit strength when attacking",
+              "+60% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": "Those who lodge here fight as though the courtyard itself were theirs to claim.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "pdwellingbuildinghaunteddwelling",
+            "note": "Legendary",
+            "art": "constructionitemhaunteddwelling"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Cursed Apiary (level 4)",
-        "Cursed Drillground (level 4)",
-        "Cursed Encampment (level 4)",
-        "Cursed Flour Mill (level 4)",
-        "Cursed Sawmill (level 4)",
-        "Cursed Dwelling (level 4)",
-        "Haunted Sawmill (level 4)",
-        "Haunted Drillground (level 4)",
-        "Haunted Encampment (level 4)",
-        "Haunted Flour Mill (level 4)",
-        "Haunted Apiary (level 4)",
-        "Haunted Dwelling (level 4)"
+        "Cursed ApiaryLegendary",
+        "Cursed DrillgroundLegendary",
+        "Cursed EncampmentLegendary",
+        "Cursed Flour MillLegendary",
+        "Cursed SawmillLegendary",
+        "Cursed DwellingLegendary",
+        "Haunted SawmillLegendary",
+        "Haunted DrillgroundLegendary",
+        "Haunted EncampmentLegendary",
+        "Haunted Flour MillLegendary",
+        "Haunted ApiaryLegendary",
+        "Haunted DwellingLegendary"
       ],
       "hiddenLines": 0
     },
@@ -161,7 +1597,424 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "14 new decorations",
+      "name": "New decorations",
       "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreenhalloweencauldron",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Green Halloween Cauldron",
+            "lead": "+412,500 mead production per hour",
+            "effects": [
+              "+412,500 mead production per hour",
+              "+41,250 food production per hour",
+              "+41,250 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "7,340"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenhalloweencauldron"
+          },
+          {
+            "name": "Exalted Red Halloween Cauldron",
+            "lead": "+131,250 to troop capacity in courtyard defense",
+            "effects": [
+              "+131,250 to troop capacity in courtyard defense",
+              "+120% to troop capacity on wall defense",
+              "+99% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "7,340"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredhalloweencauldron"
+          },
+          {
+            "name": "Exalted Purple Halloween Cauldron",
+            "lead": "+3,375% recruitment speed",
+            "effects": [
+              "+3,375% recruitment speed",
+              "+336% bonus production speed for all tools",
+              "+15% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "7,340"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplehalloweencauldron"
+          },
+          {
+            "name": "Exalted Green Halloween Cemetery",
+            "lead": "+206,250 mead production per hour",
+            "effects": [
+              "+206,250 mead production per hour",
+              "+20,625 food production per hour",
+              "+20,625 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "34,500"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "6,880"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenhalloweencemetery"
+          },
+          {
+            "name": "Exalted Red Halloween Cemetery",
+            "lead": "+65,625 to troop capacity in courtyard defense",
+            "effects": [
+              "+65,625 to troop capacity in courtyard defense",
+              "+60% to troop capacity on wall defense",
+              "+49% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "34,500"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "6,880"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredhalloweencemetery"
+          },
+          {
+            "name": "Exalted Purple Halloween Cemetery",
+            "lead": "+1,687% recruitment speed",
+            "effects": [
+              "+1,687% recruitment speed",
+              "+168% bonus production speed for all tools",
+              "+7% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "34,500"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "6,880"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplehalloweencemetery"
+          },
+          {
+            "name": "Exalted Green Halloween Mausoleum",
+            "lead": "+100,000 beef production per hour",
+            "effects": [
+              "+100,000 beef production per hour",
+              "+250,000 beef storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "20,000"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,980"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenhalloweenmausoleum"
+          },
+          {
+            "name": "Exalted Red Halloween Scarecrow Shrine",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredhalloweenscarecrowshrine"
+          },
+          {
+            "name": "Exalted Purple Halloween Scarecrow Shrine",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplehalloweenscarecrowshrine"
+          },
+          {
+            "name": "Exalted Green Halloween Scarecrow Shrine",
+            "lead": "+1,500 food production per hour",
+            "effects": [
+              "+1,500 food production per hour",
+              "+5,000 castle's food storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenhalloweenscarecrowshrine"
+          },
+          {
+            "name": "Exalted Green Halloween Scarecrow Vigil",
+            "lead": "+10,000 mead production per hour",
+            "effects": [
+              "+10,000 mead production per hour",
+              "+10,000 mead storage capacity in castle"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenhalloweenscarecrowvigil"
+          },
+          {
+            "name": "Exalted Green Halloween Scarecrow Effigy",
+            "lead": "+200 honey production per hour",
+            "effects": [
+              "+200 honey production per hour",
+              "+1,500 castle's honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenhalloweenscarecroweffigy"
+          },
+          {
+            "name": "Exalted Green Rocky horror",
+            "lead": "+1,875 food production per hour",
+            "effects": [
+              "+1,875 food production per hour",
+              "+1,875 honey production per hour",
+              "+18,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenrockyhorror"
+          },
+          {
+            "name": "Death's fountain",
+            "lead": "+700 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "700"
+              },
+              {
+                "label": "Might",
+                "value": "160"
+              },
+              {
+                "label": "Fusion level",
+                "value": "120"
+              },
+              {
+                "label": "Size",
+                "value": "4 × 4"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingdeathsfountain"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Exalted Green Halloween Cauldron",
         "Exalted Red Halloween Cauldron",
@@ -185,7 +2038,38 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "New levels: Fatal Flora Trap (levels 427 to 476)",
+      "name": "Fatal Flora Trap",
       "weight": 60,
+      "isMinor": false,
+      "art": "decodistrict2x2buildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Flora Trap",
+            "note": "Levels 427 to 476",
+            "art": "decodistrict2x2buildinglevel1",
+            "lead": "+3,950 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,950"
+              },
+              {
+                "label": "Might",
+                "value": "2,112,500"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -194,10 +2078,199 @@
       "area": "Chests",
       "kind": "new",
       "title": "2 new chest reward pools",
+      "name": "New chest reward pools",
       "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlehalloweengacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Halloween chest: Commander",
+            "items": {
+              "title": "Rarest rewards, pull 77+",
+              "list": [
+                {
+                  "name": "Haunted Flour Mill",
+                  "art": "millbuildinghauntedflourmill",
+                  "detail": "0.12%"
+                },
+                {
+                  "name": "Haunted Apiary",
+                  "art": "relicbeekeeperbuildinghauntedapiary",
+                  "detail": "0.12%"
+                },
+                {
+                  "name": "Haunted Dwelling",
+                  "art": "pdwellingbuildinghaunteddwelling",
+                  "detail": "0.12%"
+                },
+                {
+                  "name": "Haunted Sawmill",
+                  "art": "lumbermillbuildinghauntedsawmill",
+                  "detail": "0.14%"
+                },
+                {
+                  "name": "Haunted Drillground",
+                  "art": "drillgroundbuildinghaunteddrillground",
+                  "detail": "0.14%"
+                },
+                {
+                  "name": "Haunted Encampment",
+                  "art": "militarycampbuildinghauntedencampment",
+                  "detail": "0.17%"
+                },
+                {
+                  "name": "Halloween Keep",
+                  "art": "keepbuildingpremiumhalloweenkeep",
+                  "detail": "0.21%"
+                },
+                {
+                  "name": "Halloween Hunting Lodge",
+                  "art": "hunterbuildingpremiumhalloweenhunter",
+                  "detail": "0.41%"
+                },
+                {
+                  "name": "Halloween Estate",
+                  "art": "estatebuildingpremiumhalloweenestate",
+                  "detail": "0.41%"
+                },
+                {
+                  "name": "Halloween Bakery",
+                  "art": "bakerybuildingpremiumhalloweenbakery",
+                  "detail": "0.41%"
+                },
+                {
+                  "name": "Halloween Guardhouse",
+                  "art": "guardpostbuildingpremiumhalloweenguardhouse",
+                  "detail": "0.41%"
+                },
+                {
+                  "name": "15,000 generals XP",
+                  "art": "collectablecurrencygenxp15000",
+                  "detail": "0.41%"
+                },
+                {
+                  "name": "Spooky guardhouse",
+                  "art": "guardpostbuildingspookyguardhouse",
+                  "detail": "1.03%"
+                },
+                {
+                  "name": "Witches' manor",
+                  "art": "keepbuildingwitchesmanor",
+                  "detail": "1.10%"
+                },
+                {
+                  "name": "Transylvanian farmhouse",
+                  "art": "legendfarmbuildingtransylvanianfarmhouse",
+                  "detail": "1.10%"
+                },
+                {
+                  "name": "Spooky Hunting Lodge",
+                  "art": "hunterbuildinghalloweenhunter",
+                  "detail": "1.10%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidlehalloweengacha"
+          },
+          {
+            "name": "Halloween chest: Castellan",
+            "items": {
+              "title": "Rarest rewards, pull 77+",
+              "list": [
+                {
+                  "name": "Haunted Flour Mill",
+                  "art": "millbuildinghauntedflourmill",
+                  "detail": "0.12%"
+                },
+                {
+                  "name": "Haunted Apiary",
+                  "art": "relicbeekeeperbuildinghauntedapiary",
+                  "detail": "0.12%"
+                },
+                {
+                  "name": "Haunted Dwelling",
+                  "art": "pdwellingbuildinghaunteddwelling",
+                  "detail": "0.12%"
+                },
+                {
+                  "name": "Haunted Sawmill",
+                  "art": "lumbermillbuildinghauntedsawmill",
+                  "detail": "0.14%"
+                },
+                {
+                  "name": "Haunted Drillground",
+                  "art": "drillgroundbuildinghaunteddrillground",
+                  "detail": "0.14%"
+                },
+                {
+                  "name": "Haunted Encampment",
+                  "art": "militarycampbuildinghauntedencampment",
+                  "detail": "0.17%"
+                },
+                {
+                  "name": "Halloween Keep",
+                  "art": "keepbuildingpremiumhalloweenkeep",
+                  "detail": "0.21%"
+                },
+                {
+                  "name": "Halloween Hunting Lodge",
+                  "art": "hunterbuildingpremiumhalloweenhunter",
+                  "detail": "0.41%"
+                },
+                {
+                  "name": "Halloween Estate",
+                  "art": "estatebuildingpremiumhalloweenestate",
+                  "detail": "0.41%"
+                },
+                {
+                  "name": "Halloween Bakery",
+                  "art": "bakerybuildingpremiumhalloweenbakery",
+                  "detail": "0.41%"
+                },
+                {
+                  "name": "Halloween Guardhouse",
+                  "art": "guardpostbuildingpremiumhalloweenguardhouse",
+                  "detail": "0.41%"
+                },
+                {
+                  "name": "15,000 generals XP",
+                  "art": "collectablecurrencygenxp15000",
+                  "detail": "0.41%"
+                },
+                {
+                  "name": "Spooky guardhouse",
+                  "art": "guardpostbuildingspookyguardhouse",
+                  "detail": "1.03%"
+                },
+                {
+                  "name": "Witches' manor",
+                  "art": "keepbuildingwitchesmanor",
+                  "detail": "1.10%"
+                },
+                {
+                  "name": "Transylvanian farmhouse",
+                  "art": "legendfarmbuildingtransylvanianfarmhouse",
+                  "detail": "1.10%"
+                },
+                {
+                  "name": "Spooky Hunting Lodge",
+                  "art": "hunterbuildinghalloweenhunter",
+                  "detail": "1.10%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidlehalloweengacha"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Halloween Gacha 26 - Commander",
-        "Halloween Gacha 26 - Castellan"
+        "Halloween chest: Commander",
+        "Halloween chest: Castellan"
       ],
       "hiddenLines": 0
     },
@@ -206,10 +2279,15 @@
       "area": "Troops and tools",
       "kind": "changed",
       "title": "Forlorn ranger changed",
+      "name": "Forlorn ranger",
       "weight": 55,
+      "isMinor": true,
+      "art": "eventunitunitforlornranger",
+      "view": null,
+      "about": null,
       "lines": [
-        "Level 10, Allowed To Travel changed",
-        "Level 10, Recruitment Time: none → 1,824",
+        "Level 10, can now travel to: The Battle for Berimond",
+        "Level 10, Recruitment time: none → 30 min 24 s",
         "Level 10, Coins: none → 512"
       ],
       "hiddenLines": 0
@@ -219,10 +2297,15 @@
       "area": "Troops and tools",
       "kind": "changed",
       "title": "Forsaken maiden changed",
+      "name": "Forsaken maiden",
       "weight": 55,
+      "isMinor": true,
+      "art": "eventunitunitforsakenmaiden",
+      "view": null,
+      "about": null,
       "lines": [
-        "Level 10, Allowed To Travel changed",
-        "Level 10, Recruitment Time: none → 1,912",
+        "Level 10, can now travel to: The Battle for Berimond",
+        "Level 10, Recruitment time: none → 31 min 52 s",
         "Level 10, Coins: none → 537"
       ],
       "hiddenLines": 0
@@ -232,36 +2315,124 @@
       "area": "Troops and tools",
       "kind": "changed",
       "title": "Royal coin case changed",
+      "name": "Royal coin case",
       "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitalliancecitycoinboost",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Glory bonus",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "2",
+            "trend": "better"
+          },
+          {
+            "label": "Khan tablet bonus",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "1",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Allowed To Attack changed",
-        "Fame Bonus: none → 2",
-        "Khan Tablet Booster: none → 1"
+        "Allowed To Attack: 0+32 → 0+27, 0+35, 0+21, 0+34",
+        "Glory bonus: none → 2",
+        "Khan tablet bonus: none → 1"
       ],
       "hiddenLines": 0
     },
     {
-      "id": "castle-look:new",
-      "area": "Buildings and decorations",
-      "kind": "new",
-      "title": "2 new castle looks",
-      "weight": 50,
-      "lines": [
-        "Forsaken Warlord Crest",
-        "Forsaken Warden Crest"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "equipment:new",
+      "id": "look:new:castellan",
       "area": "Equipment",
       "kind": "new",
-      "title": "2 new equipment pieces and gems",
-      "weight": 45,
-      "lines": [
-        "Forsaken Warlord Crest",
-        "Forsaken Warden Crest"
-      ],
+      "title": "New castellan look: Forsaken Warden Crest",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialforsakenwardencrest",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Forsaken Warden Crest",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialforsakenwardencrest"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Forsaken Warlord Crest",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1591",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Forsaken Warlord Crest",
+            "lead": "+8 additional wave(s)",
+            "effects": [
+              "+8 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1591"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
       "hiddenLines": 0
     },
     {
@@ -269,7 +2440,12 @@
       "area": "Shops",
       "kind": "new",
       "title": "4 shops with new offers",
+      "name": "Shops with new offers",
       "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Gacha Recycling (1 offer)",
         "October Long-Term Point Event Shop - 2026 (81 offers)",
@@ -283,68 +2459,13 @@
       "area": "Rewards",
       "kind": "changed",
       "title": "5 other rewards changed",
+      "name": "5 other rewards changed",
       "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [],
-      "hiddenLines": 0
-    },
-    {
-      "id": "buildings:changed:defense-workshop",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Defense workshop changed",
-      "weight": 20,
-      "lines": [
-        "Level 4, Burnable: none → 0"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "buildings:changed:marketplace",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Marketplace changed",
-      "weight": 20,
-      "lines": [
-        "Level 9, Burnable: none → 0"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "buildings:changed:relic-storehouse",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Relic storehouse changed",
-      "weight": 20,
-      "lines": [
-        "Level 1, Burnable: none → 0",
-        "Level 2, Burnable: none → 0",
-        "Level 3, Burnable: none → 0",
-        "Level 4, Burnable: none → 0",
-        "Level 5, Burnable: none → 0"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "buildings:changed:siege-workshop",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Siege workshop changed",
-      "weight": 20,
-      "lines": [
-        "Level 4, Burnable: none → 0"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "buildings:changed:storehouse",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Storehouse changed",
-      "weight": 20,
-      "lines": [
-        "Level 8, Burnable: none → 0",
-        "Level 9, Burnable: none → 0"
-      ],
       "hiddenLines": 0
     },
     {
@@ -352,9 +2473,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Character changed",
+      "name": "Character",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
       "lines": [
-        "Tombolas changed"
+        "Tombolas: 6003+10003, 6004+10004, 6012+10015 → 6003+10003, 6004+10004, 6012+10015, 6015+10018"
       ],
       "hiddenLines": 0
     }
@@ -781,5 +2907,10 @@
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Messages/MessageIcons/CastleMessageIconsAllianceBattlegroundJade/CastleMessageIconsAllianceBattlegroundJade--1788510004109.png"
     }
   ],
+  "cover": {
+    "background": "generalsbackground137",
+    "figure": "general137animated"
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }

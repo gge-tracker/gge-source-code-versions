@@ -21,7 +21,8 @@
     "headline": "Hunter's camp changed",
     "points": [
       {
-        "text": "Hunter's camp changed. Level 1, Rubies: 1,900 → 9,990; Level 1, Food consumption reduction (%): 10 → 30",
+        "title": "Hunter's camp",
+        "text": "",
         "factIds": [
           "buildings:changed:hunter-s-camp"
         ],
@@ -29,7 +30,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "Large tents changed. Level 1, Rubies: 800 → 790; Level 1, Build Duration: 900 → 1,800",
+        "title": "Large tents",
+        "text": "",
         "factIds": [
           "buildings:changed:large-tents"
         ],
@@ -37,7 +39,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New version of a troop: Scaleshard Marksman (level 11)",
+        "title": "Scaleshard Marksman",
+        "text": "",
         "factIds": [
           "unit:new:scaleshard-marksman"
         ],
@@ -45,25 +48,10 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "New version of a troop: Valkyrie ranger (level 11)",
+        "title": "Valkyrie ranger",
+        "text": "",
         "factIds": [
           "unit:new:valkyrie-ranger"
-        ],
-        "officialLine": null,
-        "officialStatus": "unchecked"
-      },
-      {
-        "text": "New effect: Combat strength during Rift Raid",
-        "factIds": [
-          "effect:new"
-        ],
-        "officialLine": null,
-        "officialStatus": "unchecked"
-      },
-      {
-        "text": "8 shops with new offers. BerimondAntiRamT2 (1 offer); BerimondAntiLadderT2 (1 offer)",
-        "factIds": [
-          "shop:new"
         ],
         "officialLine": null,
         "officialStatus": "unchecked"
@@ -76,7 +64,176 @@
       "area": "Buildings and decorations",
       "kind": "changed",
       "title": "Hunter's camp changed",
+      "name": "Hunter's camp",
       "weight": 70,
+      "isMinor": false,
+      "art": "factionhuntertentbuildinglevel5",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "Level 1",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "1,900",
+            "after": "9,990",
+            "trend": "worse"
+          },
+          {
+            "label": "Food consumption reduction (%)",
+            "note": "Level 1",
+            "art": null,
+            "before": "10",
+            "after": "30",
+            "trend": "better"
+          },
+          {
+            "label": "Mead consumption reduction (%)",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "30",
+            "trend": "better"
+          },
+          {
+            "label": "Beef consumption reduction (%)",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "30",
+            "trend": "better"
+          },
+          {
+            "label": "Rubies",
+            "note": "Level 2",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "2,900",
+            "after": "15,990",
+            "trend": "worse"
+          },
+          {
+            "label": "Food consumption reduction (%)",
+            "note": "Level 2",
+            "art": null,
+            "before": "15",
+            "after": "45",
+            "trend": "better"
+          },
+          {
+            "label": "Mead consumption reduction (%)",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "45",
+            "trend": "better"
+          },
+          {
+            "label": "Beef consumption reduction (%)",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "45",
+            "trend": "better"
+          },
+          {
+            "label": "Rubies",
+            "note": "Level 3",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "4,500",
+            "after": "23,990",
+            "trend": "worse"
+          },
+          {
+            "label": "Food consumption reduction (%)",
+            "note": "Level 3",
+            "art": null,
+            "before": "20",
+            "after": "60",
+            "trend": "better"
+          },
+          {
+            "label": "Mead consumption reduction (%)",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "60",
+            "trend": "better"
+          },
+          {
+            "label": "Beef consumption reduction (%)",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "60",
+            "trend": "better"
+          },
+          {
+            "label": "Rubies",
+            "note": "Level 4",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "7,100",
+            "after": "36,990",
+            "trend": "worse"
+          },
+          {
+            "label": "Food consumption reduction (%)",
+            "note": "Level 4",
+            "art": null,
+            "before": "25",
+            "after": "75",
+            "trend": "better"
+          },
+          {
+            "label": "Mead consumption reduction (%)",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "75",
+            "trend": "better"
+          },
+          {
+            "label": "Beef consumption reduction (%)",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "75",
+            "trend": "better"
+          },
+          {
+            "label": "Rubies",
+            "note": "Level 5",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "9,900",
+            "after": "55,990",
+            "trend": "worse"
+          },
+          {
+            "label": "Food consumption reduction (%)",
+            "note": "Level 5",
+            "art": null,
+            "before": "30",
+            "after": "90",
+            "trend": "better"
+          },
+          {
+            "label": "Mead consumption reduction (%)",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "90",
+            "trend": "better"
+          },
+          {
+            "label": "Beef consumption reduction (%)",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "90",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Level 1, Rubies: 1,900 → 9,990",
         "Level 1, Food consumption reduction (%): 10 → 30",
@@ -106,16 +263,89 @@
       "area": "Buildings and decorations",
       "kind": "changed",
       "title": "Large tents changed",
+      "name": "Large tents",
       "weight": 70,
+      "isMinor": false,
+      "art": "factionpunittentbuildinglevel4",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "Level 1",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "800",
+            "after": "790",
+            "trend": "better"
+          },
+          {
+            "label": "Build time",
+            "note": "Level 1",
+            "art": null,
+            "before": "15 min",
+            "after": "30 min",
+            "trend": "worse"
+          },
+          {
+            "label": "Rubies",
+            "note": "Level 2",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "1,500",
+            "after": "1,490",
+            "trend": "better"
+          },
+          {
+            "label": "Build time",
+            "note": "Level 2",
+            "art": null,
+            "before": "30 min",
+            "after": "42 min 10 s",
+            "trend": "worse"
+          },
+          {
+            "label": "Rubies",
+            "note": "Level 3",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "2,400",
+            "after": "2,290",
+            "trend": "better"
+          },
+          {
+            "label": "Build time",
+            "note": "Level 3",
+            "art": null,
+            "before": "50 min",
+            "after": "54 min 30 s",
+            "trend": "worse"
+          },
+          {
+            "label": "Rubies",
+            "note": "Level 4",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "3,500",
+            "after": "3,390",
+            "trend": "better"
+          },
+          {
+            "label": "Build time",
+            "note": "Level 4",
+            "art": null,
+            "before": "1 h 50 min",
+            "after": "1 h 6 min",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Level 1, Rubies: 800 → 790",
-        "Level 1, Build Duration: 900 → 1,800",
+        "Level 1, Build time: 15 min → 30 min",
         "Level 2, Rubies: 1,500 → 1,490",
-        "Level 2, Build Duration: 1,800 → 2,530",
+        "Level 2, Build time: 30 min → 42 min 10 s",
         "Level 3, Rubies: 2,400 → 2,290",
-        "Level 3, Build Duration: 3,000 → 3,270",
+        "Level 3, Build time: 50 min → 54 min 30 s",
         "Level 4, Rubies: 3,500 → 3,390",
-        "Level 4, Build Duration: 6,600 → 4,000"
+        "Level 4, Build time: 1 h 50 min → 1 h 6 min"
       ],
       "hiddenLines": 0
     },
@@ -124,12 +354,53 @@
       "area": "Buildings and decorations",
       "kind": "changed",
       "title": "Small tents changed",
+      "name": "Small tents",
       "weight": 70,
+      "isMinor": false,
+      "art": "factionunittentbuildinglevel4",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Build time",
+            "note": "Level 1",
+            "art": null,
+            "before": "30 min",
+            "after": "15 min",
+            "trend": "better"
+          },
+          {
+            "label": "Build time",
+            "note": "Level 2",
+            "art": null,
+            "before": "1 h",
+            "after": "25 min 30 s",
+            "trend": "better"
+          },
+          {
+            "label": "Build time",
+            "note": "Level 3",
+            "art": null,
+            "before": "1 h 31 min",
+            "after": "36 min 10 s",
+            "trend": "better"
+          },
+          {
+            "label": "Build time",
+            "note": "Level 4",
+            "art": null,
+            "before": "2 h 20 min",
+            "after": "46 min 40 s",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Level 1, Build Duration: 1,800 → 900",
-        "Level 2, Build Duration: 3,600 → 1,530",
-        "Level 3, Build Duration: 5,500 → 2,170",
-        "Level 4, Build Duration: 8,400 → 2,800"
+        "Level 1, Build time: 30 min → 15 min",
+        "Level 2, Build time: 1 h → 25 min 30 s",
+        "Level 3, Build time: 1 h 31 min → 36 min 10 s",
+        "Level 4, Build time: 2 h 20 min → 46 min 40 s"
       ],
       "hiddenLines": 0
     },
@@ -138,7 +409,48 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New version of a troop: Scaleshard Marksman (level 11)",
+      "name": "Scaleshard Marksman",
       "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitscaleshardmarksman",
+      "view": {
+        "type": "unit",
+        "text": "Dragonbound ranged attacker",
+        "levels": "level 11",
+        "statsLevel": 11,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "485",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "42",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "16",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "92",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "54"
+          },
+          {
+            "label": "Might",
+            "value": "24"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -147,7 +459,48 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New version of a troop: Valkyrie ranger (level 11)",
+      "name": "Valkyrie ranger",
       "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitmeadranger",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged attacker",
+        "levels": "level 11",
+        "statsLevel": 11,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "320",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "29",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "50",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "62",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -156,7 +509,40 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "New decoration: Exalted Pool of the Berimond kings",
+      "name": "New decoration",
       "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingpoolofberimondkings",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Pool of the Berimond kings",
+            "lead": "+250% recruitment speed",
+            "effects": [
+              "+250% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,400"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingpoolofberimondkings"
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -165,7 +551,30 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "New levels: Auxiliaries' headquarters (levels 6 to 10)",
+      "name": "Auxiliaries' headquarters",
       "weight": 60,
+      "isMinor": false,
+      "art": "factionunitcampbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Auxiliaries' headquarters",
+            "note": "Levels 6 to 10",
+            "art": "factionunitcampbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -174,7 +583,34 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "New levels: Faction Moat (levels 2 to 3)",
+      "name": "Faction Moat",
       "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Faction Moat",
+            "note": "Levels 2 to 3",
+            "art": null,
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "38"
+              },
+              {
+                "label": "Size",
+                "value": "0 × 0"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -183,7 +619,34 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "New levels: Faction P Moat (levels 2 to 3)",
+      "name": "Faction P Moat",
       "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Faction P Moat",
+            "note": "Levels 2 to 3",
+            "art": null,
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "39"
+              },
+              {
+                "label": "Size",
+                "value": "0 × 0"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -192,7 +655,34 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "New levels: Gate (levels 4 to 5)",
+      "name": "Gate",
       "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Gate",
+            "note": "Levels 4 to 5",
+            "art": null,
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "12"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 4"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -201,7 +691,37 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "New levels: Large tents (levels 5 to 10)",
+      "name": "Large tents",
       "weight": 60,
+      "isMinor": false,
+      "art": "factionpunittentbuildinglevel10",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Large tents",
+            "note": "Levels 5 to 10",
+            "art": "factionpunittentbuildinglevel10",
+            "lead": "+328 to troop capacity in courtyard defense",
+            "effects": [
+              "+328 to troop capacity in courtyard defense",
+              "+82 to alliance support troop capacity"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "32"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -210,7 +730,30 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "New levels: Palisades (levels 4 to 5)",
+      "name": "Palisades",
       "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Palisades",
+            "note": "Levels 4 to 5",
+            "art": null,
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "0 × 0"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -219,7 +762,37 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "New levels: Small tents (levels 5 to 10)",
+      "name": "Small tents",
       "weight": 60,
+      "isMinor": false,
+      "art": "factionunittentbuildinglevel10",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Small tents",
+            "note": "Levels 5 to 10",
+            "art": "factionunittentbuildinglevel10",
+            "lead": "+230 to troop capacity in courtyard defense",
+            "effects": [
+              "+230 to troop capacity in courtyard defense",
+              "+58 to alliance support troop capacity"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "10"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -228,7 +801,30 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "New levels: Training grounds (levels 6 to 10)",
+      "name": "Training grounds",
       "weight": 60,
+      "isMinor": false,
+      "art": "factionbarracksbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Training grounds",
+            "note": "Levels 6 to 10",
+            "art": "factionbarracksbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -237,7 +833,29 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Crested Berimond Shield",
+      "name": "Crested Berimond Shield",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitberimondantishieldst2",
+      "view": {
+        "type": "unit",
+        "text": "Provides protection against Bears and Lions. Increased Gallantry points bonus. Can only be used in Berimond.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against ranged defenders",
+            "value": "20%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -246,7 +864,29 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Crested Claw",
+      "name": "Crested Claw",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitberimondantiramt2",
+      "view": {
+        "type": "unit",
+        "text": "Breaks down every gate. Increased Gallantry points bonus. Can only be used in Berimond.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "25%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -255,7 +895,29 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Crested Fanged Bridge",
+      "name": "Crested Fanged Bridge",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitberimondantibundlet2",
+      "view": {
+        "type": "unit",
+        "text": "Entrenches itself on the bank of each moat. Increased Gallantry points bonus. Can only be used in Berimond.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against moats",
+            "value": "20%",
+            "art": "effectgroupiconmoatgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -264,7 +926,29 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Crested Paw Ladder",
+      "name": "Crested Paw Ladder",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitberimondantiladdert2",
+      "view": {
+        "type": "unit",
+        "text": "Clings to every wall. Increased Gallantry points bonus. Can only be used in Berimond.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "25%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -273,7 +957,29 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Crowned Berimond Shield",
+      "name": "Crowned Berimond Shield",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitberimondantishieldst3",
+      "view": {
+        "type": "unit",
+        "text": "Provides protection against Bears and Lions. Massive Gallantry points bonus. Can only be used in Berimond.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against ranged defenders",
+            "value": "20%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -282,7 +988,29 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Crowned Claw",
+      "name": "Crowned Claw",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitberimondantiramt3",
+      "view": {
+        "type": "unit",
+        "text": "Breaks down every gate. Massive Gallantry points bonus. Can only be used in Berimond.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "25%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -291,7 +1019,29 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Crowned Fanged Bridge",
+      "name": "Crowned Fanged Bridge",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitberimondantibundlet3",
+      "view": {
+        "type": "unit",
+        "text": "Entrenches itself on the bank of each moat. Massive Gallantry points bonus. Can only be used in Berimond.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against moats",
+            "value": "20%",
+            "art": "effectgroupiconmoatgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -300,7 +1050,29 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New tool: Crowned Paw Ladder",
+      "name": "Crowned Paw Ladder",
       "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitberimondantiladdert3",
+      "view": {
+        "type": "unit",
+        "text": "Clings to every wall. Massive Gallantry points bonus. Can only be used in Berimond.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "25%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -309,7 +1081,24 @@
       "area": "Buildings and decorations",
       "kind": "changed",
       "title": "Faction Armory changed",
+      "name": "Faction Armory",
       "weight": 55,
+      "isMinor": false,
+      "art": "factiondecobuildingfactionarmory",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "Level 1",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "350",
+            "after": "990",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Level 1, Rubies: 350 → 990",
         "Level 1, Moral: 22 → 10"
@@ -321,7 +1110,24 @@
       "area": "Buildings and decorations",
       "kind": "changed",
       "title": "Faction Fieldkitchen changed",
+      "name": "Faction Fieldkitchen",
       "weight": 55,
+      "isMinor": false,
+      "art": "factiondecobuildingfactionfieldkitchen",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "Level 1",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "650",
+            "after": "4,990",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Level 1, Rubies: 650 → 4,990",
         "Level 1, Moral: 52 → 40"
@@ -333,7 +1139,12 @@
       "area": "Mechanics",
       "kind": "new",
       "title": "New effect: Combat strength during Rift Raid",
+      "name": "New effect",
       "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -342,7 +1153,12 @@
       "area": "Shops",
       "kind": "new",
       "title": "8 shops with new offers",
+      "name": "Shops with new offers",
       "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "BerimondAntiRamT2 (1 offer)",
         "BerimondAntiLadderT2 (1 offer)",
@@ -360,7 +1176,12 @@
       "area": "Rewards",
       "kind": "changed",
       "title": "52 other rewards changed",
+      "name": "52 other rewards changed",
       "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -369,7 +1190,12 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Faction Flag changed",
+      "name": "Faction Flag",
       "weight": 20,
+      "isMinor": true,
+      "art": "factiondecobuildingfactionflag",
+      "view": null,
+      "about": null,
       "lines": [
         "Level 1, Moral: 8 → 3"
       ],
@@ -380,7 +1206,12 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Faction Trainingground changed",
+      "name": "Faction Trainingground",
       "weight": 20,
+      "isMinor": true,
+      "art": "factiondecobuildingfactiontrainingground",
+      "view": null,
+      "about": null,
       "lines": [
         "Level 1, Moral: 20 → 6"
       ],
@@ -391,7 +1222,12 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Supply storehouse changed",
+      "name": "Supply storehouse",
       "weight": 20,
+      "isMinor": true,
+      "art": "factionstoragebuildinglevel1",
+      "view": null,
+      "about": null,
       "lines": [
         "Level 1, Wood Storage: 7,500 → 100,000",
         "Level 1, Stone Storage: 7,500 → 100,000",
@@ -406,10 +1242,15 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "BerimondAntiBundle changed",
+      "name": "BerimondAntiBundle",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Package Price C2: 108 → 24",
-        "Min Level: 15 → none"
+        "Price (rubies): 108 → 24",
+        "Minimum level: 15 → none"
       ],
       "hiddenLines": 0
     },
@@ -418,10 +1259,15 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "BerimondAntiLadder changed",
+      "name": "BerimondAntiLadder",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Package Price C2: 81 → 19",
-        "Min Level: 15 → none"
+        "Price (rubies): 81 → 19",
+        "Minimum level: 15 → none"
       ],
       "hiddenLines": 0
     },
@@ -430,10 +1276,15 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "BerimondAntiRam changed",
+      "name": "BerimondAntiRam",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Package Price C2: 96 → 22",
-        "Min Level: 15 → none"
+        "Price (rubies): 96 → 22",
+        "Minimum level: 15 → none"
       ],
       "hiddenLines": 0
     },
@@ -442,49 +1293,64 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "BerimondAntiShields changed",
+      "name": "BerimondAntiShields",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Package Price C2: 102 → 21",
-        "Min Level: 15 → none"
+        "Price (rubies): 102 → 21",
+        "Minimum level: 15 → none"
       ],
       "hiddenLines": 0
     },
     {
-      "id": "specialcamps:changed:specialcamp",
+      "id": "specialcamps:changed:battle-for-berimond-camps",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Specialcamp changed",
+      "title": "Battle for Berimond camps changed",
+      "name": "Battle for Berimond camps",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Lootc1: 22,704 → 22,782",
-        "Lootc2: 14 → 5",
-        "Loot Wood: 4,090 → 4,308",
-        "Loot Stone: 4,424 → 4,235",
-        "Loot Food: 6,386 → 6,408",
-        "Camp Pos Y: 7 → 28",
-        "Attacks Until Destroyed: 27 → 92",
-        "Loot Mead: none → 6,408",
-        "Loot Beef: none → 6,408",
-        "Lootc1: 22,227 → 23,786",
-        "Lootc2: 12 → 6",
-        "Loot Wood: 4,052 → 4,312",
-        "Loot Stone: 4,283 → 4,375",
-        "Loot Food: 6,252 → 6,516",
-        "Camp Pos Y: 9 → 31",
-        "Dungeonlevel: 50 → 54",
-        "Attacks Until Destroyed: 60 → 145",
-        "Loot Mead: none → 6,516",
-        "Loot Beef: none → 6,516",
-        "Lootc1: 22,995 → 24,834"
+        "Level 50, Lootc1: 22,704 → 22,782",
+        "Level 50, Lootc2: 14 → 5",
+        "Level 50, Loot Wood: 4,090 → 4,308",
+        "Level 50, Loot Stone: 4,424 → 4,235",
+        "Level 50, Loot Food: 6,386 → 6,408",
+        "Level 50, Camp Pos Y: 7 → 28",
+        "Level 50, Attacks Until Destroyed: 27 → 92",
+        "Level 50, Loot Mead: none → 6,408",
+        "Level 50, Loot Beef: none → 6,408",
+        "Level 54, Lootc1: 22,227 → 23,786",
+        "Level 54, Lootc2: 12 → 6",
+        "Level 54, Loot Wood: 4,052 → 4,312",
+        "Level 54, Loot Stone: 4,283 → 4,375",
+        "Level 54, Loot Food: 6,252 → 6,516",
+        "Level 54, Camp Pos Y: 9 → 31",
+        "Level 54, Dungeonlevel: 50 → 54",
+        "Level 54, Attacks Until Destroyed: 60 → 145",
+        "Level 54, Loot Mead: none → 6,516",
+        "Level 54, Loot Beef: none → 6,516",
+        "Level 57, Lootc1: 22,995 → 24,834"
       ],
-      "hiddenLines": 235
+      "hiddenLines": 251
     },
     {
       "id": "titles:changed:title",
       "area": "Technical changes",
       "kind": "changed",
       "title": "Title changed",
+      "name": "Title",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Threshold: 95,000 → 55,000",
         "Threshold: 145,000 → 75,000",
@@ -503,29 +1369,34 @@
       "id": "units:bulk:allowedtotravel",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "120 units changed: Allowed To Travel",
+      "title": "120 units changed: Kingdoms it can travel to",
+      "name": "120 units changed: Kingdoms it can travel to",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Shield-maiden, Level 0, Allowed To Travel changed",
-        "Shield-maiden, Level 1, Allowed To Travel changed",
-        "Shield-maiden, Level 2, Allowed To Travel changed",
-        "Shield-maiden, Level 3, Allowed To Travel changed",
-        "Shield-maiden, Level 4, Allowed To Travel changed",
-        "Shield-maiden, Level 5, Allowed To Travel changed",
-        "Shield-maiden, Level 6, Allowed To Travel changed",
-        "Shield-maiden, Level 7, Allowed To Travel changed",
-        "Shield-maiden, Level 8, Allowed To Travel changed",
-        "Shield-maiden, Level 9, Allowed To Travel changed",
-        "Shield-maiden, Level 10, Allowed To Travel changed",
-        "Valkyrie ranger, Level 0, Allowed To Travel changed",
-        "Valkyrie ranger, Level 1, Allowed To Travel changed",
-        "Valkyrie ranger, Level 2, Allowed To Travel changed",
-        "Valkyrie ranger, Level 3, Allowed To Travel changed",
-        "Valkyrie ranger, Level 4, Allowed To Travel changed",
-        "Valkyrie ranger, Level 5, Allowed To Travel changed",
-        "Valkyrie ranger, Level 6, Allowed To Travel changed",
-        "Valkyrie ranger, Level 7, Allowed To Travel changed",
-        "Valkyrie ranger, Level 8, Allowed To Travel changed"
+        "Shield-maiden, Level 0, can now travel to: The Battle for Berimond",
+        "Shield-maiden, Level 1, can now travel to: The Battle for Berimond",
+        "Shield-maiden, Level 2, can now travel to: The Battle for Berimond",
+        "Shield-maiden, Level 3, can now travel to: The Battle for Berimond",
+        "Shield-maiden, Level 4, can now travel to: The Battle for Berimond",
+        "Shield-maiden, Level 5, can now travel to: The Battle for Berimond",
+        "Shield-maiden, Level 6, can now travel to: The Battle for Berimond",
+        "Shield-maiden, Level 7, can now travel to: The Battle for Berimond",
+        "Shield-maiden, Level 8, can now travel to: The Battle for Berimond",
+        "Shield-maiden, Level 9, can now travel to: The Battle for Berimond",
+        "Shield-maiden, Level 10, can now travel to: The Battle for Berimond",
+        "Valkyrie ranger, Level 0, can now travel to: The Battle for Berimond",
+        "Valkyrie ranger, Level 1, can now travel to: The Battle for Berimond",
+        "Valkyrie ranger, Level 2, can now travel to: The Battle for Berimond",
+        "Valkyrie ranger, Level 3, can now travel to: The Battle for Berimond",
+        "Valkyrie ranger, Level 4, can now travel to: The Battle for Berimond",
+        "Valkyrie ranger, Level 5, can now travel to: The Battle for Berimond",
+        "Valkyrie ranger, Level 6, can now travel to: The Battle for Berimond",
+        "Valkyrie ranger, Level 7, can now travel to: The Battle for Berimond",
+        "Valkyrie ranger, Level 8, can now travel to: The Battle for Berimond"
       ],
       "hiddenLines": 100
     },
@@ -533,11 +1404,16 @@
       "id": "units:bulk:recruitmenttime",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "2 units changed: Recruitment Time",
+      "title": "2 units changed: Recruitment time",
+      "name": "2 units changed: Recruitment time",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Muscle man, Recruitment Time: 78 → 30",
-        "Marksman, Recruitment Time: 78 → 30"
+        "Muscle man, Recruitment time: 1 min 18 s → 30 s",
+        "Marksman, Recruitment time: 1 min 18 s → 30 s"
       ],
       "hiddenLines": 0
     }
@@ -646,5 +1522,10 @@
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Messages/MessageIcons/CastleMessageIconsAllianceBattlegroundJade/CastleMessageIconsAllianceBattlegroundJade--1791296308086.png"
     }
   ],
+  "cover": {
+    "background": null,
+    "figure": "factionhuntertentbuildinglevel5"
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }

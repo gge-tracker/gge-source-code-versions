@@ -23,7 +23,8 @@
     "headline": "New event: Raidboss Shop Event",
     "points": [
       {
-        "text": "New event: Raidboss Shop Event",
+        "title": "Raidboss Shop Event",
+        "text": "",
         "factIds": [
           "event:new:138"
         ],
@@ -31,7 +32,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "6 build items with new levels. Anniversary Hall of Legends (level 4); Food production build item (levels 5 to 10)",
+        "title": "Build items with new levels",
+        "text": "",
         "factIds": [
           "build-item:levels"
         ],
@@ -39,7 +41,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "Rift Armor of Yoshiro changed. added +5% attack strength for beef units when attacking against Samurai; removed -45% of zombie infection rate on wall area",
+        "title": "Rift Armor of Yoshiro",
+        "text": "",
         "factIds": [
           "equipment_sets:changed:rift-armor-of-yoshiro"
         ],
@@ -47,7 +50,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "Rift Regalia of the Eastern Raiders changed. added +5% attack strength for beef units when attacking against Nomads; removed -45% of zombie infection rate on wall area",
+        "title": "Rift Regalia of the Eastern Raiders",
+        "text": "",
         "factIds": [
           "equipment_sets:changed:rift-regalia-of-the-eastern-raiders"
         ],
@@ -55,7 +59,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "7 new build items. Anniversary Military District (level 4); Anniversary Cattle Farm (level 4)",
+        "title": "New build items",
+        "text": "",
         "factIds": [
           "build-item:new"
         ],
@@ -63,7 +68,8 @@
         "officialStatus": "unchecked"
       },
       {
-        "text": "16 new decorations. Exalted Green Fireworks Spire; Exalted Red Fireworks Spire",
+        "title": "New decorations",
+        "text": "",
         "factIds": [
           "decoration:new"
         ],
@@ -78,7 +84,21 @@
       "area": "Events",
       "kind": "new",
       "title": "New event: Raidboss Shop Event",
+      "name": "Raidboss Shop Event",
       "weight": 100,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "70"
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -87,9 +107,233 @@
       "area": "Build items",
       "kind": "new",
       "title": "6 build items with new levels",
+      "name": "Build items with new levels",
       "weight": 80,
+      "isMinor": false,
+      "art": "legendtemplebuildinganniversaryhol2",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Anniversary Hall of Legends",
+            "lead": "+30% strength in courtyard when attacking",
+            "effects": [
+              "+30% strength in courtyard when attacking",
+              "+25% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "What cherished memories and long-kept secrets might be uncovered within this commemorative hall…",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendtemplebuildinganniversaryhol2",
+            "note": "Legendary",
+            "art": "constructionitemanniversaryhol2"
+          },
+          {
+            "name": "Food production build item",
+            "lead": "+1,250 food production per hour",
+            "effects": [
+              "+1,250 food production per hour",
+              "+2,300 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 5"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 5,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 5 to 10",
+            "art": "constructionitemanniversarytradedistrictprimary"
+          },
+          {
+            "name": "Relic mead production build item",
+            "lead": "+12,500 mead production per hour",
+            "effects": [
+              "+12,500 mead production per hour",
+              "+2,300 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 5"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 5,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 5 to 10",
+            "art": "constructionitemanniversarytradedistrictsecondary"
+          },
+          {
+            "name": "Wall capacity build item",
+            "lead": "+640 unit limit on the wall",
+            "effects": [
+              "+640 unit limit on the wall",
+              "+10% range unit strength when attacking",
+              "+10% melee unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 41"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 41,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Level 41",
+            "art": "constructionitemkeepunitwallcount"
+          },
+          {
+            "name": "Base food production build item",
+            "lead": "+501 food production bonus",
+            "effects": [
+              "+501 food production bonus",
+              "+501 mead production bonus",
+              "+3,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 46"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 46,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Level 46",
+            "art": "constructionitemfoodproduction"
+          },
+          {
+            "name": "Food storage build item",
+            "lead": "+80,000 food storage capacity in the castle where the equipped castellan is stationed",
+            "effects": [
+              "+80,000 food storage capacity in the castle where the equipped castellan is stationed",
+              "+250,000 mead storage capacity in the castle where the equipped castellan is stationed",
+              "+3,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 41"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 41,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Level 41",
+            "art": "constructionitembakerystorage"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Anniversary Hall of Legends (level 4)",
+        "Anniversary Hall of LegendsLegendary",
         "Food production build item (levels 5 to 10)",
         "Relic mead production build item (levels 5 to 10)",
         "Wall capacity build item (level 41)",
@@ -103,7 +347,120 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Rift Armor of Yoshiro changed",
+      "name": "Rift Armor of Yoshiro",
       "weight": 70,
+      "isMinor": false,
+      "art": "itemunique431",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Attack strength for beef units when attacking against Samurai",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate on wall area",
+            "note": null,
+            "art": null,
+            "before": "-45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Attack strength for beef units when attacking against Samurai",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate for melee units",
+            "note": null,
+            "art": null,
+            "before": "-45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Attack strength for mead units when attacking against Samurai",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate for ranged units",
+            "note": null,
+            "art": null,
+            "before": "-45% to -45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Attack strength for mead units when attacking against Samurai",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate on courtyard area",
+            "note": null,
+            "art": null,
+            "before": "-45% to -45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead ranged units for final assault against Samurai",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+330",
+            "trend": "better"
+          },
+          {
+            "label": "Gate reduction in the Rift Raid Event",
+            "note": null,
+            "art": null,
+            "before": "+300% to +300%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead ranged units for final assault against Samurai",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+330",
+            "trend": "better"
+          },
+          {
+            "label": "Mead ranged units for final assault against Samurai",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+340",
+            "trend": "better"
+          },
+          {
+            "label": "Additional wave(s) against Samurai",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+1",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "added +5% attack strength for beef units when attacking against Samurai",
         "removed -45% of zombie infection rate on wall area",
@@ -123,7 +480,120 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Rift Regalia of the Eastern Raiders changed",
+      "name": "Rift Regalia of the Eastern Raiders",
       "weight": 70,
+      "isMinor": false,
+      "art": "itemunique607",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Attack strength for beef units when attacking against Nomads",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate on wall area",
+            "note": null,
+            "art": null,
+            "before": "-45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Attack strength for beef units when attacking against Nomads",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate for melee units",
+            "note": null,
+            "art": null,
+            "before": "-45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Attack strength for mead units when attacking against Nomads",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate for ranged units",
+            "note": null,
+            "art": null,
+            "before": "-45% to -45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Attack strength for mead units when attacking against Nomads",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate on courtyard area",
+            "note": null,
+            "art": null,
+            "before": "-45% to -45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead ranged units for final assault against Nomads",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+330",
+            "trend": "better"
+          },
+          {
+            "label": "Gate reduction in the Rift Raid Event",
+            "note": null,
+            "art": null,
+            "before": "+300% to +300%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead ranged units for final assault against Nomads",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+330",
+            "trend": "better"
+          },
+          {
+            "label": "Mead ranged units for final assault against Nomads",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+340",
+            "trend": "better"
+          },
+          {
+            "label": "Additional wave(s) against Nomads",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+1",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "added +5% attack strength for beef units when attacking against Nomads",
         "removed -45% of zombie infection rate on wall area",
@@ -143,7 +613,120 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Rift Relics of the House of Gerbrandt changed",
+      "name": "Rift Relics of the House of Gerbrandt",
       "weight": 70,
+      "isMinor": false,
+      "art": "itemunique553",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Attack strength for beef units when attacking against Berimond",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate on wall area",
+            "note": null,
+            "art": null,
+            "before": "-45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Attack strength for beef units when attacking against Berimond",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate for melee units",
+            "note": null,
+            "art": null,
+            "before": "-45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Attack strength for mead units when attacking against Berimond",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate for ranged units",
+            "note": null,
+            "art": null,
+            "before": "-45% to -45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Attack strength for mead units when attacking against Berimond",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate on courtyard area",
+            "note": null,
+            "art": null,
+            "before": "-45% to -45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead ranged units for final assault against Berimond",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+330",
+            "trend": "better"
+          },
+          {
+            "label": "Gate reduction in the Rift Raid Event",
+            "note": null,
+            "art": null,
+            "before": "+300% to +300%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead ranged units for final assault against Berimond",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+330",
+            "trend": "better"
+          },
+          {
+            "label": "Mead ranged units for final assault against Berimond",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+340",
+            "trend": "better"
+          },
+          {
+            "label": "Additional wave(s) against Berimond",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+1",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "added +5% attack strength for beef units when attacking against Berimond",
         "removed -45% of zombie infection rate on wall area",
@@ -163,7 +746,120 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Rift Treasures of the Bloodcrow Caesar changed",
+      "name": "Rift Treasures of the Bloodcrow Caesar",
       "weight": 70,
+      "isMinor": false,
+      "art": "itemunique379",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Attack strength for beef units when attacking against Bloodcrow",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate on wall area",
+            "note": null,
+            "art": null,
+            "before": "-45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Attack strength for beef units when attacking against Bloodcrow",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate for melee units",
+            "note": null,
+            "art": null,
+            "before": "-45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Attack strength for mead units when attacking against Bloodcrow",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate for ranged units",
+            "note": null,
+            "art": null,
+            "before": "-45% to -45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Attack strength for mead units when attacking against Bloodcrow",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Of zombie infection rate on courtyard area",
+            "note": null,
+            "art": null,
+            "before": "-45% to -45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead ranged units for final assault against Bloodcrow",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+330",
+            "trend": "better"
+          },
+          {
+            "label": "Gate reduction in the Rift Raid Event",
+            "note": null,
+            "art": null,
+            "before": "+300% to +300%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead ranged units for final assault against Bloodcrow",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+330",
+            "trend": "better"
+          },
+          {
+            "label": "Mead ranged units for final assault against Bloodcrow",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+340",
+            "trend": "better"
+          },
+          {
+            "label": "Additional wave(s) against Bloodcrow",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+1",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "added +5% attack strength for beef units when attacking against Bloodcrow",
         "removed -45% of zombie infection rate on wall area",
@@ -183,15 +879,243 @@
       "area": "Build items",
       "kind": "new",
       "title": "7 new build items",
+      "name": "New build items",
       "weight": 65,
+      "isMinor": false,
+      "art": "militarydistrictbuildinganniversarymilitarydistrict",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Anniversary Military District",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Banners and garlands drape the mustering yard as troops parade in their finest, turning the day's drills into a proud anniversary spectacle.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "militarydistrictbuildinganniversarymilitarydistrict",
+            "note": "Legendary",
+            "art": "constructionitemanniversarymilitarydistrict"
+          },
+          {
+            "name": "Anniversary Cattle Farm",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The herds wear ribboned garlands and the pastures hum with festivity, every stall decked out to honour the realm's proud anniversary.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "cattlefarmbuildinganniversarycattlefarm",
+            "note": "Legendary",
+            "art": "constructionitemanniversarycattlefarm"
+          },
+          {
+            "name": "Anniversary Granary",
+            "lead": "+5,000 honey production per hour",
+            "effects": [
+              "+5,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Sheaves are bound with golden ribbon and the stores overflow, a bountiful tribute to years of harvest and celebration.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildinganniversarygranary",
+            "note": "Legendary",
+            "art": "constructionitemanniversarygranary"
+          },
+          {
+            "name": "Anniversary Tavern",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Music, laughter and overflowing tankards fill the hall as the realm gathers to toast another year of glory.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildinganniversarytavern",
+            "note": "Legendary",
+            "art": "constructionitemanniversarytavern"
+          },
+          {
+            "name": "Anniversary Stables",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Steeds are groomed and bedecked in festive tack, prancing proudly through an anniversary worthy of champions.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildinganniversarystables",
+            "note": "Legendary",
+            "art": "constructionitemanniversarystables"
+          },
+          {
+            "name": "Anniversary Barracks",
+            "lead": "+350% recruitment speed",
+            "effects": [
+              "+350% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Polished arms gleam beneath celebratory banners as the garrison stands tall for the realm's grand anniversary.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildinganniversarybarracks",
+            "note": "Legendary",
+            "art": "constructionitemanniversarybarracks"
+          },
+          {
+            "name": "Anniversary Keep",
+            "lead": "+5% food production increase",
+            "effects": [
+              "+5% food production increase",
+              "+7,500 honey production per hour",
+              "+25,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "15 days"
+              }
+            ],
+            "text": "Fifteen years of the Great Empire deserve a keep worthy of the occasion: golden banners crown the towers and the courtyard glows with lanterns for the grand jubilee.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildinganniversarykeep15",
+            "note": "Legendary",
+            "art": "constructionitemanniversarykeep15"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Anniversary Military District (level 4)",
-        "Anniversary Cattle Farm (level 4)",
-        "Anniversary Granary (level 4)",
-        "Anniversary Tavern (level 4)",
-        "Anniversary Stables (level 4)",
-        "Anniversary Barracks (level 4)",
-        "Anniversary Keep (level 4)"
+        "Anniversary Military DistrictLegendary",
+        "Anniversary Cattle FarmLegendary",
+        "Anniversary GranaryLegendary",
+        "Anniversary TavernLegendary",
+        "Anniversary StablesLegendary",
+        "Anniversary BarracksLegendary",
+        "Anniversary KeepLegendary"
       ],
       "hiddenLines": 0
     },
@@ -200,7 +1124,453 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "16 new decorations",
+      "name": "New decorations",
       "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreenfireworksspire",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Green Fireworks Spire",
+            "lead": "+412,500 mead production per hour",
+            "effects": [
+              "+412,500 mead production per hour",
+              "+41,250 food production per hour",
+              "+41,250 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenfireworksspire"
+          },
+          {
+            "name": "Exalted Red Fireworks Spire",
+            "lead": "+131,250 to troop capacity in courtyard defense",
+            "effects": [
+              "+131,250 to troop capacity in courtyard defense",
+              "+120% to troop capacity on wall defense",
+              "+99% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredfireworksspire"
+          },
+          {
+            "name": "Exalted Purple Fireworks Spire",
+            "lead": "+3,375% recruitment speed",
+            "effects": [
+              "+3,375% recruitment speed",
+              "+336% bonus production speed for all tools",
+              "+15% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplefireworksspire"
+          },
+          {
+            "name": "Exalted Green Garden Spire",
+            "lead": "+206,250 mead production per hour",
+            "effects": [
+              "+206,250 mead production per hour",
+              "+20,625 food production per hour",
+              "+20,625 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "34,500"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreengardenspire"
+          },
+          {
+            "name": "Exalted Red Garden Spire",
+            "lead": "+65,625 to troop capacity in courtyard defense",
+            "effects": [
+              "+65,625 to troop capacity in courtyard defense",
+              "+60% to troop capacity on wall defense",
+              "+49% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "34,500"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredgardenspire"
+          },
+          {
+            "name": "Exalted Purple Garden Spire",
+            "lead": "+1,687% recruitment speed",
+            "effects": [
+              "+1,687% recruitment speed",
+              "+168% bonus production speed for all tools",
+              "+7% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "34,500"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplegardenspire"
+          },
+          {
+            "name": "Exalted Green Triumphal Arch",
+            "lead": "+100,000 beef production per hour",
+            "effects": [
+              "+100,000 beef production per hour",
+              "+250,000 beef storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "20,000"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreentriumphalarch"
+          },
+          {
+            "name": "Exalted Red Vintage Pavilion",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredvintagepavilion"
+          },
+          {
+            "name": "Exalted Purple Vintage Pavilion",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplevintagepavilion"
+          },
+          {
+            "name": "Exalted Green Vintage Pavilion",
+            "lead": "+200 honey production per hour",
+            "effects": [
+              "+200 honey production per hour",
+              "+1,500 castle's honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedgreenvintagepavilion"
+          },
+          {
+            "name": "Exalted Green Sweet Surprise Cake",
+            "lead": "+1,875 food production per hour",
+            "effects": [
+              "+1,875 food production per hour",
+              "+1,875 honey production per hour",
+              "+18,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreensweetsurprisecake"
+          },
+          {
+            "name": "The Once and Future Kings",
+            "lead": "+4,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,000"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingonceandfuturekings"
+          },
+          {
+            "name": "Anniversary Gateway",
+            "lead": "+4,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,000"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversarygateway"
+          },
+          {
+            "name": "Exalted Red Anniversary Gateway",
+            "lead": "+5% combat strength when defending the courtyard",
+            "effects": [
+              "+5% combat strength when defending the courtyard",
+              "+5,000 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredanniversarygateway"
+          },
+          {
+            "name": "Exalted Green Anniversary Gateway",
+            "lead": "+2,500 food production per hour",
+            "effects": [
+              "+2,500 food production per hour",
+              "+2,500 honey production per hour",
+              "+25,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenanniversarygateway"
+          },
+          {
+            "name": "Exalted Purple Anniversary Gateway",
+            "lead": "+15% bonus production speed for all tools",
+            "effects": [
+              "+15% bonus production speed for all tools",
+              "+150% recruitment speed",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleanniversarygateway"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Exalted Green Fireworks Spire",
         "Exalted Red Fireworks Spire",
@@ -226,10 +1596,199 @@
       "area": "Chests",
       "kind": "new",
       "title": "2 new chest reward pools",
+      "name": "New chest reward pools",
       "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidleanniversarygacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Anniversary chest: Commander",
+            "items": {
+              "title": "Rarest rewards, pull 77+",
+              "list": [
+                {
+                  "name": "Anniversary Barracks",
+                  "art": "barracksbuildinganniversarybarracks",
+                  "detail": "0.49%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "0.63%"
+                },
+                {
+                  "name": "Festive Cake",
+                  "art": "itemunique1313",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Anniversary Party Badge",
+                  "art": "itemunique925",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Festive Chest",
+                  "art": "itemunique1312",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Confetti cannon",
+                  "art": "itemunique1195",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Anniversary Tavern",
+                  "art": "tavernbuildinganniversarytavern",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Heartstone",
+                  "art": "itemgemunique498",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Oathshard",
+                  "art": "itemgemunique499",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Valorplate",
+                  "art": "itemgemunique500",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Knightseal",
+                  "art": "itemgemunique501",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Sasaki's Offering to Beatrice",
+                  "art": "collectablecurrencysasakitoken",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Helmet",
+                  "art": "itemunique1471",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Armor",
+                  "art": "itemunique1472",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Mace",
+                  "art": "itemunique1473",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Artifact",
+                  "art": "itemunique1474",
+                  "detail": "0.89%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidleanniversarygacha"
+          },
+          {
+            "name": "Anniversary chest: Castellan",
+            "items": {
+              "title": "Rarest rewards, pull 77+",
+              "list": [
+                {
+                  "name": "Stalwart Marshal",
+                  "art": "itemunique1542",
+                  "detail": "0.01%"
+                },
+                {
+                  "name": "Stalwart Champion",
+                  "art": "itemunique1537",
+                  "detail": "0.44%"
+                },
+                {
+                  "name": "Anniversary Barracks",
+                  "art": "barracksbuildinganniversarybarracks",
+                  "detail": "0.49%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "0.63%"
+                },
+                {
+                  "name": "Festive Cake",
+                  "art": "itemunique1313",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Anniversary Party Badge",
+                  "art": "itemunique925",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Festive Chest",
+                  "art": "itemunique1312",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Confetti cannon",
+                  "art": "itemunique1195",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Anniversary Tavern",
+                  "art": "tavernbuildinganniversarytavern",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Stalwart Heartstone",
+                  "art": "itemgemunique522",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Stalwart Oathshard",
+                  "art": "itemgemunique523",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Stalwart Valorplate",
+                  "art": "itemgemunique524",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Stalwart Knightseal",
+                  "art": "itemgemunique525",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Sasaki's Offering to Beatrice",
+                  "art": "collectablecurrencysasakitoken",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Stalwart Helmet",
+                  "art": "itemunique1538",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Stalwart Armor",
+                  "art": "itemunique1539",
+                  "detail": "0.89%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidleanniversarygacha"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Anniversary Gacha 26 - Commander",
-        "Anniversary Gacha 26 - Castellan"
+        "Anniversary chest: Commander",
+        "Anniversary chest: Castellan"
       ],
       "hiddenLines": 0
     },
@@ -238,7 +1797,12 @@
       "area": "Mechanics",
       "kind": "new",
       "title": "72 new effects",
+      "name": "New effects",
       "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Wall protection of Nomads",
         "Gate protection of Nomads",
@@ -264,23 +1828,583 @@
       "hiddenLines": 52
     },
     {
-      "id": "castle-look:new",
-      "area": "Buildings and decorations",
+      "id": "look:new:castellan",
+      "area": "Equipment",
       "kind": "new",
-      "title": "2 new castle looks",
+      "title": "New castellan look: Anniversary Warden's Bulwark",
+      "name": "New castellan look",
       "weight": 50,
-      "lines": [
-        "Anniversary War Aegis",
-        "Anniversary Warden Bulwark"
-      ],
+      "isMinor": false,
+      "art": "castlemapobjectspecialanniversarywardenbulwark",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Anniversary Warden's Bulwark",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialanniversarywardenbulwark"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Anniversary War Aegis",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1587",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Anniversary War Aegis",
+            "lead": "+8 additional wave(s)",
+            "effects": [
+              "+8 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1587"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
       "hiddenLines": 0
     },
     {
       "id": "equipment:new",
       "area": "Equipment",
       "kind": "new",
-      "title": "24 new equipment pieces and gems",
+      "title": "22 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
       "weight": 45,
+      "isMinor": false,
+      "art": "itemunique607",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Lamellar armor of the Eastern Raiders",
+            "lead": "-140% wall protection of Nomads",
+            "effects": [
+              "-140% wall protection of Nomads",
+              "-140% gate protection of Nomads",
+              "-90% moat protection of Nomads"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique607"
+          },
+          {
+            "name": "Blade of the Eastern Raiders",
+            "lead": "-140% wall protection of Nomads",
+            "effects": [
+              "-140% wall protection of Nomads",
+              "-140% gate protection of Nomads",
+              "-90% moat protection of Nomads"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique608"
+          },
+          {
+            "name": "Toortsog of the Eastern Raiders",
+            "lead": "+10% combat strength of units when attacking the front, Nomads only",
+            "effects": [
+              "+10% combat strength of units when attacking the front, Nomads only",
+              "+10% combat strength of units when attacking flanks, Nomads only",
+              "+50% resources plundered when looting against Nomads"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique609"
+          },
+          {
+            "name": "Tablet of the Warlord",
+            "lead": "+10% combat strength of units when attacking the front, Nomads only",
+            "effects": [
+              "+10% combat strength of units when attacking the front, Nomads only",
+              "+10% combat strength of units when attacking flanks, Nomads only",
+              "+50% resources plundered when looting against Nomads"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique610"
+          },
+          {
+            "name": "9 piece ARE set Nomad",
+            "lead": "+50% resources plundered when looting against Nomads",
+            "effects": [
+              "+50% resources plundered when looting against Nomads",
+              "+12% army return travel speed",
+              "+50% army travel speed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Muramasa dou",
+            "lead": "-140% wall protection of Samurai",
+            "effects": [
+              "-140% wall protection of Samurai",
+              "-140% gate protection of Samurai",
+              "-90% moat protection of Samurai"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique431"
+          },
+          {
+            "name": "Sai of Yoshiro",
+            "lead": "-140% wall protection of Samurai",
+            "effects": [
+              "-140% wall protection of Samurai",
+              "-140% gate protection of Samurai",
+              "-90% moat protection of Samurai"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique432"
+          },
+          {
+            "name": "Ornamental Kabuto of the Muramasa",
+            "lead": "+10% combat strength of units when attacking the front, Samurai only",
+            "effects": [
+              "+10% combat strength of units when attacking the front, Samurai only",
+              "+10% combat strength of units when attacking flanks, Samurai only",
+              "+50% resources plundered when looting against Samurai"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique433"
+          },
+          {
+            "name": "Face of Okami",
+            "lead": "+10% combat strength of units when attacking the front, Samurai only",
+            "effects": [
+              "+10% combat strength of units when attacking the front, Samurai only",
+              "+10% combat strength of units when attacking flanks, Samurai only",
+              "+50% resources plundered when looting against Samurai"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique434"
+          },
+          {
+            "name": "9 piece ARE set Samurai",
+            "lead": "+120% resources plundered when looting against Samurai",
+            "effects": [
+              "+120% resources plundered when looting against Samurai",
+              "+12% army return travel speed",
+              "+50% army travel speed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Breastplate of the Golden Lion",
+            "lead": "-140% wall protection of Berimond",
+            "effects": [
+              "-140% wall protection of Berimond",
+              "-140% gate protection of Berimond",
+              "-90% moat protection of Berimond"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique553"
+          },
+          {
+            "name": "Blade of Gerbrandt",
+            "lead": "-140% wall protection of Berimond",
+            "effects": [
+              "-140% wall protection of Berimond",
+              "-140% gate protection of Berimond",
+              "-90% moat protection of Berimond"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique554"
+          },
+          {
+            "name": "Helmet of the Golden Lion",
+            "lead": "+10% combat strength of units when attacking the front, Berimond only",
+            "effects": [
+              "+10% combat strength of units when attacking the front, Berimond only",
+              "+10% combat strength of units when attacking flanks, Berimond only",
+              "+50% resources plundered when looting against Berimond"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique555"
+          },
+          {
+            "name": "Crown of the wilderness",
+            "lead": "+10% combat strength of units when attacking the front, Berimond only",
+            "effects": [
+              "+10% combat strength of units when attacking the front, Berimond only",
+              "+10% combat strength of units when attacking flanks, Berimond only",
+              "+50% resources plundered when looting against Berimond"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique556"
+          },
+          {
+            "name": "9 piece ARE set Berimond",
+            "lead": "+120% resources plundered when looting against Berimond",
+            "effects": [
+              "+120% resources plundered when looting against Berimond",
+              "+12% army return travel speed",
+              "+50% army travel speed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Blood gilded breastplate",
+            "lead": "-140% wall protection of Bloodcrow",
+            "effects": [
+              "-140% wall protection of Bloodcrow",
+              "-140% gate protection of Bloodcrow",
+              "-90% moat protection of Bloodcrow"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique379"
+          },
+          {
+            "name": "Crow mace",
+            "lead": "-140% wall protection of Bloodcrow",
+            "effects": [
+              "-140% wall protection of Bloodcrow",
+              "-140% gate protection of Bloodcrow",
+              "-90% moat protection of Bloodcrow"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique380"
+          },
+          {
+            "name": "Blood winged galea",
+            "lead": "+10% combat strength of units when attacking the front, Bloodcrow only",
+            "effects": [
+              "+10% combat strength of units when attacking the front, Bloodcrow only",
+              "+10% combat strength of units when attacking flanks, Bloodcrow only",
+              "+50% resources plundered when looting against Bloodcrow"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique381"
+          },
+          {
+            "name": "Talon of fate",
+            "lead": "+10% combat strength of units when attacking the front, Bloodcrow only",
+            "effects": [
+              "+10% combat strength of units when attacking the front, Bloodcrow only",
+              "+10% combat strength of units when attacking flanks, Bloodcrow only",
+              "+50% resources plundered when looting against Bloodcrow"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique382"
+          },
+          {
+            "name": "9 piece ARE set Glory",
+            "lead": "+120% resources plundered when looting against Bloodcrow",
+            "effects": [
+              "+120% resources plundered when looting against Bloodcrow",
+              "+12% army return travel speed",
+              "+50% army travel speed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Festive Chest",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1312"
+          },
+          {
+            "name": "Festive Cake",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1313"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Lamellar armor of the Eastern Raiders",
         "Blade of the Eastern Raiders",
@@ -303,14 +2427,19 @@
         "Talon of fate",
         "9 piece ARE set Glory"
       ],
-      "hiddenLines": 4
+      "hiddenLines": 2
     },
     {
       "id": "shop:new",
       "area": "Shops",
       "kind": "new",
       "title": "Shops with new offers: Gacha Recycling (1 offer)",
+      "name": "Shops with new offers",
       "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -318,8 +2447,13 @@
       "id": "gems:bulk:effects-sellc1-sellriftshard",
       "area": "Equipment",
       "kind": "changed",
-      "title": "16 gems changed: Effects, Sell C1, Sell Rift Shard",
+      "title": "16 gems changed: Effects, Sale price (coins), Sale price (Rift Shards)",
+      "name": "16 gems changed: Effects, Sale price (coins), Sale price (Rift Shards)",
       "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Rift Khan stone, added +120% melee unit strength when attacking Nomads",
         "Rift Khan stone, added +120% range unit strength when attacking Nomads",
@@ -327,15 +2461,15 @@
         "Rift Khan stone, removed -5% of zombie infection rate on wall area",
         "Rift Khan stone, removed +75% front attack combat strength in the Rift Raid Event",
         "Rift Khan stone, removed +75% flank attack combat strength in the Rift Raid Event",
-        "Rift Khan stone, Sell C1: 48 → none",
-        "Rift Khan stone, Sell Rift Shard: none → 30",
+        "Rift Khan stone, Sale price (coins): 48 → none",
+        "Rift Khan stone, Sale price (Rift Shards): none → 30",
         "Cross of the riftborne Khan, added +120% melee unit strength when attacking Nomads",
         "Cross of the riftborne Khan, added +120% range unit strength when attacking Nomads",
         "Cross of the riftborne Khan, added +110% strength in courtyard when attacking Nomads",
         "Cross of the riftborne Khan, removed -5% of zombie infection rate for melee units",
         "Cross of the riftborne Khan, removed +75% melee units attack strength in the Rift Raid Event",
-        "Cross of the riftborne Khan, Sell C1: 48 → none",
-        "Cross of the riftborne Khan, Sell Rift Shard: none → 30",
+        "Cross of the riftborne Khan, Sale price (coins): 48 → none",
+        "Cross of the riftborne Khan, Sale price (Rift Shards): none → 30",
         "Wrath of the steppe, added +65% flank unit limit when attacking Nomads",
         "Wrath of the steppe, added +65% unit limit on the front attacking Nomads",
         "Wrath of the steppe, added +10% combat strength when attacking Nomads",
@@ -349,9 +2483,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Empire's defender - year 15 changed",
+      "name": "Empire's defender - year 15",
       "weight": 20,
+      "isMinor": true,
+      "art": "decobuildinganniversary15year",
+      "view": null,
+      "about": null,
       "lines": [
-        "Level 1, Initial Fusion Level: 980 → 1,080"
+        "Level 1, Fusion level: 980 → 1,080"
       ],
       "hiddenLines": 0
     },
@@ -360,7 +2499,12 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Donation item changed",
+      "name": "Donation item",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Ratio: 12 → 15",
         "Max Point Limit: 575 → 570",
@@ -390,7 +2534,12 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Donation reward changed",
+      "name": "Donation reward",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Min Points: 550 → 555",
         "Min Points: 800 → 805",
@@ -420,21 +2569,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Chance of finding more powerful equipment changed",
+      "name": "Chance of finding more powerful equipment",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Is Pv P Fight: 0 → none",
-        "Is Pv E Fight: none → 1"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "effects:changed:gate-protection-in-the-rift-raid-event",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Gate protection in the Rift Raid Event changed",
-      "weight": 20,
-      "lines": [
-        "Is Pv P Fight: 0 → none"
+        "Works against NPC targets: no → yes"
       ],
       "hiddenLines": 0
     },
@@ -443,86 +2585,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Heritage when attacking enemy castle lords changed",
+      "name": "Heritage when attacking enemy castle lords",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Is Pv P Fight: none → 1"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "effects:changed:mead-production-increase-in-castle",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Mead production increase in castle changed",
-      "weight": 20,
-      "lines": [
-        "Is Pv P Fight: 0 → none"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "effects:changed:public-order-bonus",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Public order bonus changed",
-      "weight": 20,
-      "lines": [
-        "Is Pv P Fight: 0 → none"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "effects:changed:resources-plundered-when-looting",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Resources plundered when looting changed",
-      "weight": 20,
-      "lines": [
-        "Is Pv P Fight: 0 → none"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "effects:changed:unboosted-beef-production-per-hour",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Unboosted beef production per hour changed",
-      "weight": 20,
-      "lines": [
-        "Is Pv P Fight: 0 → none"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "effects:changed:unboosted-food-production-per-hour",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Unboosted food production per hour changed",
-      "weight": 20,
-      "lines": [
-        "Is Pv P Fight: 0 → none"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "effects:changed:unboosted-mead-production-per-hour",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Unboosted mead production per hour changed",
-      "weight": 20,
-      "lines": [
-        "Is Pv P Fight: 0 → none"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "effects:changed:wall-protection-in-the-rift-raid-event",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Wall protection in the Rift Raid Event changed",
-      "weight": 20,
-      "lines": [
-        "Is Pv P Fight: 0 → none"
+        "Works against players: no → yes"
       ],
       "hiddenLines": 0
     },
@@ -531,39 +2601,68 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Quest changed",
+      "name": "Quest",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
       "lines": [
-        "Conditions changed"
+        "Conditions: openLootBox+2+38 → openLootBox+1+38",
+        "Conditions: consumeTool+4000+12|586 → consumeTool+6000+12|586",
+        "Conditions: consumeTool+4000+13|586 → consumeTool+6000+13|586",
+        "Conditions: consumeTool+4000+14|586 → consumeTool+6000+14|586",
+        "Conditions: consumeTool+4000+15|586 → consumeTool+6000+15|586",
+        "Conditions: consumeTool+2250+12|592 → consumeTool+3500+12|592",
+        "Conditions: consumeTool+2250+13|592 → consumeTool+3500+13|592",
+        "Conditions: consumeTool+2250+14|592 → consumeTool+3500+14|592",
+        "Conditions: consumeTool+2250+15|592 → consumeTool+3500+15|592",
+        "Conditions: obtainRiftPointsWall+13000+11 → obtainRiftPointsWall+14000+11",
+        "Conditions: obtainRiftPointsWall+14000+12 → obtainRiftPointsWall+15000+12",
+        "Conditions: obtainRiftPointsWall+14000+13 → obtainRiftPointsWall+15000+13",
+        "Conditions: obtainRiftPointsWall+14000+14 → obtainRiftPointsWall+15000+14",
+        "Conditions: obtainRiftPointsWall+14000+15 → obtainRiftPointsWall+15000+15",
+        "Conditions: obtainRiftPointsCourtyard+12000+10 → obtainRiftPointsCourtyard+13000+10",
+        "Conditions: obtainRiftPointsCourtyard+13000+11 → obtainRiftPointsCourtyard+15000+11",
+        "Conditions: obtainRiftPointsCourtyard+14000+12 → obtainRiftPointsCourtyard+17000+12",
+        "Conditions: obtainRiftPointsCourtyard+14000+13 → obtainRiftPointsCourtyard+17000+13",
+        "Conditions: obtainRiftPointsCourtyard+14000+14 → obtainRiftPointsCourtyard+17000+14",
+        "Conditions: obtainRiftPointsCourtyard+14000+15 → obtainRiftPointsCourtyard+17000+15"
       ],
-      "hiddenLines": 0
+      "hiddenLines": 71
     },
     {
-      "id": "raidBossLevels:changed:raid-boss-level",
+      "id": "raidBossLevels:changed:rift-raid-boss-levels",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Raid boss level changed",
+      "title": "Rift Raid boss levels changed",
+      "name": "Rift Raid boss levels",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "Level 2, Min Points For Boss Rewards: 1,500 → 600",
-        "Level 3, Min Points For Boss Rewards: 3,200 → 900",
-        "Level 4, Min Points For Boss Rewards: 6,000 → 1,200",
-        "Level 5, Min Points For Boss Rewards: 8,500 → 1,500",
-        "Level 6, Min Points For Boss Rewards: 10,000 → 1,800",
-        "Level 7, Min Points For Boss Rewards: 10,000 → 2,100",
-        "Level 8, Min Points For Boss Rewards: 10,000 → 2,400",
-        "Level 9, Min Points For Boss Rewards: 11,000 → 2,700",
-        "Level 10, Min Points For Boss Rewards: 13,000 → 3,000",
-        "Level 11, Min Points For Boss Rewards: 13,000 → 3,300",
-        "Level 12, Min Points For Boss Rewards: 13,000 → 3,600",
-        "Level 13, Min Points For Boss Rewards: 13,000 → 3,900",
-        "Level 14, Min Points For Boss Rewards: 13,000 → 4,200",
-        "Level 15, Min Points For Boss Rewards: 13,000 → 4,500",
-        "Level 16, Min Points For Boss Rewards: 13,000 → 4,800",
-        "Level 17, Min Points For Boss Rewards: 13,000 → 5,100",
-        "Level 18, Min Points For Boss Rewards: 13,000 → 5,400",
-        "Level 19, Min Points For Boss Rewards: 13,000 → 5,700",
-        "Level 20, Min Points For Boss Rewards: 13,000 → 6,000",
-        "Level 1, Min Points For Boss Rewards: 450 → 300"
+        "Level 2, Points needed for the boss rewards: 1,500 → 600",
+        "Level 3, Points needed for the boss rewards: 3,200 → 900",
+        "Level 4, Points needed for the boss rewards: 6,000 → 1,200",
+        "Level 5, Points needed for the boss rewards: 8,500 → 1,500",
+        "Level 6, Points needed for the boss rewards: 10,000 → 1,800",
+        "Level 7, Points needed for the boss rewards: 10,000 → 2,100",
+        "Level 8, Points needed for the boss rewards: 10,000 → 2,400",
+        "Level 9, Points needed for the boss rewards: 11,000 → 2,700",
+        "Level 10, Points needed for the boss rewards: 13,000 → 3,000",
+        "Level 11, Points needed for the boss rewards: 13,000 → 3,300",
+        "Level 12, Points needed for the boss rewards: 13,000 → 3,600",
+        "Level 13, Points needed for the boss rewards: 13,000 → 3,900",
+        "Level 14, Points needed for the boss rewards: 13,000 → 4,200",
+        "Level 15, Points needed for the boss rewards: 13,000 → 4,500",
+        "Level 16, Points needed for the boss rewards: 13,000 → 4,800",
+        "Level 17, Points needed for the boss rewards: 13,000 → 5,100",
+        "Level 18, Points needed for the boss rewards: 13,000 → 5,400",
+        "Level 19, Points needed for the boss rewards: 13,000 → 5,700",
+        "Level 20, Points needed for the boss rewards: 13,000 → 6,000",
+        "Level 1, Points needed for the boss rewards: 450 → 300"
       ],
       "hiddenLines": 18
     },
@@ -572,9 +2671,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Bronze Obsidian Siege Shield changed",
+      "name": "Bronze Obsidian Siege Shield",
       "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitarelegendarydragonweakeningtoolrangedweak",
+      "view": null,
+      "about": null,
       "lines": [
-        "Delete Tool After Battle: 1 → 2"
+        "Used up after a battle: 1 → 2"
       ],
       "hiddenLines": 0
     },
@@ -583,9 +2687,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Bronze Obsidian Weighted Net changed",
+      "name": "Bronze Obsidian Weighted Net",
       "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitarelegendarydragonweakeningtoolmeleeweak",
+      "view": null,
+      "about": null,
       "lines": [
-        "Delete Tool After Battle: 1 → 2"
+        "Used up after a battle: 1 → 2"
       ],
       "hiddenLines": 0
     },
@@ -594,9 +2703,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Gold Obsidian Siege Shield changed",
+      "name": "Gold Obsidian Siege Shield",
       "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitarelegendarydragonweakeningtoolrangedstrong",
+      "view": null,
+      "about": null,
       "lines": [
-        "Delete Tool After Battle: 1 → 2"
+        "Used up after a battle: 1 → 2"
       ],
       "hiddenLines": 0
     },
@@ -605,9 +2719,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Gold Obsidian Weighted Net changed",
+      "name": "Gold Obsidian Weighted Net",
       "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitarelegendarydragonweakeningtoolmeleestrong",
+      "view": null,
+      "about": null,
       "lines": [
-        "Delete Tool After Battle: 1 → 2"
+        "Used up after a battle: 1 → 2"
       ],
       "hiddenLines": 0
     },
@@ -616,9 +2735,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Silver Obsidian Siege Shield changed",
+      "name": "Silver Obsidian Siege Shield",
       "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitarelegendarydragonweakeningtoolrangedmedium",
+      "view": null,
+      "about": null,
       "lines": [
-        "Delete Tool After Battle: 1 → 2"
+        "Used up after a battle: 1 → 2"
       ],
       "hiddenLines": 0
     },
@@ -627,9 +2751,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Silver Obsidian Weighted Net changed",
+      "name": "Silver Obsidian Weighted Net",
       "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitarelegendarydragonweakeningtoolmeleemedium",
+      "view": null,
+      "about": null,
       "lines": [
-        "Delete Tool After Battle: 1 → 2"
+        "Used up after a battle: 1 → 2"
       ],
       "hiddenLines": 0
     }
@@ -1092,5 +3221,10 @@
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AttackAdvisor/NomadAdvisorFailExt/NomadAdvisorFailExt--1777889111384.png"
     }
   ],
+  "cover": {
+    "background": null,
+    "figure": "gachaeventmainanimationidleanniversarygacha"
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }

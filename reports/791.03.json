@@ -18,10 +18,11 @@
   },
   "summary": {
     "source": "ai",
-    "headline": "Jade Desert: cheaper citadel boosts and new chest odds, plus the Christmas content",
+    "headline": "Cheaper citadel boosts, better Jade chest odds and the Christmas content",
     "points": [
       {
-        "text": "Citadel wall, gate and moat boosts: all 10 levels now cost 89,993 rubies in total instead of 1,705,000, plus 250,000 Caravan Ingots.",
+        "title": "Citadel boosts are far cheaper",
+        "text": "Wall, gate and moat protection cost a fraction of the rubies, but now also need Caravan Ingots.",
         "factIds": [
           "alliance-boost:changed:26",
           "alliance-boost:changed:27",
@@ -31,7 +32,29 @@
         "officialStatus": "not-found"
       },
       {
-        "text": "Boosts for Raw Jadeite, Varnish and Raw Silk from palace fortresses cost more: 77,995 rubies in total instead of 65,000.",
+        "title": "Better odds in the Beyond the Horizon chest",
+        "text": "Gold pieces are much more likely on late pulls, and silver replaces bronze on early ones.",
+        "factIds": [
+          "odds:changed:beyond-the-horizon-jade-gacha-26-phase-1",
+          "odds:changed:beyond-the-horizon-jade-gacha-26-phase-2"
+        ],
+        "officialLine": null,
+        "officialStatus": "not-found"
+      },
+      {
+        "title": "New Sunforge castellan set",
+        "text": "A bronze, silver and gold set for defending against NPC attacks appears in the files.",
+        "factIds": [
+          "set:new:1120",
+          "set:new:1119",
+          "set:new:1118"
+        ],
+        "officialLine": "– New Christmas content has arrived: Frozen Yeti decorations, new Wintertide construction items, festive world map appearances and the Sunforge Castellan equipment set with gems and heroes that strengthen your defense against NPC attacks.",
+        "officialStatus": "covered"
+      },
+      {
+        "title": "Palace fortress loot boosts cost more",
+        "text": "The boosts for Raw Jadeite, Varnish and Raw Silk are a little more expensive.",
         "factIds": [
           "alliance-boost:changed:35",
           "alliance-boost:changed:36",
@@ -41,24 +64,10 @@
         "officialStatus": "not-found"
       },
       {
-        "text": "Jade Guardian's Chest: better odds for silver and gold pieces. From pull 45 in phase 1, each Gold Fortress Breaker armor piece goes from 0.07% to 1.37%, and pull 4 now gives silver pieces.",
+        "title": "Christmas decorations and build items",
+        "text": "New Yeti and Wintertide items appear in the files.",
         "factIds": [
-          "odds:changed:beyond-the-horizon-jade-gacha-26-phase-1"
-        ],
-        "officialLine": null,
-        "officialStatus": "not-found"
-      },
-      {
-        "text": "Three Sunforge castellan sets appear in the files. The gold set brings 20000 supporting troops and 200000 courtyard capacity against NPC targets.",
-        "factIds": [
-          "set:new:1120"
-        ],
-        "officialLine": "– New Christmas content has arrived: Frozen Yeti decorations, new Wintertide construction items, festive world map appearances and the Sunforge Castellan equipment set with gems and heroes that strengthen your defense against NPC attacks.",
-        "officialStatus": "covered"
-      },
-      {
-        "text": "Wintertide build items appear in the files: 6 new ones, and new levels for 8 others.",
-        "factIds": [
+          "decoration:new",
           "build-item:new",
           "build-item:levels"
         ],
@@ -66,7 +75,8 @@
         "officialStatus": "covered"
       },
       {
-        "text": "The Fortress Raider build item now reaches a 25% mead consumption reduction instead of 15%.",
+        "title": "Fortress Raider saves more mead",
+        "text": "Its best tier is stronger than before.",
         "factIds": [
           "constructionItems:changed:fortress-raider"
         ],
@@ -80,8 +90,1303 @@
       "id": "odds:changed:beyond-the-horizon-jade-gacha-26-phase-1",
       "area": "Chests",
       "kind": "changed",
-      "title": "Chest odds changed: Beyond the Horizon Jade Gacha 26 (Phase 1)",
+      "title": "Chest odds changed: Beyond the Horizon chest (Phase 1)",
+      "name": "Beyond the Horizon chest (Phase 1)",
       "weight": 98,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlejadegacha",
+      "view": {
+        "type": "odds",
+        "pulls": [
+          {
+            "range": "4",
+            "moves": [],
+            "added": [
+              {
+                "name": "Silver Fortress Breaker War Helm",
+                "art": "itemunique1674",
+                "detail": null,
+                "after": "12.50%"
+              },
+              {
+                "name": "Silver Fortress Breaker Armor",
+                "art": "itemunique1675",
+                "detail": null,
+                "after": "12.50%"
+              },
+              {
+                "name": "Silver Fortress Breaker Mace",
+                "art": "itemunique1676",
+                "detail": null,
+                "after": "12.50%"
+              },
+              {
+                "name": "Silver Caravaneer Helmet",
+                "art": "itemunique1698",
+                "detail": null,
+                "after": "12.50%"
+              },
+              {
+                "name": "Silver Caravaneer Armor",
+                "art": "itemunique1699",
+                "detail": null,
+                "after": "12.50%"
+              },
+              {
+                "name": "Silver Caravaneer Saber",
+                "art": "itemunique1700",
+                "detail": null,
+                "after": "12.50%"
+              },
+              {
+                "name": "Silver Fortress Breaker Horn",
+                "art": "itemunique1677",
+                "detail": null,
+                "after": "12.50%"
+              },
+              {
+                "name": "Silver Caravaneer Ledger",
+                "art": "itemunique1701",
+                "detail": null,
+                "after": "12.50%"
+              }
+            ],
+            "removed": [
+              {
+                "name": "Bronze Fortress Breaker War Helm",
+                "art": "itemunique1669",
+                "detail": null,
+                "before": "15.00%"
+              },
+              {
+                "name": "Bronze Fortress Breaker Armor",
+                "art": "itemunique1670",
+                "detail": null,
+                "before": "15.00%"
+              },
+              {
+                "name": "Bronze Fortress Breaker Mace",
+                "art": "itemunique1671",
+                "detail": null,
+                "before": "15.00%"
+              },
+              {
+                "name": "Bronze Caravaneer Helmet",
+                "art": "itemunique1693",
+                "detail": null,
+                "before": "15.00%"
+              },
+              {
+                "name": "Bronze Caravaneer Armor",
+                "art": "itemunique1694",
+                "detail": null,
+                "before": "15.00%"
+              },
+              {
+                "name": "Bronze Caravaneer Saber",
+                "art": "itemunique1695",
+                "detail": null,
+                "before": "15.00%"
+              },
+              {
+                "name": "Bronze Fortress Breaker Horn",
+                "art": "itemunique1672",
+                "detail": null,
+                "before": "5.00%"
+              },
+              {
+                "name": "Bronze Caravaneer Ledger",
+                "art": "itemunique1696",
+                "detail": null,
+                "before": "5.00%"
+              }
+            ]
+          },
+          {
+            "range": "5-10",
+            "moves": [
+              {
+                "name": "Ashira's general shard",
+                "art": "collectablecurrencyshardashira",
+                "detail": "×1,750",
+                "before": "2.90%",
+                "after": "0.94%",
+                "trend": "down"
+              },
+              {
+                "name": "Horatio's general shard",
+                "art": "collectablecurrencyshardhoratio",
+                "detail": "×1,750",
+                "before": "2.90%",
+                "after": "0.94%",
+                "trend": "down"
+              },
+              {
+                "name": "Tizi's general shard",
+                "art": "collectablecurrencyshardtizi",
+                "detail": "×1,750",
+                "before": "2.90%",
+                "after": "0.94%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Conqueror Helmet",
+                "art": "itemunique1616",
+                "detail": null,
+                "before": "0.37%",
+                "after": "0.12%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Conqueror Armor",
+                "art": "itemunique1617",
+                "detail": null,
+                "before": "0.37%",
+                "after": "0.12%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Conqueror Glaive",
+                "art": "itemunique1618",
+                "detail": null,
+                "before": "0.37%",
+                "after": "0.12%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Conqueror Banner",
+                "art": "itemunique1619",
+                "detail": null,
+                "before": "0.37%",
+                "after": "0.12%",
+                "trend": "down"
+              },
+              {
+                "name": "Alyssa's general shard",
+                "art": "collectablecurrencyshardalyssa",
+                "detail": "×1,750",
+                "before": "4.82%",
+                "after": "1.58%",
+                "trend": "down"
+              },
+              {
+                "name": "Hasan's general shard",
+                "art": "collectablecurrencyshardhasan",
+                "detail": "×1,750",
+                "before": "4.82%",
+                "after": "1.58%",
+                "trend": "down"
+              },
+              {
+                "name": "Leo's general shard",
+                "art": "collectablecurrencyshardleo",
+                "detail": "×1,750",
+                "before": "4.82%",
+                "after": "1.58%",
+                "trend": "down"
+              },
+              {
+                "name": "Kaelrith's general shard",
+                "art": "collectablecurrencyshardkaelrith",
+                "detail": "×1,750",
+                "before": "1.45%",
+                "after": "0.48%",
+                "trend": "down"
+              },
+              {
+                "name": "Sasaki's general shard",
+                "art": "collectablecurrencyshardsasaki",
+                "detail": "×1,750",
+                "before": "1.45%",
+                "after": "0.48%",
+                "trend": "down"
+              },
+              {
+                "name": "Toril's general shard",
+                "art": "collectablecurrencyshardtoril",
+                "detail": "×1,750",
+                "before": "1.45%",
+                "after": "0.48%",
+                "trend": "down"
+              },
+              {
+                "name": "Lamellar armor",
+                "art": "itemunique14",
+                "detail": null,
+                "before": "2.80%",
+                "after": "1.60%",
+                "trend": "down"
+              },
+              {
+                "name": "Promise of pain",
+                "art": "itemunique263",
+                "detail": null,
+                "before": "2.80%",
+                "after": "1.60%",
+                "trend": "down"
+              },
+              {
+                "name": "Dorgo's mask",
+                "art": "itemunique81",
+                "detail": null,
+                "before": "2.80%",
+                "after": "1.60%",
+                "trend": "down"
+              },
+              {
+                "name": "Eye of the Invader",
+                "art": "itemunique100",
+                "detail": null,
+                "before": "2.80%",
+                "after": "1.60%",
+                "trend": "down"
+              },
+              {
+                "name": "1,000 generals XP",
+                "art": "collectablecurrencygenxp1000",
+                "detail": "×5",
+                "before": "7.00%",
+                "after": "4.01%",
+                "trend": "down"
+              },
+              {
+                "name": "2,500 generals XP",
+                "art": "collectablecurrencygenxp2500",
+                "detail": "×5",
+                "before": "7.00%",
+                "after": "4.01%",
+                "trend": "down"
+              },
+              {
+                "name": "KingdomCup BON SR3/SL9 Hero",
+                "art": null,
+                "detail": null,
+                "before": "4.80%",
+                "after": "2.75%",
+                "trend": "down"
+              },
+              {
+                "name": "Jade Ladder I",
+                "art": "eventtoolunitjadeladder1",
+                "detail": "×100",
+                "before": "4.50%",
+                "after": "2.58%",
+                "trend": "down"
+              },
+              {
+                "name": "Jade Ram I",
+                "art": "eventtoolunitjaderam1",
+                "detail": "×100",
+                "before": "4.50%",
+                "after": "2.58%",
+                "trend": "down"
+              },
+              {
+                "name": "Jade Shield I",
+                "art": "eventtoolunitjadeshield1",
+                "detail": "×100",
+                "before": "4.50%",
+                "after": "2.58%",
+                "trend": "down"
+              },
+              {
+                "name": "Jade War Banner I",
+                "art": "eventtoolunitjadewarbanner1",
+                "detail": "×100",
+                "before": "4.50%",
+                "after": "2.58%",
+                "trend": "down"
+              }
+            ],
+            "added": [
+              {
+                "name": "Silver Fortress Breaker War Helm",
+                "art": "itemunique1674",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Fortress Breaker Armor",
+                "art": "itemunique1675",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Fortress Breaker Mace",
+                "art": "itemunique1676",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Caravaneer Helmet",
+                "art": "itemunique1698",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Caravaneer Armor",
+                "art": "itemunique1699",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Caravaneer Saber",
+                "art": "itemunique1700",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Fortress Breaker Horn",
+                "art": "itemunique1677",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Caravaneer Ledger",
+                "art": "itemunique1701",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Fortress Breaker",
+                "art": "itemunique1678",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Oasis Trader",
+                "art": "itemunique1702",
+                "detail": null,
+                "after": "6.00%"
+              }
+            ],
+            "removed": [
+              {
+                "name": "Bronze Fortress Breaker War Helm",
+                "art": "itemunique1669",
+                "detail": null,
+                "before": "2.84%"
+              },
+              {
+                "name": "Bronze Fortress Breaker Armor",
+                "art": "itemunique1670",
+                "detail": null,
+                "before": "2.84%"
+              },
+              {
+                "name": "Bronze Fortress Breaker Mace",
+                "art": "itemunique1671",
+                "detail": null,
+                "before": "2.84%"
+              },
+              {
+                "name": "Bronze Caravaneer Helmet",
+                "art": "itemunique1693",
+                "detail": null,
+                "before": "2.84%"
+              },
+              {
+                "name": "Bronze Caravaneer Armor",
+                "art": "itemunique1694",
+                "detail": null,
+                "before": "2.84%"
+              },
+              {
+                "name": "Bronze Caravaneer Saber",
+                "art": "itemunique1695",
+                "detail": null,
+                "before": "2.84%"
+              },
+              {
+                "name": "Bronze Fortress Breaker Horn",
+                "art": "itemunique1672",
+                "detail": null,
+                "before": "1.25%"
+              },
+              {
+                "name": "Bronze Caravaneer Ledger",
+                "art": "itemunique1696",
+                "detail": null,
+                "before": "1.25%"
+              },
+              {
+                "name": "Bronze Oasis Trader",
+                "art": "itemunique1697",
+                "detail": null,
+                "before": "0.37%"
+              },
+              {
+                "name": "Bronze Fortress Breaker",
+                "art": "itemunique1673",
+                "detail": null,
+                "before": "0.12%"
+              }
+            ]
+          },
+          {
+            "range": "11",
+            "moves": [
+              {
+                "name": "Bronze Fortress Breaker Horn",
+                "art": "itemunique1672",
+                "detail": null,
+                "before": "42.48%",
+                "after": "10.00%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Caravaneer Ledger",
+                "art": "itemunique1696",
+                "detail": null,
+                "before": "42.48%",
+                "after": "10.00%",
+                "trend": "down"
+              }
+            ],
+            "added": [
+              {
+                "name": "Silver Fortress Breaker",
+                "art": "itemunique1678",
+                "detail": null,
+                "after": "40.00%"
+              },
+              {
+                "name": "Silver Oasis Trader",
+                "art": "itemunique1702",
+                "detail": null,
+                "after": "40.00%"
+              }
+            ],
+            "removed": [
+              {
+                "name": "Bronze Oasis Trader",
+                "art": "itemunique1697",
+                "detail": null,
+                "before": "11.28%"
+              },
+              {
+                "name": "Bronze Fortress Breaker",
+                "art": "itemunique1673",
+                "detail": null,
+                "before": "3.76%"
+              }
+            ]
+          },
+          {
+            "range": "12-33",
+            "moves": [
+              {
+                "name": "Silver Fortress Breaker War Helm",
+                "art": "itemunique1674",
+                "detail": null,
+                "before": "0.51%",
+                "after": "6.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Fortress Breaker Armor",
+                "art": "itemunique1675",
+                "detail": null,
+                "before": "0.51%",
+                "after": "6.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Fortress Breaker Mace",
+                "art": "itemunique1676",
+                "detail": null,
+                "before": "0.51%",
+                "after": "6.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Caravaneer Helmet",
+                "art": "itemunique1698",
+                "detail": null,
+                "before": "0.51%",
+                "after": "6.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Caravaneer Armor",
+                "art": "itemunique1699",
+                "detail": null,
+                "before": "0.51%",
+                "after": "6.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Caravaneer Saber",
+                "art": "itemunique1700",
+                "detail": null,
+                "before": "0.51%",
+                "after": "6.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Ashira's general shard",
+                "art": "collectablecurrencyshardashira",
+                "detail": "×3,000",
+                "before": "4.29%",
+                "after": "0.37%",
+                "trend": "down"
+              },
+              {
+                "name": "Horatio's general shard",
+                "art": "collectablecurrencyshardhoratio",
+                "detail": "×3,000",
+                "before": "4.29%",
+                "after": "0.37%",
+                "trend": "down"
+              },
+              {
+                "name": "Tizi's general shard",
+                "art": "collectablecurrencyshardtizi",
+                "detail": "×3,000",
+                "before": "4.29%",
+                "after": "0.37%",
+                "trend": "down"
+              },
+              {
+                "name": "Kaelrith's general shard",
+                "art": "collectablecurrencyshardkaelrith",
+                "detail": "×3,000",
+                "before": "4.29%",
+                "after": "0.37%",
+                "trend": "down"
+              },
+              {
+                "name": "Sasaki's general shard",
+                "art": "collectablecurrencyshardsasaki",
+                "detail": "×3,000",
+                "before": "4.29%",
+                "after": "0.37%",
+                "trend": "down"
+              },
+              {
+                "name": "Toril's general shard",
+                "art": "collectablecurrencyshardtoril",
+                "detail": "×3,000",
+                "before": "4.29%",
+                "after": "0.37%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Fortress Breaker War Helm",
+                "art": "itemunique1669",
+                "detail": null,
+                "before": "1.89%",
+                "after": "0.16%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Fortress Breaker Armor",
+                "art": "itemunique1670",
+                "detail": null,
+                "before": "1.89%",
+                "after": "0.16%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Fortress Breaker Mace",
+                "art": "itemunique1671",
+                "detail": null,
+                "before": "1.89%",
+                "after": "0.16%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Caravaneer Helmet",
+                "art": "itemunique1693",
+                "detail": null,
+                "before": "1.89%",
+                "after": "0.16%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Caravaneer Armor",
+                "art": "itemunique1694",
+                "detail": null,
+                "before": "1.89%",
+                "after": "0.16%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Caravaneer Saber",
+                "art": "itemunique1695",
+                "detail": null,
+                "before": "1.89%",
+                "after": "0.16%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Conqueror Helmet",
+                "art": "itemunique1616",
+                "detail": null,
+                "before": "0.51%",
+                "after": "0.04%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Conqueror Armor",
+                "art": "itemunique1617",
+                "detail": null,
+                "before": "0.51%",
+                "after": "0.04%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Conqueror Glaive",
+                "art": "itemunique1618",
+                "detail": null,
+                "before": "0.51%",
+                "after": "0.04%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Conqueror Banner",
+                "art": "itemunique1619",
+                "detail": null,
+                "before": "0.51%",
+                "after": "0.04%",
+                "trend": "down"
+              },
+              {
+                "name": "Jade Ladder II",
+                "art": "eventtoolunitjadeladder2",
+                "detail": "×100",
+                "before": "2.52%",
+                "after": "1.71%",
+                "trend": "down"
+              },
+              {
+                "name": "Jade Ram II",
+                "art": "eventtoolunitjaderam2",
+                "detail": "×100",
+                "before": "2.52%",
+                "after": "1.71%",
+                "trend": "down"
+              }
+            ],
+            "added": [
+              {
+                "name": "Silver Fortress Breaker Horn",
+                "art": "itemunique1677",
+                "detail": null,
+                "after": "6.50%"
+              },
+              {
+                "name": "Silver Caravaneer Ledger",
+                "art": "itemunique1701",
+                "detail": null,
+                "after": "6.50%"
+              },
+              {
+                "name": "Silver Fortress Breaker",
+                "art": "itemunique1678",
+                "detail": null,
+                "after": "6.50%"
+              },
+              {
+                "name": "Silver Oasis Trader",
+                "art": "itemunique1702",
+                "detail": null,
+                "after": "6.50%"
+              },
+              {
+                "name": "Silver Fortress Breaker Jade",
+                "art": "itemgemunique567",
+                "detail": null,
+                "after": "0.50%"
+              },
+              {
+                "name": "Silver Fortress Breaker Jadeheart",
+                "art": "itemgemunique568",
+                "detail": null,
+                "after": "0.50%"
+              },
+              {
+                "name": "Silver Fortress Breaker Seal",
+                "art": "itemgemunique569",
+                "detail": null,
+                "after": "0.50%"
+              },
+              {
+                "name": "Silver Fortress Breaker Warseal",
+                "art": "itemgemunique570",
+                "detail": null,
+                "after": "0.50%"
+              },
+              {
+                "name": "Jade War Banner II",
+                "art": "eventtoolunitjadewarbanner2",
+                "detail": "×100",
+                "after": "0.03%"
+              }
+            ],
+            "removed": [
+              {
+                "name": "Bronze Fortress Breaker Horn",
+                "art": "itemunique1672",
+                "detail": null,
+                "before": "2.49%"
+              },
+              {
+                "name": "Bronze Caravaneer Ledger",
+                "art": "itemunique1696",
+                "detail": null,
+                "before": "2.49%"
+              },
+              {
+                "name": "Bronze Oasis Trader",
+                "art": "itemunique1697",
+                "detail": null,
+                "before": "2.01%"
+              },
+              {
+                "name": "Bronze Fortress Breaker Jade",
+                "art": "itemgemunique563",
+                "detail": null,
+                "before": "1.89%"
+              },
+              {
+                "name": "Bronze Fortress Breaker Jadeheart",
+                "art": "itemgemunique564",
+                "detail": null,
+                "before": "1.89%"
+              },
+              {
+                "name": "Bronze Fortress Breaker Seal",
+                "art": "itemgemunique565",
+                "detail": null,
+                "before": "1.89%"
+              },
+              {
+                "name": "Bronze Fortress Breaker Warseal",
+                "art": "itemgemunique566",
+                "detail": null,
+                "before": "1.89%"
+              },
+              {
+                "name": "Bronze Fortress Breaker",
+                "art": "itemunique1673",
+                "detail": null,
+                "before": "0.99%"
+              },
+              {
+                "name": "Aeryn's general shard",
+                "art": "collectablecurrencyshardaeryn",
+                "detail": "×600",
+                "before": "0.33%"
+              }
+            ]
+          },
+          {
+            "range": "35-43",
+            "moves": [
+              {
+                "name": "Gold Fortress Breaker Horn",
+                "art": "itemunique1682",
+                "detail": null,
+                "before": "0.04%",
+                "after": "1.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Fortress Breaker War Helm",
+                "art": "itemunique1679",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Fortress Breaker Armor",
+                "art": "itemunique1680",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Fortress Breaker Mace",
+                "art": "itemunique1681",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Fortress Breaker Jade",
+                "art": "itemgemunique567",
+                "detail": null,
+                "before": "3.60%",
+                "after": "2.64%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Fortress Breaker Jadeheart",
+                "art": "itemgemunique568",
+                "detail": null,
+                "before": "3.60%",
+                "after": "2.64%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Fortress Breaker Seal",
+                "art": "itemgemunique569",
+                "detail": null,
+                "before": "3.60%",
+                "after": "2.64%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Fortress Breaker Warseal",
+                "art": "itemgemunique570",
+                "detail": null,
+                "before": "3.60%",
+                "after": "2.64%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Fortress Breaker Horn",
+                "art": "itemunique1677",
+                "detail": null,
+                "before": "2.50%",
+                "after": "3.12%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Caravaneer Ledger",
+                "art": "itemunique1701",
+                "detail": null,
+                "before": "2.50%",
+                "after": "3.12%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Conqueror Helmet",
+                "art": "itemunique1621",
+                "detail": null,
+                "before": "0.50%",
+                "after": "0.43%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Armor",
+                "art": "itemunique1622",
+                "detail": null,
+                "before": "0.50%",
+                "after": "0.43%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Glaive",
+                "art": "itemunique1623",
+                "detail": null,
+                "before": "0.50%",
+                "after": "0.43%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Banner",
+                "art": "itemunique1624",
+                "detail": null,
+                "before": "0.50%",
+                "after": "0.43%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Fortress Breaker War Helm",
+                "art": "itemunique1674",
+                "detail": null,
+                "before": "3.60%",
+                "after": "3.12%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Fortress Breaker Armor",
+                "art": "itemunique1675",
+                "detail": null,
+                "before": "3.60%",
+                "after": "3.12%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Fortress Breaker Mace",
+                "art": "itemunique1676",
+                "detail": null,
+                "before": "3.60%",
+                "after": "3.12%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Caravaneer Helmet",
+                "art": "itemunique1698",
+                "detail": null,
+                "before": "3.60%",
+                "after": "3.12%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Caravaneer Armor",
+                "art": "itemunique1699",
+                "detail": null,
+                "before": "3.60%",
+                "after": "3.12%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Caravaneer Saber",
+                "art": "itemunique1700",
+                "detail": null,
+                "before": "3.60%",
+                "after": "3.12%",
+                "trend": "down"
+              }
+            ],
+            "added": [
+              {
+                "name": "Jade Ram II",
+                "art": "eventtoolunitjaderam2",
+                "detail": "×100",
+                "after": "0.30%"
+              }
+            ],
+            "removed": [
+              {
+                "name": "Aeryn's general shard",
+                "art": "collectablecurrencyshardaeryn",
+                "detail": "×800",
+                "before": "0.30%"
+              }
+            ]
+          },
+          {
+            "range": "44",
+            "moves": [
+              {
+                "name": "Silver Caravaneer Helmet",
+                "art": "itemunique1698",
+                "detail": null,
+                "before": "10.80%",
+                "after": "2.00%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Caravaneer Armor",
+                "art": "itemunique1699",
+                "detail": null,
+                "before": "10.80%",
+                "after": "2.00%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Caravaneer Saber",
+                "art": "itemunique1700",
+                "detail": null,
+                "before": "10.80%",
+                "after": "2.00%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Oasis Trader",
+                "art": "itemunique1702",
+                "detail": null,
+                "before": "7.54%",
+                "after": "1.43%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Caravaneer Ledger",
+                "art": "itemunique1701",
+                "detail": null,
+                "before": "12.56%",
+                "after": "2.43%",
+                "trend": "down"
+              }
+            ],
+            "added": [
+              {
+                "name": "Gold Fortress Breaker War Helm",
+                "art": "itemunique1679",
+                "detail": null,
+                "after": "18.03%"
+              },
+              {
+                "name": "Gold Fortress Breaker Armor",
+                "art": "itemunique1680",
+                "detail": null,
+                "after": "18.03%"
+              },
+              {
+                "name": "Gold Fortress Breaker Mace",
+                "art": "itemunique1681",
+                "detail": null,
+                "after": "18.03%"
+              },
+              {
+                "name": "Gold Fortress Breaker Horn",
+                "art": "itemunique1682",
+                "detail": null,
+                "after": "18.03%"
+              },
+              {
+                "name": "Gold Fortress Breaker",
+                "art": "itemunique1683",
+                "detail": null,
+                "after": "18.03%"
+              }
+            ],
+            "removed": [
+              {
+                "name": "Silver Fortress Breaker Horn",
+                "art": "itemunique1677",
+                "detail": null,
+                "before": "12.56%"
+              },
+              {
+                "name": "Silver Fortress Breaker War Helm",
+                "art": "itemunique1674",
+                "detail": null,
+                "before": "10.80%"
+              },
+              {
+                "name": "Silver Fortress Breaker Armor",
+                "art": "itemunique1675",
+                "detail": null,
+                "before": "10.80%"
+              },
+              {
+                "name": "Silver Fortress Breaker Mace",
+                "art": "itemunique1676",
+                "detail": null,
+                "before": "10.80%"
+              },
+              {
+                "name": "Silver Fortress Breaker",
+                "art": "itemunique1678",
+                "detail": null,
+                "before": "2.51%"
+              }
+            ]
+          },
+          {
+            "range": "45+",
+            "moves": [
+              {
+                "name": "Gold Fortress Breaker War Helm",
+                "art": "itemunique1679",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.37%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Fortress Breaker Armor",
+                "art": "itemunique1680",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.37%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Fortress Breaker Mace",
+                "art": "itemunique1681",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.37%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Caravaneer Helmet",
+                "art": "itemunique1703",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.37%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Caravaneer Armor",
+                "art": "itemunique1704",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.37%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Caravaneer Saber",
+                "art": "itemunique1705",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.37%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Fortress Breaker Horn",
+                "art": "itemunique1682",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.37%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Caravaneer Ledger",
+                "art": "itemunique1706",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.37%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Oasis Trader",
+                "art": "itemunique1707",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.37%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Fortress Breaker",
+                "art": "itemunique1683",
+                "detail": null,
+                "before": "0.07%",
+                "after": "0.34%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Varnish Fortress Breaker",
+                "art": "itemunique1686",
+                "detail": null,
+                "before": "0.07%",
+                "after": "0.34%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Jadeite Fortress Breaker",
+                "art": "itemunique1689",
+                "detail": null,
+                "before": "0.07%",
+                "after": "0.34%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Silk Fortress Breaker",
+                "art": "itemunique1692",
+                "detail": null,
+                "before": "0.07%",
+                "after": "0.34%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Fortress Breaker Jade",
+                "art": "itemgemunique567",
+                "detail": null,
+                "before": "4.50%",
+                "after": "3.24%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Fortress Breaker Jadeheart",
+                "art": "itemgemunique568",
+                "detail": null,
+                "before": "4.50%",
+                "after": "3.24%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Fortress Breaker Seal",
+                "art": "itemgemunique569",
+                "detail": null,
+                "before": "4.50%",
+                "after": "3.24%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Fortress Breaker Warseal",
+                "art": "itemgemunique570",
+                "detail": null,
+                "before": "4.50%",
+                "after": "3.24%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Helmet",
+                "art": "itemunique1621",
+                "detail": null,
+                "before": "0.25%",
+                "after": "0.19%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Armor",
+                "art": "itemunique1622",
+                "detail": null,
+                "before": "0.25%",
+                "after": "0.19%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Glaive",
+                "art": "itemunique1623",
+                "detail": null,
+                "before": "0.25%",
+                "after": "0.19%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Banner",
+                "art": "itemunique1624",
+                "detail": null,
+                "before": "0.25%",
+                "after": "0.19%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Fortress Breaker War Helm",
+                "art": "itemunique1674",
+                "detail": null,
+                "before": "4.50%",
+                "after": "3.43%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Fortress Breaker Armor",
+                "art": "itemunique1675",
+                "detail": null,
+                "before": "4.50%",
+                "after": "3.43%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Fortress Breaker Mace",
+                "art": "itemunique1676",
+                "detail": null,
+                "before": "4.50%",
+                "after": "3.43%",
+                "trend": "down"
+              }
+            ],
+            "added": [
+              {
+                "name": "Jade Idol II",
+                "art": "eventtoolunitjadeidol2",
+                "detail": "×100",
+                "after": "0.28%"
+              }
+            ],
+            "removed": [
+              {
+                "name": "Aeryn's general shard",
+                "art": "collectablecurrencyshardaeryn",
+                "detail": "×1,000",
+                "before": "0.28%"
+              }
+            ]
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Added to the pool: Silver Fortress Breaker War Helm, Silver Fortress Breaker Armor, Silver Fortress Breaker Mace, Silver Caravaneer Helmet, Silver Caravaneer Armor, Silver Caravaneer Saber, Silver Fortress Breaker Horn, Silver Caravaneer Ledger (pull 4)",
         "Added to the pool: Silver Fortress Breaker War Helm, Silver Fortress Breaker Armor, Silver Fortress Breaker Mace, Silver Caravaneer Helmet, Silver Caravaneer Armor, Silver Caravaneer Saber, Silver Fortress Breaker Horn, Silver Caravaneer Ledger and 2 more (pull 5-10)",
@@ -110,8 +1415,1383 @@
       "id": "odds:changed:beyond-the-horizon-jade-gacha-26-phase-2",
       "area": "Chests",
       "kind": "changed",
-      "title": "Chest odds changed: Beyond the Horizon Jade Gacha 26 (Phase 2)",
+      "title": "Chest odds changed: Beyond the Horizon chest (Phase 2)",
+      "name": "Beyond the Horizon chest (Phase 2)",
       "weight": 98,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlejadegacha",
+      "view": {
+        "type": "odds",
+        "pulls": [
+          {
+            "range": "4",
+            "moves": [],
+            "added": [
+              {
+                "name": "Silver Conqueror Helmet",
+                "art": "itemunique1621",
+                "detail": null,
+                "after": "12.50%"
+              },
+              {
+                "name": "Silver Conqueror Armor",
+                "art": "itemunique1622",
+                "detail": null,
+                "after": "12.50%"
+              },
+              {
+                "name": "Silver Conqueror Glaive",
+                "art": "itemunique1623",
+                "detail": null,
+                "after": "12.50%"
+              },
+              {
+                "name": "Silver Warden Helmet",
+                "art": "itemunique1659",
+                "detail": null,
+                "after": "12.50%"
+              },
+              {
+                "name": "Silver Warden Armor",
+                "art": "itemunique1660",
+                "detail": null,
+                "after": "12.50%"
+              },
+              {
+                "name": "Silver Warden Halberd",
+                "art": "itemunique1661",
+                "detail": null,
+                "after": "12.50%"
+              },
+              {
+                "name": "Silver Conqueror Banner",
+                "art": "itemunique1624",
+                "detail": null,
+                "after": "12.50%"
+              },
+              {
+                "name": "Silver Warden Ledger",
+                "art": "itemunique1662",
+                "detail": null,
+                "after": "12.50%"
+              }
+            ],
+            "removed": [
+              {
+                "name": "Bronze Conqueror Helmet",
+                "art": "itemunique1616",
+                "detail": null,
+                "before": "15.00%"
+              },
+              {
+                "name": "Bronze Conqueror Armor",
+                "art": "itemunique1617",
+                "detail": null,
+                "before": "15.00%"
+              },
+              {
+                "name": "Bronze Conqueror Glaive",
+                "art": "itemunique1618",
+                "detail": null,
+                "before": "15.00%"
+              },
+              {
+                "name": "Bronze Warden Helmet",
+                "art": "itemunique1654",
+                "detail": null,
+                "before": "15.00%"
+              },
+              {
+                "name": "Bronze Warden Armor",
+                "art": "itemunique1655",
+                "detail": null,
+                "before": "15.00%"
+              },
+              {
+                "name": "Bronze Warden Halberd",
+                "art": "itemunique1656",
+                "detail": null,
+                "before": "15.00%"
+              },
+              {
+                "name": "Bronze Conqueror Banner",
+                "art": "itemunique1619",
+                "detail": null,
+                "before": "5.00%"
+              },
+              {
+                "name": "Bronze Warden Ledger",
+                "art": "itemunique1657",
+                "detail": null,
+                "before": "5.00%"
+              }
+            ]
+          },
+          {
+            "range": "5-10",
+            "moves": [
+              {
+                "name": "Bronze Fortress Breaker Horn",
+                "art": "itemunique1672",
+                "detail": null,
+                "before": "0.62%",
+                "after": "0.19%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Caravaneer Ledger",
+                "art": "itemunique1696",
+                "detail": null,
+                "before": "0.62%",
+                "after": "0.19%",
+                "trend": "down"
+              },
+              {
+                "name": "Ashira's general shard",
+                "art": "collectablecurrencyshardashira",
+                "detail": "×1,750",
+                "before": "3.05%",
+                "after": "0.95%",
+                "trend": "down"
+              },
+              {
+                "name": "Horatio's general shard",
+                "art": "collectablecurrencyshardhoratio",
+                "detail": "×1,750",
+                "before": "3.05%",
+                "after": "0.95%",
+                "trend": "down"
+              },
+              {
+                "name": "Tizi's general shard",
+                "art": "collectablecurrencyshardtizi",
+                "detail": "×1,750",
+                "before": "3.05%",
+                "after": "0.95%",
+                "trend": "down"
+              },
+              {
+                "name": "Alyssa's general shard",
+                "art": "collectablecurrencyshardalyssa",
+                "detail": "×1,750",
+                "before": "5.09%",
+                "after": "1.59%",
+                "trend": "down"
+              },
+              {
+                "name": "Hasan's general shard",
+                "art": "collectablecurrencyshardhasan",
+                "detail": "×1,750",
+                "before": "5.09%",
+                "after": "1.59%",
+                "trend": "down"
+              },
+              {
+                "name": "Leo's general shard",
+                "art": "collectablecurrencyshardleo",
+                "detail": "×1,750",
+                "before": "5.09%",
+                "after": "1.59%",
+                "trend": "down"
+              },
+              {
+                "name": "Kaelrith's general shard",
+                "art": "collectablecurrencyshardkaelrith",
+                "detail": "×1,750",
+                "before": "1.52%",
+                "after": "0.48%",
+                "trend": "down"
+              },
+              {
+                "name": "Sasaki's general shard",
+                "art": "collectablecurrencyshardsasaki",
+                "detail": "×1,750",
+                "before": "1.52%",
+                "after": "0.48%",
+                "trend": "down"
+              },
+              {
+                "name": "Toril's general shard",
+                "art": "collectablecurrencyshardtoril",
+                "detail": "×1,750",
+                "before": "1.52%",
+                "after": "0.48%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Fortress Breaker",
+                "art": "itemunique1673",
+                "detail": null,
+                "before": "0.12%",
+                "after": "0.07%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Oasis Trader",
+                "art": "itemunique1697",
+                "detail": null,
+                "before": "0.15%",
+                "after": "0.09%",
+                "trend": "down"
+              },
+              {
+                "name": "Jade Blade Warrior",
+                "art": "eventunitunitbthmeleeattacker",
+                "detail": "×2,600",
+                "before": "1.00%",
+                "after": "0.57%",
+                "trend": "down"
+              },
+              {
+                "name": "Jade Tip Archer",
+                "art": "eventunitunitbthrangeattacker",
+                "detail": "×2,600",
+                "before": "1.00%",
+                "after": "0.57%",
+                "trend": "down"
+              },
+              {
+                "name": "Silk Coat Guardian",
+                "art": "eventunitunitbthmeleedefender",
+                "detail": "×2,600",
+                "before": "1.00%",
+                "after": "0.57%",
+                "trend": "down"
+              },
+              {
+                "name": "Silk Veiled Marksman",
+                "art": "eventunitunitbthrangedefender",
+                "detail": "×2,600",
+                "before": "1.00%",
+                "after": "0.57%",
+                "trend": "down"
+              },
+              {
+                "name": "1,000 generals XP",
+                "art": "collectablecurrencygenxp1000",
+                "detail": "×5",
+                "before": "6.99%",
+                "after": "4.00%",
+                "trend": "down"
+              },
+              {
+                "name": "2,500 generals XP",
+                "art": "collectablecurrencygenxp2500",
+                "detail": "×5",
+                "before": "6.99%",
+                "after": "4.00%",
+                "trend": "down"
+              },
+              {
+                "name": "KingdomCup BON SR3/SL9 Hero",
+                "art": null,
+                "detail": null,
+                "before": "3.60%",
+                "after": "2.06%",
+                "trend": "down"
+              },
+              {
+                "name": "Jade Ladder I",
+                "art": "eventtoolunitjadeladder1",
+                "detail": "×100",
+                "before": "4.49%",
+                "after": "2.57%",
+                "trend": "down"
+              },
+              {
+                "name": "Jade Ram I",
+                "art": "eventtoolunitjaderam1",
+                "detail": "×100",
+                "before": "4.49%",
+                "after": "2.57%",
+                "trend": "down"
+              },
+              {
+                "name": "Jade Shield I",
+                "art": "eventtoolunitjadeshield1",
+                "detail": "×100",
+                "before": "4.49%",
+                "after": "2.57%",
+                "trend": "down"
+              },
+              {
+                "name": "Jade War Banner I",
+                "art": "eventtoolunitjadewarbanner1",
+                "detail": "×100",
+                "before": "4.49%",
+                "after": "2.57%",
+                "trend": "down"
+              }
+            ],
+            "added": [
+              {
+                "name": "Silver Conqueror Helmet",
+                "art": "itemunique1621",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Conqueror Armor",
+                "art": "itemunique1622",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Conqueror Glaive",
+                "art": "itemunique1623",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Warden Helmet",
+                "art": "itemunique1659",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Warden Armor",
+                "art": "itemunique1660",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Warden Halberd",
+                "art": "itemunique1661",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Conqueror Banner",
+                "art": "itemunique1624",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Warden Ledger",
+                "art": "itemunique1662",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Siege Marshal",
+                "art": "itemunique1625",
+                "detail": null,
+                "after": "6.00%"
+              },
+              {
+                "name": "Silver Warden",
+                "art": "itemunique1663",
+                "detail": null,
+                "after": "6.00%"
+              }
+            ],
+            "removed": [
+              {
+                "name": "Bronze Conqueror Helmet",
+                "art": "itemunique1616",
+                "detail": null,
+                "before": "2.84%"
+              },
+              {
+                "name": "Bronze Conqueror Armor",
+                "art": "itemunique1617",
+                "detail": null,
+                "before": "2.84%"
+              },
+              {
+                "name": "Bronze Conqueror Glaive",
+                "art": "itemunique1618",
+                "detail": null,
+                "before": "2.84%"
+              },
+              {
+                "name": "Bronze Warden Helmet",
+                "art": "itemunique1654",
+                "detail": null,
+                "before": "2.84%"
+              },
+              {
+                "name": "Bronze Warden Armor",
+                "art": "itemunique1655",
+                "detail": null,
+                "before": "2.84%"
+              },
+              {
+                "name": "Bronze Warden Halberd",
+                "art": "itemunique1656",
+                "detail": null,
+                "before": "2.84%"
+              },
+              {
+                "name": "Bronze Conqueror Banner",
+                "art": "itemunique1619",
+                "detail": null,
+                "before": "0.62%"
+              },
+              {
+                "name": "Bronze Warden Ledger",
+                "art": "itemunique1657",
+                "detail": null,
+                "before": "0.62%"
+              },
+              {
+                "name": "Bronze Siege Marshal",
+                "art": "itemunique1620",
+                "detail": null,
+                "before": "0.15%"
+              },
+              {
+                "name": "Bronze Warden",
+                "art": "itemunique1658",
+                "detail": null,
+                "before": "0.15%"
+              }
+            ]
+          },
+          {
+            "range": "11",
+            "moves": [
+              {
+                "name": "Bronze Conqueror Banner",
+                "art": "itemunique1619",
+                "detail": null,
+                "before": "42.54%",
+                "after": "10.00%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Warden Ledger",
+                "art": "itemunique1657",
+                "detail": null,
+                "before": "42.54%",
+                "after": "10.00%",
+                "trend": "down"
+              }
+            ],
+            "added": [
+              {
+                "name": "Silver Siege Marshal",
+                "art": "itemunique1625",
+                "detail": null,
+                "after": "40.00%"
+              },
+              {
+                "name": "Silver Warden",
+                "art": "itemunique1663",
+                "detail": null,
+                "after": "40.00%"
+              }
+            ],
+            "removed": [
+              {
+                "name": "Bronze Siege Marshal",
+                "art": "itemunique1620",
+                "detail": null,
+                "before": "7.46%"
+              },
+              {
+                "name": "Bronze Warden",
+                "art": "itemunique1658",
+                "detail": null,
+                "before": "7.46%"
+              }
+            ]
+          },
+          {
+            "range": "12-33",
+            "moves": [
+              {
+                "name": "Silver Conqueror Helmet",
+                "art": "itemunique1621",
+                "detail": null,
+                "before": "0.50%",
+                "after": "6.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Conqueror Armor",
+                "art": "itemunique1622",
+                "detail": null,
+                "before": "0.50%",
+                "after": "6.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Conqueror Glaive",
+                "art": "itemunique1623",
+                "detail": null,
+                "before": "0.50%",
+                "after": "6.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Warden Helmet",
+                "art": "itemunique1659",
+                "detail": null,
+                "before": "0.50%",
+                "after": "6.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Warden Armor",
+                "art": "itemunique1660",
+                "detail": null,
+                "before": "0.50%",
+                "after": "6.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Warden Halberd",
+                "art": "itemunique1661",
+                "detail": null,
+                "before": "0.50%",
+                "after": "6.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Bronze Conqueror Helmet",
+                "art": "itemunique1616",
+                "detail": null,
+                "before": "1.34%",
+                "after": "0.18%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Conqueror Armor",
+                "art": "itemunique1617",
+                "detail": null,
+                "before": "1.34%",
+                "after": "0.18%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Conqueror Glaive",
+                "art": "itemunique1618",
+                "detail": null,
+                "before": "1.34%",
+                "after": "0.18%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Warden Helmet",
+                "art": "itemunique1654",
+                "detail": null,
+                "before": "1.34%",
+                "after": "0.18%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Warden Armor",
+                "art": "itemunique1655",
+                "detail": null,
+                "before": "1.34%",
+                "after": "0.18%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Warden Halberd",
+                "art": "itemunique1656",
+                "detail": null,
+                "before": "1.34%",
+                "after": "0.18%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Fortress Breaker Horn",
+                "art": "itemunique1672",
+                "detail": null,
+                "before": "1.26%",
+                "after": "0.17%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Caravaneer Ledger",
+                "art": "itemunique1696",
+                "detail": null,
+                "before": "1.26%",
+                "after": "0.17%",
+                "trend": "down"
+              },
+              {
+                "name": "Ashira's general shard",
+                "art": "collectablecurrencyshardashira",
+                "detail": "×3,000",
+                "before": "5.59%",
+                "after": "0.76%",
+                "trend": "down"
+              },
+              {
+                "name": "Horatio's general shard",
+                "art": "collectablecurrencyshardhoratio",
+                "detail": "×3,000",
+                "before": "5.59%",
+                "after": "0.76%",
+                "trend": "down"
+              },
+              {
+                "name": "Tizi's general shard",
+                "art": "collectablecurrencyshardtizi",
+                "detail": "×3,000",
+                "before": "5.59%",
+                "after": "0.76%",
+                "trend": "down"
+              },
+              {
+                "name": "Kaelrith's general shard",
+                "art": "collectablecurrencyshardkaelrith",
+                "detail": "×3,000",
+                "before": "5.59%",
+                "after": "0.76%",
+                "trend": "down"
+              },
+              {
+                "name": "Sasaki's general shard",
+                "art": "collectablecurrencyshardsasaki",
+                "detail": "×3,000",
+                "before": "5.59%",
+                "after": "0.76%",
+                "trend": "down"
+              },
+              {
+                "name": "Toril's general shard",
+                "art": "collectablecurrencyshardtoril",
+                "detail": "×3,000",
+                "before": "5.59%",
+                "after": "0.76%",
+                "trend": "down"
+              },
+              {
+                "name": "Bronze Fortress Breaker",
+                "art": "itemunique1673",
+                "detail": null,
+                "before": "1.01%",
+                "after": "0.67%",
+                "trend": "down"
+              },
+              {
+                "name": "Jade Blade Warrior",
+                "art": "eventunitunitbthmeleeattacker",
+                "detail": "×4,500",
+                "before": "2.02%",
+                "after": "1.35%",
+                "trend": "down"
+              },
+              {
+                "name": "Jade Tip Archer",
+                "art": "eventunitunitbthrangeattacker",
+                "detail": "×4,500",
+                "before": "2.02%",
+                "after": "1.35%",
+                "trend": "down"
+              },
+              {
+                "name": "Silk Coat Guardian",
+                "art": "eventunitunitbthmeleedefender",
+                "detail": "×4,500",
+                "before": "2.02%",
+                "after": "1.35%",
+                "trend": "down"
+              }
+            ],
+            "added": [
+              {
+                "name": "Silver Conqueror Banner",
+                "art": "itemunique1624",
+                "detail": null,
+                "after": "6.50%"
+              },
+              {
+                "name": "Silver Warden Ledger",
+                "art": "itemunique1662",
+                "detail": null,
+                "after": "6.50%"
+              },
+              {
+                "name": "Silver Siege Marshal",
+                "art": "itemunique1625",
+                "detail": null,
+                "after": "6.50%"
+              },
+              {
+                "name": "Silver Warden",
+                "art": "itemunique1663",
+                "detail": null,
+                "after": "6.50%"
+              },
+              {
+                "name": "Silver Conqueror Jade",
+                "art": "itemgemunique543",
+                "detail": null,
+                "after": "0.50%"
+              },
+              {
+                "name": "Silver Conqueror Jadeheart",
+                "art": "itemgemunique544",
+                "detail": null,
+                "after": "0.50%"
+              },
+              {
+                "name": "Silver Conqueror Seal",
+                "art": "itemgemunique545",
+                "detail": null,
+                "after": "0.50%"
+              },
+              {
+                "name": "Silver Conqueror Warseal",
+                "art": "itemgemunique546",
+                "detail": null,
+                "after": "0.50%"
+              },
+              {
+                "name": "Silver Warden Jade",
+                "art": "itemgemunique555",
+                "detail": null,
+                "after": "0.50%"
+              },
+              {
+                "name": "Silver Warden Jadeheart",
+                "art": "itemgemunique556",
+                "detail": null,
+                "after": "0.50%"
+              },
+              {
+                "name": "Silver Warden Abacus",
+                "art": "itemgemunique557",
+                "detail": null,
+                "after": "0.50%"
+              },
+              {
+                "name": "Silver Warden Tallyboard",
+                "art": "itemgemunique558",
+                "detail": null,
+                "after": "0.50%"
+              },
+              {
+                "name": "Jade War Banner II",
+                "art": "eventtoolunitjadewarbanner2",
+                "detail": "×100",
+                "after": "0.06%"
+              }
+            ],
+            "removed": [
+              {
+                "name": "Bronze Siege Marshal",
+                "art": "itemunique1620",
+                "detail": null,
+                "before": "1.76%"
+              },
+              {
+                "name": "Bronze Warden",
+                "art": "itemunique1658",
+                "detail": null,
+                "before": "1.76%"
+              },
+              {
+                "name": "Bronze Conqueror Jade",
+                "art": "itemgemunique539",
+                "detail": null,
+                "before": "1.34%"
+              },
+              {
+                "name": "Bronze Conqueror Jadeheart",
+                "art": "itemgemunique540",
+                "detail": null,
+                "before": "1.34%"
+              },
+              {
+                "name": "Bronze Conqueror Seal",
+                "art": "itemgemunique541",
+                "detail": null,
+                "before": "1.34%"
+              },
+              {
+                "name": "Bronze Conqueror Warseal",
+                "art": "itemgemunique542",
+                "detail": null,
+                "before": "1.34%"
+              },
+              {
+                "name": "Bronze Warden Jade",
+                "art": "itemgemunique551",
+                "detail": null,
+                "before": "1.34%"
+              },
+              {
+                "name": "Bronze Warden Jadeheart",
+                "art": "itemgemunique552",
+                "detail": null,
+                "before": "1.34%"
+              },
+              {
+                "name": "Bronze Warden Abacus",
+                "art": "itemgemunique553",
+                "detail": null,
+                "before": "1.34%"
+              },
+              {
+                "name": "Bronze Warden Tallyboard",
+                "art": "itemgemunique554",
+                "detail": null,
+                "before": "1.34%"
+              },
+              {
+                "name": "Bronze Conqueror Banner",
+                "art": "itemunique1619",
+                "detail": null,
+                "before": "1.26%"
+              },
+              {
+                "name": "Bronze Warden Ledger",
+                "art": "itemunique1657",
+                "detail": null,
+                "before": "1.26%"
+              },
+              {
+                "name": "Aeryn's general shard",
+                "art": "collectablecurrencyshardaeryn",
+                "detail": "×600",
+                "before": "0.42%"
+              }
+            ]
+          },
+          {
+            "range": "35-43",
+            "moves": [
+              {
+                "name": "Gold Conqueror Banner",
+                "art": "itemunique1629",
+                "detail": null,
+                "before": "0.04%",
+                "after": "1.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Conqueror Helmet",
+                "art": "itemunique1626",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Conqueror Armor",
+                "art": "itemunique1627",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Conqueror Glaive",
+                "art": "itemunique1628",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.50%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Fortress Breaker Horn",
+                "art": "itemunique1677",
+                "detail": null,
+                "before": "1.25%",
+                "after": "0.50%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Caravaneer Ledger",
+                "art": "itemunique1701",
+                "detail": null,
+                "before": "1.25%",
+                "after": "0.50%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Banner",
+                "art": "itemunique1624",
+                "detail": null,
+                "before": "1.25%",
+                "after": "2.21%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Warden Ledger",
+                "art": "itemunique1662",
+                "detail": null,
+                "before": "1.25%",
+                "after": "2.21%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Fortress Breaker",
+                "art": "itemunique1678",
+                "detail": null,
+                "before": "0.75%",
+                "after": "1.32%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Oasis Trader",
+                "art": "itemunique1702",
+                "detail": null,
+                "before": "1.40%",
+                "after": "1.97%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Conqueror Jade",
+                "art": "itemgemunique543",
+                "detail": null,
+                "before": "2.57%",
+                "after": "1.93%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Jadeheart",
+                "art": "itemgemunique544",
+                "detail": null,
+                "before": "2.57%",
+                "after": "1.93%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Seal",
+                "art": "itemgemunique545",
+                "detail": null,
+                "before": "2.57%",
+                "after": "1.93%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Warseal",
+                "art": "itemgemunique546",
+                "detail": null,
+                "before": "2.57%",
+                "after": "1.93%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Warden Jade",
+                "art": "itemgemunique555",
+                "detail": null,
+                "before": "2.57%",
+                "after": "1.93%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Warden Jadeheart",
+                "art": "itemgemunique556",
+                "detail": null,
+                "before": "2.57%",
+                "after": "1.93%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Warden Abacus",
+                "art": "itemgemunique557",
+                "detail": null,
+                "before": "2.57%",
+                "after": "1.93%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Warden Tallyboard",
+                "art": "itemgemunique558",
+                "detail": null,
+                "before": "2.57%",
+                "after": "1.93%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Helmet",
+                "art": "itemunique1621",
+                "detail": null,
+                "before": "2.57%",
+                "after": "2.21%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Armor",
+                "art": "itemunique1622",
+                "detail": null,
+                "before": "2.57%",
+                "after": "2.21%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Glaive",
+                "art": "itemunique1623",
+                "detail": null,
+                "before": "2.57%",
+                "after": "2.21%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Warden Helmet",
+                "art": "itemunique1659",
+                "detail": null,
+                "before": "2.57%",
+                "after": "2.21%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Warden Armor",
+                "art": "itemunique1660",
+                "detail": null,
+                "before": "2.57%",
+                "after": "2.21%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Warden Halberd",
+                "art": "itemunique1661",
+                "detail": null,
+                "before": "2.57%",
+                "after": "2.21%",
+                "trend": "down"
+              }
+            ],
+            "added": [
+              {
+                "name": "Jade Ram II",
+                "art": "eventtoolunitjaderam2",
+                "detail": "×100",
+                "after": "0.33%"
+              }
+            ],
+            "removed": [
+              {
+                "name": "Aeryn's general shard",
+                "art": "collectablecurrencyshardaeryn",
+                "detail": "×800",
+                "before": "0.33%"
+              }
+            ]
+          },
+          {
+            "range": "44",
+            "moves": [
+              {
+                "name": "Silver Warden Helmet",
+                "art": "itemunique1659",
+                "detail": null,
+                "before": "10.89%",
+                "after": "2.20%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Warden Armor",
+                "art": "itemunique1660",
+                "detail": null,
+                "before": "10.89%",
+                "after": "2.20%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Warden Halberd",
+                "art": "itemunique1661",
+                "detail": null,
+                "before": "10.89%",
+                "after": "2.20%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Warden Ledger",
+                "art": "itemunique1662",
+                "detail": null,
+                "before": "12.38%",
+                "after": "2.50%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Warden",
+                "art": "itemunique1663",
+                "detail": null,
+                "before": "4.95%",
+                "after": "1.00%",
+                "trend": "down"
+              }
+            ],
+            "added": [
+              {
+                "name": "Gold Conqueror Helmet",
+                "art": "itemunique1626",
+                "detail": null,
+                "after": "17.98%"
+              },
+              {
+                "name": "Gold Conqueror Armor",
+                "art": "itemunique1627",
+                "detail": null,
+                "after": "17.98%"
+              },
+              {
+                "name": "Gold Conqueror Glaive",
+                "art": "itemunique1628",
+                "detail": null,
+                "after": "17.98%"
+              },
+              {
+                "name": "Gold Conqueror Banner",
+                "art": "itemunique1629",
+                "detail": null,
+                "after": "17.98%"
+              },
+              {
+                "name": "Gold Siege Marshal",
+                "art": "itemunique1630",
+                "detail": null,
+                "after": "17.98%"
+              }
+            ],
+            "removed": [
+              {
+                "name": "Silver Conqueror Banner",
+                "art": "itemunique1624",
+                "detail": null,
+                "before": "12.38%"
+              },
+              {
+                "name": "Silver Conqueror Helmet",
+                "art": "itemunique1621",
+                "detail": null,
+                "before": "10.89%"
+              },
+              {
+                "name": "Silver Conqueror Armor",
+                "art": "itemunique1622",
+                "detail": null,
+                "before": "10.89%"
+              },
+              {
+                "name": "Silver Conqueror Glaive",
+                "art": "itemunique1623",
+                "detail": null,
+                "before": "10.89%"
+              },
+              {
+                "name": "Silver Siege Marshal",
+                "art": "itemunique1625",
+                "detail": null,
+                "before": "4.95%"
+              }
+            ]
+          },
+          {
+            "range": "45+",
+            "moves": [
+              {
+                "name": "Gold Conqueror Helmet",
+                "art": "itemunique1626",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.62%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Conqueror Armor",
+                "art": "itemunique1627",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.62%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Conqueror Glaive",
+                "art": "itemunique1628",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.62%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Warden Helmet",
+                "art": "itemunique1664",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.62%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Warden Armor",
+                "art": "itemunique1665",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.62%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Warden Halberd",
+                "art": "itemunique1666",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.62%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Conqueror Banner",
+                "art": "itemunique1629",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.62%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Warden Ledger",
+                "art": "itemunique1667",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.62%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Siege Marshal",
+                "art": "itemunique1630",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.62%",
+                "trend": "up"
+              },
+              {
+                "name": "Gold Warden",
+                "art": "itemunique1668",
+                "detail": null,
+                "before": "0.07%",
+                "after": "1.62%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Fortress Breaker Horn",
+                "art": "itemunique1677",
+                "detail": null,
+                "before": "2.00%",
+                "after": "0.50%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Caravaneer Ledger",
+                "art": "itemunique1701",
+                "detail": null,
+                "before": "2.00%",
+                "after": "0.50%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Fortress Breaker",
+                "art": "itemunique1678",
+                "detail": null,
+                "before": "0.50%",
+                "after": "1.41%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Oasis Trader",
+                "art": "itemunique1702",
+                "detail": null,
+                "before": "1.20%",
+                "after": "2.11%",
+                "trend": "up"
+              },
+              {
+                "name": "Silver Conqueror Jade",
+                "art": "itemgemunique543",
+                "detail": null,
+                "before": "3.21%",
+                "after": "2.06%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Jadeheart",
+                "art": "itemgemunique544",
+                "detail": null,
+                "before": "3.21%",
+                "after": "2.06%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Seal",
+                "art": "itemgemunique545",
+                "detail": null,
+                "before": "3.21%",
+                "after": "2.06%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Warseal",
+                "art": "itemgemunique546",
+                "detail": null,
+                "before": "3.21%",
+                "after": "2.06%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Warden Jade",
+                "art": "itemgemunique555",
+                "detail": null,
+                "before": "3.21%",
+                "after": "2.06%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Warden Jadeheart",
+                "art": "itemgemunique556",
+                "detail": null,
+                "before": "3.21%",
+                "after": "2.06%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Warden Abacus",
+                "art": "itemgemunique557",
+                "detail": null,
+                "before": "3.21%",
+                "after": "2.06%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Warden Tallyboard",
+                "art": "itemgemunique558",
+                "detail": null,
+                "before": "3.21%",
+                "after": "2.06%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Helmet",
+                "art": "itemunique1621",
+                "detail": null,
+                "before": "3.21%",
+                "after": "2.27%",
+                "trend": "down"
+              },
+              {
+                "name": "Silver Conqueror Armor",
+                "art": "itemunique1622",
+                "detail": null,
+                "before": "3.21%",
+                "after": "2.27%",
+                "trend": "down"
+              }
+            ],
+            "added": [
+              {
+                "name": "Jade Idol II",
+                "art": "eventtoolunitjadeidol2",
+                "detail": "×100",
+                "after": "0.28%"
+              }
+            ],
+            "removed": [
+              {
+                "name": "Aeryn's general shard",
+                "art": "collectablecurrencyshardaeryn",
+                "detail": "×1,000",
+                "before": "0.28%"
+              }
+            ]
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Added to the pool: Silver Conqueror Helmet, Silver Conqueror Armor, Silver Conqueror Glaive, Silver Warden Helmet, Silver Warden Armor, Silver Warden Halberd, Silver Conqueror Banner, Silver Warden Ledger (pull 4)",
         "Added to the pool: Silver Conqueror Helmet, Silver Conqueror Armor, Silver Conqueror Glaive, Silver Warden Helmet, Silver Warden Armor, Silver Warden Halberd, Silver Conqueror Banner, Silver Warden Ledger and 2 more (pull 5-10)",
@@ -141,7 +2821,32 @@
       "area": "Alliance",
       "kind": "changed",
       "title": "Alliance boost: Citadel wall protection",
+      "name": "Citadel wall protection",
       "weight": 88,
+      "isMinor": false,
+      "art": "alliancecitywallroyalshopicon",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "10 levels",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "1,705,000",
+            "after": "89,993",
+            "trend": "better"
+          },
+          {
+            "label": "Caravan Ingot",
+            "note": "10 levels",
+            "art": "collectablecurrencycaravaningot",
+            "before": "0",
+            "after": "250,000",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Rubies, total of the 10 changed levels: 1,705,000 → 89,993",
         "Caravan Ingot, total of the 10 changed levels: 0 → 250,000"
@@ -153,7 +2858,32 @@
       "area": "Alliance",
       "kind": "changed",
       "title": "Alliance boost: Citadel gate protection",
+      "name": "Citadel gate protection",
       "weight": 88,
+      "isMinor": false,
+      "art": "alliancecitygateroyalshopicon",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "10 levels",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "1,705,000",
+            "after": "89,993",
+            "trend": "better"
+          },
+          {
+            "label": "Caravan Ingot",
+            "note": "10 levels",
+            "art": "collectablecurrencycaravaningot",
+            "before": "0",
+            "after": "250,000",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Rubies, total of the 10 changed levels: 1,705,000 → 89,993",
         "Caravan Ingot, total of the 10 changed levels: 0 → 250,000"
@@ -165,7 +2895,32 @@
       "area": "Alliance",
       "kind": "changed",
       "title": "Alliance boost: Citadel moat protection",
+      "name": "Citadel moat protection",
       "weight": 88,
+      "isMinor": false,
+      "art": "alliancecitymoatroyalshopicon",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "10 levels",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "1,705,000",
+            "after": "89,993",
+            "trend": "better"
+          },
+          {
+            "label": "Caravan Ingot",
+            "note": "10 levels",
+            "art": "collectablecurrencycaravaningot",
+            "before": "0",
+            "after": "250,000",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Rubies, total of the 10 changed levels: 1,705,000 → 89,993",
         "Caravan Ingot, total of the 10 changed levels: 0 → 250,000"
@@ -177,7 +2932,24 @@
       "area": "Alliance",
       "kind": "changed",
       "title": "Alliance boost: unit limit on the walls of your alliance's citadels",
+      "name": "Unit limit on the walls of your alliance's citadels",
       "weight": 88,
+      "isMinor": false,
+      "art": "alliancecitywallroyalshopicon",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "6 levels",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "530,000",
+            "after": "74,994",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Rubies, total of the 6 changed levels: 530,000 → 74,994"
       ],
@@ -188,7 +2960,24 @@
       "area": "Alliance",
       "kind": "changed",
       "title": "Alliance boost: combat strength when defending the courtyards of your alliance's citadels",
+      "name": "Combat strength when defending the courtyards of your alliance's citadels",
       "weight": 88,
+      "isMinor": false,
+      "art": "alliancecitykeeplevel2shopicon",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "6 levels",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "530,000",
+            "after": "74,994",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Rubies, total of the 6 changed levels: 530,000 → 74,994"
       ],
@@ -199,7 +2988,32 @@
       "area": "Alliance",
       "kind": "changed",
       "title": "Alliance boost: Ancient Statuettes from fortresses",
+      "name": "Ancient Statuettes from fortresses",
       "weight": 88,
+      "isMinor": false,
+      "art": "collectablecurrencyancientjadestatuette",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "5 levels",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "330,000",
+            "after": "71,996",
+            "trend": "better"
+          },
+          {
+            "label": "Caravan Ingot",
+            "note": "5 levels",
+            "art": "collectablecurrencycaravaningot",
+            "before": "0",
+            "after": "75,000",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Rubies, total of the 5 changed levels: 330,000 → 71,996",
         "Caravan Ingot, total of the 5 changed levels: 0 → 75,000"
@@ -211,7 +3025,32 @@
       "area": "Alliance",
       "kind": "changed",
       "title": "Alliance boost: Restored Statuettes from Oasis trades",
+      "name": "Restored Statuettes from Oasis trades",
       "weight": 88,
+      "isMinor": false,
+      "art": "collectablecurrencyrestoredjadestatuette",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "5 levels",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "330,000",
+            "after": "71,996",
+            "trend": "better"
+          },
+          {
+            "label": "Caravan Ingot",
+            "note": "5 levels",
+            "art": "collectablecurrencycaravaningot",
+            "before": "0",
+            "after": "75,000",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Rubies, total of the 5 changed levels: 330,000 → 71,996",
         "Caravan Ingot, total of the 5 changed levels: 0 → 75,000"
@@ -223,7 +3062,32 @@
       "area": "Alliance",
       "kind": "changed",
       "title": "Alliance boost: Units returned from Oasis trades",
+      "name": "Units returned from Oasis trades",
       "weight": 88,
+      "isMinor": false,
+      "art": "alliancecitybarrackslevel2shopicon",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "5 levels",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "330,000",
+            "after": "71,996",
+            "trend": "better"
+          },
+          {
+            "label": "Caravan Ingot",
+            "note": "5 levels",
+            "art": "collectablecurrencycaravaningot",
+            "before": "0",
+            "after": "75,000",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Rubies, total of the 5 changed levels: 330,000 → 71,996",
         "Caravan Ingot, total of the 5 changed levels: 0 → 75,000"
@@ -235,7 +3099,32 @@
       "area": "Alliance",
       "kind": "changed",
       "title": "Alliance boost: Secure storage capacity",
+      "name": "Secure storage capacity",
       "weight": 88,
+      "isMinor": false,
+      "art": "storehousebuildinglevel8",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "5 levels",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "330,000",
+            "after": "71,996",
+            "trend": "better"
+          },
+          {
+            "label": "Caravan Ingot",
+            "note": "5 levels",
+            "art": "collectablecurrencycaravaningot",
+            "before": "0",
+            "after": "75,000",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Rubies, total of the 5 changed levels: 330,000 → 71,996",
         "Caravan Ingot, total of the 5 changed levels: 0 → 75,000"
@@ -247,7 +3136,24 @@
       "area": "Alliance",
       "kind": "changed",
       "title": "Alliance boost: Raw Jadeite looted from palace fortresses",
+      "name": "Raw Jadeite looted from palace fortresses",
       "weight": 88,
+      "isMinor": false,
+      "art": "collectablecurrencyrawjadeite",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "5 levels",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "65,000",
+            "after": "77,995",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Rubies, total of the 5 changed levels: 65,000 → 77,995"
       ],
@@ -258,7 +3164,24 @@
       "area": "Alliance",
       "kind": "changed",
       "title": "Alliance boost: Varnish looted from palace fortresses",
+      "name": "Varnish looted from palace fortresses",
       "weight": 88,
+      "isMinor": false,
+      "art": "collectablecurrencyvarnish",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "5 levels",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "65,000",
+            "after": "77,995",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Rubies, total of the 5 changed levels: 65,000 → 77,995"
       ],
@@ -269,7 +3192,24 @@
       "area": "Alliance",
       "kind": "changed",
       "title": "Alliance boost: Raw Silk looted from palace fortresses",
+      "name": "Raw Silk looted from palace fortresses",
       "weight": 88,
+      "isMinor": false,
+      "art": "collectablecurrencyrawsilk",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": "5 levels",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "65,000",
+            "after": "77,995",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Rubies, total of the 5 changed levels: 65,000 → 77,995"
       ],
@@ -280,16 +3220,277 @@
       "area": "Build items",
       "kind": "new",
       "title": "8 build items with new levels",
+      "name": "Build items with new levels",
       "weight": 80,
+      "isMinor": false,
+      "art": "bakerybuildingxmasbakery",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Wintertide Bakery",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "In the bakery, preparations for the holidays are in full swing. A scent of gingerbread and cinnamon lures hungry soldiers in from all over the castle.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingxmasbakery",
+            "note": "Legendary",
+            "art": "constructionitemxmasbakery"
+          },
+          {
+            "name": "Wintertide siege workshop",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "It's often said that the best ways to keep your hands warm during the a winter is to keep them busy building siege tools!",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingxmasworkshop",
+            "note": "Legendary",
+            "art": "constructionitemxmasworkshop"
+          },
+          {
+            "name": "Wintertide defense workshop",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The need for a strong defense never hibernates, as not even the cold winter will cool the ambitions of your enemies.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingxmasdefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitemxmasdefensiveworkshop"
+          },
+          {
+            "name": "Christmas Dwelling",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The warmth of crackling fires mingles with hushed laughter as guards share stories and ready festive decorations.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "pdwellingbuildingchristmasdwelling",
+            "note": "Legendary",
+            "art": "constructionitemchristmasdwelling"
+          },
+          {
+            "name": "Winter market",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Guards are on the lookout for a band of green-clad elves and a jolly bearded man hiding gift boxes in the market stalls.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "marketbuildingwintermarket",
+            "note": "Legendary",
+            "art": "constructionitemwintermarket"
+          },
+          {
+            "name": "Winter research tower",
+            "lead": "+50% strength in courtyard when attacking",
+            "effects": [
+              "+50% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The cold and clear winter skies offer perfect conditions for the masters' astronomical research.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "researchtowerbuildingwinterresearchtower",
+            "note": "Legendary",
+            "art": "constructionitemwinterresearchtower"
+          },
+          {
+            "name": "Winter keep",
+            "lead": "+35% front unit limit when attacking",
+            "effects": [
+              "+35% front unit limit when attacking",
+              "+35% flank unit limit when attacking",
+              "+1 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "20 days"
+              }
+            ],
+            "text": "Staunch protection against the bitter bite of the empire's long winters.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingwinterkeep",
+            "note": "Legendary",
+            "art": "constructionitemwinterkeep"
+          },
+          {
+            "name": "Winter farm",
+            "lead": "+5% food production increase",
+            "effects": [
+              "+5% food production increase",
+              "+7,500 honey production per hour",
+              "+25,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "20 days"
+              }
+            ],
+            "text": "Produces food for your people during the brutal cold of winter.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "farmbuildingwinterfarm",
+            "note": "Legendary",
+            "art": "constructionitemwinterfarm"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Wintertide Bakery (level 4)",
-        "Wintertide siege workshop (level 4)",
-        "Wintertide defense workshop (level 4)",
-        "Christmas Dwelling (level 4)",
-        "Winter market (level 4)",
-        "Winter research tower (level 4)",
-        "Winter keep (level 4)",
-        "Winter farm (level 4)"
+        "Wintertide BakeryLegendary",
+        "Wintertide siege workshopLegendary",
+        "Wintertide defense workshopLegendary",
+        "Christmas DwellingLegendary",
+        "Winter marketLegendary",
+        "Winter research towerLegendary",
+        "Winter keepLegendary",
+        "Winter farmLegendary"
       ],
       "hiddenLines": 0
     },
@@ -298,11 +3499,245 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Sunforge Bronze Set",
+      "name": "Sunforge Bronze Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1633",
+      "view": {
+        "type": "set",
+        "family": "Sunforge",
+        "tier": "bronze",
+        "pieces": [
+          {
+            "name": "Bronze Sunforge Helmet",
+            "art": "itemunique1633",
+            "lead": "+140% wall protection when defending against NPC targets",
+            "effects": [
+              "+140% wall protection when defending against NPC targets",
+              "+140% gate protection when defending against NPC targets",
+              "+90% moat protection against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Sunforge Armor",
+            "art": "itemunique1634",
+            "lead": "+140% wall protection when defending against NPC targets",
+            "effects": [
+              "+140% wall protection when defending against NPC targets",
+              "+140% gate protection when defending against NPC targets",
+              "+90% moat protection against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Sunforge Sword",
+            "art": "itemunique1635",
+            "lead": "+10% combat strength for defense units of the front against NPC targets",
+            "effects": [
+              "+10% combat strength for defense units of the front against NPC targets",
+              "+10% combat strength for defense units of the flanks against NPC targets",
+              "+65% wall unit limit when defending against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Sunforge Medallion",
+            "art": "itemunique1636",
+            "lead": "+10% combat strength for defense units of the front against NPC targets",
+            "effects": [
+              "+10% combat strength for defense units of the front against NPC targets",
+              "+10% combat strength for defense units of the flanks against NPC targets",
+              "+65% wall unit limit when defending against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Sunforge Squire",
+            "art": "itemunique1637",
+            "lead": "+10% Khan medals earned when defending against Khan attacks",
+            "effects": [
+              "+10% Khan medals earned when defending against Khan attacks",
+              "+10% Samurai medals earned when defending against Daimyo attacks",
+              "+10,000 public order bonus"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Sunforge Flare",
+            "art": "itemgemunique575",
+            "lead": "+120% melee unit strength when defending against NPC targets",
+            "effects": [
+              "+120% melee unit strength when defending against NPC targets",
+              "+120% ranged unit strength when defending against NPC targets",
+              "+110% strength in courtyard when defending against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Sunforge Ember",
+            "art": "itemgemunique576",
+            "lead": "+120% melee unit strength when defending against NPC targets",
+            "effects": [
+              "+120% melee unit strength when defending against NPC targets",
+              "+120% ranged unit strength when defending against NPC targets",
+              "+110% strength in courtyard when defending against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Sunforge Corona",
+            "art": "itemgemunique577",
+            "lead": "+12% strength when defending main castle and townships against NPC targets",
+            "effects": [
+              "+12% strength when defending main castle and townships against NPC targets",
+              "+12% strength for units stationed in outposts & landmarks against NPC targets",
+              "+5% combat strength for defense units against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Sunforge Halo",
+            "art": "itemgemunique578",
+            "lead": "+12% strength when defending main castle and townships against NPC targets",
+            "effects": [
+              "+12% strength when defending main castle and townships against NPC targets",
+              "+12% strength for units stationed in outposts & landmarks against NPC targets",
+              "+5% combat strength for defense units against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "Get supported by 10,000 Valkyrie sniper (level 11) in courtyard defense against NPC targets"
+          },
+          {
+            "pieces": 3,
+            "text": "+25% mead production increase in castle"
+          },
+          {
+            "pieces": 4,
+            "text": "+100,000 to troop capacity in courtyard defense against NPC targets"
+          },
+          {
+            "pieces": 5,
+            "text": "+6% Khan medals earned when defending against Khan attacks"
+          },
+          {
+            "pieces": 6,
+            "text": "+6% Samurai medals earned when defending against Daimyo attacks"
+          },
+          {
+            "pieces": 7,
+            "text": "+12% Khan medals earned when defending against Khan attacks"
+          },
+          {
+            "pieces": 8,
+            "text": "+12% Samurai medals earned when defending against Daimyo attacks"
+          },
+          {
+            "pieces": 9,
+            "text": "+33% rage points earned when defending against Khan attacks"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "2 pieces: Get supported by 10000 Valkyrie sniper (level 11) in courtyard defense against NPC targets",
+        "2 pieces: Get supported by 10,000 Valkyrie sniper (level 11) in courtyard defense against NPC targets",
         "3 pieces: +25% mead production increase in castle",
-        "4 pieces: +100000 to troop capacity in courtyard defense against NPC targets",
+        "4 pieces: +100,000 to troop capacity in courtyard defense against NPC targets",
         "5 pieces: +6% Khan medals earned when defending against Khan attacks",
         "6 pieces: +6% Samurai medals earned when defending against Daimyo attacks",
         "7 pieces: +12% Khan medals earned when defending against Khan attacks",
@@ -316,11 +3751,245 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Sunforge Silver Set",
+      "name": "Sunforge Silver Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1638",
+      "view": {
+        "type": "set",
+        "family": "Sunforge",
+        "tier": "silver",
+        "pieces": [
+          {
+            "name": "Silver Sunforge Helmet",
+            "art": "itemunique1638",
+            "lead": "+175% wall protection when defending against NPC targets",
+            "effects": [
+              "+175% wall protection when defending against NPC targets",
+              "+175% gate protection when defending against NPC targets",
+              "+112% moat protection against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Sunforge Armor",
+            "art": "itemunique1639",
+            "lead": "+175% wall protection when defending against NPC targets",
+            "effects": [
+              "+175% wall protection when defending against NPC targets",
+              "+175% gate protection when defending against NPC targets",
+              "+112% moat protection against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Sunforge Sword",
+            "art": "itemunique1640",
+            "lead": "+12% combat strength for defense units of the front against NPC targets",
+            "effects": [
+              "+12% combat strength for defense units of the front against NPC targets",
+              "+12% combat strength for defense units of the flanks against NPC targets",
+              "+76% wall unit limit when defending against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Sunforge Medallion",
+            "art": "itemunique1641",
+            "lead": "+12% combat strength for defense units of the front against NPC targets",
+            "effects": [
+              "+12% combat strength for defense units of the front against NPC targets",
+              "+12% combat strength for defense units of the flanks against NPC targets",
+              "+76% wall unit limit when defending against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Sunforge Knight",
+            "art": "itemunique1642",
+            "lead": "+15% Khan medals earned when defending against Khan attacks",
+            "effects": [
+              "+15% Khan medals earned when defending against Khan attacks",
+              "+15% Samurai medals earned when defending against Daimyo attacks",
+              "+13,000 public order bonus"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Sunforge Flare",
+            "art": "itemgemunique579",
+            "lead": "+141% melee unit strength when defending against NPC targets",
+            "effects": [
+              "+141% melee unit strength when defending against NPC targets",
+              "+141% ranged unit strength when defending against NPC targets",
+              "+129% strength in courtyard when defending against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Sunforge Ember",
+            "art": "itemgemunique580",
+            "lead": "+141% melee unit strength when defending against NPC targets",
+            "effects": [
+              "+141% melee unit strength when defending against NPC targets",
+              "+141% ranged unit strength when defending against NPC targets",
+              "+129% strength in courtyard when defending against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Sunforge Corona",
+            "art": "itemgemunique581",
+            "lead": "+15% strength when defending main castle and townships against NPC targets",
+            "effects": [
+              "+15% strength when defending main castle and townships against NPC targets",
+              "+15% strength for units stationed in outposts & landmarks against NPC targets",
+              "+7% combat strength for defense units against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Sunforge Halo",
+            "art": "itemgemunique582",
+            "lead": "+15% strength when defending main castle and townships against NPC targets",
+            "effects": [
+              "+15% strength when defending main castle and townships against NPC targets",
+              "+15% strength for units stationed in outposts & landmarks against NPC targets",
+              "+7% combat strength for defense units against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "Get supported by 15,000 Valkyrie sniper (level 11) in courtyard defense against NPC targets"
+          },
+          {
+            "pieces": 3,
+            "text": "+30% mead production increase in castle"
+          },
+          {
+            "pieces": 4,
+            "text": "+150,000 to troop capacity in courtyard defense against NPC targets"
+          },
+          {
+            "pieces": 5,
+            "text": "+10% Khan medals earned when defending against Khan attacks"
+          },
+          {
+            "pieces": 6,
+            "text": "+10% Samurai medals earned when defending against Daimyo attacks"
+          },
+          {
+            "pieces": 7,
+            "text": "+20% Khan medals earned when defending against Khan attacks"
+          },
+          {
+            "pieces": 8,
+            "text": "+20% Samurai medals earned when defending against Daimyo attacks"
+          },
+          {
+            "pieces": 9,
+            "text": "+66% rage points earned when defending against Khan attacks"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "2 pieces: Get supported by 15000 Valkyrie sniper (level 11) in courtyard defense against NPC targets",
+        "2 pieces: Get supported by 15,000 Valkyrie sniper (level 11) in courtyard defense against NPC targets",
         "3 pieces: +30% mead production increase in castle",
-        "4 pieces: +150000 to troop capacity in courtyard defense against NPC targets",
+        "4 pieces: +150,000 to troop capacity in courtyard defense against NPC targets",
         "5 pieces: +10% Khan medals earned when defending against Khan attacks",
         "6 pieces: +10% Samurai medals earned when defending against Daimyo attacks",
         "7 pieces: +20% Khan medals earned when defending against Khan attacks",
@@ -334,11 +4003,245 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Sunforge Gold Set",
+      "name": "Sunforge Gold Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1643",
+      "view": {
+        "type": "set",
+        "family": "Sunforge",
+        "tier": "gold",
+        "pieces": [
+          {
+            "name": "Gold Sunforge Helmet",
+            "art": "itemunique1643",
+            "lead": "+210% wall protection when defending against NPC targets",
+            "effects": [
+              "+210% wall protection when defending against NPC targets",
+              "+210% gate protection when defending against NPC targets",
+              "+135% moat protection against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Sunforge Armor",
+            "art": "itemunique1644",
+            "lead": "+210% wall protection when defending against NPC targets",
+            "effects": [
+              "+210% wall protection when defending against NPC targets",
+              "+210% gate protection when defending against NPC targets",
+              "+135% moat protection against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Sunforge Sword",
+            "art": "itemunique1645",
+            "lead": "+14% combat strength for defense units of the front against NPC targets",
+            "effects": [
+              "+14% combat strength for defense units of the front against NPC targets",
+              "+14% combat strength for defense units of the flanks against NPC targets",
+              "+88% wall unit limit when defending against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Sunforge Medallion",
+            "art": "itemunique1646",
+            "lead": "+14% combat strength for defense units of the front against NPC targets",
+            "effects": [
+              "+14% combat strength for defense units of the front against NPC targets",
+              "+14% combat strength for defense units of the flanks against NPC targets",
+              "+88% wall unit limit when defending against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Sunforge Grandmaster",
+            "art": "itemunique1647",
+            "lead": "+17% Khan medals earned when defending against Khan attacks",
+            "effects": [
+              "+17% Khan medals earned when defending against Khan attacks",
+              "+17% Samurai medals earned when defending against Daimyo attacks",
+              "+15,000 public order bonus"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Sunforge Flare",
+            "art": "itemgemunique583",
+            "lead": "+162% melee unit strength when defending against NPC targets",
+            "effects": [
+              "+162% melee unit strength when defending against NPC targets",
+              "+162% ranged unit strength when defending against NPC targets",
+              "+149% strength in courtyard when defending against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Sunforge Ember",
+            "art": "itemgemunique584",
+            "lead": "+162% melee unit strength when defending against NPC targets",
+            "effects": [
+              "+162% melee unit strength when defending against NPC targets",
+              "+162% ranged unit strength when defending against NPC targets",
+              "+149% strength in courtyard when defending against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Sunforge Corona",
+            "art": "itemgemunique585",
+            "lead": "+17% strength when defending main castle and townships against NPC targets",
+            "effects": [
+              "+17% strength when defending main castle and townships against NPC targets",
+              "+17% strength for units stationed in outposts & landmarks against NPC targets",
+              "+9% combat strength for defense units against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Sunforge Halo",
+            "art": "itemgemunique586",
+            "lead": "+17% strength when defending main castle and townships against NPC targets",
+            "effects": [
+              "+17% strength when defending main castle and townships against NPC targets",
+              "+17% strength for units stationed in outposts & landmarks against NPC targets",
+              "+9% combat strength for defense units against NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "Get supported by 20,000 Valkyrie sniper (level 11) in courtyard defense against NPC targets"
+          },
+          {
+            "pieces": 3,
+            "text": "+35% mead production increase in castle"
+          },
+          {
+            "pieces": 4,
+            "text": "+200,000 to troop capacity in courtyard defense against NPC targets"
+          },
+          {
+            "pieces": 5,
+            "text": "+15% Khan medals earned when defending against Khan attacks"
+          },
+          {
+            "pieces": 6,
+            "text": "+15% Samurai medals earned when defending against Daimyo attacks"
+          },
+          {
+            "pieces": 7,
+            "text": "+27% Khan medals earned when defending against Khan attacks"
+          },
+          {
+            "pieces": 8,
+            "text": "+27% Samurai medals earned when defending against Daimyo attacks"
+          },
+          {
+            "pieces": 9,
+            "text": "+88% rage points earned when defending against Khan attacks"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "2 pieces: Get supported by 20000 Valkyrie sniper (level 11) in courtyard defense against NPC targets",
+        "2 pieces: Get supported by 20,000 Valkyrie sniper (level 11) in courtyard defense against NPC targets",
         "3 pieces: +35% mead production increase in castle",
-        "4 pieces: +200000 to troop capacity in courtyard defense against NPC targets",
+        "4 pieces: +200,000 to troop capacity in courtyard defense against NPC targets",
         "5 pieces: +15% Khan medals earned when defending against Khan attacks",
         "6 pieces: +15% Samurai medals earned when defending against Daimyo attacks",
         "7 pieces: +27% Khan medals earned when defending against Khan attacks",
@@ -352,7 +4255,26 @@
       "area": "Generals",
       "kind": "new",
       "title": "New enemy general: Bram",
+      "name": "Bram",
       "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait139",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": "The Gatebreaker",
+        "quote": "“I do not knock.”",
+        "story": "Bram commanded the first expedition across the Jade Desert. He marched out of the Great Empire at the head of the alliance's army, in heavy armor from home, wrapped in cloth against a sun his soldiers had never known. As he reached the palace fortress the stone warriors were already waiting. They did not tire, they did not retreat and they showed no mercy. Half of his column fell before those gates. Bram carried the survivors back across the dunes himself. The scar of that day still runs across his face. He has not forgiven the stone warriors. He never will. Every fortress that falls is a debt repaid, every storeroom emptied a small revenge.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -361,29 +4283,209 @@
       "area": "Build items",
       "kind": "new",
       "title": "6 new build items",
+      "name": "New build items",
       "weight": 65,
+      "isMinor": false,
+      "art": "keepbuildingxmaskeep",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Wintertide Keep",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Garlands hang from every tower and a great fire burns in the hall, keeping the castle warm through the longest winter nights.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingxmaskeep",
+            "note": "Legendary",
+            "art": "constructionitemxmaskeep"
+          },
+          {
+            "name": "Wintertide Brewery",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Hot spiced mead flows from the barrels, warming every soldier who comes back from the frozen fields.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicbrewerybuildingxmasbrewery",
+            "note": "Legendary",
+            "art": "constructionitemxmasbrewery"
+          },
+          {
+            "name": "Wintertide Flour Mill",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Snow gathers on the sails, yet the millstones keep turning, grinding flour for the festive breads of the season.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "millbuildingxmasmill",
+            "note": "Legendary",
+            "art": "constructionitemxmasmill"
+          },
+          {
+            "name": "Wintertide Guardhouse",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Wrapped in furs, the guards keep watch over the snowy gates, with a mug of hot cider never far from reach.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingxmasguardhouse",
+            "note": "Legendary",
+            "art": "constructionitemxmasguardhouse"
+          },
+          {
+            "name": "Wintertide Quarry",
+            "lead": "+350% recruitment speed",
+            "effects": [
+              "+350% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Frost makes the rock hard and the work harder, but the quarry workers sing carols to keep their picks swinging.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "quarrybuildingxmasquarry",
+            "note": "Legendary",
+            "art": "constructionitemxmasquarry"
+          },
+          {
+            "name": "Wintertide Stonemason",
+            "lead": "+5,000 honey production per hour",
+            "effects": [
+              "+5,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Between the holiday preparations, the masons carve ice and stone alike into ornaments fit for a festive castle.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stonemasonbuildingxmasstonemason",
+            "note": "Legendary",
+            "art": "constructionitemxmasstonemason"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Wintertide Keep (level 4)",
-        "Wintertide Brewery (level 4)",
-        "Wintertide Flour Mill (level 4)",
-        "Wintertide Guardhouse (level 4)",
-        "Wintertide Quarry (level 4)",
-        "Wintertide Stonemason (level 4)"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "buildings:changed:decorative-item",
-      "area": "Buildings and decorations",
-      "kind": "changed",
-      "title": "Decorative item changed",
-      "weight": 65,
-      "lines": [
-        "Level 1, Initial Fusion Level: 830 → 880",
-        "Level 1, unlocks Wooden hoarding (level 10) → unlocks Fire trap (level 11)",
-        "Level 1, Initial Fusion Level: 830 → 890",
-        "Level 1, unlocks Wooden hoarding (level 10), Wooden hoarding (level 10) → unlocks Fire trap (level 11), Fire trap (level 12)",
-        "Level 1, unlocks Wooden hoarding (level 10), Wooden hoarding (level 10) → unlocks Warwagon (level 4)"
+        "Wintertide KeepLegendary",
+        "Wintertide BreweryLegendary",
+        "Wintertide Flour MillLegendary",
+        "Wintertide GuardhouseLegendary",
+        "Wintertide QuarryLegendary",
+        "Wintertide StonemasonLegendary"
       ],
       "hiddenLines": 0
     },
@@ -392,7 +4494,24 @@
       "area": "Build items",
       "kind": "changed",
       "title": "Jade Harvest Hall changed",
+      "name": "Jade Harvest Hall",
       "weight": 65,
+      "isMinor": false,
+      "art": "constructionitemjadeharvesthall",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Ancient Jade Statuette looted from palace fortresses",
+            "note": "Level 4",
+            "art": null,
+            "before": "+5% to +15%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Level 4, removed +5% Ancient Jade Statuette looted from palace fortresses",
         "Level 4, removed +10% Ancient Jade Statuette looted from palace fortresses",
@@ -405,7 +4524,546 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "18 new decorations",
+      "name": "New decorations",
       "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreenguardianyeti",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Green Guardian Yeti",
+            "lead": "+137,500 mead production per hour",
+            "effects": [
+              "+137,500 mead production per hour",
+              "+13,750 food production per hour",
+              "+13,750 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,660"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenguardianyeti"
+          },
+          {
+            "name": "Exalted Green Festive Yeti",
+            "lead": "+137,500 mead production per hour",
+            "effects": [
+              "+137,500 mead production per hour",
+              "+13,750 food production per hour",
+              "+13,750 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,660"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenfestiveyeti"
+          },
+          {
+            "name": "Exalted Red Guardian Yeti",
+            "lead": "+43,750 to troop capacity in courtyard defense",
+            "effects": [
+              "+43,750 to troop capacity in courtyard defense",
+              "+40% to troop capacity on wall defense",
+              "+33% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,660"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredguardianyeti"
+          },
+          {
+            "name": "Exalted Red Festive Yeti",
+            "lead": "+43,750 to troop capacity in courtyard defense",
+            "effects": [
+              "+43,750 to troop capacity in courtyard defense",
+              "+40% to troop capacity on wall defense",
+              "+33% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,660"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredfestiveyeti"
+          },
+          {
+            "name": "Exalted Purple Guardian Yeti",
+            "lead": "+1,125% recruitment speed",
+            "effects": [
+              "+1,125% recruitment speed",
+              "+112% bonus production speed for all tools",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,660"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleguardianyeti"
+          },
+          {
+            "name": "Exalted Purple Festive Yeti",
+            "lead": "+1,125% recruitment speed",
+            "effects": [
+              "+1,125% recruitment speed",
+              "+112% bonus production speed for all tools",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,660"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplefestiveyeti"
+          },
+          {
+            "name": "Exalted Green Stone Bull",
+            "lead": "+68,750 mead production per hour",
+            "effects": [
+              "+68,750 mead production per hour",
+              "+6,875 food production per hour",
+              "+6,875 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,430"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenstonebull"
+          },
+          {
+            "name": "Exalted Green Stone Wolf",
+            "lead": "+68,750 mead production per hour",
+            "effects": [
+              "+68,750 mead production per hour",
+              "+6,875 food production per hour",
+              "+6,875 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,430"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenstonewolf"
+          },
+          {
+            "name": "Exalted Red Stone Bull",
+            "lead": "+21,875 to troop capacity in courtyard defense",
+            "effects": [
+              "+21,875 to troop capacity in courtyard defense",
+              "+20% to troop capacity on wall defense",
+              "+16% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,430"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredstonebull"
+          },
+          {
+            "name": "Exalted Red Stone Wolf",
+            "lead": "+21,875 to troop capacity in courtyard defense",
+            "effects": [
+              "+21,875 to troop capacity in courtyard defense",
+              "+20% to troop capacity on wall defense",
+              "+16% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,430"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredstonewolf"
+          },
+          {
+            "name": "Exalted Purple Stone Bull",
+            "lead": "+560% recruitment speed",
+            "effects": [
+              "+560% recruitment speed",
+              "+56% bonus production speed for all tools",
+              "+2% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,430"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplestonebull"
+          },
+          {
+            "name": "Exalted Purple Stone Wolf",
+            "lead": "+560% recruitment speed",
+            "effects": [
+              "+560% recruitment speed",
+              "+56% bonus production speed for all tools",
+              "+2% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,250"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,430"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplestonewolf"
+          },
+          {
+            "name": "Exalted Green Stone Owls",
+            "lead": "+100,000 beef production per hour",
+            "effects": [
+              "+100,000 beef production per hour",
+              "+250,000 beef storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "20,000"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,980"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenstoneowls"
+          },
+          {
+            "name": "Exalted Red Christmas Stall",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredchristmasstall"
+          },
+          {
+            "name": "Exalted Purple Christmas Pyramid",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplechristmaspyramid"
+          },
+          {
+            "name": "Exalted Green Christmas Present Stash",
+            "lead": "+200 honey production per hour",
+            "effects": [
+              "+200 honey production per hour",
+              "+1,500 castle's honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedgreenchristmaspresentstash"
+          },
+          {
+            "name": "Exalted Green Taming of the wild",
+            "lead": "+1,875 food production per hour",
+            "effects": [
+              "+1,875 food production per hour",
+              "+1,875 honey production per hour",
+              "+18,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreentamingofthewild"
+          },
+          {
+            "name": "Winter fountain",
+            "lead": "+4,450 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingchristmaskiosquefountain"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Exalted Green Guardian Yeti",
         "Exalted Green Festive Yeti",
@@ -429,14 +5087,38 @@
       "hiddenLines": 0
     },
     {
-      "id": "allianceCoatLayouts:changed:alliance-coat-layout",
+      "id": "allianceCoatLayouts:changed:alliance-coat-of-arms",
       "area": "Alliance",
       "kind": "changed",
-      "title": "Alliance coat layout changed",
+      "title": "Alliance coat of arms changed",
+      "name": "Alliance coat of arms",
       "weight": 60,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
-        "+20000 beef production per hour → +50000 beef production per hour",
-        "+50000 beef production per hour → +20000 beef production per hour"
+        "+20,000 beef production per hour → +50,000 beef production per hour",
+        "+50,000 beef production per hour → +20,000 beef production per hour"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-kings-crypt",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Kings Crypt changed",
+      "name": "Exalted Kings Crypt",
+      "weight": 60,
+      "isMinor": true,
+      "art": "decobuildingexaltedkingscrypt",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Fusion level: 830 → 880",
+        "Level 1, unlocks Wooden hoarding (level 10) → unlocks Fire trap (level 11)",
+        "Level 1, Fusion level: 830 → 890",
+        "Level 1, unlocks Wooden hoarding (level 10), Wooden hoarding (level 10) → unlocks Fire trap (level 11), Fire trap (level 12)"
       ],
       "hiddenLines": 0
     },
@@ -445,10 +5127,199 @@
       "area": "Chests",
       "kind": "new",
       "title": "2 new chest reward pools",
+      "name": "New chest reward pools",
       "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlechristmasgacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Christmas chest: PvE",
+            "items": {
+              "title": "Rarest rewards, pull 77+",
+              "list": [
+                {
+                  "name": "Astrolabe Sage",
+                  "art": "itemunique1609",
+                  "detail": "0.08%"
+                },
+                {
+                  "name": "Sunforge Grandmaster",
+                  "art": "itemunique1647",
+                  "detail": "0.08%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "0.50%"
+                },
+                {
+                  "name": "Sasaki's Offering to Beatrice",
+                  "art": "collectablecurrencysasakitoken",
+                  "detail": "0.61%"
+                },
+                {
+                  "name": "Christmas Dwelling",
+                  "art": "pdwellingbuildingchristmasdwelling",
+                  "detail": "0.95%"
+                },
+                {
+                  "name": "Astrolabe Lodestone",
+                  "art": "itemgemunique538",
+                  "detail": "0.95%"
+                },
+                {
+                  "name": "Wintertide Quarry",
+                  "art": "quarrybuildingxmasquarry",
+                  "detail": "1.01%"
+                },
+                {
+                  "name": "Wintertide Stonemason",
+                  "art": "stonemasonbuildingxmasstonemason",
+                  "detail": "1.52%"
+                },
+                {
+                  "name": "Gold Astrolabe Meridian",
+                  "art": "itemgemunique534",
+                  "detail": "1.79%"
+                },
+                {
+                  "name": "Gold Astrolabe Zenith",
+                  "art": "itemgemunique535",
+                  "detail": "1.79%"
+                },
+                {
+                  "name": "Gold Astrolabe Equinox",
+                  "art": "itemgemunique536",
+                  "detail": "1.79%"
+                },
+                {
+                  "name": "Gold Astrolabe Solstice",
+                  "art": "itemgemunique537",
+                  "detail": "1.79%"
+                },
+                {
+                  "name": "Gold Sunforge Flare",
+                  "art": "itemgemunique583",
+                  "detail": "1.79%"
+                },
+                {
+                  "name": "Gold Sunforge Ember",
+                  "art": "itemgemunique584",
+                  "detail": "1.79%"
+                },
+                {
+                  "name": "Gold Sunforge Corona",
+                  "art": "itemgemunique585",
+                  "detail": "1.79%"
+                },
+                {
+                  "name": "Gold Sunforge Halo",
+                  "art": "itemgemunique586",
+                  "detail": "1.79%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidlechristmasgacha"
+          },
+          {
+            "name": "Christmas chest: PvP",
+            "items": {
+              "title": "Rarest rewards, pull 77+",
+              "list": [
+                {
+                  "name": "Stalwart Marshal",
+                  "art": "itemunique1542",
+                  "detail": "0.08%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "0.50%"
+                },
+                {
+                  "name": "Sasaki's Offering to Beatrice",
+                  "art": "collectablecurrencysasakitoken",
+                  "detail": "0.61%"
+                },
+                {
+                  "name": "Christmas Dwelling",
+                  "art": "pdwellingbuildingchristmasdwelling",
+                  "detail": "0.95%"
+                },
+                {
+                  "name": "Astrolabe Lodestone",
+                  "art": "itemgemunique538",
+                  "detail": "0.95%"
+                },
+                {
+                  "name": "Wintertide Quarry",
+                  "art": "quarrybuildingxmasquarry",
+                  "detail": "1.01%"
+                },
+                {
+                  "name": "Wintertide Stonemason",
+                  "art": "stonemasonbuildingxmasstonemason",
+                  "detail": "1.52%"
+                },
+                {
+                  "name": "Gold Victorious Heartstone",
+                  "art": "itemgemunique498",
+                  "detail": "1.79%"
+                },
+                {
+                  "name": "Gold Victorious Oathshard",
+                  "art": "itemgemunique499",
+                  "detail": "1.79%"
+                },
+                {
+                  "name": "Gold Victorious Valorplate",
+                  "art": "itemgemunique500",
+                  "detail": "1.79%"
+                },
+                {
+                  "name": "Gold Victorious Knightseal",
+                  "art": "itemgemunique501",
+                  "detail": "1.79%"
+                },
+                {
+                  "name": "Gold Stalwart Heartstone",
+                  "art": "itemgemunique522",
+                  "detail": "1.79%"
+                },
+                {
+                  "name": "Gold Stalwart Oathshard",
+                  "art": "itemgemunique523",
+                  "detail": "1.79%"
+                },
+                {
+                  "name": "Gold Stalwart Valorplate",
+                  "art": "itemgemunique524",
+                  "detail": "1.79%"
+                },
+                {
+                  "name": "Gold Stalwart Knightseal",
+                  "art": "itemgemunique525",
+                  "detail": "1.79%"
+                },
+                {
+                  "name": "Gold Victorious Helmet",
+                  "art": "itemunique1471",
+                  "detail": "1.79%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidlechristmasgacha"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Christmas Gacha 26 - PvE",
-        "Christmas Gacha 26 - PvP"
+        "Christmas chest: PvE",
+        "Christmas chest: PvP"
       ],
       "hiddenLines": 0
     },
@@ -457,22 +5328,43 @@
       "area": "Troops and tools",
       "kind": "changed",
       "title": "Fire trap changed",
+      "name": "Fire trap",
       "weight": 60,
+      "isMinor": true,
+      "art": "dworkshopunitsceatsuppdefdefensepoweryard",
+      "view": null,
+      "about": null,
       "lines": [
         "Level 11, Tool Category: none → Combo",
         "Level 11, Building Level: none → 4",
         "Level 11, Speed: none → 30",
-        "Level 11, Recruitment Time: none → 3,600",
+        "Level 11, Recruitment time: none → 1 h",
         "Level 11, Metal plates: none → 180",
         "Level 11, Chains: none → 120",
         "Level 11, Cleavage Of Cells Cost: none → 138",
         "Level 12, Tool Category: none → Combo",
         "Level 12, Building Level: none → 4",
         "Level 12, Speed: none → 30",
-        "Level 12, Recruitment Time: none → 3,600",
+        "Level 12, Recruitment time: none → 1 h",
         "Level 12, Metal plates: none → 180",
         "Level 12, Chains: none → 120",
         "Level 12, Cleavage Of Cells Cost: none → 138"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-saga-of-the-terror-bird",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Saga of the Terror Bird changed",
+      "name": "Exalted Saga of the Terror Bird",
+      "weight": 55,
+      "isMinor": true,
+      "art": "decobuildingexaltedsagaoftheterrorbird",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, unlocks Wooden hoarding (level 10), Wooden hoarding (level 10) → unlocks Warwagon (level 4)"
       ],
       "hiddenLines": 0
     },
@@ -481,7 +5373,24 @@
       "area": "Build items",
       "kind": "changed",
       "title": "Fortress Raider changed",
+      "name": "Fortress Raider",
       "weight": 55,
+      "isMinor": false,
+      "art": "constructionitemfortressraider",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Mead consumption reduction (%)",
+            "note": "Level 4",
+            "art": null,
+            "before": "15",
+            "after": "25",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Level 4, Mead consumption reduction (%): 15 → 25"
       ],
@@ -492,7 +5401,12 @@
       "area": "Mechanics",
       "kind": "new",
       "title": "20 new effects",
+      "name": "New effects",
       "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Melee unit strength when defending against NPC targets",
         "Ranged unit strength when defending against NPC targets",
@@ -522,9 +5436,26 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Warden Bronze Set changed",
+      "name": "Warden Bronze Set",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1654",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Secure storage capacity in the Jade Desert",
+            "note": null,
+            "art": null,
+            "before": "+10",
+            "after": "+30,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "+10 secure storage capacity in the Jade Desert → +30000 secure storage capacity in the Jade Desert"
+        "+10 secure storage capacity in the Jade Desert → +30,000 secure storage capacity in the Jade Desert"
       ],
       "hiddenLines": 0
     },
@@ -533,9 +5464,26 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Warden Gold Set changed",
+      "name": "Warden Gold Set",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1664",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Secure storage capacity in the Jade Desert",
+            "note": null,
+            "art": null,
+            "before": "+20",
+            "after": "+60,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "+20 secure storage capacity in the Jade Desert → +60000 secure storage capacity in the Jade Desert"
+        "+20 secure storage capacity in the Jade Desert → +60,000 secure storage capacity in the Jade Desert"
       ],
       "hiddenLines": 0
     },
@@ -544,9 +5492,26 @@
       "area": "Equipment",
       "kind": "changed",
       "title": "Warden Silver Set changed",
+      "name": "Warden Silver Set",
       "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1659",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Secure storage capacity in the Jade Desert",
+            "note": null,
+            "art": null,
+            "before": "+15",
+            "after": "+45,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "+15 secure storage capacity in the Jade Desert → +45000 secure storage capacity in the Jade Desert"
+        "+15 secure storage capacity in the Jade Desert → +45,000 secure storage capacity in the Jade Desert"
       ],
       "hiddenLines": 0
     },
@@ -555,7 +5520,12 @@
       "area": "Shops",
       "kind": "changed",
       "title": "Beyond the Horizon Gacha Recycling Shop changed",
+      "name": "Beyond the Horizon Gacha Recycling Shop",
       "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Package Type: tool → currency",
         "Caravan Ingot: 100 → none",
@@ -570,7 +5540,12 @@
       "area": "Shops",
       "kind": "removed",
       "title": "41 packages removed",
+      "name": "41 packages removed",
       "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Beyond the Horizon BETA PACKAGE"
       ],
@@ -581,9 +5556,26 @@
       "area": "Troops and tools",
       "kind": "changed",
       "title": "Jade War Banner I changed",
+      "name": "Jade War Banner I",
       "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitjadewarbanner1",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": null,
+            "art": null,
+            "before": "1",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Off Range Bonus: 1 → none"
+        "Ranged attack bonus (%): 1 → none"
       ],
       "hiddenLines": 0
     },
@@ -592,9 +5584,26 @@
       "area": "Troops and tools",
       "kind": "changed",
       "title": "Jade War Banner II changed",
+      "name": "Jade War Banner II",
       "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitjadewarbanner2",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": null,
+            "art": null,
+            "before": "2",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Off Range Bonus: 2 → none"
+        "Ranged attack bonus (%): 2 → none"
       ],
       "hiddenLines": 0
     },
@@ -603,37 +5612,191 @@
       "area": "Troops and tools",
       "kind": "changed",
       "title": "Jade War Banner III changed",
+      "name": "Jade War Banner III",
       "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitjadewarbanner3",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": null,
+            "art": null,
+            "before": "3",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Off Range Bonus: 3 → none"
+        "Ranged attack bonus (%): 3 → none"
       ],
       "hiddenLines": 0
     },
     {
-      "id": "castle-look:new",
-      "area": "Buildings and decorations",
+      "id": "look:new:castellan",
+      "area": "Equipment",
       "kind": "new",
-      "title": "3 new castle looks",
+      "title": "2 new castellan looks",
+      "name": "New castellan looks",
       "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialwintertidepyramid",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Wintertide Pyramid",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialwintertidepyramid"
+          },
+          {
+            "name": "Sunforge Beacon",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialsunforgebeacon"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Wintertide Chest",
         "Wintertide Pyramid",
         "Sunforge Beacon"
       ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Wintertide Chest",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1631",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Wintertide Chest",
+            "lead": "+8 additional wave(s)",
+            "effects": [
+              "+8 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1631"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
       "hiddenLines": 0
     },
     {
       "id": "equipment:new",
       "area": "Equipment",
       "kind": "new",
-      "title": "5 new equipment pieces and gems",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
       "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1648",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Frosty Snowman",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1648"
+          },
+          {
+            "name": "Frosty Carrots",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1649"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Wintertide Chest",
-        "Wintertide Pyramid",
         "Frosty Snowman",
-        "Frosty Carrots",
-        "Sunforge Beacon"
+        "Frosty Carrots"
       ],
       "hiddenLines": 0
     },
@@ -642,7 +5805,12 @@
       "area": "Shops",
       "kind": "new",
       "title": "3 shops with new offers",
+      "name": "Shops with new offers",
       "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Gacha Recycling (1 offer)",
         "January Long-Term Point Event Shop - 2026 (81 offers)",
@@ -655,7 +5823,12 @@
       "area": "Rewards",
       "kind": "changed",
       "title": "50 other rewards changed",
+      "name": "50 other rewards changed",
       "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -664,9 +5837,14 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "The Jade Sentinel changed",
+      "name": "The Jade Sentinel",
       "weight": 20,
+      "isMinor": true,
+      "art": "generalportrait138",
+      "view": null,
+      "about": null,
       "lines": [
-        "Is Hidden In Overview: 1 → 0"
+        "Hidden in the generals list: yes → no"
       ],
       "hiddenLines": 0
     },
@@ -675,10 +5853,15 @@
       "area": "Technical changes",
       "kind": "changed",
       "title": "Quest changed",
+      "name": "Quest",
       "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Gives Jade Blades: 50 → none",
-        "Units changed"
+        "Units: none → 1240+10"
       ],
       "hiddenLines": 0
     }
@@ -799,5 +5982,10 @@
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Characters/Small/QuestGiverSmall_218/QuestGiverSmall_218--1793980485400.png"
     }
   ],
+  "cover": {
+    "background": "loadingscreenjade",
+    "figure": "general139animated"
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }

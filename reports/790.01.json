@@ -21,7 +21,8 @@
     "headline": "The Jade Desert arrives with new troops, equipment sets and its own chest",
     "points": [
       {
-        "text": "A new event, the Jade Guardian's Chest, appears in the files.",
+        "title": "New event: the Jade Guardian's Chest",
+        "text": "It appears in the files with its own rewards.",
         "factIds": [
           "event:new:139"
         ],
@@ -29,10 +30,11 @@
         "officialStatus": "covered"
       },
       {
-        "text": "New troops with levels 1 to 10: Dune Carrier, Jade Blade Warrior, Jade Tip Archer, Silk Coat Guardian, Silk Veiled Marksman, Stone Archer and Stone Warrior.",
+        "title": "Seven new Jade troops",
+        "text": "Melee, ranged and transport troops for the Jade Desert appear in the files.",
         "factIds": [
-          "unit:new:dune-carrier",
           "unit:new:jade-blade-warrior",
+          "unit:new:dune-carrier",
           "unit:new:jade-tip-archer",
           "unit:new:silk-coat-guardian",
           "unit:new:silk-veiled-marksman",
@@ -43,7 +45,8 @@
         "officialStatus": "not-found"
       },
       {
-        "text": "12 new currencies appear, among them Ancient Jade Statuettes, Restored Jade Statuettes and Raw Jadeite.",
+        "title": "New currencies to collect",
+        "text": "Jade Statuettes and Raw Jadeite are among them.",
         "factIds": [
           "currency:new"
         ],
@@ -51,7 +54,8 @@
         "officialStatus": "covered"
       },
       {
-        "text": "5 relic build items get new levels in the files.",
+        "title": "Relic build items get new levels",
+        "text": "They appear in the files.",
         "factIds": [
           "build-item:levels"
         ],
@@ -66,7 +70,21 @@
       "area": "Events",
       "kind": "new",
       "title": "New event: Jade Guardian's Chest",
+      "name": "Jade Guardian's Chest",
       "weight": 100,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlejadegacha",
+      "view": {
+        "type": "event",
+        "text": "As the sun sinks low over the Jade Desert, the caravans gather at the oasis. Carpets are unrolled, silks are stacked high and the scent of spice drifts between the wagons. Yet the traders speak in hushed voices, for they are not alone. At the heart of the market kneels the Jade Guardian, an ancient sentinel carved from living stone. For centuries it has watched over the sands, gathering the treasures that storms swallowed and caravans left behind. In its hands rests a gilded chest, sealed with jade and gold. The Guardian answers to no coin. It seeks only Jade Talismans, the old tokens of passage once carried by every caravan that crossed the desert.",
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "70"
+          }
+        ]
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -74,8 +92,37 @@
       "id": "odds:changed:black-friday-gacha-26-pvp-commander",
       "area": "Chests",
       "kind": "changed",
-      "title": "Chest odds changed: Black Friday Gacha 26 - PvP Commander",
+      "title": "Chest odds changed: Black Friday chest: PvP Commander",
+      "name": "Black Friday chest: PvP Commander",
       "weight": 98,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidleblackfridaygacha",
+      "view": {
+        "type": "odds",
+        "pulls": [
+          {
+            "range": "76",
+            "moves": [],
+            "added": [
+              {
+                "name": "Victorious Captain",
+                "art": null,
+                "detail": null,
+                "after": "1.30%"
+              }
+            ],
+            "removed": [
+              {
+                "name": "Victorious Vanguard",
+                "art": null,
+                "detail": null,
+                "before": "1.30%"
+              }
+            ]
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Added to the pool: Victorious Captain (pull 76)",
         "Removed from the pool: Victorious Vanguard (pull 76)"
@@ -87,7 +134,48 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New troop: Dune Carrier (levels 1 to 10)",
+      "name": "Dune Carrier",
       "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitbthgatherer",
+      "view": {
+        "type": "unit",
+        "text": "Jade Desert melee attacker with high looting capacity.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "29",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "59",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "190",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "100",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "54"
+          },
+          {
+            "label": "Might",
+            "value": "5"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -96,7 +184,48 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New troop: Jade Blade Warrior (levels 1 to 10)",
+      "name": "Jade Blade Warrior",
       "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitbthmeleeattacker",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee attacker from the Oasis.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "290",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "59",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "29",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "50",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "54"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -105,7 +234,48 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New troop: Jade Tip Archer (levels 1 to 10)",
+      "name": "Jade Tip Archer",
       "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitbthrangeattacker",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged attacker from the Oasis.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "290",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "29",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "59",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "50",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "54"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -114,7 +284,48 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New troop: Silk Coat Guardian (levels 1 to 10)",
+      "name": "Silk Coat Guardian",
       "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitbthmeleedefender",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee defender from the Oasis.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "29",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "290",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "59",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "50",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "54"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -123,7 +334,48 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New troop: Silk Veiled Marksman (levels 1 to 10)",
+      "name": "Silk Veiled Marksman",
       "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitbthrangedefender",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged defender from the Oasis.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "29",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "59",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "290",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "50",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "54"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -132,7 +384,48 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New troop: Stone Archer (levels 1 to 10)",
+      "name": "Stone Archer",
       "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitbthnpcrangedefender",
+      "view": {
+        "type": "unit",
+        "text": "Stone warrior ranged defender. Stands guard over the palace fortress of the fallen Jade Empire.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "29",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "59",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "290",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "50",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "54"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -141,7 +434,48 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New troop: Stone Warrior (levels 1 to 10)",
+      "name": "Stone Warrior",
       "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitbthnpcmeleedefender",
+      "view": {
+        "type": "unit",
+        "text": "Stone warrior melee defender. Stands guard over the palace fortress of the fallen Jade Empire.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "29",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "290",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "59",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "50",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "54"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -150,7 +484,197 @@
       "area": "Build items",
       "kind": "new",
       "title": "5 build items with new levels",
+      "name": "Build items with new levels",
       "weight": 80,
+      "isMinor": false,
+      "art": "constructionitemattackunitamountflank",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic unit limit flanks attack build item",
+            "lead": "+75% flank unit limit when attacking",
+            "effects": [
+              "+75% flank unit limit when attacking",
+              "+30% combat strength on the flanks when attacking",
+              "+75% army travel speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 60"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 60,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 31 to 60",
+            "art": "constructionitemattackunitamountflank"
+          },
+          {
+            "name": "Relic unit limit front attack build item",
+            "lead": "+75% front unit limit when attacking",
+            "effects": [
+              "+75% front unit limit when attacking",
+              "+30% combat strength on the front when attacking",
+              "+75% army travel speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 30"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 30,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 1 to 30",
+            "art": "constructionitemattackunitamountfront"
+          },
+          {
+            "name": "Relic courtyard attack strength build item",
+            "lead": "+75% strength in courtyard when attacking",
+            "effects": [
+              "+75% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 91"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 91,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 61 to 91",
+            "art": "constructionitemattackboostyard"
+          },
+          {
+            "name": "Relic melee unit attack strength build item",
+            "lead": "+45% melee unit strength when attacking",
+            "effects": [
+              "+45% melee unit strength when attacking",
+              "Supported by 105 Valkyrie ranger (level 11) in courtyard attacks"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 70"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 70,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 41 to 70",
+            "art": "constructionitemoffensivemeleebonus"
+          },
+          {
+            "name": "Relic ranged unit attack strength build item",
+            "lead": "+45% range unit strength when attacking",
+            "effects": [
+              "+45% range unit strength when attacking",
+              "Supported by 105 Shield-maiden (level 11) in courtyard attacks"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 60"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 60,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 31 to 60",
+            "art": "constructionitemoffensiverangebonus"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Relic unit limit flanks attack build item (levels 31 to 60)",
         "Relic unit limit front attack build item (levels 1 to 30)",
@@ -165,7 +689,233 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Conqueror Bronze Set",
+      "name": "Conqueror Bronze Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1616",
+      "view": {
+        "type": "set",
+        "family": "Conqueror",
+        "tier": "bronze",
+        "pieces": [
+          {
+            "name": "Bronze Conqueror Helmet",
+            "art": "itemunique1616",
+            "lead": "-140% enemy wall protection in the Jade Desert",
+            "effects": [
+              "-140% enemy wall protection in the Jade Desert",
+              "-140% enemy gate protection in the Jade Desert",
+              "-90% enemy moat protection in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Conqueror Armor",
+            "art": "itemunique1617",
+            "lead": "-140% enemy wall protection in the Jade Desert",
+            "effects": [
+              "-140% enemy wall protection in the Jade Desert",
+              "-140% enemy gate protection in the Jade Desert",
+              "-90% enemy moat protection in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Conqueror Glaive",
+            "art": "itemunique1618",
+            "lead": "+40% melee unit strength when attacking in the Jade Desert",
+            "effects": [
+              "+40% melee unit strength when attacking in the Jade Desert",
+              "+40% ranged unit strength when attacking in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Conqueror Banner",
+            "art": "itemunique1619",
+            "lead": "+15% melee unit strength when attacking in the Jade Desert",
+            "effects": [
+              "+15% melee unit strength when attacking in the Jade Desert",
+              "+15% ranged unit strength when attacking in the Jade Desert",
+              "+30% courtyard attack strength in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Siege Marshal",
+            "art": "itemunique1620",
+            "lead": "+50% army travel speed in the Jade Desert",
+            "effects": [
+              "+50% army travel speed in the Jade Desert",
+              "+120% later army detection in the Jade Desert",
+              "+10% melee unit strength when attacking in the Jade Desert",
+              "+10% ranged unit strength when attacking in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Conqueror Jade",
+            "art": "itemgemunique539",
+            "lead": "+20% melee unit strength when attacking in the Jade Desert",
+            "effects": [
+              "+20% melee unit strength when attacking in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Conqueror Jadeheart",
+            "art": "itemgemunique540",
+            "lead": "+65% unit limit on the flanks in the Jade Desert",
+            "effects": [
+              "+65% unit limit on the flanks in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Conqueror Seal",
+            "art": "itemgemunique541",
+            "lead": "+20% ranged unit strength when attacking in the Jade Desert",
+            "effects": [
+              "+20% ranged unit strength when attacking in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Conqueror Warseal",
+            "art": "itemgemunique542",
+            "lead": "+65% unit limit on the front in the Jade Desert",
+            "effects": [
+              "+65% unit limit on the front in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+2% courtyard attack strength in the Jade Desert"
+          },
+          {
+            "pieces": 3,
+            "text": "+5% courtyard attack strength in the Jade Desert"
+          },
+          {
+            "pieces": 4,
+            "text": "+10% ranged unit strength when attacking in the Jade Desert"
+          },
+          {
+            "pieces": 5,
+            "text": "+10% melee unit strength when attacking in the Jade Desert"
+          },
+          {
+            "pieces": 6,
+            "text": "+10% army loot capacity in the Jade Desert"
+          },
+          {
+            "pieces": 7,
+            "text": "+100% final assault troop capacity in the Jade Desert"
+          },
+          {
+            "pieces": 8,
+            "text": "+1 additional wave(s) in the Jade Desert"
+          },
+          {
+            "pieces": 9,
+            "text": "+5% Ancient Statuettes looted from castles and citadels"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: +2% courtyard attack strength in the Jade Desert",
         "3 pieces: +5% courtyard attack strength in the Jade Desert",
@@ -183,7 +933,233 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Conqueror Silver Set",
+      "name": "Conqueror Silver Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1621",
+      "view": {
+        "type": "set",
+        "family": "Conqueror",
+        "tier": "silver",
+        "pieces": [
+          {
+            "name": "Silver Conqueror Helmet",
+            "art": "itemunique1621",
+            "lead": "-175% enemy wall protection in the Jade Desert",
+            "effects": [
+              "-175% enemy wall protection in the Jade Desert",
+              "-225% enemy gate protection in the Jade Desert",
+              "-140% enemy moat protection in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Conqueror Armor",
+            "art": "itemunique1622",
+            "lead": "-175% enemy wall protection in the Jade Desert",
+            "effects": [
+              "-175% enemy wall protection in the Jade Desert",
+              "-225% enemy gate protection in the Jade Desert",
+              "-140% enemy moat protection in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Conqueror Glaive",
+            "art": "itemunique1623",
+            "lead": "+50% melee unit strength when attacking in the Jade Desert",
+            "effects": [
+              "+50% melee unit strength when attacking in the Jade Desert",
+              "+50% ranged unit strength when attacking in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Conqueror Banner",
+            "art": "itemunique1624",
+            "lead": "+20% melee unit strength when attacking in the Jade Desert",
+            "effects": [
+              "+20% melee unit strength when attacking in the Jade Desert",
+              "+20% ranged unit strength when attacking in the Jade Desert",
+              "+40% courtyard attack strength in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Siege Marshal",
+            "art": "itemunique1625",
+            "lead": "+75% army travel speed in the Jade Desert",
+            "effects": [
+              "+75% army travel speed in the Jade Desert",
+              "+150% later army detection in the Jade Desert",
+              "+20% melee unit strength when attacking in the Jade Desert",
+              "+20% ranged unit strength when attacking in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Conqueror Jade",
+            "art": "itemgemunique543",
+            "lead": "+30% melee unit strength when attacking in the Jade Desert",
+            "effects": [
+              "+30% melee unit strength when attacking in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Conqueror Jadeheart",
+            "art": "itemgemunique544",
+            "lead": "+80% unit limit on the flanks in the Jade Desert",
+            "effects": [
+              "+80% unit limit on the flanks in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Conqueror Seal",
+            "art": "itemgemunique545",
+            "lead": "+30% ranged unit strength when attacking in the Jade Desert",
+            "effects": [
+              "+30% ranged unit strength when attacking in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Conqueror Warseal",
+            "art": "itemgemunique546",
+            "lead": "+80% unit limit on the front in the Jade Desert",
+            "effects": [
+              "+80% unit limit on the front in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+5% courtyard attack strength in the Jade Desert"
+          },
+          {
+            "pieces": 3,
+            "text": "+7% courtyard attack strength in the Jade Desert"
+          },
+          {
+            "pieces": 4,
+            "text": "+20% ranged unit strength when attacking in the Jade Desert"
+          },
+          {
+            "pieces": 5,
+            "text": "+20% melee unit strength when attacking in the Jade Desert"
+          },
+          {
+            "pieces": 6,
+            "text": "+15% army loot capacity in the Jade Desert"
+          },
+          {
+            "pieces": 7,
+            "text": "+200% final assault troop capacity in the Jade Desert"
+          },
+          {
+            "pieces": 8,
+            "text": "+2 additional wave(s) in the Jade Desert"
+          },
+          {
+            "pieces": 9,
+            "text": "+7% Ancient Statuettes looted from castles and citadels"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: +5% courtyard attack strength in the Jade Desert",
         "3 pieces: +7% courtyard attack strength in the Jade Desert",
@@ -201,7 +1177,233 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Conqueror Gold Set",
+      "name": "Conqueror Gold Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1626",
+      "view": {
+        "type": "set",
+        "family": "Conqueror",
+        "tier": "gold",
+        "pieces": [
+          {
+            "name": "Gold Conqueror Helmet",
+            "art": "itemunique1626",
+            "lead": "-210% enemy wall protection in the Jade Desert",
+            "effects": [
+              "-210% enemy wall protection in the Jade Desert",
+              "-310% enemy gate protection in the Jade Desert",
+              "-185% enemy moat protection in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Conqueror Armor",
+            "art": "itemunique1627",
+            "lead": "-210% enemy wall protection in the Jade Desert",
+            "effects": [
+              "-210% enemy wall protection in the Jade Desert",
+              "-310% enemy gate protection in the Jade Desert",
+              "-185% enemy moat protection in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Conqueror Glaive",
+            "art": "itemunique1628",
+            "lead": "+60% melee unit strength when attacking in the Jade Desert",
+            "effects": [
+              "+60% melee unit strength when attacking in the Jade Desert",
+              "+60% ranged unit strength when attacking in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Conqueror Banner",
+            "art": "itemunique1629",
+            "lead": "+30% melee unit strength when attacking in the Jade Desert",
+            "effects": [
+              "+30% melee unit strength when attacking in the Jade Desert",
+              "+30% ranged unit strength when attacking in the Jade Desert",
+              "+50% courtyard attack strength in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Siege Marshal",
+            "art": "itemunique1630",
+            "lead": "+100% army travel speed in the Jade Desert",
+            "effects": [
+              "+100% army travel speed in the Jade Desert",
+              "+180% later army detection in the Jade Desert",
+              "+30% melee unit strength when attacking in the Jade Desert",
+              "+30% ranged unit strength when attacking in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Conqueror Jade",
+            "art": "itemgemunique547",
+            "lead": "+40% melee unit strength when attacking in the Jade Desert",
+            "effects": [
+              "+40% melee unit strength when attacking in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Conqueror Jadeheart",
+            "art": "itemgemunique548",
+            "lead": "+100% unit limit on the flanks in the Jade Desert",
+            "effects": [
+              "+100% unit limit on the flanks in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Conqueror Seal",
+            "art": "itemgemunique549",
+            "lead": "+40% ranged unit strength when attacking in the Jade Desert",
+            "effects": [
+              "+40% ranged unit strength when attacking in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Conqueror Warseal",
+            "art": "itemgemunique550",
+            "lead": "+100% unit limit on the front in the Jade Desert",
+            "effects": [
+              "+100% unit limit on the front in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+7% courtyard attack strength in the Jade Desert"
+          },
+          {
+            "pieces": 3,
+            "text": "+10% courtyard attack strength in the Jade Desert"
+          },
+          {
+            "pieces": 4,
+            "text": "+30% ranged unit strength when attacking in the Jade Desert"
+          },
+          {
+            "pieces": 5,
+            "text": "+30% melee unit strength when attacking in the Jade Desert"
+          },
+          {
+            "pieces": 6,
+            "text": "+20% army loot capacity in the Jade Desert"
+          },
+          {
+            "pieces": 7,
+            "text": "+300% final assault troop capacity in the Jade Desert"
+          },
+          {
+            "pieces": 8,
+            "text": "+3 additional wave(s) in the Jade Desert"
+          },
+          {
+            "pieces": 9,
+            "text": "+10% Ancient Statuettes looted from castles and citadels"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: +7% courtyard attack strength in the Jade Desert",
         "3 pieces: +10% courtyard attack strength in the Jade Desert",
@@ -219,7 +1421,234 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Warden Bronze Set",
+      "name": "Warden Bronze Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1654",
+      "view": {
+        "type": "set",
+        "family": "Warden",
+        "tier": "bronze",
+        "pieces": [
+          {
+            "name": "Bronze Warden Helmet",
+            "art": "itemunique1654",
+            "lead": "+90% wall protection in the Jade Desert",
+            "effects": [
+              "+90% wall protection in the Jade Desert",
+              "+90% gate protection in the Jade Desert",
+              "+40% moat protection in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Warden Armor",
+            "art": "itemunique1655",
+            "lead": "+90% wall protection in the Jade Desert",
+            "effects": [
+              "+90% wall protection in the Jade Desert",
+              "+90% gate protection in the Jade Desert",
+              "+40% moat protection in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Warden Halberd",
+            "art": "itemunique1656",
+            "lead": "+7% front defense strength in the Jade Desert",
+            "effects": [
+              "+7% front defense strength in the Jade Desert",
+              "+7% flank defense strength in the Jade Desert",
+              "+25% unit limit on the wall in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Warden Ledger",
+            "art": "itemunique1657",
+            "lead": "+7% front defense strength in the Jade Desert",
+            "effects": [
+              "+7% front defense strength in the Jade Desert",
+              "+7% flank defense strength in the Jade Desert",
+              "+25% unit limit on the wall in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Warden",
+            "art": "itemunique1658",
+            "lead": "-5% currencies lost to attackers in the Jade Desert",
+            "effects": [
+              "-5% currencies lost to attackers in the Jade Desert",
+              "+100% earlier attack warning in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Warden Jade",
+            "art": "itemgemunique551",
+            "lead": "+110% melee defense strength in the Jade Desert",
+            "effects": [
+              "+110% melee defense strength in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Warden Jadeheart",
+            "art": "itemgemunique552",
+            "lead": "+5% Refinery output in the Jade Desert",
+            "effects": [
+              "+5% Refinery output in the Jade Desert",
+              "+3% defense strength for all units in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Warden Abacus",
+            "art": "itemgemunique553",
+            "lead": "+110% ranged defense strength in the Jade Desert",
+            "effects": [
+              "+110% ranged defense strength in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Warden Tallyboard",
+            "art": "itemgemunique554",
+            "lead": "+5% Refinery output in the Jade Desert",
+            "effects": [
+              "+5% Refinery output in the Jade Desert",
+              "+3% defense strength for all units in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+5% Refinery output in the Jade Desert"
+          },
+          {
+            "pieces": 3,
+            "text": "+5% recruitment speed in the Jade Desert"
+          },
+          {
+            "pieces": 4,
+            "text": "+10% melee defense strength in the Jade Desert"
+          },
+          {
+            "pieces": 5,
+            "text": "+10% ranged defense strength in the Jade Desert"
+          },
+          {
+            "pieces": 6,
+            "text": "+5% surviving defenders in the Jade Desert"
+          },
+          {
+            "pieces": 7,
+            "text": "+10% unit limit on the wall in the Jade Desert"
+          },
+          {
+            "pieces": 8,
+            "text": "-5% currencies lost to attackers in the Jade Desert"
+          },
+          {
+            "pieces": 9,
+            "text": "+10 secure storage capacity in the Jade Desert"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: +5% Refinery output in the Jade Desert",
         "3 pieces: +5% recruitment speed in the Jade Desert",
@@ -237,7 +1666,234 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Warden Silver Set",
+      "name": "Warden Silver Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1659",
+      "view": {
+        "type": "set",
+        "family": "Warden",
+        "tier": "silver",
+        "pieces": [
+          {
+            "name": "Silver Warden Helmet",
+            "art": "itemunique1659",
+            "lead": "+125% wall protection in the Jade Desert",
+            "effects": [
+              "+125% wall protection in the Jade Desert",
+              "+125% gate protection in the Jade Desert",
+              "+65% moat protection in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Warden Armor",
+            "art": "itemunique1660",
+            "lead": "+125% wall protection in the Jade Desert",
+            "effects": [
+              "+125% wall protection in the Jade Desert",
+              "+125% gate protection in the Jade Desert",
+              "+65% moat protection in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Warden Halberd",
+            "art": "itemunique1661",
+            "lead": "+9% front defense strength in the Jade Desert",
+            "effects": [
+              "+9% front defense strength in the Jade Desert",
+              "+9% flank defense strength in the Jade Desert",
+              "+30% unit limit on the wall in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Warden Ledger",
+            "art": "itemunique1662",
+            "lead": "+9% front defense strength in the Jade Desert",
+            "effects": [
+              "+9% front defense strength in the Jade Desert",
+              "+9% flank defense strength in the Jade Desert",
+              "+30% unit limit on the wall in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Warden",
+            "art": "itemunique1663",
+            "lead": "-6% currencies lost to attackers in the Jade Desert",
+            "effects": [
+              "-6% currencies lost to attackers in the Jade Desert",
+              "+125% earlier attack warning in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Warden Jade",
+            "art": "itemgemunique555",
+            "lead": "+140% melee defense strength in the Jade Desert",
+            "effects": [
+              "+140% melee defense strength in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Warden Jadeheart",
+            "art": "itemgemunique556",
+            "lead": "+7% Refinery output in the Jade Desert",
+            "effects": [
+              "+7% Refinery output in the Jade Desert",
+              "+4% defense strength for all units in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Warden Abacus",
+            "art": "itemgemunique557",
+            "lead": "+140% ranged defense strength in the Jade Desert",
+            "effects": [
+              "+140% ranged defense strength in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Warden Tallyboard",
+            "art": "itemgemunique558",
+            "lead": "+7% Refinery output in the Jade Desert",
+            "effects": [
+              "+7% Refinery output in the Jade Desert",
+              "+4% defense strength for all units in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+7% Refinery output in the Jade Desert"
+          },
+          {
+            "pieces": 3,
+            "text": "+7% recruitment speed in the Jade Desert"
+          },
+          {
+            "pieces": 4,
+            "text": "+20% melee defense strength in the Jade Desert"
+          },
+          {
+            "pieces": 5,
+            "text": "+20% ranged defense strength in the Jade Desert"
+          },
+          {
+            "pieces": 6,
+            "text": "+8% surviving defenders in the Jade Desert"
+          },
+          {
+            "pieces": 7,
+            "text": "+12% unit limit on the wall in the Jade Desert"
+          },
+          {
+            "pieces": 8,
+            "text": "-7% currencies lost to attackers in the Jade Desert"
+          },
+          {
+            "pieces": 9,
+            "text": "+15 secure storage capacity in the Jade Desert"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: +7% Refinery output in the Jade Desert",
         "3 pieces: +7% recruitment speed in the Jade Desert",
@@ -255,7 +1911,234 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Warden Gold Set",
+      "name": "Warden Gold Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1664",
+      "view": {
+        "type": "set",
+        "family": "Warden",
+        "tier": "gold",
+        "pieces": [
+          {
+            "name": "Gold Warden Helmet",
+            "art": "itemunique1664",
+            "lead": "+160% wall protection in the Jade Desert",
+            "effects": [
+              "+160% wall protection in the Jade Desert",
+              "+160% gate protection in the Jade Desert",
+              "+85% moat protection in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Warden Armor",
+            "art": "itemunique1665",
+            "lead": "+160% wall protection in the Jade Desert",
+            "effects": [
+              "+160% wall protection in the Jade Desert",
+              "+160% gate protection in the Jade Desert",
+              "+85% moat protection in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Warden Halberd",
+            "art": "itemunique1666",
+            "lead": "+10% front defense strength in the Jade Desert",
+            "effects": [
+              "+10% front defense strength in the Jade Desert",
+              "+10% flank defense strength in the Jade Desert",
+              "+35% unit limit on the wall in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Warden Ledger",
+            "art": "itemunique1667",
+            "lead": "+10% front defense strength in the Jade Desert",
+            "effects": [
+              "+10% front defense strength in the Jade Desert",
+              "+10% flank defense strength in the Jade Desert",
+              "+35% unit limit on the wall in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Warden",
+            "art": "itemunique1668",
+            "lead": "-8% currencies lost to attackers in the Jade Desert",
+            "effects": [
+              "-8% currencies lost to attackers in the Jade Desert",
+              "+150% earlier attack warning in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Warden Jade",
+            "art": "itemgemunique559",
+            "lead": "+170% melee defense strength in the Jade Desert",
+            "effects": [
+              "+170% melee defense strength in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Warden Jadeheart",
+            "art": "itemgemunique560",
+            "lead": "+10% Refinery output in the Jade Desert",
+            "effects": [
+              "+10% Refinery output in the Jade Desert",
+              "+5% defense strength for all units in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Warden Abacus",
+            "art": "itemgemunique561",
+            "lead": "+170% ranged defense strength in the Jade Desert",
+            "effects": [
+              "+170% ranged defense strength in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Warden Tallyboard",
+            "art": "itemgemunique562",
+            "lead": "+10% Refinery output in the Jade Desert",
+            "effects": [
+              "+10% Refinery output in the Jade Desert",
+              "+5% defense strength for all units in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+10% Refinery output in the Jade Desert"
+          },
+          {
+            "pieces": 3,
+            "text": "+10% recruitment speed in the Jade Desert"
+          },
+          {
+            "pieces": 4,
+            "text": "+30% melee defense strength in the Jade Desert"
+          },
+          {
+            "pieces": 5,
+            "text": "+30% ranged defense strength in the Jade Desert"
+          },
+          {
+            "pieces": 6,
+            "text": "+10% surviving defenders in the Jade Desert"
+          },
+          {
+            "pieces": 7,
+            "text": "+15% unit limit on the wall in the Jade Desert"
+          },
+          {
+            "pieces": 8,
+            "text": "-10% currencies lost to attackers in the Jade Desert"
+          },
+          {
+            "pieces": 9,
+            "text": "+20 secure storage capacity in the Jade Desert"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: +10% Refinery output in the Jade Desert",
         "3 pieces: +10% recruitment speed in the Jade Desert",
@@ -273,7 +2156,306 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Fortress Breaker Bronze Set",
+      "name": "Fortress Breaker Bronze Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1669",
+      "view": {
+        "type": "set",
+        "family": "Fortress Breaker",
+        "tier": "bronze",
+        "pieces": [
+          {
+            "name": "Bronze Fortress Breaker War Helm",
+            "art": "itemunique1669",
+            "lead": "+15% army travel speed when attacking palace fortresses",
+            "effects": [
+              "+15% army travel speed when attacking palace fortresses",
+              "-10% gate protection of palace fortresses",
+              "+10% front unit limit against palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Fortress Breaker Armor",
+            "art": "itemunique1670",
+            "lead": "+10% army return speed after attacking palace fortresses",
+            "effects": [
+              "+10% army return speed after attacking palace fortresses",
+              "+25% ranged attack strength against palace fortresses",
+              "+25% melee attack strength against palace fortresses",
+              "-10% gate protection of palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Fortress Breaker Mace",
+            "art": "itemunique1671",
+            "lead": "+10% front attack strength against palace fortresses",
+            "effects": [
+              "+10% front attack strength against palace fortresses",
+              "+10% flank attack strength against palace fortresses",
+              "+10% courtyard attack strength against palace fortresses",
+              "+10% Varnish looted from palace fortresses",
+              "+10% Raw Silk looted from palace fortresses",
+              "+10% Raw Jadeite looted from palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Fortress Breaker Horn",
+            "art": "itemunique1672",
+            "lead": "+25% melee attack strength against palace fortresses",
+            "effects": [
+              "+25% melee attack strength against palace fortresses",
+              "+10% flank unit limit against palace fortresses",
+              "+10% combat strength when attacking palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Fortress Breaker",
+            "art": "itemunique1673",
+            "lead": "-550% gate protection of palace fortresses",
+            "effects": [
+              "-550% gate protection of palace fortresses",
+              "-500% wall protection of palace fortresses",
+              "+10% Varnish looted from palace fortresses",
+              "+10% Raw Silk looted from palace fortresses",
+              "+10% Raw Jadeite looted from palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Varnish Fortress Breaker",
+            "art": "itemunique1684",
+            "lead": "-550% gate protection of palace fortresses",
+            "effects": [
+              "-550% gate protection of palace fortresses",
+              "-500% wall protection of palace fortresses",
+              "+20% Varnish looted from palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Jadeite Fortress Breaker",
+            "art": "itemunique1687",
+            "lead": "-550% gate protection of palace fortresses",
+            "effects": [
+              "-550% gate protection of palace fortresses",
+              "-500% wall protection of palace fortresses",
+              "+20% Raw Jadeite looted from palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Silk Fortress Breaker",
+            "art": "itemunique1690",
+            "lead": "-550% gate protection of palace fortresses",
+            "effects": [
+              "-550% gate protection of palace fortresses",
+              "-500% wall protection of palace fortresses",
+              "+20% Raw Silk looted from palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Fortress Breaker Jade",
+            "art": "itemgemunique563",
+            "lead": "+2% combat strength when attacking palace fortresses",
+            "effects": [
+              "+2% combat strength when attacking palace fortresses",
+              "-5% gate protection of palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Fortress Breaker Jadeheart",
+            "art": "itemgemunique564",
+            "lead": "+2% melee attack strength against palace fortresses",
+            "effects": [
+              "+2% melee attack strength against palace fortresses",
+              "-5% wall protection of palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Fortress Breaker Seal",
+            "art": "itemgemunique565",
+            "lead": "+2% ranged attack strength against palace fortresses",
+            "effects": [
+              "+2% ranged attack strength against palace fortresses",
+              "+3% army travel speed when attacking palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Fortress Breaker Warseal",
+            "art": "itemgemunique566",
+            "lead": "+2% front unit limit against palace fortresses",
+            "effects": [
+              "+2% front unit limit against palace fortresses",
+              "+2% flank unit limit against palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+5% Varnish looted from palace fortresses, +5% Raw Silk looted from palace fortresses, +5% Raw Jadeite looted from palace fortresses"
+          },
+          {
+            "pieces": 3,
+            "text": "+10% army travel speed when attacking palace fortresses"
+          },
+          {
+            "pieces": 4,
+            "text": "-5% wall protection of palace fortresses"
+          },
+          {
+            "pieces": 5,
+            "text": "+5% melee attack strength against palace fortresses"
+          },
+          {
+            "pieces": 6,
+            "text": "+10% Varnish looted from palace fortresses, +10% Raw Silk looted from palace fortresses, +10% Raw Jadeite looted from palace fortresses"
+          },
+          {
+            "pieces": 7,
+            "text": "+10% courtyard attack strength against palace fortresses"
+          },
+          {
+            "pieces": 8,
+            "text": "-30% gate protection of palace fortresses"
+          },
+          {
+            "pieces": 9,
+            "text": "-30% wall protection of palace fortresses"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: +5% Varnish looted from palace fortresses, +5% Raw Silk looted from palace fortresses, +5% Raw Jadeite looted from palace fortresses",
         "3 pieces: +10% army travel speed when attacking palace fortresses",
@@ -291,7 +2473,311 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Fortress Breaker Silver Set",
+      "name": "Fortress Breaker Silver Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1674",
+      "view": {
+        "type": "set",
+        "family": "Fortress Breaker",
+        "tier": "silver",
+        "pieces": [
+          {
+            "name": "Silver Fortress Breaker War Helm",
+            "art": "itemunique1674",
+            "lead": "+25% army travel speed when attacking palace fortresses",
+            "effects": [
+              "+25% army travel speed when attacking palace fortresses",
+              "-25% gate protection of palace fortresses",
+              "+20% front unit limit against palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Fortress Breaker Armor",
+            "art": "itemunique1675",
+            "lead": "+20% army return speed after attacking palace fortresses",
+            "effects": [
+              "+20% army return speed after attacking palace fortresses",
+              "+50% ranged attack strength against palace fortresses",
+              "+50% melee attack strength against palace fortresses",
+              "-25% gate protection of palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Fortress Breaker Mace",
+            "art": "itemunique1676",
+            "lead": "+20% front attack strength against palace fortresses",
+            "effects": [
+              "+20% front attack strength against palace fortresses",
+              "+20% flank attack strength against palace fortresses",
+              "+20% courtyard attack strength against palace fortresses",
+              "+15% Varnish looted from palace fortresses",
+              "+15% Raw Silk looted from palace fortresses",
+              "+15% Raw Jadeite looted from palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Fortress Breaker Horn",
+            "art": "itemunique1677",
+            "lead": "+50% melee attack strength against palace fortresses",
+            "effects": [
+              "+50% melee attack strength against palace fortresses",
+              "+20% flank unit limit against palace fortresses",
+              "+20% combat strength when attacking palace fortresses",
+              "-25% gate protection of palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Fortress Breaker",
+            "art": "itemunique1678",
+            "lead": "-650% gate protection of palace fortresses",
+            "effects": [
+              "-650% gate protection of palace fortresses",
+              "-600% wall protection of palace fortresses",
+              "+15% Varnish looted from palace fortresses",
+              "+15% Raw Silk looted from palace fortresses",
+              "+15% Raw Jadeite looted from palace fortresses",
+              "+1 additional wave(s) when attacking palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Varnish Fortress Breaker",
+            "art": "itemunique1685",
+            "lead": "-650% gate protection of palace fortresses",
+            "effects": [
+              "-650% gate protection of palace fortresses",
+              "-600% wall protection of palace fortresses",
+              "+30% Varnish looted from palace fortresses",
+              "+1 additional wave(s) when attacking palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Jadeite Fortress Breaker",
+            "art": "itemunique1688",
+            "lead": "-650% gate protection of palace fortresses",
+            "effects": [
+              "-650% gate protection of palace fortresses",
+              "-600% wall protection of palace fortresses",
+              "+30% Raw Jadeite looted from palace fortresses",
+              "+1 additional wave(s) when attacking palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Silk Fortress Breaker",
+            "art": "itemunique1691",
+            "lead": "-650% gate protection of palace fortresses",
+            "effects": [
+              "-650% gate protection of palace fortresses",
+              "-600% wall protection of palace fortresses",
+              "+30% Raw Silk looted from palace fortresses",
+              "+1 additional wave(s) when attacking palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Fortress Breaker Jade",
+            "art": "itemgemunique567",
+            "lead": "+4% combat strength when attacking palace fortresses",
+            "effects": [
+              "+4% combat strength when attacking palace fortresses",
+              "-15% gate protection of palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Fortress Breaker Jadeheart",
+            "art": "itemgemunique568",
+            "lead": "+4% melee attack strength against palace fortresses",
+            "effects": [
+              "+4% melee attack strength against palace fortresses",
+              "-10% wall protection of palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Fortress Breaker Seal",
+            "art": "itemgemunique569",
+            "lead": "+4% ranged attack strength against palace fortresses",
+            "effects": [
+              "+4% ranged attack strength against palace fortresses",
+              "+5% army travel speed when attacking palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Fortress Breaker Warseal",
+            "art": "itemgemunique570",
+            "lead": "+4% front unit limit against palace fortresses",
+            "effects": [
+              "+4% front unit limit against palace fortresses",
+              "+4% flank unit limit against palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+10% Varnish looted from palace fortresses, +10% Raw Silk looted from palace fortresses, +10% Raw Jadeite looted from palace fortresses"
+          },
+          {
+            "pieces": 3,
+            "text": "+10% army travel speed when attacking palace fortresses"
+          },
+          {
+            "pieces": 4,
+            "text": "-5% wall protection of palace fortresses"
+          },
+          {
+            "pieces": 5,
+            "text": "+5% melee attack strength against palace fortresses"
+          },
+          {
+            "pieces": 6,
+            "text": "+15% Varnish looted from palace fortresses, +15% Raw Silk looted from palace fortresses, +15% Raw Jadeite looted from palace fortresses"
+          },
+          {
+            "pieces": 7,
+            "text": "+20% courtyard attack strength against palace fortresses"
+          },
+          {
+            "pieces": 8,
+            "text": "-50% gate protection of palace fortresses"
+          },
+          {
+            "pieces": 9,
+            "text": "-50% wall protection of palace fortresses"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: +10% Varnish looted from palace fortresses, +10% Raw Silk looted from palace fortresses, +10% Raw Jadeite looted from palace fortresses",
         "3 pieces: +10% army travel speed when attacking palace fortresses",
@@ -309,7 +2795,311 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Fortress Breaker Gold Set",
+      "name": "Fortress Breaker Gold Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1679",
+      "view": {
+        "type": "set",
+        "family": "Fortress Breaker",
+        "tier": "gold",
+        "pieces": [
+          {
+            "name": "Gold Fortress Breaker War Helm",
+            "art": "itemunique1679",
+            "lead": "+35% army travel speed when attacking palace fortresses",
+            "effects": [
+              "+35% army travel speed when attacking palace fortresses",
+              "-50% gate protection of palace fortresses",
+              "+30% front unit limit against palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Fortress Breaker Armor",
+            "art": "itemunique1680",
+            "lead": "+30% army return speed after attacking palace fortresses",
+            "effects": [
+              "+30% army return speed after attacking palace fortresses",
+              "+75% ranged attack strength against palace fortresses",
+              "+75% melee attack strength against palace fortresses",
+              "-30% gate protection of palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Fortress Breaker Mace",
+            "art": "itemunique1681",
+            "lead": "+30% front attack strength against palace fortresses",
+            "effects": [
+              "+30% front attack strength against palace fortresses",
+              "+30% flank attack strength against palace fortresses",
+              "+30% courtyard attack strength against palace fortresses",
+              "+20% Varnish looted from palace fortresses",
+              "+20% Raw Silk looted from palace fortresses",
+              "+20% Raw Jadeite looted from palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Fortress Breaker Horn",
+            "art": "itemunique1682",
+            "lead": "+75% melee attack strength against palace fortresses",
+            "effects": [
+              "+75% melee attack strength against palace fortresses",
+              "+30% flank unit limit against palace fortresses",
+              "+20% combat strength when attacking palace fortresses",
+              "-30% gate protection of palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Fortress Breaker",
+            "art": "itemunique1683",
+            "lead": "-800% gate protection of palace fortresses",
+            "effects": [
+              "-800% gate protection of palace fortresses",
+              "-750% wall protection of palace fortresses",
+              "+20% Varnish looted from palace fortresses",
+              "+20% Raw Silk looted from palace fortresses",
+              "+20% Raw Jadeite looted from palace fortresses",
+              "+2 additional wave(s) when attacking palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Varnish Fortress Breaker",
+            "art": "itemunique1686",
+            "lead": "-800% gate protection of palace fortresses",
+            "effects": [
+              "-800% gate protection of palace fortresses",
+              "-750% wall protection of palace fortresses",
+              "+40% Varnish looted from palace fortresses",
+              "+2 additional wave(s) when attacking palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Jadeite Fortress Breaker",
+            "art": "itemunique1689",
+            "lead": "-800% gate protection of palace fortresses",
+            "effects": [
+              "-800% gate protection of palace fortresses",
+              "-750% wall protection of palace fortresses",
+              "+40% Raw Jadeite looted from palace fortresses",
+              "+2 additional wave(s) when attacking palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Silk Fortress Breaker",
+            "art": "itemunique1692",
+            "lead": "-800% gate protection of palace fortresses",
+            "effects": [
+              "-800% gate protection of palace fortresses",
+              "-750% wall protection of palace fortresses",
+              "+40% Raw Silk looted from palace fortresses",
+              "+2 additional wave(s) when attacking palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Fortress Breaker Jade",
+            "art": "itemgemunique571",
+            "lead": "+8% combat strength when attacking palace fortresses",
+            "effects": [
+              "+8% combat strength when attacking palace fortresses",
+              "-30% gate protection of palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Fortress Breaker Jadeheart",
+            "art": "itemgemunique572",
+            "lead": "+8% melee attack strength against palace fortresses",
+            "effects": [
+              "+8% melee attack strength against palace fortresses",
+              "-15% wall protection of palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Fortress Breaker Seal",
+            "art": "itemgemunique573",
+            "lead": "+8% ranged attack strength against palace fortresses",
+            "effects": [
+              "+8% ranged attack strength against palace fortresses",
+              "+10% army travel speed when attacking palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Fortress Breaker Warseal",
+            "art": "itemgemunique574",
+            "lead": "+8% front unit limit against palace fortresses",
+            "effects": [
+              "+8% front unit limit against palace fortresses",
+              "+8% flank unit limit against palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+15% Varnish looted from palace fortresses, +15% Raw Silk looted from palace fortresses, +15% Raw Jadeite looted from palace fortresses"
+          },
+          {
+            "pieces": 3,
+            "text": "+10% army travel speed when attacking palace fortresses"
+          },
+          {
+            "pieces": 4,
+            "text": "-5% wall protection of palace fortresses"
+          },
+          {
+            "pieces": 5,
+            "text": "+5% melee attack strength against palace fortresses"
+          },
+          {
+            "pieces": 6,
+            "text": "+20% Varnish looted from palace fortresses, +20% Raw Silk looted from palace fortresses, +20% Raw Jadeite looted from palace fortresses"
+          },
+          {
+            "pieces": 7,
+            "text": "+40% courtyard attack strength against palace fortresses"
+          },
+          {
+            "pieces": 8,
+            "text": "-75% gate protection of palace fortresses"
+          },
+          {
+            "pieces": 9,
+            "text": "-75% wall protection of palace fortresses"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: +15% Varnish looted from palace fortresses, +15% Raw Silk looted from palace fortresses, +15% Raw Jadeite looted from palace fortresses",
         "3 pieces: +10% army travel speed when attacking palace fortresses",
@@ -327,7 +3117,131 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Caravaneer Bronze Set",
+      "name": "Caravaneer Bronze Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1693",
+      "view": {
+        "type": "set",
+        "family": "Caravaneer",
+        "tier": "bronze",
+        "pieces": [
+          {
+            "name": "Bronze Caravaneer Helmet",
+            "art": "itemunique1693",
+            "lead": "+2% units returned from Oasis trades",
+            "effects": [
+              "+2% units returned from Oasis trades",
+              "+15% army travel speed for Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Caravaneer Armor",
+            "art": "itemunique1694",
+            "lead": "+2% units returned from Oasis trades",
+            "effects": [
+              "+2% units returned from Oasis trades",
+              "+15% army loot capacity for Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Caravaneer Saber",
+            "art": "itemunique1695",
+            "lead": "+2% units returned from Oasis trades",
+            "effects": [
+              "+2% units returned from Oasis trades",
+              "+15% army travel speed for Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Caravaneer Ledger",
+            "art": "itemunique1696",
+            "lead": "+2% units returned from Oasis trades",
+            "effects": [
+              "+2% units returned from Oasis trades",
+              "+15% maximum army size for Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Oasis Trader",
+            "art": "itemunique1697",
+            "lead": "+5% units returned from Oasis trades",
+            "effects": [
+              "+5% units returned from Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+20% army travel speed for Oasis trades"
+          },
+          {
+            "pieces": 4,
+            "text": "+5% units returned from Oasis trades"
+          },
+          {
+            "pieces": 5,
+            "text": "+5% Restored Jade Statuette received from Oasis trades"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: +20% army travel speed for Oasis trades",
         "4 pieces: +5% units returned from Oasis trades",
@@ -340,7 +3254,131 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Caravaneer Silver Set",
+      "name": "Caravaneer Silver Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1698",
+      "view": {
+        "type": "set",
+        "family": "Caravaneer",
+        "tier": "silver",
+        "pieces": [
+          {
+            "name": "Silver Caravaneer Helmet",
+            "art": "itemunique1698",
+            "lead": "+3% units returned from Oasis trades",
+            "effects": [
+              "+3% units returned from Oasis trades",
+              "+20% army travel speed for Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Caravaneer Armor",
+            "art": "itemunique1699",
+            "lead": "+3% units returned from Oasis trades",
+            "effects": [
+              "+3% units returned from Oasis trades",
+              "+20% army loot capacity for Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Caravaneer Saber",
+            "art": "itemunique1700",
+            "lead": "+3% units returned from Oasis trades",
+            "effects": [
+              "+3% units returned from Oasis trades",
+              "+20% army travel speed for Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Caravaneer Ledger",
+            "art": "itemunique1701",
+            "lead": "+3% units returned from Oasis trades",
+            "effects": [
+              "+3% units returned from Oasis trades",
+              "+20% maximum army size for Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Oasis Trader",
+            "art": "itemunique1702",
+            "lead": "+8% units returned from Oasis trades",
+            "effects": [
+              "+8% units returned from Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+25% army travel speed for Oasis trades"
+          },
+          {
+            "pieces": 4,
+            "text": "+10% units returned from Oasis trades"
+          },
+          {
+            "pieces": 5,
+            "text": "+10% Restored Jade Statuette received from Oasis trades"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: +25% army travel speed for Oasis trades",
         "4 pieces: +10% units returned from Oasis trades",
@@ -353,7 +3391,131 @@
       "area": "Equipment",
       "kind": "new",
       "title": "New equipment set: Caravaneer Gold Set",
+      "name": "Caravaneer Gold Set",
       "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1703",
+      "view": {
+        "type": "set",
+        "family": "Caravaneer",
+        "tier": "gold",
+        "pieces": [
+          {
+            "name": "Gold Caravaneer Helmet",
+            "art": "itemunique1703",
+            "lead": "+5% units returned from Oasis trades",
+            "effects": [
+              "+5% units returned from Oasis trades",
+              "+25% army travel speed for Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Caravaneer Armor",
+            "art": "itemunique1704",
+            "lead": "+5% units returned from Oasis trades",
+            "effects": [
+              "+5% units returned from Oasis trades",
+              "+25% army loot capacity for Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Caravaneer Saber",
+            "art": "itemunique1705",
+            "lead": "+5% units returned from Oasis trades",
+            "effects": [
+              "+5% units returned from Oasis trades",
+              "+25% army travel speed for Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Caravaneer Ledger",
+            "art": "itemunique1706",
+            "lead": "+5% units returned from Oasis trades",
+            "effects": [
+              "+5% units returned from Oasis trades",
+              "+25% maximum army size for Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Oasis Trader",
+            "art": "itemunique1707",
+            "lead": "+10% units returned from Oasis trades",
+            "effects": [
+              "+10% units returned from Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+30% army travel speed for Oasis trades"
+          },
+          {
+            "pieces": 4,
+            "text": "+15% units returned from Oasis trades"
+          },
+          {
+            "pieces": 5,
+            "text": "+15% Restored Jade Statuette received from Oasis trades"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "2 pieces: +30% army travel speed for Oasis trades",
         "4 pieces: +15% units returned from Oasis trades",
@@ -362,11 +3524,483 @@
       "hiddenLines": 0
     },
     {
+      "id": "constructionItems:changed:relic-courtyard-attack-strength-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Relic courtyard attack strength build item changed",
+      "name": "Relic courtyard attack strength build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemattackboostyard",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Timber when disassembled",
+            "note": "Levels 31 to 60",
+            "art": "collectablecurrencycommontimber",
+            "before": "1,250 to 37,500",
+            "after": "310 to 9,375",
+            "trend": "worse"
+          },
+          {
+            "label": "Straw when disassembled",
+            "note": "Levels 31 to 60",
+            "art": "collectablecurrencycommonstraw",
+            "before": "940 to 28,200",
+            "after": "235 to 7,050",
+            "trend": "worse"
+          },
+          {
+            "label": "Nails when disassembled",
+            "note": "Levels 31 to 60",
+            "art": "collectablecurrencyrarenails",
+            "before": "625 to 18,750",
+            "after": "155 to 4,685",
+            "trend": "worse"
+          },
+          {
+            "label": "Glue when disassembled",
+            "note": "Levels 31 to 60",
+            "art": "collectablecurrencyrareglue",
+            "before": "315 to 9,450",
+            "after": "75 to 2,360",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 31, Timber when disassembled: 1,250 → 310",
+        "Level 31, Straw when disassembled: 940 → 235",
+        "Level 31, Nails when disassembled: 625 → 155",
+        "Level 31, Glue when disassembled: 315 → 75",
+        "Level 32, Timber when disassembled: 2,500 → 625",
+        "Level 32, Straw when disassembled: 1,880 → 470",
+        "Level 32, Nails when disassembled: 1,250 → 310",
+        "Level 32, Glue when disassembled: 630 → 155",
+        "Level 33, Timber when disassembled: 3,750 → 935",
+        "Level 33, Straw when disassembled: 2,820 → 705",
+        "Level 33, Nails when disassembled: 1,875 → 465",
+        "Level 33, Glue when disassembled: 945 → 235",
+        "Level 34, Timber when disassembled: 5,000 → 1,250",
+        "Level 34, Straw when disassembled: 3,760 → 940",
+        "Level 34, Nails when disassembled: 2,500 → 625",
+        "Level 34, Glue when disassembled: 1,260 → 315",
+        "Level 35, Timber when disassembled: 6,250 → 1,560",
+        "Level 35, Straw when disassembled: 4,700 → 1,175",
+        "Level 35, Nails when disassembled: 3,125 → 780",
+        "Level 35, Glue when disassembled: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-melee-unit-attack-strength-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Relic melee unit attack strength build item changed",
+      "name": "Relic melee unit attack strength build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemoffensivemeleebonus",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Timber when disassembled",
+            "note": "Levels 1 to 40",
+            "art": "collectablecurrencycommontimber",
+            "before": "1,250 to 37,500",
+            "after": "310 to 9,375",
+            "trend": "worse"
+          },
+          {
+            "label": "Straw when disassembled",
+            "note": "Levels 1 to 40",
+            "art": "collectablecurrencycommonstraw",
+            "before": "940 to 28,200",
+            "after": "235 to 7,050",
+            "trend": "worse"
+          },
+          {
+            "label": "Nails when disassembled",
+            "note": "Levels 1 to 40",
+            "art": "collectablecurrencyrarenails",
+            "before": "625 to 18,750",
+            "after": "155 to 4,685",
+            "trend": "worse"
+          },
+          {
+            "label": "Glue when disassembled",
+            "note": "Levels 1 to 40",
+            "art": "collectablecurrencyrareglue",
+            "before": "315 to 9,450",
+            "after": "75 to 2,360",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Timber when disassembled: 1,250 → 310",
+        "Level 1, Straw when disassembled: 940 → 235",
+        "Level 1, Nails when disassembled: 625 → 155",
+        "Level 1, Glue when disassembled: 315 → 75",
+        "Level 2, Timber when disassembled: 2,500 → 625",
+        "Level 2, Straw when disassembled: 1,880 → 470",
+        "Level 2, Nails when disassembled: 1,250 → 310",
+        "Level 2, Glue when disassembled: 630 → 155",
+        "Level 3, Timber when disassembled: 3,750 → 935",
+        "Level 3, Straw when disassembled: 2,820 → 705",
+        "Level 3, Nails when disassembled: 1,875 → 465",
+        "Level 3, Glue when disassembled: 945 → 235",
+        "Level 4, Timber when disassembled: 5,000 → 1,250",
+        "Level 4, Straw when disassembled: 3,760 → 940",
+        "Level 4, Nails when disassembled: 2,500 → 625",
+        "Level 4, Glue when disassembled: 1,260 → 315",
+        "Level 5, Timber when disassembled: 6,250 → 1,560",
+        "Level 5, Straw when disassembled: 4,700 → 1,175",
+        "Level 5, Nails when disassembled: 3,125 → 780",
+        "Level 5, Glue when disassembled: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-ranged-unit-attack-strength-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Relic ranged unit attack strength build item changed",
+      "name": "Relic ranged unit attack strength build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemoffensiverangebonus",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Timber when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommontimber",
+            "before": "1,250 to 37,500",
+            "after": "310 to 9,375",
+            "trend": "worse"
+          },
+          {
+            "label": "Straw when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommonstraw",
+            "before": "940 to 28,200",
+            "after": "235 to 7,050",
+            "trend": "worse"
+          },
+          {
+            "label": "Nails when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrarenails",
+            "before": "625 to 18,750",
+            "after": "155 to 4,685",
+            "trend": "worse"
+          },
+          {
+            "label": "Glue when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrareglue",
+            "before": "315 to 9,450",
+            "after": "75 to 2,360",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Timber when disassembled: 1,250 → 310",
+        "Level 1, Straw when disassembled: 940 → 235",
+        "Level 1, Nails when disassembled: 625 → 155",
+        "Level 1, Glue when disassembled: 315 → 75",
+        "Level 2, Timber when disassembled: 2,500 → 625",
+        "Level 2, Straw when disassembled: 1,880 → 470",
+        "Level 2, Nails when disassembled: 1,250 → 310",
+        "Level 2, Glue when disassembled: 630 → 155",
+        "Level 3, Timber when disassembled: 3,750 → 935",
+        "Level 3, Straw when disassembled: 2,820 → 705",
+        "Level 3, Nails when disassembled: 1,875 → 465",
+        "Level 3, Glue when disassembled: 945 → 235",
+        "Level 4, Timber when disassembled: 5,000 → 1,250",
+        "Level 4, Straw when disassembled: 3,760 → 940",
+        "Level 4, Nails when disassembled: 2,500 → 625",
+        "Level 4, Glue when disassembled: 1,260 → 315",
+        "Level 5, Timber when disassembled: 6,250 → 1,560",
+        "Level 5, Straw when disassembled: 4,700 → 1,175",
+        "Level 5, Nails when disassembled: 3,125 → 780",
+        "Level 5, Glue when disassembled: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-unit-limit-flanks-attack-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Relic unit limit flanks attack build item changed",
+      "name": "Relic unit limit flanks attack build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemattackunitamountflank",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Timber when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommontimber",
+            "before": "1,250 to 37,500",
+            "after": "310 to 9,375",
+            "trend": "worse"
+          },
+          {
+            "label": "Straw when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommonstraw",
+            "before": "940 to 28,200",
+            "after": "235 to 7,050",
+            "trend": "worse"
+          },
+          {
+            "label": "Nails when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrarenails",
+            "before": "625 to 18,750",
+            "after": "155 to 4,685",
+            "trend": "worse"
+          },
+          {
+            "label": "Glue when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrareglue",
+            "before": "315 to 9,450",
+            "after": "75 to 2,360",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Timber when disassembled: 1,250 → 310",
+        "Level 1, Straw when disassembled: 940 → 235",
+        "Level 1, Nails when disassembled: 625 → 155",
+        "Level 1, Glue when disassembled: 315 → 75",
+        "Level 2, Timber when disassembled: 2,500 → 625",
+        "Level 2, Straw when disassembled: 1,880 → 470",
+        "Level 2, Nails when disassembled: 1,250 → 310",
+        "Level 2, Glue when disassembled: 630 → 155",
+        "Level 3, Timber when disassembled: 3,750 → 935",
+        "Level 3, Straw when disassembled: 2,820 → 705",
+        "Level 3, Nails when disassembled: 1,875 → 465",
+        "Level 3, Glue when disassembled: 945 → 235",
+        "Level 4, Timber when disassembled: 5,000 → 1,250",
+        "Level 4, Straw when disassembled: 3,760 → 940",
+        "Level 4, Nails when disassembled: 2,500 → 625",
+        "Level 4, Glue when disassembled: 1,260 → 315",
+        "Level 5, Timber when disassembled: 6,250 → 1,560",
+        "Level 5, Straw when disassembled: 4,700 → 1,175",
+        "Level 5, Nails when disassembled: 3,125 → 780",
+        "Level 5, Glue when disassembled: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-unit-limit-front-attack-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Relic unit limit front attack build item changed",
+      "name": "Relic unit limit front attack build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemattackunitamountfront",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Timber when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommontimber",
+            "before": "1,250 to 37,500",
+            "after": "310 to 9,375",
+            "trend": "worse"
+          },
+          {
+            "label": "Straw when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencycommonstraw",
+            "before": "940 to 28,200",
+            "after": "235 to 7,050",
+            "trend": "worse"
+          },
+          {
+            "label": "Nails when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrarenails",
+            "before": "625 to 18,750",
+            "after": "155 to 4,685",
+            "trend": "worse"
+          },
+          {
+            "label": "Glue when disassembled",
+            "note": "Levels 1 to 30",
+            "art": "collectablecurrencyrareglue",
+            "before": "315 to 9,450",
+            "after": "75 to 2,360",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Timber when disassembled: 1,250 → 310",
+        "Level 1, Straw when disassembled: 940 → 235",
+        "Level 1, Nails when disassembled: 625 → 155",
+        "Level 1, Glue when disassembled: 315 → 75",
+        "Level 2, Timber when disassembled: 2,500 → 625",
+        "Level 2, Straw when disassembled: 1,880 → 470",
+        "Level 2, Nails when disassembled: 1,250 → 310",
+        "Level 2, Glue when disassembled: 630 → 155",
+        "Level 3, Timber when disassembled: 3,750 → 935",
+        "Level 3, Straw when disassembled: 2,820 → 705",
+        "Level 3, Nails when disassembled: 1,875 → 465",
+        "Level 3, Glue when disassembled: 945 → 235",
+        "Level 4, Timber when disassembled: 5,000 → 1,250",
+        "Level 4, Straw when disassembled: 3,760 → 940",
+        "Level 4, Nails when disassembled: 2,500 → 625",
+        "Level 4, Glue when disassembled: 1,260 → 315",
+        "Level 5, Timber when disassembled: 6,250 → 1,560",
+        "Level 5, Straw when disassembled: 4,700 → 1,175",
+        "Level 5, Nails when disassembled: 3,125 → 780",
+        "Level 5, Glue when disassembled: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
       "id": "currency:new",
       "area": "Events",
       "kind": "new",
       "title": "12 new currencies",
+      "name": "New currencies",
       "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyancientjadestatuette",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Ancient Jade Statuette",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Ancient Jade Statuettes drop from palace fortresses and can be stolen from enemy castles and Citadels. Your alliance spends them to upgrade its Citadel and expand its territory. Any you still hold at the end become Restored Jade Statuettes.",
+            "note": null,
+            "art": "collectablecurrencyancientjadestatuette"
+          },
+          {
+            "name": "Restored Jade Statuette",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Restored Jade Statuettes are the victory points of the Jade Desert event. You earn them by trading at the oasis settlements and from any Ancient Jade Statuettes you still hold at the end. They cannot be looted or transferred.",
+            "note": null,
+            "art": "collectablecurrencyrestoredjadestatuette"
+          },
+          {
+            "name": "Raw Jadeite",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Raw Jadeite is looted from Palace Fortresses during the Jade Desert event. You can trade it at the Oasis, craft it into Jade Arrowheads, Jade Blades or Polished Jade at the Toolsmith, or refine it into Caravan Ingots at the Refinery.",
+            "note": null,
+            "art": "collectablecurrencyrawjadeite"
+          },
+          {
+            "name": "Jade Arrowheads",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Jade Arrowheads are crafted from Raw Jadeite at the Toolsmith during the Jade Desert event. You can use them to recruit ranged attackers.",
+            "note": null,
+            "art": "collectablecurrencyjadearrowheads"
+          },
+          {
+            "name": "Jade Blades",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Jade Blades are crafted from Raw Jadeite at the Toolsmith during the Jade Desert event. You can use them to recruit melee attackers.",
+            "note": null,
+            "art": "collectablecurrencyjadeblades"
+          },
+          {
+            "name": "Varnish",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Varnish is looted from Palace Fortresses during the Jade Desert event. Every recruitment recipe needs it, weapons and armor alike, so keep some in reserve. Spare Varnish can be refined into Caravan Ingots at the Refinery.",
+            "note": null,
+            "art": "collectablecurrencyvarnish"
+          },
+          {
+            "name": "Raw Silk",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Raw Silk is looted from Palace Fortresses during the Jade Desert event. You can trade it at the Oasis, craft it into Silk Veils, Silk Coats or Woven Silk at the Toolsmith, or refine it into Caravan Ingots at the Refinery.",
+            "note": null,
+            "art": "collectablecurrencyrawsilk"
+          },
+          {
+            "name": "Silk Veil",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Silk Veils are crafted from Raw Silk at the Toolsmith during the Jade Desert event. You can use them to recruit ranged defenders.",
+            "note": null,
+            "art": "collectablecurrencysilkveil"
+          },
+          {
+            "name": "Silk Coat",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Silk Coats are crafted from Raw Silk at the Toolsmith during the Jade Desert event. You can use them to recruit melee defenders.",
+            "note": null,
+            "art": "collectablecurrencysilkcoat"
+          },
+          {
+            "name": "Caravan Ingot",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Caravan Ingots are the spending currency of the Jade Desert event. You can refine them from Raw Jadeite, Raw Silk or Varnish at the Refinery and earn them from event quests. Spend them on units, tools and other goods.",
+            "note": null,
+            "art": "collectablecurrencycaravaningot"
+          },
+          {
+            "name": "Jade Stones",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Top players of the Jade Desert individual ranking earn Jade Stones. Use them to upgrade permanent PvP build items in your main castle.",
+            "note": null,
+            "art": "collectablecurrencyjadestone"
+          },
+          {
+            "name": "Jade Talisman",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Jade Talismans once marked the caravans that crossed the Jade Desert safely. Offer them to the Jade Guardian to open its chest of treasures lost in the sands!",
+            "note": null,
+            "art": "collectablecurrencyjadegachatoken"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
         "Ancient Jade Statuette",
         "Restored Jade Statuette",
@@ -388,7 +4022,26 @@
       "area": "Generals",
       "kind": "new",
       "title": "New enemy general: The Jade Sentinel",
+      "name": "The Jade Sentinel",
       "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait138",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": "Last Guard of the Jade Emperors",
+        "quote": "“An oath does not end because the one who gave it is gone.”",
+        "story": "Long before the expeditions came, the Jade Desert was the heart of an empire. Its emperors raised great palace fortresses across the sands and filled them with treasures beyond counting: Jadeite, Silk and Varnish carried the pride of their dynasty. To guard them, the emperors chose their most loyal soldiers and bound them by an oath meant to outlast any reign. At the head of these stone warriors stands the Jade Sentinel. He swore to protect the treasures of the fortresses until the emperor himself released him from his duty. But the empire fell. Its palaces emptied, its cities sank beneath the dunes and no emperor ever returned to speak the words that would set him free.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -397,7 +4050,48 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New version of a troop: Shield-maiden (level 11)",
+      "name": "Shield-maiden",
       "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitmeadshieldmaiden",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee attacker",
+        "levels": "level 11",
+        "statsLevel": 11,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "335",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "43",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "16",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "65",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
       "lines": [],
       "hiddenLines": 0
     },
@@ -406,11 +4100,111 @@
       "area": "Build items",
       "kind": "new",
       "title": "3 new build items",
+      "name": "New build items",
       "weight": 65,
+      "isMinor": false,
+      "art": "cattlefarmbuildingjadedrillmaster",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Jade Drillmaster",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Ordinary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Out in the paddocks the drillmaster drives recruits through the desert heat until every soldier stands as still as a jade statue.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "common",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "cattlefarmbuildingjadedrillmaster",
+            "note": "Ordinary",
+            "art": "constructionitemjadedrillmaster"
+          },
+          {
+            "name": "Fortress Raider",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Ordinary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Raiders gather in the brewery yard to toast the next assault, mugs raised towards the jade-roofed fortresses waiting across the dunes.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "common",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicbrewerybuildingfortressraider",
+            "note": "Ordinary",
+            "art": "constructionitemfortressraider"
+          },
+          {
+            "name": "Jade Emperor's Hall",
+            "lead": "+15% Ancient Jade Statuette looted from palace fortresses",
+            "effects": [
+              "+15% Ancient Jade Statuette looted from palace fortresses",
+              "+15% Ancient Statuettes looted from castles and citadels",
+              "+15% units returned from Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Ordinary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Honey-gold lanterns light the Jade Emperor's hall, where traders, raiders and envoys alike lay their statuettes before the throne.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "common",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicbeekeeperbuildingjadeemperorhall",
+            "note": "Ordinary",
+            "art": "constructionitemjadeemperorhall"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Jade Drillmaster (level 4)",
-        "Fortress Raider (level 4)",
-        "Jade Emperor's Hall (level 4)"
+        "Jade DrillmasterOrdinary",
+        "Fortress RaiderOrdinary",
+        "Jade Emperor's HallOrdinary"
       ],
       "hiddenLines": 0
     },
@@ -419,9 +4213,310 @@
       "area": "Buildings and decorations",
       "kind": "new",
       "title": "10 new decorations",
+      "name": "New decorations",
       "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedredimperialjadepagoda",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Unnamed decoration",
+            "lead": "+250% recruitment speed",
+            "effects": [
+              "+250% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,250"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "930"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": "This decoration had no name and no picture in the game files at this version.",
+            "note": "Level 1",
+            "art": null
+          },
+          {
+            "name": "Exalted Red Imperial Jade Pagoda",
+            "lead": "+10% combat strength when attacking in the Jade Desert",
+            "effects": [
+              "+10% combat strength when attacking in the Jade Desert",
+              "+10% defense strength for all units in the Jade Desert",
+              "+10% to troop capacity on wall defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "7,340"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredimperialjadepagoda"
+          },
+          {
+            "name": "Exalted Green Imperial Jade Pagoda",
+            "lead": "+20% Raw Jadeite looted from palace fortresses",
+            "effects": [
+              "+20% Raw Jadeite looted from palace fortresses",
+              "+20% Varnish looted from palace fortresses",
+              "+20% Raw Silk looted from palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "7,340"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenimperialjadepagoda"
+          },
+          {
+            "name": "Exalted Purple Imperial Jade Pagoda",
+            "lead": "+25% recruitment speed in the Jade Desert",
+            "effects": [
+              "+25% recruitment speed in the Jade Desert",
+              "+20% bonus production speed for all tools",
+              "+20% units returned from Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "7,340"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleimperialjadepagoda"
+          },
+          {
+            "name": "Exalted Green Jade Caravanserai",
+            "lead": "+10% Raw Jadeite looted from palace fortresses",
+            "effects": [
+              "+10% Raw Jadeite looted from palace fortresses",
+              "+10% Varnish looted from palace fortresses",
+              "+10% Raw Silk looted from palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,660"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenjadecaravanserai"
+          },
+          {
+            "name": "Exalted Red Jade Caravanserai",
+            "lead": "+15% recruitment speed in the Jade Desert",
+            "effects": [
+              "+15% recruitment speed in the Jade Desert",
+              "+7% defense strength for all units in the Jade Desert",
+              "+7% to troop capacity on wall defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,660"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredjadecaravanserai"
+          },
+          {
+            "name": "Exalted Purple Jade Caravanserai",
+            "lead": "+15% recruitment speed in the Jade Desert",
+            "effects": [
+              "+15% recruitment speed in the Jade Desert",
+              "+15% bonus production speed for all tools",
+              "+10% units returned from Oasis trades"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "18,400"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "3,660"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplejadecaravanserai"
+          },
+          {
+            "name": "Exalted Green Jade Shrine",
+            "lead": "+10% Varnish looted from palace fortresses",
+            "effects": [
+              "+10% Varnish looted from palace fortresses"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenjadeshrine"
+          },
+          {
+            "name": "Exalted Red Jade Shrine",
+            "lead": "+7% defense strength for all units in the Jade Desert",
+            "effects": [
+              "+7% defense strength for all units in the Jade Desert"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredjadeshrine"
+          },
+          {
+            "name": "Exalted Purple Jade Shrine",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplejadeshrine"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Decorative item (level 1)",
+        "Unnamed decoration (level 1)",
         "Exalted Red Imperial Jade Pagoda",
         "Exalted Green Imperial Jade Pagoda",
         "Exalted Purple Imperial Jade Pagoda",
@@ -439,10 +4534,199 @@
       "area": "Chests",
       "kind": "new",
       "title": "2 new chest reward pools",
+      "name": "New chest reward pools",
       "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlejadegacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Beyond the Horizon chest (Phase 1)",
+            "items": {
+              "title": "Rarest rewards, pull 45+",
+              "list": [
+                {
+                  "name": "Gold Fortress Breaker War Helm",
+                  "art": "itemunique1679",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Fortress Breaker Armor",
+                  "art": "itemunique1680",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Fortress Breaker Mace",
+                  "art": "itemunique1681",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Caravaneer Helmet",
+                  "art": "itemunique1703",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Caravaneer Armor",
+                  "art": "itemunique1704",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Caravaneer Saber",
+                  "art": "itemunique1705",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Fortress Breaker Jade",
+                  "art": "itemgemunique571",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Fortress Breaker Jadeheart",
+                  "art": "itemgemunique572",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Fortress Breaker Seal",
+                  "art": "itemgemunique573",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Fortress Breaker Warseal",
+                  "art": "itemgemunique574",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Fortress Breaker Horn",
+                  "art": "itemunique1682",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Caravaneer Ledger",
+                  "art": "itemunique1706",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Fortress Breaker",
+                  "art": "itemunique1683",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Varnish Fortress Breaker",
+                  "art": "itemunique1686",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Jadeite Fortress Breaker",
+                  "art": "itemunique1689",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Silk Fortress Breaker",
+                  "art": "itemunique1692",
+                  "detail": "0.07%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidlejadegacha"
+          },
+          {
+            "name": "Beyond the Horizon chest (Phase 2)",
+            "items": {
+              "title": "Rarest rewards, pull 45+",
+              "list": [
+                {
+                  "name": "Gold Conqueror Helmet",
+                  "art": "itemunique1626",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Conqueror Armor",
+                  "art": "itemunique1627",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Conqueror Glaive",
+                  "art": "itemunique1628",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Warden Helmet",
+                  "art": "itemunique1664",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Warden Armor",
+                  "art": "itemunique1665",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Warden Halberd",
+                  "art": "itemunique1666",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Conqueror Jade",
+                  "art": "itemgemunique547",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Conqueror Jadeheart",
+                  "art": "itemgemunique548",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Conqueror Seal",
+                  "art": "itemgemunique549",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Conqueror Warseal",
+                  "art": "itemgemunique550",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Warden Jade",
+                  "art": "itemgemunique559",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Warden Jadeheart",
+                  "art": "itemgemunique560",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Warden Abacus",
+                  "art": "itemgemunique561",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Warden Tallyboard",
+                  "art": "itemgemunique562",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Fortress Breaker Horn",
+                  "art": "itemunique1682",
+                  "detail": "0.07%"
+                },
+                {
+                  "name": "Gold Caravaneer Ledger",
+                  "art": "itemunique1706",
+                  "detail": "0.07%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidlejadegacha"
+          }
+        ]
+      },
+      "about": null,
       "lines": [
-        "Beyond the Horizon Jade Gacha 26 (Phase 1)",
-        "Beyond the Horizon Jade Gacha 26 (Phase 2)"
+        "Beyond the Horizon chest (Phase 1)",
+        "Beyond the Horizon chest (Phase 2)"
       ],
       "hiddenLines": 0
     },
@@ -451,7 +4735,12 @@
       "area": "Mechanics",
       "kind": "new",
       "title": "64 new effects",
+      "name": "New effects",
       "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Mead units combat strength for defense units against Castle Lords",
         "Units returned from Oasis trades",
@@ -481,7 +4770,12 @@
       "area": "Shops",
       "kind": "new",
       "title": "3 shops with new offers",
+      "name": "Shops with new offers",
       "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
       "lines": [
         "Beyond the Horizon Caravan Ingot Shop (9 offers)",
         "Beyond the Horizon Ruby Shop (30 offers)",
@@ -494,7 +4788,31 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New version of a tool: Battering ram",
+      "name": "Battering ram",
       "weight": 45,
+      "isMinor": false,
+      "art": "workshopunitram",
+      "view": {
+        "type": "unit",
+        "text": "Reduces gate protection of defenders",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "30%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+0.15% Ancient Jade Statuette looted from palace fortresses"
+        ]
+      },
+      "about": null,
       "lines": [
         "+0.15% Ancient Jade Statuette looted from palace fortresses"
       ],
@@ -505,7 +4823,21 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New version of a tool: Fire trap",
+      "name": "Fire trap",
       "weight": 45,
+      "isMinor": false,
+      "art": "dworkshopunitsceatsuppdefdefensepoweryard",
+      "view": {
+        "type": "unit",
+        "text": "Support tool. Increases the combat strength of all defending troops in the courtyard battle.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [],
+        "effects": [
+          "Bonus Yard Defense Power: 32"
+        ]
+      },
+      "about": null,
       "lines": [
         "Bonus Yard Defense Power: 32"
       ],
@@ -516,7 +4848,31 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New version of a tool: Mantlet",
+      "name": "Mantlet",
       "weight": 45,
+      "isMinor": false,
+      "art": "workshopunitshields",
+      "view": {
+        "type": "unit",
+        "text": "Reduces the strength of ranged defenders",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against ranged defenders",
+            "value": "30%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+0.15% Ancient Jade Statuette looted from palace fortresses"
+        ]
+      },
+      "about": null,
       "lines": [
         "+0.15% Ancient Jade Statuette looted from palace fortresses"
       ],
@@ -527,7 +4883,31 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New version of a tool: Scaling ladder",
+      "name": "Scaling ladder",
       "weight": 45,
+      "isMinor": false,
+      "art": "workshopunitladder",
+      "view": {
+        "type": "unit",
+        "text": "Reduces wall protection of defenders",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "30%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+0.15% Ancient Jade Statuette looted from palace fortresses"
+        ]
+      },
+      "about": null,
       "lines": [
         "+0.15% Ancient Jade Statuette looted from palace fortresses"
       ],
@@ -538,7 +4918,36 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New version of a tool: Star-spangled banner",
+      "name": "Star-spangled banner",
       "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitbannerusa",
+      "view": {
+        "type": "unit",
+        "text": "Significantly increases the glory points received from battle",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack bonus",
+            "value": "3%",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee attack bonus",
+            "value": "3%",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+0.15% Ancient Jade Statuette looted from palace fortresses"
+        ]
+      },
+      "about": null,
       "lines": [
         "+0.15% Ancient Jade Statuette looted from palace fortresses"
       ],
@@ -549,7 +4958,26 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New version of a tool: War horn",
+      "name": "War horn",
       "weight": 45,
+      "isMinor": false,
+      "art": "elitetoolunitwarhorn",
+      "view": {
+        "type": "unit",
+        "text": "Increases the attack power of melee attackers",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+20% Ancient Jade Statuette looted from palace fortresses"
+        ]
+      },
+      "about": null,
       "lines": [
         "+20% Ancient Jade Statuette looted from palace fortresses"
       ],
@@ -560,7 +4988,27 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New version of a tool: Warwagon (level 3)",
+      "name": "Warwagon",
       "weight": 45,
+      "isMinor": false,
+      "art": "workshopunitsceatsuppattwaves",
+      "view": {
+        "type": "unit",
+        "text": "Support tool. Increases the number of attack waves.",
+        "levels": "level 3",
+        "statsLevel": 3,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+4 additional wave(s)",
+          "+6% combat strength when attacking"
+        ]
+      },
+      "about": null,
       "lines": [
         "+4 additional wave(s)",
         "+6% combat strength when attacking"
@@ -572,162 +5020,32 @@
       "area": "Troops and tools",
       "kind": "new",
       "title": "New version of a tool: Wooden hoarding (level 10)",
+      "name": "Wooden hoarding",
       "weight": 45,
+      "isMinor": false,
+      "art": "dworkshopunitsceatsuppdefwallamount",
+      "view": {
+        "type": "unit",
+        "text": "Support tool. Increases the unit limit on the wall.",
+        "levels": "level 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "Bonus Wall Capacity: 44",
+          "Bonus Defence Power: 12"
+        ]
+      },
+      "about": null,
       "lines": [
         "Bonus Wall Capacity: 44",
         "Bonus Defence Power: 12"
       ],
       "hiddenLines": 0
-    },
-    {
-      "id": "constructionItems:changed:relic-courtyard-attack-strength-build-item",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Relic courtyard attack strength build item changed",
-      "weight": 20,
-      "lines": [
-        "Level 31, Gives Timber: 1,250 → 310",
-        "Level 31, Gives Straw: 940 → 235",
-        "Level 31, Gives Nails: 625 → 155",
-        "Level 31, Gives Glue: 315 → 75",
-        "Level 32, Gives Timber: 2,500 → 625",
-        "Level 32, Gives Straw: 1,880 → 470",
-        "Level 32, Gives Nails: 1,250 → 310",
-        "Level 32, Gives Glue: 630 → 155",
-        "Level 33, Gives Timber: 3,750 → 935",
-        "Level 33, Gives Straw: 2,820 → 705",
-        "Level 33, Gives Nails: 1,875 → 465",
-        "Level 33, Gives Glue: 945 → 235",
-        "Level 34, Gives Timber: 5,000 → 1,250",
-        "Level 34, Gives Straw: 3,760 → 940",
-        "Level 34, Gives Nails: 2,500 → 625",
-        "Level 34, Gives Glue: 1,260 → 315",
-        "Level 35, Gives Timber: 6,250 → 1,560",
-        "Level 35, Gives Straw: 4,700 → 1,175",
-        "Level 35, Gives Nails: 3,125 → 780",
-        "Level 35, Gives Glue: 1,575 → 390"
-      ],
-      "hiddenLines": 100
-    },
-    {
-      "id": "constructionItems:changed:relic-melee-unit-attack-strength-build-item",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Relic melee unit attack strength build item changed",
-      "weight": 20,
-      "lines": [
-        "Level 1, Gives Timber: 1,250 → 310",
-        "Level 1, Gives Straw: 940 → 235",
-        "Level 1, Gives Nails: 625 → 155",
-        "Level 1, Gives Glue: 315 → 75",
-        "Level 2, Gives Timber: 2,500 → 625",
-        "Level 2, Gives Straw: 1,880 → 470",
-        "Level 2, Gives Nails: 1,250 → 310",
-        "Level 2, Gives Glue: 630 → 155",
-        "Level 3, Gives Timber: 3,750 → 935",
-        "Level 3, Gives Straw: 2,820 → 705",
-        "Level 3, Gives Nails: 1,875 → 465",
-        "Level 3, Gives Glue: 945 → 235",
-        "Level 4, Gives Timber: 5,000 → 1,250",
-        "Level 4, Gives Straw: 3,760 → 940",
-        "Level 4, Gives Nails: 2,500 → 625",
-        "Level 4, Gives Glue: 1,260 → 315",
-        "Level 5, Gives Timber: 6,250 → 1,560",
-        "Level 5, Gives Straw: 4,700 → 1,175",
-        "Level 5, Gives Nails: 3,125 → 780",
-        "Level 5, Gives Glue: 1,575 → 390"
-      ],
-      "hiddenLines": 100
-    },
-    {
-      "id": "constructionItems:changed:relic-ranged-unit-attack-strength-build-item",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Relic ranged unit attack strength build item changed",
-      "weight": 20,
-      "lines": [
-        "Level 1, Gives Timber: 1,250 → 310",
-        "Level 1, Gives Straw: 940 → 235",
-        "Level 1, Gives Nails: 625 → 155",
-        "Level 1, Gives Glue: 315 → 75",
-        "Level 2, Gives Timber: 2,500 → 625",
-        "Level 2, Gives Straw: 1,880 → 470",
-        "Level 2, Gives Nails: 1,250 → 310",
-        "Level 2, Gives Glue: 630 → 155",
-        "Level 3, Gives Timber: 3,750 → 935",
-        "Level 3, Gives Straw: 2,820 → 705",
-        "Level 3, Gives Nails: 1,875 → 465",
-        "Level 3, Gives Glue: 945 → 235",
-        "Level 4, Gives Timber: 5,000 → 1,250",
-        "Level 4, Gives Straw: 3,760 → 940",
-        "Level 4, Gives Nails: 2,500 → 625",
-        "Level 4, Gives Glue: 1,260 → 315",
-        "Level 5, Gives Timber: 6,250 → 1,560",
-        "Level 5, Gives Straw: 4,700 → 1,175",
-        "Level 5, Gives Nails: 3,125 → 780",
-        "Level 5, Gives Glue: 1,575 → 390"
-      ],
-      "hiddenLines": 100
-    },
-    {
-      "id": "constructionItems:changed:relic-unit-limit-flanks-attack-build-item",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Relic unit limit flanks attack build item changed",
-      "weight": 20,
-      "lines": [
-        "Level 1, Gives Timber: 1,250 → 310",
-        "Level 1, Gives Straw: 940 → 235",
-        "Level 1, Gives Nails: 625 → 155",
-        "Level 1, Gives Glue: 315 → 75",
-        "Level 2, Gives Timber: 2,500 → 625",
-        "Level 2, Gives Straw: 1,880 → 470",
-        "Level 2, Gives Nails: 1,250 → 310",
-        "Level 2, Gives Glue: 630 → 155",
-        "Level 3, Gives Timber: 3,750 → 935",
-        "Level 3, Gives Straw: 2,820 → 705",
-        "Level 3, Gives Nails: 1,875 → 465",
-        "Level 3, Gives Glue: 945 → 235",
-        "Level 4, Gives Timber: 5,000 → 1,250",
-        "Level 4, Gives Straw: 3,760 → 940",
-        "Level 4, Gives Nails: 2,500 → 625",
-        "Level 4, Gives Glue: 1,260 → 315",
-        "Level 5, Gives Timber: 6,250 → 1,560",
-        "Level 5, Gives Straw: 4,700 → 1,175",
-        "Level 5, Gives Nails: 3,125 → 780",
-        "Level 5, Gives Glue: 1,575 → 390"
-      ],
-      "hiddenLines": 100
-    },
-    {
-      "id": "constructionItems:changed:relic-unit-limit-front-attack-build-item",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Relic unit limit front attack build item changed",
-      "weight": 20,
-      "lines": [
-        "Level 1, Gives Timber: 1,250 → 310",
-        "Level 1, Gives Straw: 940 → 235",
-        "Level 1, Gives Nails: 625 → 155",
-        "Level 1, Gives Glue: 315 → 75",
-        "Level 2, Gives Timber: 2,500 → 625",
-        "Level 2, Gives Straw: 1,880 → 470",
-        "Level 2, Gives Nails: 1,250 → 310",
-        "Level 2, Gives Glue: 630 → 155",
-        "Level 3, Gives Timber: 3,750 → 935",
-        "Level 3, Gives Straw: 2,820 → 705",
-        "Level 3, Gives Nails: 1,875 → 465",
-        "Level 3, Gives Glue: 945 → 235",
-        "Level 4, Gives Timber: 5,000 → 1,250",
-        "Level 4, Gives Straw: 3,760 → 940",
-        "Level 4, Gives Nails: 2,500 → 625",
-        "Level 4, Gives Glue: 1,260 → 315",
-        "Level 5, Gives Timber: 6,250 → 1,560",
-        "Level 5, Gives Straw: 4,700 → 1,175",
-        "Level 5, Gives Nails: 3,125 → 780",
-        "Level 5, Gives Glue: 1,575 → 390"
-      ],
-      "hiddenLines": 100
     }
   ],
   "images": [
@@ -948,5 +5266,10 @@
       "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_SilkVeil/Collectable_Currency_SilkVeil--1791819495818.png"
     }
   ],
+  "cover": {
+    "background": "generalsbackground138",
+    "figure": "general138animated"
+  },
+  "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
 }
