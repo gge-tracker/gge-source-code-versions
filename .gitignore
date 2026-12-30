@@ -1,2 +1,4 @@
 Dockerfile
 *.sh
+*.ori
+.staging/

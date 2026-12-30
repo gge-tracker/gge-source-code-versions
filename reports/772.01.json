@@ -1,0 +1,299 @@
+{
+  "version": "772.01",
+  "previousVersion": "770.07",
+  "seenAt": "2026-05-13T13:00:24.000Z",
+  "builtAt": "2026-05-07",
+  "official": {
+    "dates": [
+      "2026-05-13"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 11,
+    "changed": 27,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New currency: Offering Shard",
+    "points": [
+      {
+        "text": "New currency: Offering Shard",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "Shops with new offers: Gacha Recycling (7 offers)",
+        "factIds": [
+          "shop:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Offering Shard",
+      "weight": 70,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shops with new offers: Gacha Recycling (7 offers)",
+      "weight": 45,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:bulk:sellofferingshard",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "15 equipments changed: Sell Offering Shard",
+      "weight": 20,
+      "lines": [
+        "Bronze Victorious Helmet, Sell Offering Shard: none → 1,095",
+        "Bronze Victorious Armor, Sell Offering Shard: none → 1,095",
+        "Bronze Victorious Mace, Sell Offering Shard: none → 1,095",
+        "Bronze Victorious Artifact, Sell Offering Shard: none → 1,095",
+        "Victorious Maiden, Sell Offering Shard: none → 1,310",
+        "Silver Victorious Helmet, Sell Offering Shard: none → 1,685",
+        "Silver Victorious Armor, Sell Offering Shard: none → 1,685",
+        "Silver Victorious Mace, Sell Offering Shard: none → 1,685",
+        "Silver Victorious Artifact, Sell Offering Shard: none → 1,685",
+        "Victorious Vanguard, Sell Offering Shard: none → 337,880",
+        "Gold Victorious Helmet, Sell Offering Shard: none → 100,860",
+        "Gold Victorious Armor, Sell Offering Shard: none → 100,860",
+        "Gold Victorious Mace, Sell Offering Shard: none → 100,860",
+        "Gold Victorious Artifact, Sell Offering Shard: none → 100,860",
+        "Victorious Captain, Sell Offering Shard: none → 675,770"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:bronze-victorious-heartstone",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bronze Victorious Heartstone changed",
+      "weight": 20,
+      "lines": [
+        "Sell Price Override: 48 → none",
+        "Sell C1: 48 → none",
+        "Sell Offering Shard: none → 1,095"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:bronze-victorious-knightseal",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bronze Victorious Knightseal changed",
+      "weight": 20,
+      "lines": [
+        "Sell Price Override: 48 → none",
+        "Sell C1: 48 → none",
+        "Sell Offering Shard: none → 1,095"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:bronze-victorious-oathshard",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bronze Victorious Oathshard changed",
+      "weight": 20,
+      "lines": [
+        "Sell Price Override: 48 → none",
+        "Sell C1: 48 → none",
+        "Sell Offering Shard: none → 1,095"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:bronze-victorious-valorplate",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bronze Victorious Valorplate changed",
+      "weight": 20,
+      "lines": [
+        "Sell Price Override: 48 → none",
+        "Sell C1: 48 → none",
+        "Sell Offering Shard: none → 1,095"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:gold-victorious-heartstone",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Gold Victorious Heartstone changed",
+      "weight": 20,
+      "lines": [
+        "Sell Price Override: 48 → none",
+        "Sell C1: 48 → none",
+        "Sell Offering Shard: none → 50,430"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:gold-victorious-knightseal",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Gold Victorious Knightseal changed",
+      "weight": 20,
+      "lines": [
+        "Sell Price Override: 48 → none",
+        "Sell C1: 48 → none",
+        "Sell Offering Shard: none → 50,430"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:gold-victorious-oathshard",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Gold Victorious Oathshard changed",
+      "weight": 20,
+      "lines": [
+        "Sell Price Override: 48 → none",
+        "Sell C1: 48 → none",
+        "Sell Offering Shard: none → 50,430"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:gold-victorious-valorplate",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Gold Victorious Valorplate changed",
+      "weight": 20,
+      "lines": [
+        "Sell Price Override: 48 → none",
+        "Sell C1: 48 → none",
+        "Sell Offering Shard: none → 50,430"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:silver-victorious-heartstone",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Silver Victorious Heartstone changed",
+      "weight": 20,
+      "lines": [
+        "Sell Price Override: 48 → none",
+        "Sell C1: 48 → none",
+        "Sell Offering Shard: none → 1,685"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:silver-victorious-knightseal",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Silver Victorious Knightseal changed",
+      "weight": 20,
+      "lines": [
+        "Sell Price Override: 48 → none",
+        "Sell C1: 48 → none",
+        "Sell Offering Shard: none → 1,685"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:silver-victorious-oathshard",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Silver Victorious Oathshard changed",
+      "weight": 20,
+      "lines": [
+        "Sell Price Override: 48 → none",
+        "Sell C1: 48 → none",
+        "Sell Offering Shard: none → 1,685"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:silver-victorious-valorplate",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Silver Victorious Valorplate changed",
+      "weight": 20,
+      "lines": [
+        "Sell Price Override: 48 → none",
+        "Sell C1: 48 → none",
+        "Sell Offering Shard: none → 1,685"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "Collectable Currency Baron Advisor Token",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_BaronAdvisorToken/Collectable_Currency_BaronAdvisorToken--1778056529690.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREEvent Currency Boost",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREEventCurrencyBoost/Eventtool_Unit_AREEventCurrencyBoost--1778060896901.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREGate Debuff Currency Boost Normal",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREGateDebuffCurrencyBoostNormal/Eventtool_Unit_AREGateDebuffCurrencyBoostNormal--1778060896901.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREGate Debuff Currency Boost Premium",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREGateDebuffCurrencyBoostPremium/Eventtool_Unit_AREGateDebuffCurrencyBoostPremium--1778060896901.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREWall Debuff Currency Boost Normal",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREWallDebuffCurrencyBoostNormal/Eventtool_Unit_AREWallDebuffCurrencyBoostNormal--1778060896901.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREWall Debuff Currency Boost Premium",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREWallDebuffCurrencyBoostPremium/Eventtool_Unit_AREWallDebuffCurrencyBoostPremium--1778060896901.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Advisor Overview Ext 2",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AttackAdvisor/AdvisorOverviewExt_2/AdvisorOverviewExt_2--1778069186006.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AttackAdvisor/AdvisorOverviewExt_2/AdvisorOverviewExt_2--1777975946368.png"
+    },
+    {
+      "name": "Berimond Advisor Teasers",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AttackAdvisor/BerimondAdvisorTeasers/BerimondAdvisorTeasers--1778053321172.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AttackAdvisor/BerimondAdvisorTeasers/BerimondAdvisorTeasers--1777889111384.png"
+    },
+    {
+      "name": "Castle Movement Overview Ex APR25",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/HTML5Exported/CastleMovementOverviewEx_APR25/CastleMovementOverviewEx_APR25--1778053321172.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/HTML5Exported/CastleMovementOverviewEx_APR25/CastleMovementOverviewEx_APR25--1777889111384.png"
+    }
+  ],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

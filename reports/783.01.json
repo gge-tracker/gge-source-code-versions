@@ -1,0 +1,1096 @@
+{
+  "version": "783.01",
+  "previousVersion": "778.01",
+  "seenAt": "2026-08-30T07:23:05.000Z",
+  "builtAt": "2026-08-18",
+  "official": {
+    "dates": [
+      "2026-08-24",
+      "2026-08-11",
+      "2026-07-29"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 4738,
+    "changed": 1220,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Raidboss Shop Event",
+    "points": [
+      {
+        "text": "New event: Raidboss Shop Event",
+        "factIds": [
+          "event:new:138"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "6 build items with new levels. Anniversary Hall of Legends (level 4); Food production build item (levels 5 to 10)",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "Rift Armor of Yoshiro changed. added +5% attack strength for beef units when attacking against Samurai; removed -45% of zombie infection rate on wall area",
+        "factIds": [
+          "equipment_sets:changed:rift-armor-of-yoshiro"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "Rift Regalia of the Eastern Raiders changed. added +5% attack strength for beef units when attacking against Nomads; removed -45% of zombie infection rate on wall area",
+        "factIds": [
+          "equipment_sets:changed:rift-regalia-of-the-eastern-raiders"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "7 new build items. Anniversary Military District (level 4); Anniversary Cattle Farm (level 4)",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "16 new decorations. Exalted Green Fireworks Spire; Exalted Red Fireworks Spire",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:138",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Raidboss Shop Event",
+      "weight": 100,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "6 build items with new levels",
+      "weight": 80,
+      "lines": [
+        "Anniversary Hall of Legends (level 4)",
+        "Food production build item (levels 5 to 10)",
+        "Relic mead production build item (levels 5 to 10)",
+        "Wall capacity build item (level 41)",
+        "Base food production build item (level 46)",
+        "Food storage build item (level 41)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment_sets:changed:rift-armor-of-yoshiro",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Rift Armor of Yoshiro changed",
+      "weight": 70,
+      "lines": [
+        "added +5% attack strength for beef units when attacking against Samurai",
+        "removed -45% of zombie infection rate on wall area",
+        "removed -45% of zombie infection rate for melee units",
+        "added +5% attack strength for mead units when attacking against Samurai",
+        "removed -45% of zombie infection rate for ranged units",
+        "removed -45% of zombie infection rate on courtyard area",
+        "added +330 mead ranged units for final assault against Samurai",
+        "removed +300% gate reduction in the Rift Raid Event",
+        "added +340 mead ranged units for final assault against Samurai",
+        "added +1 additional wave(s) against Samurai"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment_sets:changed:rift-regalia-of-the-eastern-raiders",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Rift Regalia of the Eastern Raiders changed",
+      "weight": 70,
+      "lines": [
+        "added +5% attack strength for beef units when attacking against Nomads",
+        "removed -45% of zombie infection rate on wall area",
+        "removed -45% of zombie infection rate for melee units",
+        "added +5% attack strength for mead units when attacking against Nomads",
+        "removed -45% of zombie infection rate for ranged units",
+        "removed -45% of zombie infection rate on courtyard area",
+        "added +330 mead ranged units for final assault against Nomads",
+        "removed +300% gate reduction in the Rift Raid Event",
+        "added +340 mead ranged units for final assault against Nomads",
+        "added +1 additional wave(s) against Nomads"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment_sets:changed:rift-relics-of-the-house-of-gerbrandt",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Rift Relics of the House of Gerbrandt changed",
+      "weight": 70,
+      "lines": [
+        "added +5% attack strength for beef units when attacking against Berimond",
+        "removed -45% of zombie infection rate on wall area",
+        "removed -45% of zombie infection rate for melee units",
+        "added +5% attack strength for mead units when attacking against Berimond",
+        "removed -45% of zombie infection rate for ranged units",
+        "removed -45% of zombie infection rate on courtyard area",
+        "added +330 mead ranged units for final assault against Berimond",
+        "removed +300% gate reduction in the Rift Raid Event",
+        "added +340 mead ranged units for final assault against Berimond",
+        "added +1 additional wave(s) against Berimond"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment_sets:changed:rift-treasures-of-the-bloodcrow-caesar",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Rift Treasures of the Bloodcrow Caesar changed",
+      "weight": 70,
+      "lines": [
+        "added +5% attack strength for beef units when attacking against Bloodcrow",
+        "removed -45% of zombie infection rate on wall area",
+        "removed -45% of zombie infection rate for melee units",
+        "added +5% attack strength for mead units when attacking against Bloodcrow",
+        "removed -45% of zombie infection rate for ranged units",
+        "removed -45% of zombie infection rate on courtyard area",
+        "added +330 mead ranged units for final assault against Bloodcrow",
+        "removed +300% gate reduction in the Rift Raid Event",
+        "added +340 mead ranged units for final assault against Bloodcrow",
+        "added +1 additional wave(s) against Bloodcrow"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "7 new build items",
+      "weight": 65,
+      "lines": [
+        "Anniversary Military District (level 4)",
+        "Anniversary Cattle Farm (level 4)",
+        "Anniversary Granary (level 4)",
+        "Anniversary Tavern (level 4)",
+        "Anniversary Stables (level 4)",
+        "Anniversary Barracks (level 4)",
+        "Anniversary Keep (level 4)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "16 new decorations",
+      "weight": 65,
+      "lines": [
+        "Exalted Green Fireworks Spire",
+        "Exalted Red Fireworks Spire",
+        "Exalted Purple Fireworks Spire",
+        "Exalted Green Garden Spire",
+        "Exalted Red Garden Spire",
+        "Exalted Purple Garden Spire",
+        "Exalted Green Triumphal Arch",
+        "Exalted Red Vintage Pavilion",
+        "Exalted Purple Vintage Pavilion",
+        "Exalted Green Vintage Pavilion (level 1)",
+        "Exalted Green Sweet Surprise Cake",
+        "The Once and Future Kings",
+        "Anniversary Gateway",
+        "Exalted Red Anniversary Gateway",
+        "Exalted Green Anniversary Gateway",
+        "Exalted Purple Anniversary Gateway"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "2 new chest reward pools",
+      "weight": 60,
+      "lines": [
+        "Anniversary Gacha 26 - Commander",
+        "Anniversary Gacha 26 - Castellan"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "72 new effects",
+      "weight": 55,
+      "lines": [
+        "Wall protection of Nomads",
+        "Gate protection of Nomads",
+        "Moat protection of Nomads",
+        "Combat strength of units when attacking the front, Nomads only",
+        "Combat strength of units when attacking flanks, Nomads only",
+        "Resources plundered when looting against Nomads",
+        "Army return travel speed",
+        "Army travel speed",
+        "Melee unit strength when attacking Nomads",
+        "Range unit strength when attacking Nomads",
+        "Strength in courtyard when attacking Nomads",
+        "Flank unit limit when attacking Nomads",
+        "Unit limit on the front attacking Nomads",
+        "Combat strength when attacking Nomads",
+        "Wall protection of Samurai",
+        "Gate protection of Samurai",
+        "Moat protection of Samurai",
+        "Combat strength of units when attacking the front, Samurai only",
+        "Combat strength of units when attacking flanks, Samurai only",
+        "Resources plundered when looting against Samurai"
+      ],
+      "hiddenLines": 52
+    },
+    {
+      "id": "castle-look:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "2 new castle looks",
+      "weight": 50,
+      "lines": [
+        "Anniversary War Aegis",
+        "Anniversary Warden Bulwark"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "24 new equipment pieces and gems",
+      "weight": 45,
+      "lines": [
+        "Lamellar armor of the Eastern Raiders",
+        "Blade of the Eastern Raiders",
+        "Toortsog of the Eastern Raiders",
+        "Tablet of the Warlord",
+        "9 piece ARE set Nomad",
+        "Muramasa dou",
+        "Sai of Yoshiro",
+        "Ornamental Kabuto of the Muramasa",
+        "Face of Okami",
+        "9 piece ARE set Samurai",
+        "Breastplate of the Golden Lion",
+        "Blade of Gerbrandt",
+        "Helmet of the Golden Lion",
+        "Crown of the wilderness",
+        "9 piece ARE set Berimond",
+        "Blood gilded breastplate",
+        "Crow mace",
+        "Blood winged galea",
+        "Talon of fate",
+        "9 piece ARE set Glory"
+      ],
+      "hiddenLines": 4
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shops with new offers: Gacha Recycling (1 offer)",
+      "weight": 45,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:bulk:effects-sellc1-sellriftshard",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "16 gems changed: Effects, Sell C1, Sell Rift Shard",
+      "weight": 40,
+      "lines": [
+        "Rift Khan stone, added +120% melee unit strength when attacking Nomads",
+        "Rift Khan stone, added +120% range unit strength when attacking Nomads",
+        "Rift Khan stone, added +110% strength in courtyard when attacking Nomads",
+        "Rift Khan stone, removed -5% of zombie infection rate on wall area",
+        "Rift Khan stone, removed +75% front attack combat strength in the Rift Raid Event",
+        "Rift Khan stone, removed +75% flank attack combat strength in the Rift Raid Event",
+        "Rift Khan stone, Sell C1: 48 → none",
+        "Rift Khan stone, Sell Rift Shard: none → 30",
+        "Cross of the riftborne Khan, added +120% melee unit strength when attacking Nomads",
+        "Cross of the riftborne Khan, added +120% range unit strength when attacking Nomads",
+        "Cross of the riftborne Khan, added +110% strength in courtyard when attacking Nomads",
+        "Cross of the riftborne Khan, removed -5% of zombie infection rate for melee units",
+        "Cross of the riftborne Khan, removed +75% melee units attack strength in the Rift Raid Event",
+        "Cross of the riftborne Khan, Sell C1: 48 → none",
+        "Cross of the riftborne Khan, Sell Rift Shard: none → 30",
+        "Wrath of the steppe, added +65% flank unit limit when attacking Nomads",
+        "Wrath of the steppe, added +65% unit limit on the front attacking Nomads",
+        "Wrath of the steppe, added +10% combat strength when attacking Nomads",
+        "Wrath of the steppe, removed -5% of zombie infection rate for ranged units",
+        "Wrath of the steppe, removed +75% ranged units attack strength in the Rift Raid Event"
+      ],
+      "hiddenLines": 96
+    },
+    {
+      "id": "buildings:changed:empire-s-defender-year-15",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Empire's defender - year 15 changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Initial Fusion Level: 980 → 1,080"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "donationItems:changed:donation-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Donation item changed",
+      "weight": 20,
+      "lines": [
+        "Ratio: 12 → 15",
+        "Max Point Limit: 575 → 570",
+        "Ratio: 8 → 10",
+        "Max Point Limit: 605 → 560",
+        "Ratio: 60 → 65",
+        "Max Point Limit: 555 → 570",
+        "Max Point Limit: 570 → 565",
+        "Ratio: 550 → 540",
+        "Max Point Limit: 570 → 575",
+        "Ratio: 510 → 575",
+        "Ratio: 770 → 850",
+        "Ratio: 4 → 5",
+        "Ratio: 6 → 7",
+        "Ratio: 10 → 12",
+        "Ratio: 80 → 150",
+        "Ratio: 3,500 → 3,700",
+        "Ratio: 6,900 → 9,000",
+        "Ratio: 3,750 → 3,700",
+        "Ratio: 12 → 16",
+        "Max Point Limit: 575 → 560"
+      ],
+      "hiddenLines": 10
+    },
+    {
+      "id": "donationRewards:changed:donation-reward",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Donation reward changed",
+      "weight": 20,
+      "lines": [
+        "Min Points: 550 → 555",
+        "Min Points: 800 → 805",
+        "Min Points: 1,160 → 1,175",
+        "Min Points: 3,995 → 3,975",
+        "Min Points: 315 → 300",
+        "Min Points: 1,235 → 1,200",
+        "Min Points: 3,290 → 3,200",
+        "Min Points: 6,940 → 6,700",
+        "Min Points: 12,285 → 11,700",
+        "Min Points: 19,030 → 18,200",
+        "Min Points: 28,435 → 27,200",
+        "Min Points: 41,955 → 40,200",
+        "Min Points: 56,760 → 54,200",
+        "Min Points: 82,250 → 79,200",
+        "Min Points: 125 → 130",
+        "Min Points: 215 → 220",
+        "Min Points: 365 → 370",
+        "Min Points: 550 → 560",
+        "Min Points: 800 → 810",
+        "Min Points: 1,160 → 1,170"
+      ],
+      "hiddenLines": 4
+    },
+    {
+      "id": "effects:changed:chance-of-finding-more-powerful-equipment",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Chance of finding more powerful equipment changed",
+      "weight": 20,
+      "lines": [
+        "Is Pv P Fight: 0 → none",
+        "Is Pv E Fight: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:gate-protection-in-the-rift-raid-event",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Gate protection in the Rift Raid Event changed",
+      "weight": 20,
+      "lines": [
+        "Is Pv P Fight: 0 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:heritage-when-attacking-enemy-castle-lords",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Heritage when attacking enemy castle lords changed",
+      "weight": 20,
+      "lines": [
+        "Is Pv P Fight: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:mead-production-increase-in-castle",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Mead production increase in castle changed",
+      "weight": 20,
+      "lines": [
+        "Is Pv P Fight: 0 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:public-order-bonus",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Public order bonus changed",
+      "weight": 20,
+      "lines": [
+        "Is Pv P Fight: 0 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:resources-plundered-when-looting",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Resources plundered when looting changed",
+      "weight": 20,
+      "lines": [
+        "Is Pv P Fight: 0 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:unboosted-beef-production-per-hour",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Unboosted beef production per hour changed",
+      "weight": 20,
+      "lines": [
+        "Is Pv P Fight: 0 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:unboosted-food-production-per-hour",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Unboosted food production per hour changed",
+      "weight": 20,
+      "lines": [
+        "Is Pv P Fight: 0 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:unboosted-mead-production-per-hour",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Unboosted mead production per hour changed",
+      "weight": 20,
+      "lines": [
+        "Is Pv P Fight: 0 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:wall-protection-in-the-rift-raid-event",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Wall protection in the Rift Raid Event changed",
+      "weight": 20,
+      "lines": [
+        "Is Pv P Fight: 0 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "quests:changed:quest",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Quest changed",
+      "weight": 20,
+      "lines": [
+        "Conditions changed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "raidBossLevels:changed:raid-boss-level",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Raid boss level changed",
+      "weight": 20,
+      "lines": [
+        "Level 2, Min Points For Boss Rewards: 1,500 → 600",
+        "Level 3, Min Points For Boss Rewards: 3,200 → 900",
+        "Level 4, Min Points For Boss Rewards: 6,000 → 1,200",
+        "Level 5, Min Points For Boss Rewards: 8,500 → 1,500",
+        "Level 6, Min Points For Boss Rewards: 10,000 → 1,800",
+        "Level 7, Min Points For Boss Rewards: 10,000 → 2,100",
+        "Level 8, Min Points For Boss Rewards: 10,000 → 2,400",
+        "Level 9, Min Points For Boss Rewards: 11,000 → 2,700",
+        "Level 10, Min Points For Boss Rewards: 13,000 → 3,000",
+        "Level 11, Min Points For Boss Rewards: 13,000 → 3,300",
+        "Level 12, Min Points For Boss Rewards: 13,000 → 3,600",
+        "Level 13, Min Points For Boss Rewards: 13,000 → 3,900",
+        "Level 14, Min Points For Boss Rewards: 13,000 → 4,200",
+        "Level 15, Min Points For Boss Rewards: 13,000 → 4,500",
+        "Level 16, Min Points For Boss Rewards: 13,000 → 4,800",
+        "Level 17, Min Points For Boss Rewards: 13,000 → 5,100",
+        "Level 18, Min Points For Boss Rewards: 13,000 → 5,400",
+        "Level 19, Min Points For Boss Rewards: 13,000 → 5,700",
+        "Level 20, Min Points For Boss Rewards: 13,000 → 6,000",
+        "Level 1, Min Points For Boss Rewards: 450 → 300"
+      ],
+      "hiddenLines": 18
+    },
+    {
+      "id": "units:changed:bronze-obsidian-siege-shield",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bronze Obsidian Siege Shield changed",
+      "weight": 20,
+      "lines": [
+        "Delete Tool After Battle: 1 → 2"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:bronze-obsidian-weighted-net",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bronze Obsidian Weighted Net changed",
+      "weight": 20,
+      "lines": [
+        "Delete Tool After Battle: 1 → 2"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:gold-obsidian-siege-shield",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Gold Obsidian Siege Shield changed",
+      "weight": 20,
+      "lines": [
+        "Delete Tool After Battle: 1 → 2"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:gold-obsidian-weighted-net",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Gold Obsidian Weighted Net changed",
+      "weight": 20,
+      "lines": [
+        "Delete Tool After Battle: 1 → 2"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:silver-obsidian-siege-shield",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Silver Obsidian Siege Shield changed",
+      "weight": 20,
+      "lines": [
+        "Delete Tool After Battle: 1 → 2"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:silver-obsidian-weighted-net",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Silver Obsidian Weighted Net changed",
+      "weight": 20,
+      "lines": [
+        "Delete Tool After Battle: 1 → 2"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "Advisor Activation Ext 3",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AttackAdvisor/AdvisorActivationExt_3/AdvisorActivationExt_3--1785752443310.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Advisor Overview Ext 3",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AttackAdvisor/AdvisorOverviewExt_3/AdvisorOverviewExt_3--1785912980239.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Alliance Mobilization Event Main Ext Jul26",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceMobilizationEvent/AllianceMobilizationEventMainExt_Jul26/AllianceMobilizationEventMainExt_Jul26--1784622230662.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Alliance Raid Event BG Boss Selection",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceRaidEvent/Backgrounds/AllianceRaidEventBG_BossSelection/AllianceRaidEventBG_BossSelection--1782996878055.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Alliance Raid Event Main Ext Jul26",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceRaidEvent/AllianceRaidEventMainExt_Jul26/AllianceRaidEventMainExt_Jul26--1784023439483.png",
+      "previousUrl": null
+    },
+    {
+      "name": "ARE Boss Card Fungal Swarm",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceRaidEvent/BossCards/ARE_BossCard_FungalSwarm/ARE_BossCard_FungalSwarm--1782996878055.png",
+      "previousUrl": null
+    },
+    {
+      "name": "ARE Boss Card Fungal Swarm Victory",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceRaidEvent/BossCards/ARE_BossCard_FungalSwarm_Victory/ARE_BossCard_FungalSwarm_Victory--1782996878055.png",
+      "previousUrl": null
+    },
+    {
+      "name": "ARE Boss Card Legendary Dragon",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceRaidEvent/BossCards/ARE_BossCard_LegendaryDragon/ARE_BossCard_LegendaryDragon--1782996878055.png",
+      "previousUrl": null
+    },
+    {
+      "name": "ARE Boss Card Legendary Dragon Victory",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceRaidEvent/BossCards/ARE_BossCard_LegendaryDragon_Victory/ARE_BossCard_LegendaryDragon_Victory--1782996878055.png",
+      "previousUrl": null
+    },
+    {
+      "name": "ARE Boss Card Necromancer",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceRaidEvent/BossCards/ARE_BossCard_Necromancer/ARE_BossCard_Necromancer--1782996878055.png",
+      "previousUrl": null
+    },
+    {
+      "name": "ARE Boss Card Necromancer Victory",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceRaidEvent/BossCards/ARE_BossCard_Necromancer_Victory/ARE_BossCard_Necromancer_Victory--1782996878055.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Baron Advisor Teasers",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AttackAdvisor/BaronAdvisorTeasers/BaronAdvisorTeasers--1784886776886.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Barracks Building Anniversary Barracks",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Barracks/Barracks_Building_AnniversaryBarracks/Barracks_Building_AnniversaryBarracks--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Btn Attack Advisor Baron",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/StatusIcons/Btn_AttackAdvisor_Baron/Btn_AttackAdvisor_Baron--1785749239357.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Capital Mapobject Special Anniversary Warden Bulwark",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Capital_Mapobject_Special_AnniversaryWardenBulwark/Capital_Mapobject_Special_AnniversaryWardenBulwark--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Alliance JUL2026",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Alliance/CastleAlliance_JUL2026/CastleAlliance_JUL2026--1784029416215.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Mapobject Special Anniversary Warden Bulwark",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Castles/Castle_Mapobject_Special_AnniversaryWardenBulwark/Castle_Mapobject_Special_AnniversaryWardenBulwark--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Message Icons Baron Advisor",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Messages/MessageIcons/CastleMessageIconsBaronAdvisor/CastleMessageIconsBaronAdvisor--1785750316705.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Options External AUG2026",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/CastleOptionsExternal_AUG2026/CastleOptionsExternal_AUG2026--1785831431169.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Cattle Farm Building Anniversary Cattle Farm",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Cattlefarm/CattleFarm_Building_AnniversaryCattleFarm/CattleFarm_Building_AnniversaryCattleFarm--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Anniversary Barracks",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_AnniversaryBarracks/ConstructionItem_AnniversaryBarracks--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Anniversary Cattle Farm",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_AnniversaryCattleFarm/ConstructionItem_AnniversaryCattleFarm--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Anniversary Granary",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_AnniversaryGranary/ConstructionItem_AnniversaryGranary--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Anniversary Hallof Legends",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_AnniversaryHallofLegends/ConstructionItem_AnniversaryHallofLegends--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Anniversary Keep15",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_AnniversaryKeep15/ConstructionItem_AnniversaryKeep15--1785841399544.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Anniversary Military District",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_AnniversaryMilitaryDistrict/ConstructionItem_AnniversaryMilitaryDistrict--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Anniversary Stables",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_AnniversaryStables/ConstructionItem_AnniversaryStables--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Anniversary Tavern",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_AnniversaryTavern/ConstructionItem_AnniversaryTavern--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Anniversary Trade District Primary",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_AnniversaryTradeDistrictPrimary/ConstructionItem_AnniversaryTradeDistrictPrimary--1785843873818.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Anniversary Trade District Secondary",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_AnniversaryTradeDistrictSecondary/ConstructionItem_AnniversaryTradeDistrictSecondary--1785843873818.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Anniversary Gateway",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2026/Deco_Building_AnniversaryGateway/Deco_Building_AnniversaryGateway--1785403011087.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Anniversary Gateway",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2026/Deco_Building_ExaltedGreenAnniversaryGateway/Deco_Building_ExaltedGreenAnniversaryGateway--1785403011087.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Fireworks Spire",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2026/Deco_Building_ExaltedGreenFireworksSpire/Deco_Building_ExaltedGreenFireworksSpire--1785403011087.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Garden Spire",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2025/Deco_Building_ExaltedGreenGardenSpire/Deco_Building_ExaltedGreenGardenSpire--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Triumphal Arch",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2026/Deco_Building_ExaltedGreenTriumphalArch/Deco_Building_ExaltedGreenTriumphalArch--1785403011087.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Vintage Pavilion",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2025/Deco_Building_ExaltedGreenVintagePavilion/Deco_Building_ExaltedGreenVintagePavilion--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Anniversary Gateway",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2026/Deco_Building_ExaltedPurpleAnniversaryGateway/Deco_Building_ExaltedPurpleAnniversaryGateway--1785403011087.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Fireworks Spire",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2026/Deco_Building_ExaltedPurpleFireworksSpire/Deco_Building_ExaltedPurpleFireworksSpire--1785403011087.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Garden Spire",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2025/Deco_Building_ExaltedPurpleGardenSpire/Deco_Building_ExaltedPurpleGardenSpire--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Triumphal Arch",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2026/Deco_Building_ExaltedPurpleTriumphalArch/Deco_Building_ExaltedPurpleTriumphalArch--1785403011087.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Vintage Pavilion",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2025/Deco_Building_ExaltedPurpleVintagePavilion/Deco_Building_ExaltedPurpleVintagePavilion--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Anniversary Gateway",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2026/Deco_Building_ExaltedRedAnniversaryGateway/Deco_Building_ExaltedRedAnniversaryGateway--1785403011087.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Fireworks Spire",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2026/Deco_Building_ExaltedRedFireworksSpire/Deco_Building_ExaltedRedFireworksSpire--1785403011087.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Garden Spire",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2025/Deco_Building_ExaltedRedGardenSpire/Deco_Building_ExaltedRedGardenSpire--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Triumphal Arch",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2026/Deco_Building_ExaltedRedTriumphalArch/Deco_Building_ExaltedRedTriumphalArch--1785403011087.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Vintage Pavilion",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Anniversary2025/Deco_Building_ExaltedRedVintagePavilion/Deco_Building_ExaltedRedVintagePavilion--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Dummy Mapobject",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Dummy_Mapobject/Dummy_Mapobject--1786696394046.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 775",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_775/Effect_Icon_775--1784017073116.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 776",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_776/Effect_Icon_776--1784017073116.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 777",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_777/Effect_Icon_777--1784017073116.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 778",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_778/Effect_Icon_778--1784023439483.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Farm Building Anniversary Granary",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Farm/Farm_Building_AnniversaryGranary/Farm_Building_AnniversaryGranary--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1587",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1587/Item_Unique_1587--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1588",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1588/Item_Unique_1588--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Keep Building Anniversary Keep15",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Keep/Keep_Building_AnniversaryKeep15/Keep_Building_AnniversaryKeep15--1784622230662.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Legend Farm Building Anniversary Granary",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/LegendFarm/LegendFarm_Building_AnniversaryGranary/LegendFarm_Building_AnniversaryGranary--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Metropol Mapobject Special Anniversary Warden Bulwark",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Metropol_Mapobject_Special_AnniversaryWardenBulwark/Metropol_Mapobject_Special_AnniversaryWardenBulwark--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Military District Building Anniversary Military District",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/MilitaryDistrict/MilitaryDistrict_Building_AnniversaryMilitaryDistrict/MilitaryDistrict_Building_AnniversaryMilitaryDistrict--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Modern Yes No Blue Big Labeled",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/ModernYesNoBlueBigLabeled/ModernYesNoBlueBigLabeled--1783935996662.png",
+      "previousUrl": null
+    },
+    {
+      "name": "News Hub Maintenance Illustration",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/NewsHub/NewsHub_Maintenance_Illustration/NewsHub_Maintenance_Illustration--1784034777919.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Outpost Mapobject Special Anniversary Warden Bulwark",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Outposts/Outpost_Mapobject_Special_AnniversaryWardenBulwark/Outpost_Mapobject_Special_AnniversaryWardenBulwark--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Pivate Prime Day Dynamic Dialog Teaser Image 50",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/PrivateOffer/CastlePrivatePrimeDayDynamicDialog/TeaserImages/PivatePrimeDayDynamicDialog_TeaserImage_50/PivatePrimeDayDynamicDialog_TeaserImage_50--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Quest Giver Big 42",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Characters/Big/QuestGiverBig_42/QuestGiverBig_42--1785749239357.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Skin Mapmovement Anniversary War Aegis Common",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Movements/Skins/Skin_Mapmovement_AnniversaryWarAegis_Common/Skin_Mapmovement_AnniversaryWarAegis_Common--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Skin Mapmovement Anniversary War Aegis Eiland",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Movements/Skins/Skin_Mapmovement_AnniversaryWarAegis_Eiland/Skin_Mapmovement_AnniversaryWarAegis_Eiland--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Stable Building Anniversary Stables",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Stable/Stable_Building_AnniversaryStables/Stable_Building_AnniversaryStables--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Tavern Building Anniversary Tavern",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Tavern/Tavern_Building_AnniversaryTavern/Tavern_Building_AnniversaryTavern--1784102259025.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Worldmap Assets Classic Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/Events/WorldmapAssets_Classic_Jade/WorldmapAssets_Classic_Jade--1787049958841.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Attack Screen APR2026",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AttackScreen_APR2026/AttackScreen_APR2026--1785753377726.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AttackScreen_APR2026/AttackScreen_APR2026--1777889111384.png"
+    },
+    {
+      "name": "Castle Battle Log Message Advanced APR25",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Messages/CastleBattleLogMessageAdvanced_APR25/CastleBattleLogMessageAdvanced_APR25--1786364151434.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Messages/CastleBattleLogMessageAdvanced_APR25/CastleBattleLogMessageAdvanced_APR25--1779889987424.png"
+    },
+    {
+      "name": "Castle Movement Details APR25",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Movement/CastleMovementDetails_APR25/CastleMovementDetails_APR25--1785760114872.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Movement/CastleMovementDetails_APR25/CastleMovementDetails_APR25--1777889111384.png"
+    },
+    {
+      "name": "Castle Movement Overview Ex APR25",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/HTML5Exported/CastleMovementOverviewEx_APR25/CastleMovementOverviewEx_APR25--1784886776886.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/HTML5Exported/CastleMovementOverviewEx_APR25/CastleMovementOverviewEx_APR25--1778053321172.png"
+    },
+    {
+      "name": "Castle Startscreen Background BG Promo",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/CastleStartscreenBackground_BG_Promo/CastleStartscreenBackground_BG_Promo--1784788738988.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/CastleStartscreenBackground_BG_Promo/CastleStartscreenBackground_BG_Promo--1782376876715.png"
+    },
+    {
+      "name": "Collectable Currency Baron Advisor Token",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_BaronAdvisorToken/Collectable_Currency_BaronAdvisorToken--1785749239357.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_BaronAdvisorToken/Collectable_Currency_BaronAdvisorToken--1778056529690.png"
+    },
+    {
+      "name": "Effect Source Icons",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Source_Icons/Effect_Source_Icons--1785834769746.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Source_Icons/Effect_Source_Icons--1762331275942.png"
+    },
+    {
+      "name": "Nomad Advisor Fail Ext",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AttackAdvisor/NomadAdvisorFailExt/NomadAdvisorFailExt--1785753377726.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AttackAdvisor/NomadAdvisorFailExt/NomadAdvisorFailExt--1777889111384.png"
+    }
+  ],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,435 @@
+{
+  "version": "785.03",
+  "previousVersion": "783.01",
+  "seenAt": "2026-09-08T13:00:10.000Z",
+  "builtAt": "2026-09-08",
+  "official": {
+    "dates": [
+      "2026-09-08"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 151,
+    "changed": 572,
+    "removed": 4533
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "1 package removed",
+    "points": [
+      {
+        "text": "1 package removed. ARME Questboard QuestTry Purchase",
+        "factIds": [
+          "packages:removed"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "packages:removed",
+      "area": "Shops",
+      "kind": "removed",
+      "title": "1 package removed",
+      "weight": 55,
+      "lines": [
+        "ARME Questboard QuestTry Purchase"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "57 other rewards changed",
+      "weight": 25,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "raidBossLevels:changed:raid-boss-level",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Raid boss level changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Reward IDs: 20,355 → 9,402",
+        "Level 1, Min Points For Boss Rewards: 300 → 5",
+        "Level 2, Reward IDs: 20,356 → 9,403",
+        "Level 2, Min Points For Boss Rewards: 700 → 15",
+        "Level 3, Reward IDs: 20,357 → 9,404",
+        "Level 3, Min Points For Boss Rewards: 1,100 → 60",
+        "Level 4, Reward IDs: 20,358 → 9,405",
+        "Level 4, Min Points For Boss Rewards: 1,500 → 140",
+        "Level 5, Reward IDs: 20,359 → 9,406",
+        "Level 5, Min Points For Boss Rewards: 1,900 → 220",
+        "Level 6, Reward IDs: 20,360 → 9,407",
+        "Level 6, Min Points For Boss Rewards: 2,300 → 330",
+        "Level 7, Reward IDs: 20,361 → 9,408",
+        "Level 7, Min Points For Boss Rewards: 2,700 → 450",
+        "Level 8, Reward IDs: 20,362 → 9,409",
+        "Level 8, Min Points For Boss Rewards: 3,100 → 590",
+        "Level 9, Reward IDs: 20,363 → 9,410",
+        "Level 9, Min Points For Boss Rewards: 3,500 → 850",
+        "Level 10, Reward IDs: 20,364 → 9,411",
+        "Level 10, Min Points For Boss Rewards: 3,900 → 1,030"
+      ],
+      "hiddenLines": 98
+    },
+    {
+      "id": "raidBossStages:changed:raid-boss-stage",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Raid boss stage changed",
+      "weight": 20,
+      "lines": [
+        "Courtyard Point Factor: 1,000 → 10",
+        "Wall Point Factor: 100 → 5",
+        "Courtyard Point Factor: 1,000 → 23",
+        "Wall Point Factor: 100 → 12",
+        "Courtyard Point Factor: 1,000 → 62",
+        "Wall Point Factor: 100 → 31",
+        "Courtyard Point Factor: 1,000 → 155",
+        "Wall Point Factor: 100 → 78",
+        "Courtyard Point Factor: 1,000 → 249",
+        "Wall Point Factor: 100 → 125",
+        "Courtyard Point Factor: 1,000 → 364",
+        "Wall Point Factor: 100 → 182",
+        "Courtyard Point Factor: 1,000 → 500",
+        "Wall Point Factor: 100 → 250",
+        "Courtyard Point Factor: 1,000 → 657",
+        "Wall Point Factor: 100 → 329",
+        "Courtyard Point Factor: 1,000 → 939",
+        "Wall Point Factor: 100 → 470",
+        "Courtyard Point Factor: 1,000 → 1,149",
+        "Wall Point Factor: 100 → 575"
+      ],
+      "hiddenLines": 96
+    },
+    {
+      "id": "allianceQuests:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2,256 alliance quests removed",
+      "weight": 15,
+      "lines": [
+        "Alliance quest, other entries remain"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencies:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 currency removed",
+      "weight": 15,
+      "lines": [
+        "Rift Quest Ticket"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencyClearCompensations:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "5 currency clear compensations removed",
+      "weight": 15,
+      "lines": [
+        "Currency clear compensation, other entries remain"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencyHiddenLists:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 currency hidden list removed",
+      "weight": 15,
+      "lines": [
+        "Currency hidden list, other entries remain"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 event removed",
+      "weight": 15,
+      "lines": [
+        "Rift Tournament"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "12 leaguetypeevents removed",
+      "weight": 15,
+      "lines": [
+        "Rift Tournament point rewards"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "quests:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2,256 quests removed",
+      "weight": 15,
+      "lines": [
+        "Quest, other entries remain"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "Alliance Raid Event Main Ext Aug26",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceRaidEvent/AllianceRaidEventMainExt_Aug26/AllianceRaidEventMainExt_Aug26--1787313387789.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Alliance Raid Event Ranking Aug26",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceRaidEvent/AllianceRaidEventRanking_Aug26/AllianceRaidEventRanking_Aug26--1787573274991.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Backgrounds Classic Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Background/BackgroundsClassic_Jade/BackgroundsClassic_Jade--1787219501397.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Basic Moat Classic Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Moat/Basic_Moat_Classic_Jade/Basic_Moat_Classic_Jade--1787668947007.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Buildinglot Moat Classic Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Moat/Buildinglot_Moat_Classic_Jade/Buildinglot_Moat_Classic_Jade--1787668947007.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Alliance Battle Ground Buy Info Blue",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundBuyInfo_Blue/CastleAllianceBattleGroundBuyInfo_Blue--1788510004109.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Alliance Battle Ground Event Blue",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundEvent_Blue/CastleAllianceBattleGroundEvent_Blue--1788532317338.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Alliance Battle Ground Pre Build Castle Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundPreBuildCastleJade/CastleAllianceBattleGroundPreBuildCastleJade--1788797186257.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Alliance Battle Ground Starter Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundStarter_Jade/CastleAllianceBattleGroundStarter_Jade--1788510004109.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Message Icons Alliance Battleground Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Messages/MessageIcons/CastleMessageIconsAllianceBattlegroundJade/CastleMessageIconsAllianceBattlegroundJade--1788510004109.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castlepart Moat Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Castles/Castlepart_Moat_Jade/Castlepart_Moat_Jade--1787668947007.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castlewall Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Castlewall/Castlewall_Jade/Castlewall_Jade--1787674405665.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Citadel Mapobject Level1",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Citadel_Mapobject_Level1/Citadel_Mapobject_Level1--1787837807533.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Citadel Mapobject Level2",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Citadel_Mapobject_Level2/Citadel_Mapobject_Level2--1787837807533.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Citadel Mapobject Level3",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Citadel_Mapobject_Level3/Citadel_Mapobject_Level3--1787837807533.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Citadel Mapobject Level4",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Citadel_Mapobject_Level4/Citadel_Mapobject_Level4--1787837807533.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Citadel Mapobject Level5",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Citadel_Mapobject_Level5/Citadel_Mapobject_Level5--1787837807533.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Exalted Green Oktoberfest Beer Mill",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Oktoberfest2026/Deco_ExaltedGreenOktoberfestBeerMill/Deco_ExaltedGreenOktoberfestBeerMill--1788793678484.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Exalted Green Oktoberfest Swing Ride",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Oktoberfest2026/Deco_ExaltedGreenOktoberfestSwingRide/Deco_ExaltedGreenOktoberfestSwingRide--1788793678484.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Exalted Purple Oktoberfest Beer Mill",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Oktoberfest2026/Deco_ExaltedPurpleOktoberfestBeerMill/Deco_ExaltedPurpleOktoberfestBeerMill--1788793678484.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Exalted Purple Oktoberfest Swing Ride",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Oktoberfest2026/Deco_ExaltedPurpleOktoberfestSwingRide/Deco_ExaltedPurpleOktoberfestSwingRide--1788793678484.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Exalted Red Oktoberfest Beer Mill",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Oktoberfest2026/Deco_ExaltedRedOktoberfestBeerMill/Deco_ExaltedRedOktoberfestBeerMill--1788793678484.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Exalted Red Oktoberfest Swing Ride",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Oktoberfest2026/Deco_ExaltedRedOktoberfestSwingRide/Deco_ExaltedRedOktoberfestSwingRide--1788793678484.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Detail View Background Event Skin Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/CastleDetailView/ABG_Maya/DetailView_Background_EventSkin_Jade/DetailView_Background_EventSkin_Jade--1787815489315.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Detail View Event Skin Jade Citadel",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/CastleDetailView/ABG_Maya/DetailView_EventSkin_Jade_Citadel/DetailView_EventSkin_Jade_Citadel--1788178003787.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Detail View Event Skin Jade Wall",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/CastleDetailView/ABG_Maya/DetailView_EventSkin_Jade_Wall/DetailView_EventSkin_Jade_Wall--1788178003787.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Faction PUnittent Building Level10",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Faction/FactionPUnittent_Building_Level10/FactionPUnittent_Building_Level10--1787219501397.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Faction PUnittent Building Level6",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Faction/FactionPUnittent_Building_Level6/FactionPUnittent_Building_Level6--1787219501397.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Faction PUnittent Building Level7",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Faction/FactionPUnittent_Building_Level7/FactionPUnittent_Building_Level7--1787219501397.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Faction PUnittent Building Level8",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Faction/FactionPUnittent_Building_Level8/FactionPUnittent_Building_Level8--1787219501397.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Faction PUnittent Building Level9",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Faction/FactionPUnittent_Building_Level9/FactionPUnittent_Building_Level9--1787219501397.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Faction Unittent Building Level10",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Faction/FactionUnittent_Building_Level10/FactionUnittent_Building_Level10--1787219501397.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Faction Unittent Building Level6",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Faction/FactionUnittent_Building_Level6/FactionUnittent_Building_Level6--1787219501397.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Faction Unittent Building Level7",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Faction/FactionUnittent_Building_Level7/FactionUnittent_Building_Level7--1787219501397.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Faction Unittent Building Level8",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Faction/FactionUnittent_Building_Level8/FactionUnittent_Building_Level8--1787219501397.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Faction Unittent Building Level9",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Faction/FactionUnittent_Building_Level9/FactionUnittent_Building_Level9--1787219501397.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Map Object Background Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Common/MapObjectBackground_Jade/MapObjectBackground_Jade--1787668947007.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Premium Moat Classic Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Moat/Premium_Moat_Classic_Jade/Premium_Moat_Classic_Jade--1787668947007.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Resources Assets Classic Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Resources/ResourcesAssets_Classic_Jade/ResourcesAssets_Classic_Jade--1787668947007.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Worldmap Assets Classic Jade",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/Events/WorldmapAssets_Classic_Jade/WorldmapAssets_Classic_Jade--1787815489315.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/Events/WorldmapAssets_Classic_Jade/WorldmapAssets_Classic_Jade--1787049958841.png"
+    }
+  ],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

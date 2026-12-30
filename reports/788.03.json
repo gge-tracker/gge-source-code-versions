@@ -1,0 +1,518 @@
+{
+  "version": "788.03",
+  "previousVersion": "788.02",
+  "seenAt": "2026-10-26T13:00:13.000Z",
+  "builtAt": "2026-10-23",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 90,
+    "changed": 30,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Technical update, no visible game change",
+    "points": [
+      {
+        "text": "Specialcamp changed. Count Victories changed",
+        "factIds": [
+          "specialcamps:changed:specialcamp"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "specialcamps:changed:specialcamp",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Specialcamp changed",
+      "weight": 20,
+      "lines": [
+        "Count Victories changed"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "Capital Mapobject Special Luxurious Market",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Capital_Mapobject_Special_LuxuriousMarket/Capital_Mapobject_Special_LuxuriousMarket--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Mapobject Special Luxurious Market",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Castles/Castle_Mapobject_Special_LuxuriousMarket/Castle_Mapobject_Special_LuxuriousMarket--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Fallen Colossus",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedGreenFallenColossus/Deco_Building_ExaltedGreenFallenColossus--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Knightly Feast Court",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedGreenKnightlyFeastCourt/Deco_Building_ExaltedGreenKnightlyFeastCourt--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Luxurious Market",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedGreenLuxuriousMarket/Deco_Building_ExaltedGreenLuxuriousMarket--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Shield Knight",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedGreenShieldKnight/Deco_Building_ExaltedGreenShieldKnight--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Sword Knight",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedGreenSwordKnight/Deco_Building_ExaltedGreenSwordKnight--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Waterfall Pavilion",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedGreenWaterfallPavilion/Deco_Building_ExaltedGreenWaterfallPavilion--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Fallen Colossus",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedPurpleFallenColossus/Deco_Building_ExaltedPurpleFallenColossus--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Knightly Feast Court",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedPurpleKnightlyFeastCourt/Deco_Building_ExaltedPurpleKnightlyFeastCourt--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Luxurious Market",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedPurpleLuxuriousMarket/Deco_Building_ExaltedPurpleLuxuriousMarket--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Shield Knight",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedPurpleShieldKnight/Deco_Building_ExaltedPurpleShieldKnight--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Sword Knight",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedPurpleSwordKnight/Deco_Building_ExaltedPurpleSwordKnight--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Waterfall Pavilion",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedPurpleWaterfallPavilion/Deco_Building_ExaltedPurpleWaterfallPavilion--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Fallen Colossus",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedRedFallenColossus/Deco_Building_ExaltedRedFallenColossus--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Knightly Feast Court",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedRedKnightlyFeastCourt/Deco_Building_ExaltedRedKnightlyFeastCourt--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Luxurious Market",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedRedLuxuriousMarket/Deco_Building_ExaltedRedLuxuriousMarket--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Shield Knight",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedRedShieldKnight/Deco_Building_ExaltedRedShieldKnight--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Sword Knight",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedRedSwordKnight/Deco_Building_ExaltedRedSwordKnight--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Waterfall Pavilion",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_ExaltedRedWaterfallPavilion/Deco_Building_ExaltedRedWaterfallPavilion--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Fallen Colossus",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BlackFriday2026/Deco_Building_FallenColossus/Deco_Building_FallenColossus--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventunit Unit Bt HGaterer",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BtHGaterer/Eventunit_Unit_BtHGaterer--1792599504180.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventunit Unit Bth Melee Attacker",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BthMeleeAttacker/Eventunit_Unit_BthMeleeAttacker--1792599504180.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventunit Unit Bth Melee Defender",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BthMeleeDefender/Eventunit_Unit_BthMeleeDefender--1792600603566.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventunit Unit Bth Range Attacker",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BthRangeAttacker/Eventunit_Unit_BthRangeAttacker--1792599504180.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventunit Unit Bth Range Defender",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BthRangeDefender/Eventunit_Unit_BthRangeDefender--1792600603566.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Hero Unique 1599",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Heroes/Hero_Unique_1599/Hero_Unique_1599--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Hero Unique 1604",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Heroes/Hero_Unique_1604/Hero_Unique_1604--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Hero Unique 1609",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Heroes/Hero_Unique_1609/Hero_Unique_1609--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 526",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_526/Item_Gem_Unique_526--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 527",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_527/Item_Gem_Unique_527--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 528",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_528/Item_Gem_Unique_528--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 529",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_529/Item_Gem_Unique_529--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 530",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_530/Item_Gem_Unique_530--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 531",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_531/Item_Gem_Unique_531--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 532",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_532/Item_Gem_Unique_532--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 533",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_533/Item_Gem_Unique_533--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 534",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_534/Item_Gem_Unique_534--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 535",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_535/Item_Gem_Unique_535--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 536",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_536/Item_Gem_Unique_536--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 537",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_537/Item_Gem_Unique_537--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 538",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_538/Item_Gem_Unique_538--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1593",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1593/Item_Unique_1593--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1594",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1594/Item_Unique_1594--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1595",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1595/Item_Unique_1595--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1596",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1596/Item_Unique_1596--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1597",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1597/Item_Unique_1597--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1598",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1598/Item_Unique_1598--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1599",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1599/Item_Unique_1599--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1600",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1600/Item_Unique_1600--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1601",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1601/Item_Unique_1601--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1602",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1602/Item_Unique_1602--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1603",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1603/Item_Unique_1603--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1604",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1604/Item_Unique_1604--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1605",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1605/Item_Unique_1605--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1606",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1606/Item_Unique_1606--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1607",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1607/Item_Unique_1607--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1608",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1608/Item_Unique_1608--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1609",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1609/Item_Unique_1609--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1612",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1612/Item_Unique_1612--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1613",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1613/Item_Unique_1613--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1614",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1614/Item_Unique_1614--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1615",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1615/Item_Unique_1615--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Jade Oasis Trade Ext",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/JadeOasisTradeExt/JadeOasisTradeExt--1792749465951.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Jade Oasis Trade Troop Selection Ext",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/JadeOasisTradeTroopSelectionExt/JadeOasisTradeTroopSelectionExt--1792510276769.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Metropol Mapobject Special Luxurious Market",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Metropol_Mapobject_Special_LuxuriousMarket/Metropol_Mapobject_Special_LuxuriousMarket--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Outpost Mapobject Special Luxurious Market",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Outposts/Outpost_Mapobject_Special_LuxuriousMarket/Outpost_Mapobject_Special_LuxuriousMarket--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Skin Mapmovement Astrolabe Knight Common",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Movements/Skins/Skin_Mapmovement_AstrolabeKnight_Common/Skin_Mapmovement_AstrolabeKnight_Common--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Skin Mapmovement Astrolabe Knight Eiland",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Movements/Skins/Skin_Mapmovement_AstrolabeKnight_Eiland/Skin_Mapmovement_AstrolabeKnight_Eiland--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Skin Mapmovement Travelling Stall Common",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Movements/Skins/Skin_Mapmovement_TravellingStall_Common/Skin_Mapmovement_TravellingStall_Common--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Skin Mapmovement Travelling Stall Eiland",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Movements/Skins/Skin_Mapmovement_TravellingStall_Eiland/Skin_Mapmovement_TravellingStall_Eiland--1792585970701.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Alliance Battle Ground Event Blue",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundEvent_Blue/CastleAllianceBattleGroundEvent_Blue--1792749465951.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundEvent_Blue/CastleAllianceBattleGroundEvent_Blue--1791819495818.png"
+    },
+    {
+      "name": "Castle Alliance Battle Ground Pre Build Castle Jade",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundPreBuildCastleJade/CastleAllianceBattleGroundPreBuildCastleJade--1792601551587.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundPreBuildCastleJade/CastleAllianceBattleGroundPreBuildCastleJade--1789569247906.png"
+    },
+    {
+      "name": "Citadel Mapobject Level2",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Citadel_Mapobject_Level2/Citadel_Mapobject_Level2--1792498123506.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Citadel_Mapobject_Level2/Citadel_Mapobject_Level2--1787837807533.png"
+    },
+    {
+      "name": "Citadel Mapobject Level3",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Citadel_Mapobject_Level3/Citadel_Mapobject_Level3--1792498123506.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Citadel_Mapobject_Level3/Citadel_Mapobject_Level3--1787837807533.png"
+    },
+    {
+      "name": "Collectable Currency Caravan Ingot",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_CaravanIngot/Collectable_Currency_CaravanIngot--1792595990413.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_CaravanIngot/Collectable_Currency_CaravanIngot--1791464590995.png"
+    },
+    {
+      "name": "Detail View Event Skin Jade Wall",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/CastleDetailView/ABG_Maya/DetailView_EventSkin_Jade_Wall/DetailView_EventSkin_Jade_Wall--1792498123506.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/CastleDetailView/ABG_Maya/DetailView_EventSkin_Jade_Wall/DetailView_EventSkin_Jade_Wall--1788178003787.png"
+    },
+    {
+      "name": "Kingdom Crests Symbols",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/KingdomOverview/KingdomCrestsSymbols/KingdomCrestsSymbols--1792498123506.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/KingdomOverview/KingdomCrestsSymbols/KingdomCrestsSymbols--1573584429307.png"
+    },
+    {
+      "name": "Modern Ok Big Blue",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/ModernOkBigBlue/ModernOkBigBlue--1792688157156.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/ModernOkBigBlue/ModernOkBigBlue--1791464590995.png"
+    }
+  ],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

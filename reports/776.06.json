@@ -1,0 +1,79 @@
+{
+  "version": "776.06",
+  "previousVersion": "776.03",
+  "seenAt": "2026-06-23T16:59:51.000Z",
+  "builtAt": "2026-06-23",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 60,
+    "changed": 120,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Technical update, no visible game change",
+    "points": [
+      {
+        "text": "57 other rewards changed",
+        "factIds": [
+          "reward:changed"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "Raid boss level changed. Level 1, Reward IDs: 9,402 → 20,355; Level 2, Reward IDs: 9,403 → 20,356",
+        "factIds": [
+          "raidBossLevels:changed:raid-boss-level"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "57 other rewards changed",
+      "weight": 25,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "raidBossLevels:changed:raid-boss-level",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Raid boss level changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Reward IDs: 9,402 → 20,355",
+        "Level 2, Reward IDs: 9,403 → 20,356",
+        "Level 3, Reward IDs: 9,404 → 20,357",
+        "Level 4, Reward IDs: 9,405 → 20,358",
+        "Level 5, Reward IDs: 9,406 → 20,359",
+        "Level 6, Reward IDs: 9,407 → 20,360",
+        "Level 7, Reward IDs: 9,408 → 20,361",
+        "Level 8, Reward IDs: 9,409 → 20,362",
+        "Level 9, Reward IDs: 9,410 → 20,363",
+        "Level 10, Reward IDs: 9,411 → 20,364",
+        "Level 11, Reward IDs: 9,629 → 20,365",
+        "Level 12, Reward IDs: 9,738 → 20,366",
+        "Level 13, Reward IDs: 9,739 → 20,367",
+        "Level 14, Reward IDs: 9,740 → 20,368",
+        "Level 15, Reward IDs: 9,741 → 20,369",
+        "Level 16, Reward IDs: 9,742 → 20,370",
+        "Level 17, Reward IDs: 9,743 → 20,371",
+        "Level 18, Reward IDs: 9,744 → 20,372",
+        "Level 19, Reward IDs: 9,745 → 20,373",
+        "Level 20, Reward IDs: 9,746 → 20,374"
+      ],
+      "hiddenLines": 40
+    }
+  ],
+  "images": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

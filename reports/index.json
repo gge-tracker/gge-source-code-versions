@@ -1,0 +1,453 @@
+[
+  {
+    "version": "791.04",
+    "previousVersion": "791.03",
+    "seenAt": "2026-12-15T13:00:16.000Z",
+    "official": null,
+    "areNotesChecked": true,
+    "isNotable": true,
+    "counts": {
+      "added": 0,
+      "changed": 48,
+      "removed": 0
+    },
+    "headline": "Jade Desert ranking rewards corrected: the best ranks now get the best items",
+    "factCount": 2,
+    "imageCount": 0
+  },
+  {
+    "version": "791.03",
+    "previousVersion": "790.09",
+    "seenAt": "2026-12-08T13:00:20.000Z",
+    "official": {
+      "dates": [
+        "2026-12-08"
+      ],
+      "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+    },
+    "areNotesChecked": true,
+    "isNotable": true,
+    "counts": {
+      "added": 2693,
+      "changed": 500,
+      "removed": 41
+    },
+    "headline": "Jade Desert: cheaper citadel boosts and new chest odds, plus the Christmas content",
+    "factCount": 42,
+    "imageCount": 19
+  },
+  {
+    "version": "790.09",
+    "previousVersion": "790.06",
+    "seenAt": "2026-11-30T13:00:21.000Z",
+    "official": {
+      "dates": [
+        "2026-11-30"
+      ],
+      "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+    },
+    "areNotesChecked": true,
+    "isNotable": true,
+    "counts": {
+      "added": 307,
+      "changed": 765,
+      "removed": 0
+    },
+    "headline": "Jade Desert: bigger storage, faster Siege Marshals and relic build items from level 31",
+    "factCount": 33,
+    "imageCount": 107
+  },
+  {
+    "version": "790.06",
+    "previousVersion": "790.03",
+    "seenAt": "2026-11-24T13:00:01.000Z",
+    "official": null,
+    "areNotesChecked": true,
+    "isNotable": true,
+    "counts": {
+      "added": 0,
+      "changed": 48,
+      "removed": 0
+    },
+    "headline": "Better odds for the gold pieces of the Black Friday chests",
+    "factCount": 3,
+    "imageCount": 128
+  },
+  {
+    "version": "790.03",
+    "previousVersion": "790.02",
+    "seenAt": "2026-11-20T13:00:12.000Z",
+    "official": null,
+    "areNotesChecked": true,
+    "isNotable": true,
+    "counts": {
+      "added": 0,
+      "changed": 22,
+      "removed": 0
+    },
+    "headline": "Chest odds changed: Black Friday Gacha 26 - PvP Castellan",
+    "factCount": 4,
+    "imageCount": 8
+  },
+  {
+    "version": "790.02",
+    "previousVersion": "790.01",
+    "seenAt": "2026-11-17T17:00:05.000Z",
+    "official": null,
+    "areNotesChecked": true,
+    "isNotable": false,
+    "counts": {
+      "added": 0,
+      "changed": 300,
+      "removed": 302
+    },
+    "headline": "The new relic build item levels are taken out of the files again",
+    "factCount": 6,
+    "imageCount": 0
+  },
+  {
+    "version": "790.01",
+    "previousVersion": "789.02",
+    "seenAt": "2026-11-17T13:00:15.000Z",
+    "official": {
+      "dates": [
+        "2026-11-16"
+      ],
+      "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+    },
+    "areNotesChecked": true,
+    "isNotable": true,
+    "counts": {
+      "added": 2264,
+      "changed": 324,
+      "removed": 0
+    },
+    "headline": "The Jade Desert arrives with new troops, equipment sets and its own chest",
+    "factCount": 43,
+    "imageCount": 36
+  },
+  {
+    "version": "789.02",
+    "previousVersion": "788.03",
+    "seenAt": "2026-11-10T13:00:11.000Z",
+    "official": {
+      "dates": [
+        "2026-11-10"
+      ],
+      "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+    },
+    "areNotesChecked": true,
+    "isNotable": true,
+    "counts": {
+      "added": 2447,
+      "changed": 180,
+      "removed": 0
+    },
+    "headline": "11 build items with new levels",
+    "factCount": 15,
+    "imageCount": 40
+  },
+  {
+    "version": "788.03",
+    "previousVersion": "788.02",
+    "seenAt": "2026-10-26T13:00:13.000Z",
+    "official": null,
+    "areNotesChecked": true,
+    "isNotable": false,
+    "counts": {
+      "added": 90,
+      "changed": 30,
+      "removed": 0
+    },
+    "headline": "Technical update, no visible game change",
+    "factCount": 1,
+    "imageCount": 79
+  },
+  {
+    "version": "788.02",
+    "previousVersion": "787.03",
+    "seenAt": "2026-10-20T13:00:10.000Z",
+    "official": {
+      "dates": [
+        "2026-10-20"
+      ],
+      "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+    },
+    "areNotesChecked": true,
+    "isNotable": false,
+    "counts": {
+      "added": 214,
+      "changed": 303,
+      "removed": 0
+    },
+    "headline": "Hunter's camp changed",
+    "factCount": 38,
+    "imageCount": 17
+  },
+  {
+    "version": "787.03",
+    "previousVersion": "786.03",
+    "seenAt": "2026-10-12T13:00:11.000Z",
+    "official": {
+      "dates": [
+        "2026-10-12"
+      ],
+      "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+    },
+    "areNotesChecked": true,
+    "isNotable": true,
+    "counts": {
+      "added": 3261,
+      "changed": 1216,
+      "removed": 0
+    },
+    "headline": "New general: Aeryn",
+    "factCount": 22,
+    "imageCount": 70
+  },
+  {
+    "version": "786.03",
+    "previousVersion": "786.02",
+    "seenAt": "2026-09-16T09:00:10.000Z",
+    "official": null,
+    "areNotesChecked": true,
+    "isNotable": false,
+    "counts": {
+      "added": 6,
+      "changed": 0,
+      "removed": 1
+    },
+    "headline": "Technical update, no visible game change",
+    "factCount": 1,
+    "imageCount": 10
+  },
+  {
+    "version": "786.02",
+    "previousVersion": "785.03",
+    "seenAt": "2026-09-14T13:00:05.000Z",
+    "official": null,
+    "areNotesChecked": true,
+    "isNotable": false,
+    "counts": {
+      "added": 25,
+      "changed": 187,
+      "removed": 0
+    },
+    "headline": "12 new build items",
+    "factCount": 6,
+    "imageCount": 34
+  },
+  {
+    "version": "785.03",
+    "previousVersion": "783.01",
+    "seenAt": "2026-09-08T13:00:10.000Z",
+    "official": {
+      "dates": [
+        "2026-09-08"
+      ],
+      "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+    },
+    "areNotesChecked": true,
+    "isNotable": false,
+    "counts": {
+      "added": 151,
+      "changed": 572,
+      "removed": 4533
+    },
+    "headline": "1 package removed",
+    "factCount": 11,
+    "imageCount": 40
+  },
+  {
+    "version": "783.01",
+    "previousVersion": "778.01",
+    "seenAt": "2026-08-30T07:23:05.000Z",
+    "official": {
+      "dates": [
+        "2026-08-24",
+        "2026-08-11",
+        "2026-07-29"
+      ],
+      "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+    },
+    "areNotesChecked": true,
+    "isNotable": true,
+    "counts": {
+      "added": 4738,
+      "changed": 1220,
+      "removed": 0
+    },
+    "headline": "New event: Raidboss Shop Event",
+    "factCount": 35,
+    "imageCount": 76
+  },
+  {
+    "version": "778.01",
+    "previousVersion": "776.06",
+    "seenAt": "2026-07-07T09:00:15.000Z",
+    "official": {
+      "dates": [
+        "2026-07-07"
+      ],
+      "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+    },
+    "areNotesChecked": true,
+    "isNotable": true,
+    "counts": {
+      "added": 395,
+      "changed": 86,
+      "removed": 0
+    },
+    "headline": "5 build items with new levels",
+    "factCount": 14,
+    "imageCount": 2
+  },
+  {
+    "version": "776.06",
+    "previousVersion": "776.03",
+    "seenAt": "2026-06-23T16:59:51.000Z",
+    "official": null,
+    "areNotesChecked": true,
+    "isNotable": false,
+    "counts": {
+      "added": 60,
+      "changed": 120,
+      "removed": 0
+    },
+    "headline": "Technical update, no visible game change",
+    "factCount": 2,
+    "imageCount": 0
+  },
+  {
+    "version": "776.03",
+    "previousVersion": "775.02",
+    "seenAt": "2026-06-23T13:00:19.000Z",
+    "official": {
+      "dates": [
+        "2026-06-23"
+      ],
+      "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+    },
+    "areNotesChecked": true,
+    "isNotable": true,
+    "counts": {
+      "added": 1664,
+      "changed": 295,
+      "removed": 0
+    },
+    "headline": "New event: Rift Tournament",
+    "factCount": 20,
+    "imageCount": 36
+  },
+  {
+    "version": "775.02",
+    "previousVersion": "775.01",
+    "seenAt": "2026-06-11T13:00:23.000Z",
+    "official": null,
+    "areNotesChecked": true,
+    "isNotable": false,
+    "counts": {
+      "added": 0,
+      "changed": 7,
+      "removed": 0
+    },
+    "headline": "Exalted Red Kiwi Rollercoaster changed",
+    "factCount": 7,
+    "imageCount": 69
+  },
+  {
+    "version": "775.01",
+    "previousVersion": "774.01",
+    "seenAt": "2026-06-08T13:00:31.000Z",
+    "official": null,
+    "areNotesChecked": true,
+    "isNotable": true,
+    "counts": {
+      "added": 2055,
+      "changed": 92,
+      "removed": 0
+    },
+    "headline": "8 build items with new levels",
+    "factCount": 12,
+    "imageCount": 8
+  },
+  {
+    "version": "774.01",
+    "previousVersion": "772.01",
+    "seenAt": "2026-05-27T13:00:15.000Z",
+    "official": {
+      "dates": [
+        "2026-05-27"
+      ],
+      "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+    },
+    "areNotesChecked": true,
+    "isNotable": false,
+    "counts": {
+      "added": 1,
+      "changed": 0,
+      "removed": 0
+    },
+    "headline": "New currency: Chronicler's Token",
+    "factCount": 1,
+    "imageCount": 71
+  },
+  {
+    "version": "772.01",
+    "previousVersion": "770.07",
+    "seenAt": "2026-05-13T13:00:24.000Z",
+    "official": {
+      "dates": [
+        "2026-05-13"
+      ],
+      "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+    },
+    "areNotesChecked": true,
+    "isNotable": false,
+    "counts": {
+      "added": 11,
+      "changed": 27,
+      "removed": 0
+    },
+    "headline": "New currency: Offering Shard",
+    "factCount": 15,
+    "imageCount": 9
+  },
+  {
+    "version": "770.07",
+    "previousVersion": "770.06",
+    "seenAt": "2026-05-05T17:00:31.000Z",
+    "official": null,
+    "areNotesChecked": true,
+    "isNotable": false,
+    "counts": {
+      "added": 3,
+      "changed": 6,
+      "removed": 0
+    },
+    "headline": "Bronze Victorious Artifact changed",
+    "factCount": 6,
+    "imageCount": 4
+  },
+  {
+    "version": "770.06",
+    "previousVersion": "769.01",
+    "seenAt": "2026-05-05T13:00:17.000Z",
+    "official": {
+      "dates": [
+        "2026-05-05"
+      ],
+      "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+    },
+    "areNotesChecked": true,
+    "isNotable": true,
+    "counts": {
+      "added": 516,
+      "changed": 72,
+      "removed": 0
+    },
+    "headline": "New troop: Cinder-Drake Archer",
+    "factCount": 43,
+    "imageCount": 16
+  }
+]

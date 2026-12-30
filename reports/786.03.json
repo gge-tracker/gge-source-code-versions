@@ -1,0 +1,104 @@
+{
+  "version": "786.03",
+  "previousVersion": "786.02",
+  "seenAt": "2026-09-16T09:00:10.000Z",
+  "builtAt": "2026-09-15",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 6,
+    "changed": 0,
+    "removed": 1
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Technical update, no visible game change",
+    "points": [
+      {
+        "text": "1 leaguetypeevent removed. Rift Raid point rewards, other entries remain",
+        "factIds": [
+          "leaguetypeevents:removed"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "leaguetypeevents:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 leaguetypeevent removed",
+      "weight": 15,
+      "lines": [
+        "Rift Raid point rewards, other entries remain"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "Collectable Currency Aeryn Token",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Generals/Collectable_Currency_AerynToken/Collectable_Currency_AerynToken--1789392689407.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Collectable Currency Aeryn Token Drop Shadow",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Generals/Collectable_Currency_AerynToken_DropShadow/Collectable_Currency_AerynToken_DropShadow--1789392689407.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Collectable Currency Shard Aeryn",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Generals/Collectable_Currency_ShardAeryn/Collectable_Currency_ShardAeryn--1789392689407.png",
+      "previousUrl": null
+    },
+    {
+      "name": "General 137 Animated",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/General/Generals_Animated/General_137_Animated/General_137_Animated--1789392689407.png",
+      "previousUrl": null
+    },
+    {
+      "name": "General Icon 137",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Generals/GeneralIcons/GeneralIcon_137/GeneralIcon_137--1789392689407.png",
+      "previousUrl": null
+    },
+    {
+      "name": "General Icon 137 Preview",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Generals/GeneralIcons/GeneralIcon_137_Preview/GeneralIcon_137_Preview--1789392689407.png",
+      "previousUrl": null
+    },
+    {
+      "name": "General Portrait 137",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/General/Portrait/GeneralPortrait_137/GeneralPortrait_137--1789392689407.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Generals Background 137",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/General/Background/GeneralsBackground_137/GeneralsBackground_137--1789392689407.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Generals Background 137 BW",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/General/Background_BW/GeneralsBackground_137_BW/GeneralsBackground_137_BW--1789392689407.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Jade Fog Of War Curls",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/FogOfWar/JadeFogOfWarCurls/JadeFogOfWarCurls--1789392689407.png",
+      "previousUrl": null
+    }
+  ],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

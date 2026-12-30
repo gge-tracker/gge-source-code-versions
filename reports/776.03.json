@@ -1,0 +1,626 @@
+{
+  "version": "776.03",
+  "previousVersion": "775.02",
+  "seenAt": "2026-06-23T13:00:19.000Z",
+  "builtAt": "2026-06-18",
+  "official": {
+    "dates": [
+      "2026-06-23"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1664,
+    "changed": 295,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Rift Tournament",
+    "points": [
+      {
+        "text": "New event: Rift Tournament",
+        "factIds": [
+          "event:new:137"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "2 new currencies. Rift Point; Rift Quest Ticket",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "16 new decorations. Bronze Riftsliver Relic; Silver Riftsliver Relic",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "New tool: Master Dominator Banner. +500% Rift Points earned in battle",
+        "factIds": [
+          "unit:new:master-dominator-banner"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "New tool: Master Rift Dominator Ladder. +3% Rift Points earned in battle",
+        "factIds": [
+          "unit:new:master-rift-dominator-ladder"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "6 new effects. Rift Points earned in battle; Unboosted mead production per hour",
+        "factIds": [
+          "effect:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:137",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Rift Tournament",
+      "weight": 100,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "2 new currencies",
+      "weight": 70,
+      "lines": [
+        "Rift Point",
+        "Rift Quest Ticket"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "16 new decorations",
+      "weight": 65,
+      "lines": [
+        "Bronze Riftsliver Relic",
+        "Silver Riftsliver Relic",
+        "Gold Riftsliver Relic",
+        "Diamond Riftsliver Relic",
+        "Bronze Riftsliver Bulwark",
+        "Silver Riftsliver Bulwark",
+        "Gold Riftsliver Bulwark",
+        "Diamond Riftsliver Bulwark",
+        "Bronze Riftsliver Wellspring",
+        "Silver Riftsliver Wellspring",
+        "Gold Riftsliver Wellspring",
+        "Diamond Riftsliver Wellspring",
+        "Bronze Riftsliver Nexus",
+        "Silver Riftsliver Nexus",
+        "Gold Riftsliver Nexus",
+        "Diamond Riftsliver Nexus"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:master-dominator-banner",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Master Dominator Banner",
+      "weight": 60,
+      "lines": [
+        "+500% Rift Points earned in battle"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:master-rift-dominator-ladder",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Master Rift Dominator Ladder",
+      "weight": 60,
+      "lines": [
+        "+3% Rift Points earned in battle"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:master-rift-dominator-ram",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Master Rift Dominator Ram",
+      "weight": 60,
+      "lines": [
+        "+3% Rift Points earned in battle"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:raid-dominator-banner",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Raid Dominator Banner",
+      "weight": 60,
+      "lines": [
+        "+100% Rift Points earned in battle"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:raid-dominator-ladder",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Raid Dominator Ladder",
+      "weight": 60,
+      "lines": [
+        "+1% Rift Points earned in battle"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:raid-dominator-ram",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Raid Dominator Ram",
+      "weight": 60,
+      "lines": [
+        "+1% Rift Points earned in battle"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:veteran-dominator-banner",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Veteran Dominator Banner",
+      "weight": 60,
+      "lines": [
+        "+250% Rift Points earned in battle"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "6 new effects",
+      "weight": 55,
+      "lines": [
+        "Rift Points earned in battle",
+        "Unboosted mead production per hour",
+        "Unboosted food production per hour",
+        "Unboosted beef production per hour",
+        "Wall protection in the Rift Raid Event",
+        "Gate protection in the Rift Raid Event"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "castle-look:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "8 new castle looks",
+      "weight": 50,
+      "lines": [
+        "ARME Bronze Commander",
+        "ARME Silver Commander",
+        "ARME Gold Commander",
+        "ARME Diamond Commander",
+        "ARME Bronze Castellan",
+        "ARME Silver Castellan",
+        "ARME Gold Castellan",
+        "ARME Diamond Castellan"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "8 new equipment pieces and gems",
+      "weight": 45,
+      "lines": [
+        "Bronze Riftsliver Loop",
+        "Silver Riftsliver Loop",
+        "Gold Riftsliver Loop",
+        "Diamond Riftsliver Loop",
+        "Bronze Riftsliver Amulet",
+        "Silver Riftsliver Amulet",
+        "Gold Riftsliver Amulet",
+        "Diamond Riftsliver Amulet"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "2 shops with new offers",
+      "weight": 45,
+      "lines": [
+        "ARME Questboard QuestTry Purchase (1 offer)",
+        "ARME Ducat Shop (15 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:bulk:amountperwave",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "46 units changed: Amount Per Wave",
+      "weight": 40,
+      "lines": [
+        "Shrapnel bomb, Level 1, Amount Per Wave: none → 1",
+        "Shrapnel bomb, Level 2, Amount Per Wave: none → 1",
+        "Shrapnel bomb, Level 3, Amount Per Wave: none → 1",
+        "Shrapnel bomb, Level 4, Amount Per Wave: none → 1",
+        "Shrapnel bomb, Level 5, Amount Per Wave: none → 1",
+        "Shrapnel bomb, Level 6, Amount Per Wave: none → 1",
+        "Shrapnel bomb, Level 7, Amount Per Wave: none → 1",
+        "Shrapnel bomb, Level 8, Amount Per Wave: none → 1",
+        "Shrapnel bomb, Level 9, Amount Per Wave: none → 1",
+        "Shrapnel bomb, Level 10, Amount Per Wave: none → 1",
+        "Organ cannon, Level 1, Amount Per Wave: none → 1",
+        "Organ cannon, Level 2, Amount Per Wave: none → 1",
+        "Organ cannon, Level 3, Amount Per Wave: none → 1",
+        "Organ cannon, Level 4, Amount Per Wave: none → 1",
+        "Organ cannon, Level 5, Amount Per Wave: none → 1",
+        "Organ cannon, Level 6, Amount Per Wave: none → 1",
+        "Organ cannon, Level 7, Amount Per Wave: none → 1",
+        "Organ cannon, Level 8, Amount Per Wave: none → 1",
+        "Organ cannon, Level 9, Amount Per Wave: none → 1",
+        "Organ cannon, Level 10, Amount Per Wave: none → 1"
+      ],
+      "hiddenLines": 26
+    },
+    {
+      "id": "units:bulk:amountperwave-deletetoolafterbattle",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "36 units changed: Amount Per Wave, Delete Tool After Battle",
+      "weight": 40,
+      "lines": [
+        "Bronze Sporeguard Chrono-Vial (Left), Amount Per Wave: none → 1",
+        "Bronze Sporeguard Chrono-Vial (Left), Delete Tool After Battle: 1 → 2",
+        "Bronze Sporeguard Chrono-Vial (Gate), Amount Per Wave: none → 1",
+        "Bronze Sporeguard Chrono-Vial (Gate), Delete Tool After Battle: 1 → 2",
+        "Bronze Sporeguard Chrono-Vial (Right), Amount Per Wave: none → 1",
+        "Bronze Sporeguard Chrono-Vial (Right), Delete Tool After Battle: 1 → 2",
+        "Bronze Sporeguard Chrono-Vial (All Sides), Amount Per Wave: none → 1",
+        "Bronze Sporeguard Chrono-Vial (All Sides), Delete Tool After Battle: 1 → 2",
+        "Silver Sporeguard Chrono-Vial (Left), Amount Per Wave: none → 1",
+        "Silver Sporeguard Chrono-Vial (Left), Delete Tool After Battle: 1 → 2",
+        "Silver Sporeguard Chrono-Vial (Gate), Amount Per Wave: none → 1",
+        "Silver Sporeguard Chrono-Vial (Gate), Delete Tool After Battle: 1 → 2",
+        "Silver Sporeguard Chrono-Vial (Right), Amount Per Wave: none → 1",
+        "Silver Sporeguard Chrono-Vial (Right), Delete Tool After Battle: 1 → 2",
+        "Silver Sporeguard Chrono-Vial (All Sides), Amount Per Wave: none → 1",
+        "Silver Sporeguard Chrono-Vial (All Sides), Delete Tool After Battle: 1 → 2",
+        "Gold Sporeguard Chrono-Vial (Left), Amount Per Wave: none → 1",
+        "Gold Sporeguard Chrono-Vial (Left), Delete Tool After Battle: 1 → 2",
+        "Gold Sporeguard Chrono-Vial (Gate), Amount Per Wave: none → 1",
+        "Gold Sporeguard Chrono-Vial (Gate), Delete Tool After Battle: 1 → 2"
+      ],
+      "hiddenLines": 52
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "57 other rewards changed",
+      "weight": 25,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "raidBossLevels:changed:raid-boss-level",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Raid boss level changed",
+      "weight": 20,
+      "lines": [
+        "Level 2, Min Points For Boss Rewards: 1,500 → 700",
+        "Level 3, Min Points For Boss Rewards: 3,200 → 1,100",
+        "Level 4, Min Points For Boss Rewards: 6,000 → 1,500",
+        "Level 5, Min Points For Boss Rewards: 6,000 → 1,900",
+        "Level 6, Min Points For Boss Rewards: 8,500 → 2,300",
+        "Level 7, Min Points For Boss Rewards: 10,000 → 2,700",
+        "Level 8, Min Points For Boss Rewards: 10,000 → 3,100",
+        "Level 9, Min Points For Boss Rewards: 11,000 → 3,500",
+        "Level 10, Min Points For Boss Rewards: 13,000 → 3,900",
+        "Level 11, Min Points For Boss Rewards: 13,000 → 4,300",
+        "Level 12, Min Points For Boss Rewards: 25,000 → 4,700",
+        "Level 13, Min Points For Boss Rewards: 30,000 → 5,100",
+        "Level 14, Min Points For Boss Rewards: 35,000 → 5,500",
+        "Level 15, Min Points For Boss Rewards: 40,000 → 5,900",
+        "Level 16, Min Points For Boss Rewards: 45,000 → 6,300",
+        "Level 17, Min Points For Boss Rewards: 50,000 → 6,700",
+        "Level 18, Min Points For Boss Rewards: 50,000 → 7,100",
+        "Level 19, Min Points For Boss Rewards: 50,000 → 7,500",
+        "Level 20, Min Points For Boss Rewards: 50,000 → 7,900"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "raidBossStages:changed:raid-boss-stage",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Raid boss stage changed",
+      "weight": 20,
+      "lines": [
+        "Courtyard Point Factor: 3,000 → 1,000",
+        "Wall Point Factor: 300 → 100",
+        "Courtyard Point Factor: 8,000 → 1,000",
+        "Wall Point Factor: 800 → 100",
+        "Courtyard Point Factor: 12,000 → 1,000",
+        "Wall Point Factor: 1,200 → 100",
+        "Courtyard Point Factor: 20,000 → 1,000",
+        "Wall Point Factor: 2,000 → 100",
+        "Courtyard Point Factor: 25,000 → 1,000",
+        "Wall Point Factor: 2,500 → 100",
+        "Courtyard Point Factor: 30,000 → 1,000",
+        "Wall Point Factor: 3,000 → 100",
+        "Courtyard Point Factor: 35,000 → 1,000",
+        "Wall Point Factor: 3,500 → 100",
+        "Courtyard Point Factor: 40,000 → 1,000",
+        "Wall Point Factor: 4,000 → 100",
+        "Courtyard Point Factor: 50,000 → 1,000",
+        "Wall Point Factor: 5,000 → 100",
+        "Courtyard Point Factor: 55,000 → 1,000",
+        "Wall Point Factor: 5,500 → 100"
+      ],
+      "hiddenLines": 2
+    },
+    {
+      "id": "sceatSkills:changed:sceat-skill",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Sceat skill changed",
+      "weight": 20,
+      "lines": [
+        "Level 2, Enable Buildings: 3070 → Enable Buildings: 3068",
+        "Level 3, Enable Buildings: 3072 → Enable Buildings: 3068",
+        "Level 2, Enable Buildings: 3089 → Enable Buildings: 3083",
+        "Level 3, Enable Buildings: 3092 → Enable Buildings: 3083",
+        "Level 2, Enable Buildings: 3095 → Enable Buildings: 3093",
+        "Level 3, Enable Buildings: 3097 → Enable Buildings: 3093"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "Construction Item Premium Pirate Defensive Workshop",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_PremiumPirateDefensiveWorkshop/ConstructionItem_PremiumPirateDefensiveWorkshop--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Premium Pirate Farm",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_PremiumPirateFarm/ConstructionItem_PremiumPirateFarm--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Premium Pirate Honey Gardens",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_PremiumPirateHoneyGardens/ConstructionItem_PremiumPirateHoneyGardens--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Premium Pirate Keep",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_PremiumPirateKeep/ConstructionItem_PremiumPirateKeep--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Premium Pirate Offensive Workshop",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_PremiumPirateOffensiveWorkshop/ConstructionItem_PremiumPirateOffensiveWorkshop--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Premium Pirate Tavern",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_PremiumPirateTavern/ConstructionItem_PremiumPirateTavern--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Tropical Summer Jungle Keep",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_TropicalSummerJungleKeep/ConstructionItem_TropicalSummerJungleKeep--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Ox Oasis",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/SummerSales2026June/Deco_Building_ExaltedGreenOxOasis/Deco_Building_ExaltedGreenOxOasis--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Watermelon Swing",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/SummerSales2026June/Deco_Building_ExaltedGreenWatermelonSwing/Deco_Building_ExaltedGreenWatermelonSwing--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Watermelon Swing",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/SummerSales2026June/Deco_Building_ExaltedPurpleWatermelonSwing/Deco_Building_ExaltedPurpleWatermelonSwing--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Watermelon Swing",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/SummerSales2026June/Deco_Building_ExaltedRedWatermelonSwing/Deco_Building_ExaltedRedWatermelonSwing--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Dworkshop Building Premium Pirate Defensive Workshop",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Dworkshop/Dworkshop_Building_PremiumPirateDefensiveWorkshop/Dworkshop_Building_PremiumPirateDefensiveWorkshop--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREGate Debuff Normal125",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREGateDebuffNormal125/Eventtool_Unit_AREGateDebuffNormal125--1781705519525.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREGate Debuff Normal200",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREGateDebuffNormal200/Eventtool_Unit_AREGateDebuffNormal200--1781705519525.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREGate Debuff Normal60",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREGateDebuffNormal60/Eventtool_Unit_AREGateDebuffNormal60--1781705519525.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREGate Debuff Normal80",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREGateDebuffNormal80/Eventtool_Unit_AREGateDebuffNormal80--1781705519525.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREGate Debuff Premium250",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREGateDebuffPremium250/Eventtool_Unit_AREGateDebuffPremium250--1781705519525.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREGate Debuff Premium340",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREGateDebuffPremium340/Eventtool_Unit_AREGateDebuffPremium340--1781705519525.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREGate Debuff Premium500",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREGateDebuffPremium500/Eventtool_Unit_AREGateDebuffPremium500--1781705519525.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREWall Debuff Normal125",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREWallDebuffNormal125/Eventtool_Unit_AREWallDebuffNormal125--1781705519525.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREWall Debuff Normal200",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREWallDebuffNormal200/Eventtool_Unit_AREWallDebuffNormal200--1781705519525.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREWall Debuff Normal60",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREWallDebuffNormal60/Eventtool_Unit_AREWallDebuffNormal60--1781705519525.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREWall Debuff Normal80",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREWallDebuffNormal80/Eventtool_Unit_AREWallDebuffNormal80--1781705519525.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREWall Debuff Premium250",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREWallDebuffPremium250/Eventtool_Unit_AREWallDebuffPremium250--1781705519525.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREWall Debuff Premium340",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREWallDebuffPremium340/Eventtool_Unit_AREWallDebuffPremium340--1781705519525.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit AREWall Debuff Premium500",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_AREWallDebuffPremium500/Eventtool_Unit_AREWallDebuffPremium500--1781705519525.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Farm Building Premium Pirate Farm",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Farm/Farm_Building_PremiumPirateFarm/Farm_Building_PremiumPirateFarm--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Honey Gardens Building Premium Pirate Honey Gardens",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/HoneyGardens/HoneyGardens_Building_PremiumPirateHoneyGardens/HoneyGardens_Building_PremiumPirateHoneyGardens--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Keep Building Premium Pirate Keep",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Keep/Keep_Building_PremiumPirateKeep/Keep_Building_PremiumPirateKeep--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Keep Building tropical Summer Jungle Keep",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Keep/Keep_Building_tropicalSummerJungleKeep/Keep_Building_tropicalSummerJungleKeep--1781614740665.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Legend Farm Building Premium Pirate Farm",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/LegendFarm/LegendFarm_Building_PremiumPirateFarm/LegendFarm_Building_PremiumPirateFarm--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Tavern Building Premium Pirate Tavern",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Tavern/Tavern_Building_PremiumPirateTavern/Tavern_Building_PremiumPirateTavern--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Workshop Building Premium Pirate Offensive Workshop",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Workshop/Workshop_Building_PremiumPirateOffensiveWorkshop/Workshop_Building_PremiumPirateOffensiveWorkshop--1781273534630.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Alliance Crest Layout 19",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Crest/Alliance/AllianceCrestLayout_19/AllianceCrestLayout_19--1781189871549.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Crest/Alliance/AllianceCrestLayout_19/AllianceCrestLayout_19--1781082529502.png"
+    },
+    {
+      "name": "Alliance Quest Teaser ARE",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceMobilizationEvent/AllianceQuestTeaser/AllianceQuestTeaser_ARE/AllianceQuestTeaser_ARE--1781620033437.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceMobilizationEvent/AllianceQuestTeaser/AllianceQuestTeaser_ARE/AllianceQuestTeaser_ARE--1779889987424.png"
+    },
+    {
+      "name": "Event Icons",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/EventIcons/EventIcons--1781190178953.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/EventIcons/EventIcons--1761820580975.png"
+    }
+  ],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

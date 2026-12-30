@@ -1,0 +1,803 @@
+{
+  "version": "791.03",
+  "previousVersion": "790.09",
+  "seenAt": "2026-12-08T13:00:20.000Z",
+  "builtAt": "2026-12-04",
+  "official": {
+    "dates": [
+      "2026-12-08"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 2693,
+    "changed": 500,
+    "removed": 41
+  },
+  "summary": {
+    "source": "ai",
+    "headline": "Jade Desert: cheaper citadel boosts and new chest odds, plus the Christmas content",
+    "points": [
+      {
+        "text": "Citadel wall, gate and moat boosts: all 10 levels now cost 89,993 rubies in total instead of 1,705,000, plus 250,000 Caravan Ingots.",
+        "factIds": [
+          "alliance-boost:changed:26",
+          "alliance-boost:changed:27",
+          "alliance-boost:changed:28"
+        ],
+        "officialLine": null,
+        "officialStatus": "not-found"
+      },
+      {
+        "text": "Boosts for Raw Jadeite, Varnish and Raw Silk from palace fortresses cost more: 77,995 rubies in total instead of 65,000.",
+        "factIds": [
+          "alliance-boost:changed:35",
+          "alliance-boost:changed:36",
+          "alliance-boost:changed:37"
+        ],
+        "officialLine": null,
+        "officialStatus": "not-found"
+      },
+      {
+        "text": "Jade Guardian's Chest: better odds for silver and gold pieces. From pull 45 in phase 1, each Gold Fortress Breaker armor piece goes from 0.07% to 1.37%, and pull 4 now gives silver pieces.",
+        "factIds": [
+          "odds:changed:beyond-the-horizon-jade-gacha-26-phase-1"
+        ],
+        "officialLine": null,
+        "officialStatus": "not-found"
+      },
+      {
+        "text": "Three Sunforge castellan sets appear in the files. The gold set brings 20000 supporting troops and 200000 courtyard capacity against NPC targets.",
+        "factIds": [
+          "set:new:1120"
+        ],
+        "officialLine": "– New Christmas content has arrived: Frozen Yeti decorations, new Wintertide construction items, festive world map appearances and the Sunforge Castellan equipment set with gems and heroes that strengthen your defense against NPC attacks.",
+        "officialStatus": "covered"
+      },
+      {
+        "text": "Wintertide build items appear in the files: 6 new ones, and new levels for 8 others.",
+        "factIds": [
+          "build-item:new",
+          "build-item:levels"
+        ],
+        "officialLine": "– New Christmas content has arrived: Frozen Yeti decorations, new Wintertide construction items, festive world map appearances and the Sunforge Castellan equipment set with gems and heroes that strengthen your defense against NPC attacks.",
+        "officialStatus": "covered"
+      },
+      {
+        "text": "The Fortress Raider build item now reaches a 25% mead consumption reduction instead of 15%.",
+        "factIds": [
+          "constructionItems:changed:fortress-raider"
+        ],
+        "officialLine": "– The mead consumption reduction of the Fortress Raider build items now increases correctly with each tier.",
+        "officialStatus": "covered"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "odds:changed:beyond-the-horizon-jade-gacha-26-phase-1",
+      "area": "Chests",
+      "kind": "changed",
+      "title": "Chest odds changed: Beyond the Horizon Jade Gacha 26 (Phase 1)",
+      "weight": 98,
+      "lines": [
+        "Added to the pool: Silver Fortress Breaker War Helm, Silver Fortress Breaker Armor, Silver Fortress Breaker Mace, Silver Caravaneer Helmet, Silver Caravaneer Armor, Silver Caravaneer Saber, Silver Fortress Breaker Horn, Silver Caravaneer Ledger (pull 4)",
+        "Added to the pool: Silver Fortress Breaker War Helm, Silver Fortress Breaker Armor, Silver Fortress Breaker Mace, Silver Caravaneer Helmet, Silver Caravaneer Armor, Silver Caravaneer Saber, Silver Fortress Breaker Horn, Silver Caravaneer Ledger and 2 more (pull 5-10)",
+        "Added to the pool: Silver Fortress Breaker, Silver Oasis Trader (pull 11)",
+        "Added to the pool: Silver Fortress Breaker Jade, Silver Fortress Breaker Jadeheart, Silver Fortress Breaker Seal, Silver Fortress Breaker Warseal, Silver Fortress Breaker Horn, Silver Caravaneer Ledger, Silver Fortress Breaker, Silver Oasis Trader and 1 more (pull 12-33)",
+        "Added to the pool: 100 Jade Ram II (pull 35-43)",
+        "Added to the pool: Gold Fortress Breaker War Helm, Gold Fortress Breaker Armor, Gold Fortress Breaker Mace, Gold Fortress Breaker Horn, Gold Fortress Breaker (pull 44)",
+        "Added to the pool: 100 Jade Idol II (pull 45+)",
+        "Removed from the pool: Bronze Fortress Breaker War Helm, Bronze Fortress Breaker Armor, Bronze Fortress Breaker Mace, Bronze Caravaneer Helmet, Bronze Caravaneer Armor, Bronze Caravaneer Saber, Bronze Fortress Breaker Horn, Bronze Caravaneer Ledger (pull 4)",
+        "Removed from the pool: Bronze Fortress Breaker War Helm, Bronze Fortress Breaker Armor, Bronze Fortress Breaker Mace, Bronze Caravaneer Helmet, Bronze Caravaneer Armor, Bronze Caravaneer Saber, Bronze Fortress Breaker Horn, Bronze Caravaneer Ledger and 2 more (pull 5-10)",
+        "Removed from the pool: Bronze Fortress Breaker, Bronze Oasis Trader (pull 11)",
+        "Removed from the pool: Bronze Fortress Breaker Jade, Bronze Fortress Breaker Jadeheart, Bronze Fortress Breaker Seal, Bronze Fortress Breaker Warseal, Bronze Fortress Breaker Horn, Bronze Caravaneer Ledger, Bronze Fortress Breaker, Bronze Oasis Trader and 1 more (pull 12-33)",
+        "Removed from the pool: 800 Aeryn's general shard (pull 35-43)",
+        "Removed from the pool: Silver Fortress Breaker War Helm, Silver Fortress Breaker Armor, Silver Fortress Breaker Mace, Silver Fortress Breaker Horn, Silver Fortress Breaker (pull 44)",
+        "Removed from the pool: 1,000 Aeryn's general shard (pull 45+)",
+        "Gold Fortress Breaker Horn: 0.04% → 1.50% (pull 35-43)",
+        "Gold Fortress Breaker War Helm: 0.07% → 1.50% (pull 35-43)",
+        "Gold Fortress Breaker Armor: 0.07% → 1.50% (pull 35-43)",
+        "Gold Fortress Breaker Mace: 0.07% → 1.50% (pull 35-43)",
+        "Gold Fortress Breaker War Helm: 0.07% → 1.37% (pull 45+)",
+        "Gold Fortress Breaker Armor: 0.07% → 1.37% (pull 45+)"
+      ],
+      "hiddenLines": 112
+    },
+    {
+      "id": "odds:changed:beyond-the-horizon-jade-gacha-26-phase-2",
+      "area": "Chests",
+      "kind": "changed",
+      "title": "Chest odds changed: Beyond the Horizon Jade Gacha 26 (Phase 2)",
+      "weight": 98,
+      "lines": [
+        "Added to the pool: Silver Conqueror Helmet, Silver Conqueror Armor, Silver Conqueror Glaive, Silver Warden Helmet, Silver Warden Armor, Silver Warden Halberd, Silver Conqueror Banner, Silver Warden Ledger (pull 4)",
+        "Added to the pool: Silver Conqueror Helmet, Silver Conqueror Armor, Silver Conqueror Glaive, Silver Warden Helmet, Silver Warden Armor, Silver Warden Halberd, Silver Conqueror Banner, Silver Warden Ledger and 2 more (pull 5-10)",
+        "Added to the pool: Silver Siege Marshal, Silver Warden (pull 11)",
+        "Added to the pool: Silver Conqueror Jade, Silver Conqueror Jadeheart, Silver Conqueror Seal, Silver Conqueror Warseal, Silver Warden Jade, Silver Warden Jadeheart, Silver Warden Abacus, Silver Warden Tallyboard and 5 more (pull 12-33)",
+        "Added to the pool: 100 Jade Ram II (pull 35-43)",
+        "Added to the pool: Gold Conqueror Helmet, Gold Conqueror Armor, Gold Conqueror Glaive, Gold Conqueror Banner, Gold Siege Marshal (pull 44)",
+        "Added to the pool: 100 Jade Idol II (pull 45+)",
+        "Removed from the pool: Bronze Conqueror Helmet, Bronze Conqueror Armor, Bronze Conqueror Glaive, Bronze Warden Helmet, Bronze Warden Armor, Bronze Warden Halberd, Bronze Conqueror Banner, Bronze Warden Ledger (pull 4)",
+        "Removed from the pool: Bronze Conqueror Helmet, Bronze Conqueror Armor, Bronze Conqueror Glaive, Bronze Warden Helmet, Bronze Warden Armor, Bronze Warden Halberd, Bronze Conqueror Banner, Bronze Warden Ledger and 2 more (pull 5-10)",
+        "Removed from the pool: Bronze Siege Marshal, Bronze Warden (pull 11)",
+        "Removed from the pool: Bronze Conqueror Jade, Bronze Conqueror Jadeheart, Bronze Conqueror Seal, Bronze Conqueror Warseal, Bronze Warden Jade, Bronze Warden Jadeheart, Bronze Warden Abacus, Bronze Warden Tallyboard and 5 more (pull 12-33)",
+        "Removed from the pool: 800 Aeryn's general shard (pull 35-43)",
+        "Removed from the pool: Silver Conqueror Helmet, Silver Conqueror Armor, Silver Conqueror Glaive, Silver Conqueror Banner, Silver Siege Marshal (pull 44)",
+        "Removed from the pool: 1,000 Aeryn's general shard (pull 45+)",
+        "Gold Conqueror Banner: 0.04% → 1.50% (pull 35-43)",
+        "Gold Conqueror Helmet: 0.07% → 1.50% (pull 35-43)",
+        "Gold Conqueror Armor: 0.07% → 1.50% (pull 35-43)",
+        "Gold Conqueror Glaive: 0.07% → 1.50% (pull 35-43)",
+        "Gold Conqueror Helmet: 0.07% → 1.62% (pull 45+)",
+        "Gold Conqueror Armor: 0.07% → 1.62% (pull 45+)"
+      ],
+      "hiddenLines": 116
+    },
+    {
+      "id": "alliance-boost:changed:26",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Citadel wall protection",
+      "weight": 88,
+      "lines": [
+        "Rubies, total of the 10 changed levels: 1,705,000 → 89,993",
+        "Caravan Ingot, total of the 10 changed levels: 0 → 250,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliance-boost:changed:27",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Citadel gate protection",
+      "weight": 88,
+      "lines": [
+        "Rubies, total of the 10 changed levels: 1,705,000 → 89,993",
+        "Caravan Ingot, total of the 10 changed levels: 0 → 250,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliance-boost:changed:28",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Citadel moat protection",
+      "weight": 88,
+      "lines": [
+        "Rubies, total of the 10 changed levels: 1,705,000 → 89,993",
+        "Caravan Ingot, total of the 10 changed levels: 0 → 250,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliance-boost:changed:29",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: unit limit on the walls of your alliance's citadels",
+      "weight": 88,
+      "lines": [
+        "Rubies, total of the 6 changed levels: 530,000 → 74,994"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliance-boost:changed:30",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: combat strength when defending the courtyards of your alliance's citadels",
+      "weight": 88,
+      "lines": [
+        "Rubies, total of the 6 changed levels: 530,000 → 74,994"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliance-boost:changed:31",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Ancient Statuettes from fortresses",
+      "weight": 88,
+      "lines": [
+        "Rubies, total of the 5 changed levels: 330,000 → 71,996",
+        "Caravan Ingot, total of the 5 changed levels: 0 → 75,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliance-boost:changed:32",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Restored Statuettes from Oasis trades",
+      "weight": 88,
+      "lines": [
+        "Rubies, total of the 5 changed levels: 330,000 → 71,996",
+        "Caravan Ingot, total of the 5 changed levels: 0 → 75,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliance-boost:changed:33",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Units returned from Oasis trades",
+      "weight": 88,
+      "lines": [
+        "Rubies, total of the 5 changed levels: 330,000 → 71,996",
+        "Caravan Ingot, total of the 5 changed levels: 0 → 75,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliance-boost:changed:34",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Secure storage capacity",
+      "weight": 88,
+      "lines": [
+        "Rubies, total of the 5 changed levels: 330,000 → 71,996",
+        "Caravan Ingot, total of the 5 changed levels: 0 → 75,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliance-boost:changed:35",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Raw Jadeite looted from palace fortresses",
+      "weight": 88,
+      "lines": [
+        "Rubies, total of the 5 changed levels: 65,000 → 77,995"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliance-boost:changed:36",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Varnish looted from palace fortresses",
+      "weight": 88,
+      "lines": [
+        "Rubies, total of the 5 changed levels: 65,000 → 77,995"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliance-boost:changed:37",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Raw Silk looted from palace fortresses",
+      "weight": 88,
+      "lines": [
+        "Rubies, total of the 5 changed levels: 65,000 → 77,995"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "8 build items with new levels",
+      "weight": 80,
+      "lines": [
+        "Wintertide Bakery (level 4)",
+        "Wintertide siege workshop (level 4)",
+        "Wintertide defense workshop (level 4)",
+        "Christmas Dwelling (level 4)",
+        "Winter market (level 4)",
+        "Winter research tower (level 4)",
+        "Winter keep (level 4)",
+        "Winter farm (level 4)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1118",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Sunforge Bronze Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: Get supported by 10000 Valkyrie sniper (level 11) in courtyard defense against NPC targets",
+        "3 pieces: +25% mead production increase in castle",
+        "4 pieces: +100000 to troop capacity in courtyard defense against NPC targets",
+        "5 pieces: +6% Khan medals earned when defending against Khan attacks",
+        "6 pieces: +6% Samurai medals earned when defending against Daimyo attacks",
+        "7 pieces: +12% Khan medals earned when defending against Khan attacks",
+        "8 pieces: +12% Samurai medals earned when defending against Daimyo attacks",
+        "9 pieces: +33% rage points earned when defending against Khan attacks"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1119",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Sunforge Silver Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: Get supported by 15000 Valkyrie sniper (level 11) in courtyard defense against NPC targets",
+        "3 pieces: +30% mead production increase in castle",
+        "4 pieces: +150000 to troop capacity in courtyard defense against NPC targets",
+        "5 pieces: +10% Khan medals earned when defending against Khan attacks",
+        "6 pieces: +10% Samurai medals earned when defending against Daimyo attacks",
+        "7 pieces: +20% Khan medals earned when defending against Khan attacks",
+        "8 pieces: +20% Samurai medals earned when defending against Daimyo attacks",
+        "9 pieces: +66% rage points earned when defending against Khan attacks"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1120",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Sunforge Gold Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: Get supported by 20000 Valkyrie sniper (level 11) in courtyard defense against NPC targets",
+        "3 pieces: +35% mead production increase in castle",
+        "4 pieces: +200000 to troop capacity in courtyard defense against NPC targets",
+        "5 pieces: +15% Khan medals earned when defending against Khan attacks",
+        "6 pieces: +15% Samurai medals earned when defending against Daimyo attacks",
+        "7 pieces: +27% Khan medals earned when defending against Khan attacks",
+        "8 pieces: +27% Samurai medals earned when defending against Daimyo attacks",
+        "9 pieces: +88% rage points earned when defending against Khan attacks"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:139",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Bram",
+      "weight": 70,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "6 new build items",
+      "weight": 65,
+      "lines": [
+        "Wintertide Keep (level 4)",
+        "Wintertide Brewery (level 4)",
+        "Wintertide Flour Mill (level 4)",
+        "Wintertide Guardhouse (level 4)",
+        "Wintertide Quarry (level 4)",
+        "Wintertide Stonemason (level 4)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:decorative-item",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Decorative item changed",
+      "weight": 65,
+      "lines": [
+        "Level 1, Initial Fusion Level: 830 → 880",
+        "Level 1, unlocks Wooden hoarding (level 10) → unlocks Fire trap (level 11)",
+        "Level 1, Initial Fusion Level: 830 → 890",
+        "Level 1, unlocks Wooden hoarding (level 10), Wooden hoarding (level 10) → unlocks Fire trap (level 11), Fire trap (level 12)",
+        "Level 1, unlocks Wooden hoarding (level 10), Wooden hoarding (level 10) → unlocks Warwagon (level 4)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:jade-harvest-hall",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Jade Harvest Hall changed",
+      "weight": 65,
+      "lines": [
+        "Level 4, removed +5% Ancient Jade Statuette looted from palace fortresses",
+        "Level 4, removed +10% Ancient Jade Statuette looted from palace fortresses",
+        "Level 4, removed +15% Ancient Jade Statuette looted from palace fortresses"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "18 new decorations",
+      "weight": 65,
+      "lines": [
+        "Exalted Green Guardian Yeti",
+        "Exalted Green Festive Yeti",
+        "Exalted Red Guardian Yeti",
+        "Exalted Red Festive Yeti",
+        "Exalted Purple Guardian Yeti",
+        "Exalted Purple Festive Yeti",
+        "Exalted Green Stone Bull",
+        "Exalted Green Stone Wolf",
+        "Exalted Red Stone Bull",
+        "Exalted Red Stone Wolf",
+        "Exalted Purple Stone Bull",
+        "Exalted Purple Stone Wolf",
+        "Exalted Green Stone Owls",
+        "Exalted Red Christmas Stall",
+        "Exalted Purple Christmas Pyramid",
+        "Exalted Green Christmas Present Stash (level 1)",
+        "Exalted Green Taming of the wild",
+        "Winter fountain"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "allianceCoatLayouts:changed:alliance-coat-layout",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance coat layout changed",
+      "weight": 60,
+      "lines": [
+        "+20000 beef production per hour → +50000 beef production per hour",
+        "+50000 beef production per hour → +20000 beef production per hour"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "2 new chest reward pools",
+      "weight": 60,
+      "lines": [
+        "Christmas Gacha 26 - PvE",
+        "Christmas Gacha 26 - PvP"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:fire-trap",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Fire trap changed",
+      "weight": 60,
+      "lines": [
+        "Level 11, Tool Category: none → Combo",
+        "Level 11, Building Level: none → 4",
+        "Level 11, Speed: none → 30",
+        "Level 11, Recruitment Time: none → 3,600",
+        "Level 11, Metal plates: none → 180",
+        "Level 11, Chains: none → 120",
+        "Level 11, Cleavage Of Cells Cost: none → 138",
+        "Level 12, Tool Category: none → Combo",
+        "Level 12, Building Level: none → 4",
+        "Level 12, Speed: none → 30",
+        "Level 12, Recruitment Time: none → 3,600",
+        "Level 12, Metal plates: none → 180",
+        "Level 12, Chains: none → 120",
+        "Level 12, Cleavage Of Cells Cost: none → 138"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:fortress-raider",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Fortress Raider changed",
+      "weight": 55,
+      "lines": [
+        "Level 4, Mead consumption reduction (%): 15 → 25"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "20 new effects",
+      "weight": 55,
+      "lines": [
+        "Melee unit strength when defending against NPC targets",
+        "Ranged unit strength when defending against NPC targets",
+        "Wall protection when defending against NPC targets",
+        "Gate protection when defending against NPC targets",
+        "Moat protection against NPC targets",
+        "Troop capacity in courtyard defense against NPC targets",
+        "Get supported by … … in courtyard defense against NPC targets",
+        "Wall unit limit when defending against NPC targets",
+        "Strength in courtyard when defending against NPC targets",
+        "Earlier attack warning when defending against NPC targets",
+        "Strength when defending main castle and townships against NPC targets",
+        "Strength for units stationed in outposts & landmarks against NPC targets",
+        "Combat strength for defense units of the front against NPC targets",
+        "Combat strength for defense units of the flanks against NPC targets",
+        "Combat strength for defense units against NPC targets",
+        "Resources lost after being looted by the NPC targets",
+        "Mead production increase in castle",
+        "Public order bonus",
+        "… earned when defending against Daimyo attacks",
+        "Rage points earned when defending against Khan attacks"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment_sets:changed:warden-bronze-set",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Warden Bronze Set changed",
+      "weight": 55,
+      "lines": [
+        "+10 secure storage capacity in the Jade Desert → +30000 secure storage capacity in the Jade Desert"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment_sets:changed:warden-gold-set",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Warden Gold Set changed",
+      "weight": 55,
+      "lines": [
+        "+20 secure storage capacity in the Jade Desert → +60000 secure storage capacity in the Jade Desert"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment_sets:changed:warden-silver-set",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Warden Silver Set changed",
+      "weight": 55,
+      "lines": [
+        "+15 secure storage capacity in the Jade Desert → +45000 secure storage capacity in the Jade Desert"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:beyond-the-horizon-gacha-recycling-shop",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Beyond the Horizon Gacha Recycling Shop changed",
+      "weight": 55,
+      "lines": [
+        "Package Type: tool → currency",
+        "Caravan Ingot: 100 → none",
+        "Unit Amount: 1 → none",
+        "Offering Shard: none → 1,200,000",
+        "Gives Jade Talisman: none → 100"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:removed",
+      "area": "Shops",
+      "kind": "removed",
+      "title": "41 packages removed",
+      "weight": 55,
+      "lines": [
+        "Beyond the Horizon BETA PACKAGE"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:jade-war-banner-i",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Jade War Banner I changed",
+      "weight": 55,
+      "lines": [
+        "Off Range Bonus: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:jade-war-banner-ii",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Jade War Banner II changed",
+      "weight": 55,
+      "lines": [
+        "Off Range Bonus: 2 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:jade-war-banner-iii",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Jade War Banner III changed",
+      "weight": 55,
+      "lines": [
+        "Off Range Bonus: 3 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "castle-look:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "3 new castle looks",
+      "weight": 50,
+      "lines": [
+        "Wintertide Chest",
+        "Wintertide Pyramid",
+        "Sunforge Beacon"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "5 new equipment pieces and gems",
+      "weight": 45,
+      "lines": [
+        "Wintertide Chest",
+        "Wintertide Pyramid",
+        "Frosty Snowman",
+        "Frosty Carrots",
+        "Sunforge Beacon"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "3 shops with new offers",
+      "weight": 45,
+      "lines": [
+        "Gacha Recycling (1 offer)",
+        "January Long-Term Point Event Shop - 2026 (81 offers)",
+        "February Long-Term Point Event Shop - 2026 (77 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "50 other rewards changed",
+      "weight": 25,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:the-jade-sentinel",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "The Jade Sentinel changed",
+      "weight": 20,
+      "lines": [
+        "Is Hidden In Overview: 1 → 0"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "quests:changed:quest",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Quest changed",
+      "weight": 20,
+      "lines": [
+        "Gives Jade Blades: 50 → none",
+        "Units changed"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "Castle Battle Log Message Advanced DEC26",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Messages/CastleBattleLogMessageAdvanced_DEC26/CastleBattleLogMessageAdvanced_DEC26--1796224778827.png",
+      "previousUrl": null
+    },
+    {
+      "name": "General 138 Animated",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/General/Generals_Animated/General_138_Animated/General_138_Animated--1796217547529.png",
+      "previousUrl": null
+    },
+    {
+      "name": "General 139 Animated",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/General/Generals_Animated/General_139_Animated/General_139_Animated--1796306164797.png",
+      "previousUrl": null
+    },
+    {
+      "name": "General Icon 138",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Generals/GeneralIcons/GeneralIcon_138/GeneralIcon_138--1796217547529.png",
+      "previousUrl": null
+    },
+    {
+      "name": "General Icon 138 Preview",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Generals/GeneralIcons/GeneralIcon_138_Preview/GeneralIcon_138_Preview--1796217547529.png",
+      "previousUrl": null
+    },
+    {
+      "name": "General Icon 139",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Generals/GeneralIcons/GeneralIcon_139/GeneralIcon_139--1796306164797.png",
+      "previousUrl": null
+    },
+    {
+      "name": "General Icon 139 Preview",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Generals/GeneralIcons/GeneralIcon_139_Preview/GeneralIcon_139_Preview--1796306164797.png",
+      "previousUrl": null
+    },
+    {
+      "name": "General Portrait 138",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/General/Portrait/GeneralPortrait_138/GeneralPortrait_138--1796217547529.png",
+      "previousUrl": null
+    },
+    {
+      "name": "General Portrait 139",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/General/Portrait/GeneralPortrait_139/GeneralPortrait_139--1796306164797.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Generals Background 138",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/General/Background/GeneralsBackground_138/GeneralsBackground_138--1796217547529.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Generals Background 138 BW",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/General/Background_BW/GeneralsBackground_138_BW/GeneralsBackground_138_BW--1796217547529.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Generals Background 139",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/General/Background/GeneralsBackground_139/GeneralsBackground_139--1796306164797.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Generals Background 139 BW",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/General/Background_BW/GeneralsBackground_139_BW/GeneralsBackground_139_BW--1796306164797.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Loading Screen Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/LoadingScreens/LoadingScreen_Jade/LoadingScreen_Jade--1796307274952.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Alliance Battle Ground Event 3 0",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundEvent_3_0/CastleAllianceBattleGroundEvent_3_0--1796377515092.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundEvent_3_0/CastleAllianceBattleGroundEvent_3_0--1794239923423.png"
+    },
+    {
+      "name": "Castle Battle Log Message Advanced NOV26",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Messages/CastleBattleLogMessageAdvanced_NOV26/CastleBattleLogMessageAdvanced_NOV26--1796038574565.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Messages/CastleBattleLogMessageAdvanced_NOV26/CastleBattleLogMessageAdvanced_NOV26--1793273003443.png"
+    },
+    {
+      "name": "Castle Startscreen Background BG Promo",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/CastleStartscreenBackground_BG_Promo/CastleStartscreenBackground_BG_Promo--1796220345943.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/CastleStartscreenBackground_BG_Promo/CastleStartscreenBackground_BG_Promo--1784788738988.png"
+    },
+    {
+      "name": "Quest Giver Big 218",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Characters/Big/QuestGiverBig_218/QuestGiverBig_218--1796311998491.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Characters/Big/QuestGiverBig_218/QuestGiverBig_218--1793980485400.png"
+    },
+    {
+      "name": "Quest Giver Small 218",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Characters/Small/QuestGiverSmall_218/QuestGiverSmall_218--1796311998491.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Characters/Small/QuestGiverSmall_218/QuestGiverSmall_218--1793980485400.png"
+    }
+  ],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

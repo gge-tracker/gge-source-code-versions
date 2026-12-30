@@ -1,0 +1,1241 @@
+{
+  "version": "790.09",
+  "previousVersion": "790.06",
+  "seenAt": "2026-11-30T13:00:21.000Z",
+  "builtAt": "2026-11-26",
+  "official": {
+    "dates": [
+      "2026-11-30"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 307,
+    "changed": 765,
+    "removed": 0
+  },
+  "summary": {
+    "source": "ai",
+    "headline": "Jade Desert: bigger storage, faster Siege Marshals and relic build items from level 31",
+    "points": [
+      {
+        "text": "5 relic build items get levels from 31 up in the files, for attack strength and unit limits.",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "not-found"
+      },
+      {
+        "text": "Secure storage boost: level 1 now protects 100000 instead of 10000, and level 2 protects 200000 instead of 20000.",
+        "factIds": [
+          "alliance-boost:changed:34"
+        ],
+        "officialLine": "– The Jade Desert has been rebalanced based on beta feedback: a new map with more Palace Fortresses and fewer Oasis Settlements, higher fortress loot and coin rewards, doubled Oasis Settlement limits with better trade rewards, reworked Toolsmith recipes, a stronger alliance hideout upgrade, faster Siege Marshal attacks and an adjusted Citadel radius.",
+        "officialStatus": "covered"
+      },
+      {
+        "text": "Siege Marshal travel speed doubles in the Jade Desert: gold goes from 100% to 200%, silver from 75% to 150% and bronze from 50% to 100%.",
+        "factIds": [
+          "equipments:changed:gold-siege-marshal",
+          "equipments:changed:silver-siege-marshal",
+          "equipments:changed:bronze-siege-marshal"
+        ],
+        "officialLine": "– The Jade Desert has been rebalanced based on beta feedback: a new map with more Palace Fortresses and fewer Oasis Settlements, higher fortress loot and coin rewards, doubled Oasis Settlement limits with better trade rewards, reworked Toolsmith recipes, a stronger alliance hideout upgrade, faster Siege Marshal attacks and an adjusted Citadel radius.",
+        "officialStatus": "covered"
+      },
+      {
+        "text": "The Statuette Warden, a new build item, appears in the files.",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": "– New Jade Desert equipment sets (Conqueror, Fortress Breaker, Warden, Caravaneer) with matching commanders, castellans and gems, plus Jade tools, construction items and decorations.",
+        "officialStatus": "covered"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "alliance-boost:changed:34",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Secure storage capacity",
+      "weight": 88,
+      "lines": [
+        "Level 1: +10000 secure storage capacity in the Jade Desert → +100000 secure storage capacity in the Jade Desert",
+        "Level 2: +20000 secure storage capacity in the Jade Desert → +200000 secure storage capacity in the Jade Desert",
+        "Level 3: +30000 secure storage capacity in the Jade Desert → +300000 secure storage capacity in the Jade Desert",
+        "Level 4: +40000 secure storage capacity in the Jade Desert → +400000 secure storage capacity in the Jade Desert",
+        "Level 5: +50000 secure storage capacity in the Jade Desert → +500000 secure storage capacity in the Jade Desert"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "5 build items with new levels",
+      "weight": 80,
+      "lines": [
+        "Relic unit limit flanks attack build item (levels 31 to 60)",
+        "Relic unit limit front attack build item (levels 31 to 60)",
+        "Relic courtyard attack strength build item (levels 31 to 61)",
+        "Relic melee unit attack strength build item (levels 31 to 60)",
+        "Relic ranged unit attack strength build item (levels 31 to 60)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Statuette Warden (level 4)",
+      "weight": 65,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:bronze-siege-marshal",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Bronze Siege Marshal changed",
+      "weight": 55,
+      "lines": [
+        "+50% army travel speed in the Jade Desert → +100% army travel speed in the Jade Desert"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:gold-caravaneer-armor",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Gold Caravaneer Armor changed",
+      "weight": 55,
+      "lines": [
+        "+25% army loot capacity for Oasis trades → +45% army loot capacity for Oasis trades"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:gold-caravaneer-ledger",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Gold Caravaneer Ledger changed",
+      "weight": 55,
+      "lines": [
+        "+25% maximum army size for Oasis trades → +45% maximum army size for Oasis trades"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:gold-siege-marshal",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Gold Siege Marshal changed",
+      "weight": 55,
+      "lines": [
+        "+100% army travel speed in the Jade Desert → +200% army travel speed in the Jade Desert"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:silver-caravaneer-armor",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Silver Caravaneer Armor changed",
+      "weight": 55,
+      "lines": [
+        "+20% army loot capacity for Oasis trades → +30% army loot capacity for Oasis trades"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:silver-caravaneer-ledger",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Silver Caravaneer Ledger changed",
+      "weight": 55,
+      "lines": [
+        "+20% maximum army size for Oasis trades → +30% maximum army size for Oasis trades"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:silver-siege-marshal",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Silver Siege Marshal changed",
+      "weight": 55,
+      "lines": [
+        "+75% army travel speed in the Jade Desert → +150% army travel speed in the Jade Desert"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:bulk:effects",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "14 units changed: Effects",
+      "weight": 40,
+      "lines": [
+        "Jade Ladder I, +0.05% Ancient Jade Statuette looted from palace fortresses → +1% Ancient Jade Statuette looted from palace fortresses",
+        "Jade Ladder II, +0.1% Ancient Jade Statuette looted from palace fortresses → +1% Ancient Jade Statuette looted from palace fortresses",
+        "Jade Ladder III, +0.15% Ancient Jade Statuette looted from palace fortresses → +1% Ancient Jade Statuette looted from palace fortresses",
+        "Jade Ram I, +0.05% Ancient Jade Statuette looted from palace fortresses → +1% Ancient Jade Statuette looted from palace fortresses",
+        "Jade Ram II, +0.1% Ancient Jade Statuette looted from palace fortresses → +1% Ancient Jade Statuette looted from palace fortresses",
+        "Jade Ram III, +0.15% Ancient Jade Statuette looted from palace fortresses → +1% Ancient Jade Statuette looted from palace fortresses",
+        "Jade Shield I, +0.05% Ancient Jade Statuette looted from palace fortresses → +1% Ancient Jade Statuette looted from palace fortresses",
+        "Jade Shield II, +0.1% Ancient Jade Statuette looted from palace fortresses → +1% Ancient Jade Statuette looted from palace fortresses",
+        "Jade Shield III, +0.15% Ancient Jade Statuette looted from palace fortresses → +1% Ancient Jade Statuette looted from palace fortresses",
+        "Jade War Banner I, +0.05% Ancient Jade Statuette looted from palace fortresses → +1% Ancient Jade Statuette looted from palace fortresses",
+        "Jade War Banner II, +0.1% Ancient Jade Statuette looted from palace fortresses → +1% Ancient Jade Statuette looted from palace fortresses",
+        "Jade War Banner III, +0.15% Ancient Jade Statuette looted from palace fortresses → +1% Ancient Jade Statuette looted from palace fortresses",
+        "Jade Idol II, +15% Ancient Jade Statuette looted from palace fortresses → +20% Ancient Jade Statuette looted from palace fortresses",
+        "Jade Idol III, +20% Ancient Jade Statuette looted from palace fortresses → +35% Ancient Jade Statuette looted from palace fortresses"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:bulk:lootvalue",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "30 units changed: Loot Value",
+      "weight": 40,
+      "lines": [
+        "Jade Blade Warrior, Level 1, Loot Value: 50 → 40",
+        "Jade Blade Warrior, Level 2, Loot Value: 50 → 40",
+        "Jade Blade Warrior, Level 3, Loot Value: 50 → 40",
+        "Jade Blade Warrior, Level 4, Loot Value: 50 → 40",
+        "Jade Blade Warrior, Level 5, Loot Value: 50 → 40",
+        "Jade Blade Warrior, Level 6, Loot Value: 50 → 40",
+        "Jade Blade Warrior, Level 7, Loot Value: 50 → 40",
+        "Jade Blade Warrior, Level 8, Loot Value: 50 → 40",
+        "Jade Blade Warrior, Level 9, Loot Value: 50 → 40",
+        "Jade Blade Warrior, Level 10, Loot Value: 50 → 40",
+        "Jade Tip Archer, Level 1, Loot Value: 50 → 40",
+        "Jade Tip Archer, Level 2, Loot Value: 50 → 40",
+        "Jade Tip Archer, Level 3, Loot Value: 50 → 40",
+        "Jade Tip Archer, Level 4, Loot Value: 50 → 40",
+        "Jade Tip Archer, Level 5, Loot Value: 50 → 40",
+        "Jade Tip Archer, Level 6, Loot Value: 50 → 40",
+        "Jade Tip Archer, Level 7, Loot Value: 50 → 40",
+        "Jade Tip Archer, Level 8, Loot Value: 50 → 40",
+        "Jade Tip Archer, Level 9, Loot Value: 50 → 40",
+        "Jade Tip Archer, Level 10, Loot Value: 50 → 40"
+      ],
+      "hiddenLines": 10
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "26 other rewards changed",
+      "weight": 25,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "allianceBattleGroundPreBuiltCastles:changed:alliance-battle-ground-pre-built-castle",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Alliance battle ground pre built castle changed",
+      "weight": 20,
+      "lines": [
+        "Quests To Finish changed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "allianceBattleGroundSettings:changed:alliance-battle-ground-setting",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Alliance battle ground setting changed",
+      "weight": 20,
+      "lines": [
+        "Statuettes Visualization Thresholds changed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "allianceCitadels:changed:alliance-citadel",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Alliance citadel changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Radius: 10 → 12",
+        "Level 2, Radius: 15 → 17",
+        "Level 3, Radius: 20 → 22",
+        "Level 4, Radius: 25 → 27",
+        "Level 5, Radius: 30 → 32",
+        "Level 6, Radius: 35 → 37",
+        "Level 7, Radius: 40 → 42",
+        "Level 8, Radius: 45 → 47",
+        "Level 9, Radius: 50 → 52",
+        "Level 10, Radius: 60 → 57"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:relic-courtyard-attack-strength-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic courtyard attack strength build item changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Gives Timber: 1,250 → 310",
+        "Level 1, Gives Straw: 940 → 235",
+        "Level 1, Gives Nails: 625 → 155",
+        "Level 1, Gives Glue: 315 → 75",
+        "Level 2, Gives Timber: 2,500 → 625",
+        "Level 2, Gives Straw: 1,880 → 470",
+        "Level 2, Gives Nails: 1,250 → 310",
+        "Level 2, Gives Glue: 630 → 155",
+        "Level 3, Gives Timber: 3,750 → 935",
+        "Level 3, Gives Straw: 2,820 → 705",
+        "Level 3, Gives Nails: 1,875 → 465",
+        "Level 3, Gives Glue: 945 → 235",
+        "Level 4, Gives Timber: 5,000 → 1,250",
+        "Level 4, Gives Straw: 3,760 → 940",
+        "Level 4, Gives Nails: 2,500 → 625",
+        "Level 4, Gives Glue: 1,260 → 315",
+        "Level 5, Gives Timber: 6,250 → 1,560",
+        "Level 5, Gives Straw: 4,700 → 1,175",
+        "Level 5, Gives Nails: 3,125 → 780",
+        "Level 5, Gives Glue: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-melee-unit-attack-strength-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic melee unit attack strength build item changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Gives Timber: 1,250 → 310",
+        "Level 1, Gives Straw: 940 → 235",
+        "Level 1, Gives Nails: 625 → 155",
+        "Level 1, Gives Glue: 315 → 75",
+        "Level 2, Gives Timber: 2,500 → 625",
+        "Level 2, Gives Straw: 1,880 → 470",
+        "Level 2, Gives Nails: 1,250 → 310",
+        "Level 2, Gives Glue: 630 → 155",
+        "Level 3, Gives Timber: 3,750 → 935",
+        "Level 3, Gives Straw: 2,820 → 705",
+        "Level 3, Gives Nails: 1,875 → 465",
+        "Level 3, Gives Glue: 945 → 235",
+        "Level 4, Gives Timber: 5,000 → 1,250",
+        "Level 4, Gives Straw: 3,760 → 940",
+        "Level 4, Gives Nails: 2,500 → 625",
+        "Level 4, Gives Glue: 1,260 → 315",
+        "Level 5, Gives Timber: 6,250 → 1,560",
+        "Level 5, Gives Straw: 4,700 → 1,175",
+        "Level 5, Gives Nails: 3,125 → 780",
+        "Level 5, Gives Glue: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-ranged-unit-attack-strength-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic ranged unit attack strength build item changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Gives Timber: 1,250 → 310",
+        "Level 1, Gives Straw: 940 → 235",
+        "Level 1, Gives Nails: 625 → 155",
+        "Level 1, Gives Glue: 315 → 75",
+        "Level 2, Gives Timber: 2,500 → 625",
+        "Level 2, Gives Straw: 1,880 → 470",
+        "Level 2, Gives Nails: 1,250 → 310",
+        "Level 2, Gives Glue: 630 → 155",
+        "Level 3, Gives Timber: 3,750 → 935",
+        "Level 3, Gives Straw: 2,820 → 705",
+        "Level 3, Gives Nails: 1,875 → 465",
+        "Level 3, Gives Glue: 945 → 235",
+        "Level 4, Gives Timber: 5,000 → 1,250",
+        "Level 4, Gives Straw: 3,760 → 940",
+        "Level 4, Gives Nails: 2,500 → 625",
+        "Level 4, Gives Glue: 1,260 → 315",
+        "Level 5, Gives Timber: 6,250 → 1,560",
+        "Level 5, Gives Straw: 4,700 → 1,175",
+        "Level 5, Gives Nails: 3,125 → 780",
+        "Level 5, Gives Glue: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-unit-limit-flanks-attack-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic unit limit flanks attack build item changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Gives Timber: 1,250 → 310",
+        "Level 1, Gives Straw: 940 → 235",
+        "Level 1, Gives Nails: 625 → 155",
+        "Level 1, Gives Glue: 315 → 75",
+        "Level 2, Gives Timber: 2,500 → 625",
+        "Level 2, Gives Straw: 1,880 → 470",
+        "Level 2, Gives Nails: 1,250 → 310",
+        "Level 2, Gives Glue: 630 → 155",
+        "Level 3, Gives Timber: 3,750 → 935",
+        "Level 3, Gives Straw: 2,820 → 705",
+        "Level 3, Gives Nails: 1,875 → 465",
+        "Level 3, Gives Glue: 945 → 235",
+        "Level 4, Gives Timber: 5,000 → 1,250",
+        "Level 4, Gives Straw: 3,760 → 940",
+        "Level 4, Gives Nails: 2,500 → 625",
+        "Level 4, Gives Glue: 1,260 → 315",
+        "Level 5, Gives Timber: 6,250 → 1,560",
+        "Level 5, Gives Straw: 4,700 → 1,175",
+        "Level 5, Gives Nails: 3,125 → 780",
+        "Level 5, Gives Glue: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-unit-limit-front-attack-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic unit limit front attack build item changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Gives Timber: 1,250 → 310",
+        "Level 1, Gives Straw: 940 → 235",
+        "Level 1, Gives Nails: 625 → 155",
+        "Level 1, Gives Glue: 315 → 75",
+        "Level 2, Gives Timber: 2,500 → 625",
+        "Level 2, Gives Straw: 1,880 → 470",
+        "Level 2, Gives Nails: 1,250 → 310",
+        "Level 2, Gives Glue: 630 → 155",
+        "Level 3, Gives Timber: 3,750 → 935",
+        "Level 3, Gives Straw: 2,820 → 705",
+        "Level 3, Gives Nails: 1,875 → 465",
+        "Level 3, Gives Glue: 945 → 235",
+        "Level 4, Gives Timber: 5,000 → 1,250",
+        "Level 4, Gives Straw: 3,760 → 940",
+        "Level 4, Gives Nails: 2,500 → 625",
+        "Level 4, Gives Glue: 1,260 → 315",
+        "Level 5, Gives Timber: 6,250 → 1,560",
+        "Level 5, Gives Straw: 4,700 → 1,175",
+        "Level 5, Gives Nails: 3,125 → 780",
+        "Level 5, Gives Glue: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "craftingRecipes:changed:crafting-recipe",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Crafting recipe changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Crafting Duration: 3,600 → 36,000",
+        "Level 1, Skip cost (rubies): 120 → 1,200",
+        "Level 1, Rubies: 100 → 10,000",
+        "Level 1, Raw Jadeite: 100 → 75,000",
+        "Level 1, Varnish: 100 → 25,000",
+        "Level 1, Crafting Duration: 18,000 → 36,000",
+        "Level 1, Skip cost (rubies): 600 → 1,200",
+        "Level 1, Raw Silk: 100 → 75,000",
+        "Level 1, Crafting Duration: 3,600 → 18,000",
+        "Level 1, Raw Jadeite: 100 → 100,000",
+        "Level 1, Varnish: 100 → 100,000",
+        "Level 1, Raw Silk: 100 → 100,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencies:changed:ancient-jade-statuette",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Ancient Jade Statuette changed",
+      "weight": 20,
+      "lines": [
+        "Currency Size: 100 → 250"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencies:changed:raw-jadeite",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Raw Jadeite changed",
+      "weight": 20,
+      "lines": [
+        "Currency Size: 3 → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencies:changed:raw-silk",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Raw Silk changed",
+      "weight": 20,
+      "lines": [
+        "Currency Size: 3 → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencies:changed:varnish",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Varnish changed",
+      "weight": 20,
+      "lines": [
+        "Currency Size: 3 → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:coins-plundered-from-robber-barons",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Coins plundered from Robber Barons changed",
+      "weight": 20,
+      "lines": [
+        "Is Pv E Fight: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:gallantry-points-during-the-battle-for-berimond-and-the-beri",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Gallantry points during the Battle for Berimond and the Berimond invasions changed",
+      "weight": 20,
+      "lines": [
+        "Is Pv E Fight: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:loot-from-storm-islands-fortresses",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Loot from Storm Islands fortresses changed",
+      "weight": 20,
+      "lines": [
+        "Is Pv E Fight: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "quests:changed:quest",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Quest changed",
+      "weight": 20,
+      "lines": [
+        "Hidden Battle Ground: none → 1",
+        "Hidden Battle Ground: early → 1",
+        "Hidden Battle Ground: late → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "resourceCamps:changed:resource-camp",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Resource camp changed",
+      "weight": 20,
+      "lines": [
+        "Level 70, Loot Pool Capacity: 400,000 → 1,000,000",
+        "Level 70, Loot Pool Currency Multiplier changed",
+        "Level 80, Loot Pool Capacity: 500,000 → 1,250,000",
+        "Level 80, Loot Pool Currency Multiplier changed",
+        "Level 90, Loot Pool Capacity: 600,000 → 1,500,000",
+        "Level 90, Loot Pool Currency Multiplier changed",
+        "Level 100, Loot Pool Capacity: 600,000 → 1,500,000",
+        "Level 100, Loot Pool Currency Multiplier changed",
+        "Level 110, Loot Pool Capacity: 600,000 → 1,500,000",
+        "Level 110, Loot Pool Currency Multiplier changed",
+        "Level 120, Loot Pool Capacity: 600,000 → 1,500,000",
+        "Level 120, Loot Pool Currency Multiplier changed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "trades:changed:trade",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Trade changed",
+      "weight": 20,
+      "lines": [
+        "Raw Jadeite: 100 → 480",
+        "Varnish: 60 → 320",
+        "Resource Consumed: 20 → 40",
+        "Raw Silk: 100 → 480"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tradingCamps:changed:trading-camp",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Trading camp changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Resource Limit: 45,000 → 90,000",
+        "Level 2, Resource Limit: 50,000 → 100,000",
+        "Level 3, Resource Limit: 55,000 → 110,000",
+        "Level 4, Resource Limit: 60,000 → 120,000",
+        "Level 5, Resource Limit: 65,000 → 130,000",
+        "Level 6, Resource Limit: 70,000 → 140,000"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "Capital Mapobject Special Wintertide Pyramid",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Capital_Mapobject_Special_WintertidePyramid/Capital_Mapobject_Special_WintertidePyramid--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Capital Mapobject Sunforge Beacon",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Capital_Mapobject_SunforgeBeacon/Capital_Mapobject_SunforgeBeacon--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Mapobject Special Sunforge Beacon",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Castles/Castle_Mapobject_Special_SunforgeBeacon/Castle_Mapobject_Special_SunforgeBeacon--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Mapobject Special Wintertide Pyramid",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Castles/Castle_Mapobject_Special_WintertidePyramid/Castle_Mapobject_Special_WintertidePyramid--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Cattle Farm Building jade Drillmaster",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Cattlefarm/CattleFarm_Building_jadeDrillmaster/CattleFarm_Building_jadeDrillmaster--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Fortress Raider",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_FortressRaider/ConstructionItem_FortressRaider--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Jade Drillmaster",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_JadeDrillmaster/ConstructionItem_JadeDrillmaster--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Jade Emperor Hall",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_JadeEmperorHall/ConstructionItem_JadeEmperorHall--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Jade Harvest Hall",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_JadeHarvestHall/ConstructionItem_JadeHarvestHall--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Statuette Warden",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_StatuetteWarden/ConstructionItem_StatuetteWarden--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Xmas Brewery",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_XmasBrewery/ConstructionItem_XmasBrewery--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Xmas Guardhouse",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_XmasGuardhouse/ConstructionItem_XmasGuardhouse--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Xmas Keep",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_XmasKeep/ConstructionItem_XmasKeep--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Xmas Mill",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_XmasMill/ConstructionItem_XmasMill--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Xmas Quarry",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_XmasQuarry/ConstructionItem_XmasQuarry--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Xmas Stonemason",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_XmasStonemason/ConstructionItem_XmasStonemason--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Festive Yeti",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedGreenFestiveYeti/Deco_Building_ExaltedGreenFestiveYeti--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Guardian Yeti",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedGreenGuardianYeti/Deco_Building_ExaltedGreenGuardianYeti--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Imperial Jade Pagoda",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedGreenImperialJadePagoda/Deco_Building_ExaltedGreenImperialJadePagoda--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Jade Caravanserai",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedGreenJadeCaravanserai/Deco_Building_ExaltedGreenJadeCaravanserai--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Jade Shrine",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedGreenJadeShrine/Deco_Building_ExaltedGreenJadeShrine--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Stone Bull",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedGreenStoneBull/Deco_Building_ExaltedGreenStoneBull--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Stone Owls",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedGreenStoneOwls/Deco_Building_ExaltedGreenStoneOwls--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Stone Wolf",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedGreenStoneWolf/Deco_Building_ExaltedGreenStoneWolf--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Festive Yeti",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedPurpleFestiveYeti/Deco_Building_ExaltedPurpleFestiveYeti--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Guardian Yeti",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedPurpleGuardianYeti/Deco_Building_ExaltedPurpleGuardianYeti--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Imperial Jade Pagoda",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedPurpleImperialJadePagoda/Deco_Building_ExaltedPurpleImperialJadePagoda--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Jade Caravanserai",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedPurpleJadeCaravanserai/Deco_Building_ExaltedPurpleJadeCaravanserai--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Jade Shrine",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedPurpleJadeShrine/Deco_Building_ExaltedPurpleJadeShrine--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Stone Bull",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedPurpleStoneBull/Deco_Building_ExaltedPurpleStoneBull--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Stone Wolf",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedPurpleStoneWolf/Deco_Building_ExaltedPurpleStoneWolf--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Festive Yeti",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedRedFestiveYeti/Deco_Building_ExaltedRedFestiveYeti--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Guardian Yeti",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedRedGuardianYeti/Deco_Building_ExaltedRedGuardianYeti--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Imperial Jade Pagoda",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedRedImperialJadePagoda/Deco_Building_ExaltedRedImperialJadePagoda--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Jade Caravanserai",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedRedJadeCaravanserai/Deco_Building_ExaltedRedJadeCaravanserai--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Jade Shrine",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/BtHJade/Deco_Building_ExaltedRedJadeShrine/Deco_Building_ExaltedRedJadeShrine--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Stone Bull",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedRedStoneBull/Deco_Building_ExaltedRedStoneBull--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Stone Wolf",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Xmas2026/Deco_Building_ExaltedRedStoneWolf/Deco_Building_ExaltedRedStoneWolf--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Event Starter Announcement Teaser 134",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/EventAnnouncement/TeaserImages/EventStarterAnnouncementTeaser_134/EventStarterAnnouncementTeaser_134--1795687681602.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Jade Idol1",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_JadeIdol1/Eventtool_Unit_JadeIdol1--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Jade Idol2",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_JadeIdol2/Eventtool_Unit_JadeIdol2--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Jade Idol3",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_JadeIdol3/Eventtool_Unit_JadeIdol3--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Jade Ladder1",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_JadeLadder1/Eventtool_Unit_JadeLadder1--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Jade Ladder2",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_JadeLadder2/Eventtool_Unit_JadeLadder2--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Jade Ladder3",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_JadeLadder3/Eventtool_Unit_JadeLadder3--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Jade Ram1",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_JadeRam1/Eventtool_Unit_JadeRam1--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Jade Ram2",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_JadeRam2/Eventtool_Unit_JadeRam2--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Jade Ram3",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_JadeRam3/Eventtool_Unit_JadeRam3--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Jade Shield1",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_JadeShield1/Eventtool_Unit_JadeShield1--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Jade Shield2",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_JadeShield2/Eventtool_Unit_JadeShield2--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Jade Shield3",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_JadeShield3/Eventtool_Unit_JadeShield3--1795687681602.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Jade War Banner1",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_JadeWarBanner1/Eventtool_Unit_JadeWarBanner1--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Jade War Banner2",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_JadeWarBanner2/Eventtool_Unit_JadeWarBanner2--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Jade War Banner3",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_JadeWarBanner3/Eventtool_Unit_JadeWarBanner3--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Farm Building jade Harvest Hall",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Farm/Farm_Building_jadeHarvestHall/Farm_Building_jadeHarvestHall--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Guardpost Building statuette Warden",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Guardpost/Guardpost_Building_statuetteWarden/Guardpost_Building_statuetteWarden--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Guardpost Building xmas Guardhouse",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Guardpost/Guardpost_Building_xmasGuardhouse/Guardpost_Building_xmasGuardhouse--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 575",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_575/Item_Gem_Unique_575--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 576",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_576/Item_Gem_Unique_576--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 577",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_577/Item_Gem_Unique_577--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 578",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_578/Item_Gem_Unique_578--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 579",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_579/Item_Gem_Unique_579--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 580",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_580/Item_Gem_Unique_580--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 581",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_581/Item_Gem_Unique_581--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 582",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_582/Item_Gem_Unique_582--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 583",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_583/Item_Gem_Unique_583--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 584",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_584/Item_Gem_Unique_584--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 585",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_585/Item_Gem_Unique_585--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Gem Unique 586",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_586/Item_Gem_Unique_586--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Keep Building xmas Keep",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Keep/Keep_Building_xmasKeep/Keep_Building_xmasKeep--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Legend Farm Building jade Harvest Hall",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/LegendFarm/LegendFarm_Building_jadeHarvestHall/LegendFarm_Building_jadeHarvestHall--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Legend Quarry Building xmas Quarry",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/LegendQuarry/LegendQuarry_Building_xmasQuarry/LegendQuarry_Building_xmasQuarry--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Metropol Mapobject Special Sunforge Beacon",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Metropol_Mapobject_Special_SunforgeBeacon/Metropol_Mapobject_Special_SunforgeBeacon--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Metropol Mapobject Special Wintertide Pyramid",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Metropol_Mapobject_Special_WintertidePyramid/Metropol_Mapobject_Special_WintertidePyramid--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Mill Building xmas Mill",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Mill/Mill_Building_xmasMill/Mill_Building_xmasMill--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Outpost Mapobject Special Sunforge Beacon",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Outposts/Outpost_Mapobject_Special_SunforgeBeacon/Outpost_Mapobject_Special_SunforgeBeacon--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Outpost Mapobject Special Wintertide Pyramid",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Outposts/Outpost_Mapobject_Special_WintertidePyramid/Outpost_Mapobject_Special_WintertidePyramid--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Pivate Prime Day Dynamic Dialog Teaser Image 53",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/PrivateOffer/CastlePrivatePrimeDayDynamicDialog/TeaserImages/PivatePrimeDayDynamicDialog_TeaserImage_53/PivatePrimeDayDynamicDialog_TeaserImage_53--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Pivate Prime Day Dynamic Dialog Teaser Image 54",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/PrivateOffer/CastlePrivatePrimeDayDynamicDialog/TeaserImages/PivatePrimeDayDynamicDialog_TeaserImage_54/PivatePrimeDayDynamicDialog_TeaserImage_54--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Quarry Building xmas Quarry",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Quarry/Quarry_Building_xmasQuarry/Quarry_Building_xmasQuarry--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Relic Beekeeper Building jade Emperor Hall",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/RelicBeekeeper/RelicBeekeeper_Building_jadeEmperorHall/RelicBeekeeper_Building_jadeEmperorHall--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Relic Brewery Building fortress Raider",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/RelicBrewery/RelicBrewery_Building_fortressRaider/RelicBrewery_Building_fortressRaider--1795528377332.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Relic Brewery Building xmas Brewery",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/RelicBrewery/RelicBrewery_Building_xmasBrewery/RelicBrewery_Building_xmasBrewery--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Skin Mapmovement Wintertide Chest Common",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Movements/Skins/Skin_Mapmovement_WintertideChest_Common/Skin_Mapmovement_WintertideChest_Common--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Skin Mapmovement Wintertide Chest Eiland",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Movements/Skins/Skin_Mapmovement_WintertideChest_Eiland/Skin_Mapmovement_WintertideChest_Eiland--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Stonemason Building xmas Stonemason",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Stonemason/Stonemason_Building_xmasStonemason/Stonemason_Building_xmasStonemason--1795697493149.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1631",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1631/Item_Unique_1631--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1631/Item_Unique_1631--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1632",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1632/Item_Unique_1632--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1632/Item_Unique_1632--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1633",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1633/Item_Unique_1633--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1633/Item_Unique_1633--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1634",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1634/Item_Unique_1634--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1634/Item_Unique_1634--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1635",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1635/Item_Unique_1635--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1635/Item_Unique_1635--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1636",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1636/Item_Unique_1636--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1636/Item_Unique_1636--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1637",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1637/Item_Unique_1637--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1637/Item_Unique_1637--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1638",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1638/Item_Unique_1638--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1638/Item_Unique_1638--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1639",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1639/Item_Unique_1639--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1639/Item_Unique_1639--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1640",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1640/Item_Unique_1640--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1640/Item_Unique_1640--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1641",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1641/Item_Unique_1641--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1641/Item_Unique_1641--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1642",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1642/Item_Unique_1642--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1642/Item_Unique_1642--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1643",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1643/Item_Unique_1643--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1643/Item_Unique_1643--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1644",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1644/Item_Unique_1644--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1644/Item_Unique_1644--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1645",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1645/Item_Unique_1645--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1645/Item_Unique_1645--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1646",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1646/Item_Unique_1646--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1646/Item_Unique_1646--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1647",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1647/Item_Unique_1647--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1647/Item_Unique_1647--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1650",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1650/Item_Unique_1650--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1650/Item_Unique_1650--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1651",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1651/Item_Unique_1651--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1651/Item_Unique_1651--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1652",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1652/Item_Unique_1652--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1652/Item_Unique_1652--1795449845241.png"
+    },
+    {
+      "name": "Item Unique 1653",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1653/Item_Unique_1653--1795697493149.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1653/Item_Unique_1653--1795449845241.png"
+    }
+  ],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

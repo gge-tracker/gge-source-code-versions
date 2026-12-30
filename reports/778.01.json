@@ -1,0 +1,245 @@
+{
+  "version": "778.01",
+  "previousVersion": "776.06",
+  "seenAt": "2026-07-07T09:00:15.000Z",
+  "builtAt": "2026-06-30",
+  "official": {
+    "dates": [
+      "2026-07-07"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 395,
+    "changed": 86,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "5 build items with new levels",
+    "points": [
+      {
+        "text": "5 build items with new levels. Jungle estate (level 4); Jungle defense workshop (level 4)",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "7 new build items. Pirate defense workshop (level 4); Pirate farm (level 4)",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "4 new decorations. Exalted Green Ox Oasis; Exalted Red Watermelon Swing",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "New chest reward pool: Summer Gacha 26 (July)",
+        "factIds": [
+          "chest:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "Shops with new offers: ARE Blacksmith Booster Tools (4 offers)",
+        "factIds": [
+          "shop:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "5 build items with new levels",
+      "weight": 80,
+      "lines": [
+        "Jungle estate (level 4)",
+        "Jungle defense workshop (level 4)",
+        "Jungle encampment (level 4)",
+        "Jungle hall of legends (level 4)",
+        "Kiwi king barracks (level 4)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "7 new build items",
+      "weight": 65,
+      "lines": [
+        "Pirate defense workshop (level 4)",
+        "Pirate farm (level 4)",
+        "Pirate keep (level 4)",
+        "Pirate honey gardens (level 4)",
+        "Pirate offensive workshop (level 4)",
+        "Pirate tavern (level 4)",
+        "Jungle keep (level 4)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "4 new decorations",
+      "weight": 65,
+      "lines": [
+        "Exalted Green Ox Oasis",
+        "Exalted Red Watermelon Swing",
+        "Exalted Purple Watermelon Swing",
+        "Exalted Green Watermelon Swing (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "New chest reward pool: Summer Gacha 26 (July)",
+      "weight": 60,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shops with new offers: ARE Blacksmith Booster Tools (4 offers)",
+      "weight": 45,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-green-pineapple-ride",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Exalted Green Pineapple Ride changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Deco Points: none → 4,450"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-green-pirate-water-slide",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Exalted Green Pirate Water Slide changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Deco Points: none → 4,450"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-purple-pineapple-ride",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Exalted Purple Pineapple Ride changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Deco Points: none → 4,450"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-purple-pirate-water-slide",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Exalted Purple Pirate Water Slide changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Deco Points: none → 4,450"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-red-pineapple-ride",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Exalted Red Pineapple Ride changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Deco Points: none → 4,450"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:master-rift-dominator-ladder",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Master Rift Dominator Ladder changed",
+      "weight": 20,
+      "lines": [
+        "Delete Tool After Battle: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:master-rift-dominator-ram",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Master Rift Dominator Ram changed",
+      "weight": 20,
+      "lines": [
+        "Delete Tool After Battle: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:raid-dominator-ladder",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Raid Dominator Ladder changed",
+      "weight": 20,
+      "lines": [
+        "Delete Tool After Battle: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:raid-dominator-ram",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Raid Dominator Ram changed",
+      "weight": 20,
+      "lines": [
+        "Delete Tool After Battle: none → 1"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "Castle Startscreen Background BG Promo",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/CastleStartscreenBackground_BG_Promo/CastleStartscreenBackground_BG_Promo--1782376876715.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Alliance Quest Teaser ARE",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceMobilizationEvent/AllianceQuestTeaser/AllianceQuestTeaser_ARE/AllianceQuestTeaser_ARE--1782295340431.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceMobilizationEvent/AllianceQuestTeaser/AllianceQuestTeaser_ARE/AllianceQuestTeaser_ARE--1781620033437.png"
+    }
+  ],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

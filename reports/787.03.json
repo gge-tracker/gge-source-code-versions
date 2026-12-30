@@ -1,0 +1,785 @@
+{
+  "version": "787.03",
+  "previousVersion": "786.03",
+  "seenAt": "2026-10-12T13:00:11.000Z",
+  "builtAt": "2026-10-07",
+  "official": {
+    "dates": [
+      "2026-10-12"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 3261,
+    "changed": 1216,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New general: Aeryn",
+    "points": [
+      {
+        "text": "New general: Aeryn",
+        "factIds": [
+          "general:new:137"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "New troop: Forlorn Sniper (level 10)",
+        "factIds": [
+          "unit:new:forlorn-sniper"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "New troop: Forsaken Protector (level 10)",
+        "factIds": [
+          "unit:new:forsaken-protector"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "14 build items with new levels. Spooky guardhouse (level 4); Witches' manor (level 4)",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "2 new currencies. Aeryn's Offering to Beatrice; Aeryn's general shard",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "12 new build items. Cursed Apiary (level 4); Cursed Drillground (level 4)",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "general:new:137",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New general: Aeryn",
+      "weight": 95,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:forlorn-sniper",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Forlorn Sniper (level 10)",
+      "weight": 85,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:forsaken-protector",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Forsaken Protector (level 10)",
+      "weight": 85,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "14 build items with new levels",
+      "weight": 80,
+      "lines": [
+        "Spooky guardhouse (level 4)",
+        "Witches' manor (level 4)",
+        "Transylvanian farmhouse (level 4)",
+        "Spooky Hunting Lodge (level 4)",
+        "Halloween Farmhouse (level 4)",
+        "Halloween Keep (level 4)",
+        "Halloween Stables (level 4)",
+        "Halloween Storage (level 4)",
+        "Halloween Guardhouse (level 4)",
+        "Halloween Bakery (level 4)",
+        "Halloween Estate (level 4)",
+        "Halloween Hunting Lodge (level 4)",
+        "Food production build item (levels 5 to 10)",
+        "Relic mead production build item (levels 5 to 10)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "2 new currencies",
+      "weight": 70,
+      "lines": [
+        "Aeryn's Offering to Beatrice",
+        "Aeryn's general shard"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "12 new build items",
+      "weight": 65,
+      "lines": [
+        "Cursed Apiary (level 4)",
+        "Cursed Drillground (level 4)",
+        "Cursed Encampment (level 4)",
+        "Cursed Flour Mill (level 4)",
+        "Cursed Sawmill (level 4)",
+        "Cursed Dwelling (level 4)",
+        "Haunted Sawmill (level 4)",
+        "Haunted Drillground (level 4)",
+        "Haunted Encampment (level 4)",
+        "Haunted Flour Mill (level 4)",
+        "Haunted Apiary (level 4)",
+        "Haunted Dwelling (level 4)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "14 new decorations",
+      "weight": 65,
+      "lines": [
+        "Exalted Green Halloween Cauldron",
+        "Exalted Red Halloween Cauldron",
+        "Exalted Purple Halloween Cauldron",
+        "Exalted Green Halloween Cemetery",
+        "Exalted Red Halloween Cemetery",
+        "Exalted Purple Halloween Cemetery",
+        "Exalted Green Halloween Mausoleum",
+        "Exalted Red Halloween Scarecrow Shrine",
+        "Exalted Purple Halloween Scarecrow Shrine",
+        "Exalted Green Halloween Scarecrow Shrine",
+        "Exalted Green Halloween Scarecrow Vigil",
+        "Exalted Green Halloween Scarecrow Effigy",
+        "Exalted Green Rocky horror",
+        "Death's fountain"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:fatal-flora-trap",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Fatal Flora Trap (levels 427 to 476)",
+      "weight": 60,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "2 new chest reward pools",
+      "weight": 60,
+      "lines": [
+        "Halloween Gacha 26 - Commander",
+        "Halloween Gacha 26 - Castellan"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:forlorn-ranger",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Forlorn ranger changed",
+      "weight": 55,
+      "lines": [
+        "Level 10, Allowed To Travel changed",
+        "Level 10, Recruitment Time: none → 1,824",
+        "Level 10, Coins: none → 512"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:forsaken-maiden",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Forsaken maiden changed",
+      "weight": 55,
+      "lines": [
+        "Level 10, Allowed To Travel changed",
+        "Level 10, Recruitment Time: none → 1,912",
+        "Level 10, Coins: none → 537"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:royal-coin-case",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Royal coin case changed",
+      "weight": 55,
+      "lines": [
+        "Allowed To Attack changed",
+        "Fame Bonus: none → 2",
+        "Khan Tablet Booster: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "castle-look:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "2 new castle looks",
+      "weight": 50,
+      "lines": [
+        "Forsaken Warlord Crest",
+        "Forsaken Warden Crest"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "weight": 45,
+      "lines": [
+        "Forsaken Warlord Crest",
+        "Forsaken Warden Crest"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "4 shops with new offers",
+      "weight": 45,
+      "lines": [
+        "Gacha Recycling (1 offer)",
+        "October Long-Term Point Event Shop - 2026 (81 offers)",
+        "November Long-Term Point Event Shop - 2026 (81 offers)",
+        "December Long-Term Point Event Shop - 2026 (81 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "5 other rewards changed",
+      "weight": 25,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:defense-workshop",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Defense workshop changed",
+      "weight": 20,
+      "lines": [
+        "Level 4, Burnable: none → 0"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:marketplace",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Marketplace changed",
+      "weight": 20,
+      "lines": [
+        "Level 9, Burnable: none → 0"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-storehouse",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic storehouse changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Burnable: none → 0",
+        "Level 2, Burnable: none → 0",
+        "Level 3, Burnable: none → 0",
+        "Level 4, Burnable: none → 0",
+        "Level 5, Burnable: none → 0"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:siege-workshop",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Siege workshop changed",
+      "weight": 20,
+      "lines": [
+        "Level 4, Burnable: none → 0"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:storehouse",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Storehouse changed",
+      "weight": 20,
+      "lines": [
+        "Level 8, Burnable: none → 0",
+        "Level 9, Burnable: none → 0"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "characters:changed:character",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Character changed",
+      "weight": 20,
+      "lines": [
+        "Tombolas changed"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "Capital Mapobject Special Forsaken Warden Crest",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Capital_Mapobject_Special_ForsakenWardenCrest/Capital_Mapobject_Special_ForsakenWardenCrest--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Mapobject Special Forsaken Warden Crest",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Castles/Castle_Mapobject_Special_ForsakenWardenCrest/Castle_Mapobject_Special_ForsakenWardenCrest--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Cursed Apiary",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_CursedApiary/ConstructionItem_CursedApiary--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Cursed Drillground",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_CursedDrillground/ConstructionItem_CursedDrillground--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Cursed Dwelling",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_CursedDwelling/ConstructionItem_CursedDwelling--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Cursed Encampment",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_CursedEncampment/ConstructionItem_CursedEncampment--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Cursed Flour Mill",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_CursedFlourMill/ConstructionItem_CursedFlourMill--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Cursed Sawmill",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_CursedSawmill/ConstructionItem_CursedSawmill--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Haunted Apiary",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_HauntedApiary/ConstructionItem_HauntedApiary--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Haunted Drillground",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_HauntedDrillground/ConstructionItem_HauntedDrillground--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Haunted Dwelling",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_HauntedDwelling/ConstructionItem_HauntedDwelling--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Haunted Encampment",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_HauntedEncampment/ConstructionItem_HauntedEncampment--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Haunted Flour Mill",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_HauntedFlourMill/ConstructionItem_HauntedFlourMill--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Construction Item Haunted Sawmill",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/ConstructionItems/ConstructionItem_HauntedSawmill/ConstructionItem_HauntedSawmill--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Deaths Fountain",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_DeathsFountain/Deco_Building_DeathsFountain--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Halloween Cauldron",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedGreenHalloweenCauldron/Deco_Building_ExaltedGreenHalloweenCauldron--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Halloween Cemetery",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedGreenHalloweenCemetery/Deco_Building_ExaltedGreenHalloweenCemetery--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Halloween Mausoleum",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedGreenHalloweenMausoleum/Deco_Building_ExaltedGreenHalloweenMausoleum--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Halloween Scarecrow Effigy",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedGreenHalloweenScarecrowEffigy/Deco_Building_ExaltedGreenHalloweenScarecrowEffigy--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Halloween Scarecrow Shrine",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedGreenHalloweenScarecrowShrine/Deco_Building_ExaltedGreenHalloweenScarecrowShrine--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Halloween Scarecrow Vigil",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedGreenHalloweenScarecrowVigil/Deco_Building_ExaltedGreenHalloweenScarecrowVigil--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Green Rocky Horror",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedGreenRockyHorror/Deco_Building_ExaltedGreenRockyHorror--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Halloween Cauldron",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedPurpleHalloweenCauldron/Deco_Building_ExaltedPurpleHalloweenCauldron--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Halloween Cemetery",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedPurpleHalloweenCemetery/Deco_Building_ExaltedPurpleHalloweenCemetery--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Halloween Mausoleum",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedPurpleHalloweenMausoleum/Deco_Building_ExaltedPurpleHalloweenMausoleum--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Halloween Scarecrow Shrine",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedPurpleHalloweenScarecrowShrine/Deco_Building_ExaltedPurpleHalloweenScarecrowShrine--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Purple Rocky Horror",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedPurpleRockyHorror/Deco_Building_ExaltedPurpleRockyHorror--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Halloween Cauldron",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedRedHalloweenCauldron/Deco_Building_ExaltedRedHalloweenCauldron--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Halloween Cemetery",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedRedHalloweenCemetery/Deco_Building_ExaltedRedHalloweenCemetery--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Halloween Mausoleum",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedRedHalloweenMausoleum/Deco_Building_ExaltedRedHalloweenMausoleum--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Halloween Scarecrow Shrine",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedRedHalloweenScarecrowShrine/Deco_Building_ExaltedRedHalloweenScarecrowShrine--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Exalted Red Rocky Horror",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Halloween2026/Deco_Building_ExaltedRedRockyHorror/Deco_Building_ExaltedRedRockyHorror--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Deco Building Pool Of Berimond Kings",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Deco/EffectDecos/Deco_Building_PoolOfBerimondKings/Deco_Building_PoolOfBerimondKings--1790165004197.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Drillground Building Cursed Drillground",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Drillground/Drillground_Building_CursedDrillground/Drillground_Building_CursedDrillground--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Drillground Building Haunted Drillground",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Drillground/Drillground_Building_HauntedDrillground/Drillground_Building_HauntedDrillground--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Dwelling Building Cursed Dwelling",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Dwelling/Dwelling_Building_CursedDwelling/Dwelling_Building_CursedDwelling--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Dwelling Building Haunted Dwelling",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Dwelling/Dwelling_Building_HauntedDwelling/Dwelling_Building_HauntedDwelling--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Berimond Anti Bundle T2",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_BerimondAntiBundleT2/Eventtool_Unit_BerimondAntiBundleT2--1790165004197.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Berimond Anti Bundle T3",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_BerimondAntiBundleT3/Eventtool_Unit_BerimondAntiBundleT3--1790165004197.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Berimond Anti Ladder T2",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_BerimondAntiLadderT2/Eventtool_Unit_BerimondAntiLadderT2--1790165004197.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Berimond Anti Ladder T3",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_BerimondAntiLadderT3/Eventtool_Unit_BerimondAntiLadderT3--1790165004197.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Berimond Anti Ram T2",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_BerimondAntiRamT2/Eventtool_Unit_BerimondAntiRamT2--1790165004197.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Berimond Anti Ram T3",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_BerimondAntiRamT3/Eventtool_Unit_BerimondAntiRamT3--1790165004197.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Berimond Anti Shields T2",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_BerimondAntiShieldsT2/Eventtool_Unit_BerimondAntiShieldsT2--1790165004197.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventtool Unit Berimond Anti Shields T3",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventtool/Eventtool_Unit_BerimondAntiShieldsT3/Eventtool_Unit_BerimondAntiShieldsT3--1790165004197.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventunit Unit Forlorn Sniper",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_ForlornSniper/Eventunit_Unit_ForlornSniper--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventunit Unit Forsaken Protector",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_ForsakenProtector/Eventunit_Unit_ForsakenProtector--1790934077127.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1591",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1591/Item_Unique_1591--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Item Unique 1592",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/Uniques/Item_Unique_1592/Item_Unique_1592--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Lumbermill Building Cursed Sawmill",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Lumbermill/Lumbermill_Building_CursedSawmill/Lumbermill_Building_CursedSawmill--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Lumbermill Building Haunted Sawmill",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Lumbermill/Lumbermill_Building_HauntedSawmill/Lumbermill_Building_HauntedSawmill--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Metropol Mapobject Special Forsaken Warden Crest",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/Metropol_Mapobject_Special_ForsakenWardenCrest/Metropol_Mapobject_Special_ForsakenWardenCrest--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Militarycamp Building Cursed Encampment",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Militarycamp/Militarycamp_Building_CursedEncampment/Militarycamp_Building_CursedEncampment--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Militarycamp Building Haunted Encampment",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Militarycamp/Militarycamp_Building_HauntedEncampment/Militarycamp_Building_HauntedEncampment--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Mill Building Cursed Flour Mill",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Mill/Mill_Building_CursedFlourMill/Mill_Building_CursedFlourMill--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Mill Building Haunted Flour Mill",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Mill/Mill_Building_HauntedFlourMill/Mill_Building_HauntedFlourMill--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Outpost Mapobject Special Forsaken Warden Crest",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Outposts/Outpost_Mapobject_Special_ForsakenWardenCrest/Outpost_Mapobject_Special_ForsakenWardenCrest--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Pdwelling Building Cursed Dwelling",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Pdwelling/Pdwelling_Building_CursedDwelling/Pdwelling_Building_CursedDwelling--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Pdwelling Building Haunted Dwelling",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/Pdwelling/Pdwelling_Building_HauntedDwelling/Pdwelling_Building_HauntedDwelling--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Pivate Prime Day Dynamic Dialog Teaser Image 51",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/PrivateOffer/CastlePrivatePrimeDayDynamicDialog/TeaserImages/PivatePrimeDayDynamicDialog_TeaserImage_51/PivatePrimeDayDynamicDialog_TeaserImage_51--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Quest Book ABG Kingdomteaser Jade Alliance Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Questbook/ABG_Teasers/QuestBook_ABG_Kingdomteaser_Jade_AllianceJade/QuestBook_ABG_Kingdomteaser_Jade_AllianceJade--1790082657689.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Relic Beekeeper Building Cursed Apiary",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/RelicBeekeeper/RelicBeekeeper_Building_CursedApiary/RelicBeekeeper_Building_CursedApiary--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Relic Beekeeper Building Haunted Apiary",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Building/RelicBeekeeper/RelicBeekeeper_Building_HauntedApiary/RelicBeekeeper_Building_HauntedApiary--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Skin Mapmovement Forsaken Warlord Crest Common",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Movements/Skins/Skin_Mapmovement_ForsakenWarlordCrest_Common/Skin_Mapmovement_ForsakenWarlordCrest_Common--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Skin Mapmovement Forsaken Warlord Crest Eiland",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Movements/Skins/Skin_Mapmovement_ForsakenWarlordCrest_Eiland/Skin_Mapmovement_ForsakenWarlordCrest_Eiland--1790687144976.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Alliance Raid Event Main Ext Aug26",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceRaidEvent/AllianceRaidEventMainExt_Aug26/AllianceRaidEventMainExt_Aug26--1789629975817.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Events/AllianceRaidEvent/AllianceRaidEventMainExt_Aug26/AllianceRaidEventMainExt_Aug26--1787313387789.png"
+    },
+    {
+      "name": "Btn Alliance Battleground Event Hub",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/StatusIcons/Btn_AllianceBattleground_Event_Hub/Btn_AllianceBattleground_Event_Hub--1791296308086.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/StatusIcons/Btn_AllianceBattleground_Event_Hub/Btn_AllianceBattleground_Event_Hub--1579175466347.png"
+    },
+    {
+      "name": "Castle Alliance Battle Ground Event Blue",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundEvent_Blue/CastleAllianceBattleGroundEvent_Blue--1791296308086.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundEvent_Blue/CastleAllianceBattleGroundEvent_Blue--1788964897000.png"
+    },
+    {
+      "name": "Castle Alliance Battle Ground Pre Build Castle Jade",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundPreBuildCastleJade/CastleAllianceBattleGroundPreBuildCastleJade--1789569247906.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundPreBuildCastleJade/CastleAllianceBattleGroundPreBuildCastleJade--1788797186257.png"
+    },
+    {
+      "name": "Castle Message Icons Alliance Battleground Jade",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Messages/MessageIcons/CastleMessageIconsAllianceBattlegroundJade/CastleMessageIconsAllianceBattlegroundJade--1791296308086.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Messages/MessageIcons/CastleMessageIconsAllianceBattlegroundJade/CastleMessageIconsAllianceBattlegroundJade--1788510004109.png"
+    }
+  ],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

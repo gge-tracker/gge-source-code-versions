@@ -1,0 +1,576 @@
+{
+  "version": "789.02",
+  "previousVersion": "788.03",
+  "seenAt": "2026-11-10T13:00:11.000Z",
+  "builtAt": "2026-11-09",
+  "official": {
+    "dates": [
+      "2026-11-10"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 2447,
+    "changed": 180,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "11 build items with new levels",
+    "points": [
+      {
+        "text": "11 build items with new levels. Luxury Dwelling (level 4); Luxury Greenhouse (level 4)",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "New equipment set: Astrolabe Bronze Set. 2 pieces: +1000 to troop capacity for final assault against NPC targets; 3 pieces: +125% coins plundered from Robber Barons",
+        "factIds": [
+          "set:new:1103"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "New equipment set: Astrolabe Silver Set. 2 pieces: +1250 to troop capacity for final assault against NPC targets; 3 pieces: +150% coins plundered from Robber Barons",
+        "factIds": [
+          "set:new:1104"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "18 new decorations. Exalted Green Luxurious Market; Exalted Green Waterfall Pavilion",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "New levels: Fatal Flora Trap (levels 477 to 501)",
+        "factIds": [
+          "building:new:fatal-flora-trap"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "text": "3 new chest reward pools. Black Friday Gacha 26 - PvE Commander; Black Friday Gacha 26 - PvP Commander",
+        "factIds": [
+          "chest:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "11 build items with new levels",
+      "weight": 80,
+      "lines": [
+        "Luxury Dwelling (level 4)",
+        "Luxury Greenhouse (level 4)",
+        "Luxury Hall of Legends (level 4)",
+        "Luxury Barracks (level 4)",
+        "Luxury Estate (level 4)",
+        "Luxury Bakery (level 4)",
+        "Luxury Stonemason (level 4)",
+        "Luxury Windmill (level 4)",
+        "Luxury Quarry (level 4)",
+        "Food production build item (levels 5 to 10)",
+        "Relic mead production build item (levels 5 to 10)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1103",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Astrolabe Bronze Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: +1000 to troop capacity for final assault against NPC targets",
+        "3 pieces: +125% coins plundered from Robber Barons",
+        "4 pieces: +150% gallantry points during the Battle for Berimond and the Berimond invasions",
+        "5 pieces: +1500% glory when attacking Alien and Bloodcrow camps",
+        "6 pieces: +150% Khan tablets earned when attacking NPC targets, +150% Samurai medals earned when attacking NPC targets",
+        "7 pieces: +125% loot from Storm Islands fortresses",
+        "8 pieces: -5% attack cooldown against kingdom NPC targets",
+        "9 pieces: +1 additional wave(s) against NPC targets"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1104",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Astrolabe Silver Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: +1250 to troop capacity for final assault against NPC targets",
+        "3 pieces: +150% coins plundered from Robber Barons",
+        "4 pieces: +200% gallantry points during the Battle for Berimond and the Berimond invasions",
+        "5 pieces: +2000% glory when attacking Alien and Bloodcrow camps",
+        "6 pieces: +200% Khan tablets earned when attacking NPC targets, +200% Samurai medals earned when attacking NPC targets",
+        "7 pieces: +150% loot from Storm Islands fortresses",
+        "8 pieces: -10% attack cooldown against kingdom NPC targets",
+        "9 pieces: +2 additional wave(s) against NPC targets"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1105",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Astrolabe Gold Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: +1500 to troop capacity for final assault against NPC targets",
+        "3 pieces: +175% coins plundered from Robber Barons",
+        "4 pieces: +350% gallantry points during the Battle for Berimond and the Berimond invasions",
+        "5 pieces: +3500% glory when attacking Alien and Bloodcrow camps",
+        "6 pieces: +350% Khan tablets earned when attacking NPC targets, +350% Samurai medals earned when attacking NPC targets",
+        "7 pieces: +175% loot from Storm Islands fortresses",
+        "8 pieces: -15% attack cooldown against kingdom NPC targets",
+        "9 pieces: +3 additional wave(s) against NPC targets"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "18 new decorations",
+      "weight": 65,
+      "lines": [
+        "Exalted Green Luxurious Market",
+        "Exalted Green Waterfall Pavilion",
+        "Exalted Red Luxurious Market",
+        "Exalted Red Waterfall Pavilion",
+        "Exalted Purple Luxurious Market",
+        "Exalted Purple Waterfall Pavilion",
+        "Exalted Green Shield Knight",
+        "Exalted Green Sword Knight",
+        "Exalted Red Shield Knight",
+        "Exalted Red Sword Knight",
+        "Exalted Purple Shield Knight",
+        "Exalted Purple Sword Knight",
+        "Exalted Green Knightly Feast Court",
+        "Exalted Red Fallen Colossus",
+        "Exalted Purple Fallen Colossus",
+        "Exalted Green Fallen Colossus (level 1)",
+        "Exalted Green Spring of elation",
+        "Fallen Colossus"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:fatal-flora-trap",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Fatal Flora Trap (levels 477 to 501)",
+      "weight": 60,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "3 new chest reward pools",
+      "weight": 60,
+      "lines": [
+        "Black Friday Gacha 26 - PvE Commander",
+        "Black Friday Gacha 26 - PvP Commander",
+        "Black Friday Gacha 26 - PvP Castellan"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-pool-of-the-berimond-kings",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Pool of the Berimond kings changed",
+      "weight": 55,
+      "lines": [
+        "Level 1, added +250% recruitment speed",
+        "Level 1, removed +250% recruitment speed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "23 new effects",
+      "weight": 55,
+      "lines": [
+        "Melee unit strength when attacking NPC targets",
+        "Range unit strength when attacking NPC targets",
+        "Wall protection of NPC targets",
+        "Gate protection of NPC targets",
+        "Enemy moat protection when attacking NPC targets",
+        "Army travel speed against NPC targets",
+        "Resources plundered when looting NPC targets",
+        "Flank unit limit when attacking NPC targets",
+        "Strength in courtyard of NPC targets",
+        "Unit limit on the front when attacking NPC targets",
+        "Combat strength when attacking NPC targets",
+        "Combat strength of units when attacking the front of NPC targets",
+        "Combat strength of units when attacking flanks of NPC targets",
+        "Get supported by … … in courtyard attack against NPC targets",
+        "Army return travel speed against NPC targets",
+        "Troop capacity for final assault against NPC targets",
+        "Additional wave(s) against NPC targets",
+        "… earned when attacking NPC targets",
+        "Attack cooldown against kingdom NPC targets",
+        "Glory when attacking Alien and Bloodcrow camps"
+      ],
+      "hiddenLines": 3
+    },
+    {
+      "id": "castle-look:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "3 new castle looks",
+      "weight": 50,
+      "lines": [
+        "Travelling Stall",
+        "Luxurious Market",
+        "Astrolabe Knight"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "6 new equipment pieces and gems",
+      "weight": 45,
+      "lines": [
+        "Travelling Stall",
+        "Luxurious Market",
+        "Luxury Banner",
+        "Luxury Stone",
+        "Astrolabe Knight",
+        "Astrolabe Lodestone"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shops with new offers: Gacha Recycling (1 offer)",
+      "weight": 45,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "104 other rewards changed",
+      "weight": 25,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:training-grounds",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Training grounds changed",
+      "weight": 20,
+      "lines": [
+        "Level 7, Stack Size: 150 → 200",
+        "Level 8, Stack Size: 190 → 320",
+        "Level 9, Stack Size: 230 → 500",
+        "Level 10, Stack Size: 255 → 800"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:bulk:canslotgem",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "48 equipments changed: Can Slot Gem",
+      "weight": 20,
+      "lines": [
+        "Stone shifter, Can Slot Gem: none → 0",
+        "Sundial of the Just, Can Slot Gem: none → 0",
+        "Horn of splendor, Can Slot Gem: none → 0",
+        "Kilt of freedom, Can Slot Gem: none → 0",
+        "Cloudmaker, Can Slot Gem: none → 0",
+        "Winter magic, Can Slot Gem: none → 0",
+        "Leprechaun mask, Can Slot Gem: none → 0",
+        "Rabbit's trinket, Can Slot Gem: none → 0",
+        "Wand of disguise, Can Slot Gem: none → 0",
+        "Sir Ducky, Can Slot Gem: none → 0",
+        "Summer elixir, Can Slot Gem: none → 0",
+        "Rosewood bud, Can Slot Gem: none → 0",
+        "Ringtail hat, Can Slot Gem: none → 0",
+        "Tropical gold, Can Slot Gem: none → 0",
+        "Melon seed, Can Slot Gem: none → 0",
+        "Cowbell of confusion, Can Slot Gem: none → 0",
+        "Sand of the end times, Can Slot Gem: none → 0",
+        "Demon scepter, Can Slot Gem: none → 0",
+        "Soul trap, Can Slot Gem: none → 0",
+        "Reinforced soul trap, Can Slot Gem: none → 0"
+      ],
+      "hiddenLines": 12
+    }
+  ],
+  "images": [
+    {
+      "name": "Castle Alliance Battle Ground Event End Blue",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundEventEnd_Blue/CastleAllianceBattleGroundEventEnd_Blue--1794233414340.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Battle Log Message Advanced NOV26",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Messages/CastleBattleLogMessageAdvanced_NOV26/CastleBattleLogMessageAdvanced_NOV26--1793273003443.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Detail View Jade Fortress",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/CastleDetailView/ABG_Maya/DetailView_JadeFortress/DetailView_JadeFortress--1793724233232.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 845",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_845/Effect_Icon_845--1794225870283.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 861",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_861/Effect_Icon_861--1794225870283.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 862",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_862/Effect_Icon_862--1794225870283.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 863",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_863/Effect_Icon_863--1794225870283.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 864",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_864/Effect_Icon_864--1794225870283.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 865",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_865/Effect_Icon_865--1794225870283.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 866",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_866/Effect_Icon_866--1794225870283.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 867",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_867/Effect_Icon_867--1794225870283.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 868",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_868/Effect_Icon_868--1794225870283.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 869",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_869/Effect_Icon_869--1794225870283.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 870",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_870/Effect_Icon_870--1794225870283.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 871",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_871/Effect_Icon_871--1794225870283.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventunit Unit Bt HGatherer",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BtHGatherer/Eventunit_Unit_BtHGatherer--1793273003443.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventunit Unit Bth NPCMelee Defender",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BthNPCMeleeDefender/Eventunit_Unit_BthNPCMeleeDefender--1793273003443.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Eventunit Unit Bth NPCRange Defender",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BthNPCRangeDefender/Eventunit_Unit_BthNPCRangeDefender--1793273003443.png",
+      "previousUrl": null
+    },
+    {
+      "name": "JADE Fortess Mapobject Flames",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/JADE_Fortess_Mapobject_Flames/JADE_Fortess_Mapobject_Flames--1793372066402.png",
+      "previousUrl": null
+    },
+    {
+      "name": "JADE Fortress Mapobject",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/JADE_Fortress_Mapobject/JADE_Fortress_Mapobject--1793635062170.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Jade Oasis Trade Report Ext",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/JadeOasisTradeReportExt/JadeOasisTradeReportExt--1793694420625.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Quest Book ABG Empty Questbook Teaser Jade",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Questbook/ABG_Teasers/QuestBook_ABG_EmptyQuestbook_Teaser_Jade/QuestBook_ABG_EmptyQuestbook_Teaser_Jade--1793980485400.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Quest Giver Big 217",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Characters/Big/QuestGiverBig_217/QuestGiverBig_217--1793980485400.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Quest Giver Big 218",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Characters/Big/QuestGiverBig_218/QuestGiverBig_218--1793980485400.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Quest Giver Small 217",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Characters/Small/QuestGiverSmall_217/QuestGiverSmall_217--1793980485400.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Quest Giver Small 218",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Characters/Small/QuestGiverSmall_218/QuestGiverSmall_218--1793980485400.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Alliance Battle Ground Event Blue",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundEvent_Blue/CastleAllianceBattleGroundEvent_Blue--1793810749567.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundEvent_Blue/CastleAllianceBattleGroundEvent_Blue--1792749465951.png"
+    },
+    {
+      "name": "Castle Crest Symbols",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Crest/CastleCrestSymbols/CastleCrestSymbols--1793790032006.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Crest/CastleCrestSymbols/CastleCrestSymbols--1759915990265.png"
+    },
+    {
+      "name": "Eventunit Unit Bt HGaterer",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BtHGaterer/Eventunit_Unit_BtHGaterer--1793203711077.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BtHGaterer/Eventunit_Unit_BtHGaterer--1792599504180.png"
+    },
+    {
+      "name": "Eventunit Unit Bth Melee Attacker",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BthMeleeAttacker/Eventunit_Unit_BthMeleeAttacker--1793203711077.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BthMeleeAttacker/Eventunit_Unit_BthMeleeAttacker--1792599504180.png"
+    },
+    {
+      "name": "Eventunit Unit Bth Melee Defender",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BthMeleeDefender/Eventunit_Unit_BthMeleeDefender--1793203711077.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BthMeleeDefender/Eventunit_Unit_BthMeleeDefender--1792600603566.png"
+    },
+    {
+      "name": "Eventunit Unit Bth Range Attacker",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BthRangeAttacker/Eventunit_Unit_BthRangeAttacker--1793203711077.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BthRangeAttacker/Eventunit_Unit_BthRangeAttacker--1792599504180.png"
+    },
+    {
+      "name": "Eventunit Unit Bth Range Defender",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BthRangeDefender/Eventunit_Unit_BthRangeDefender--1793203711077.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Units/Eventunit/Eventunit_Unit_BthRangeDefender/Eventunit_Unit_BthRangeDefender--1792600603566.png"
+    },
+    {
+      "name": "Item Gem Unique 528",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_528/Item_Gem_Unique_528--1793102709634.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Equipment/UniqueGems/Item_Gem_Unique_528/Item_Gem_Unique_528--1792585970701.png"
+    },
+    {
+      "name": "Jade Oasis Trade Ext",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/JadeOasisTradeExt/JadeOasisTradeExt--1793972179433.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/JadeOasisTradeExt/JadeOasisTradeExt--1792749465951.png"
+    },
+    {
+      "name": "Jade Oasis Trade Troop Selection Ext",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/JadeOasisTradeTroopSelectionExt/JadeOasisTradeTroopSelectionExt--1793972179433.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/JadeOasisTradeTroopSelectionExt/JadeOasisTradeTroopSelectionExt--1792510276769.png"
+    },
+    {
+      "name": "JADE Trader Mapobject",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/JADE_Trader_Mapobject/JADE_Trader_Mapobject--1793635062170.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/WorldmapObjects/Landmarks/JADE_Trader_Mapobject/JADE_Trader_Mapobject--1779279830404.png"
+    },
+    {
+      "name": "Kingdom Crests Symbols",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/KingdomOverview/KingdomCrestsSymbols/KingdomCrestsSymbols--1793980485400.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/KingdomOverview/KingdomCrestsSymbols/KingdomCrestsSymbols--1792498123506.png"
+    },
+    {
+      "name": "Quest Book ABG Kingdomteaser Jade Alliance Jade",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Questbook/ABG_Teasers/QuestBook_ABG_Kingdomteaser_Jade_AllianceJade/QuestBook_ABG_Kingdomteaser_Jade_AllianceJade--1793703483509.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/Questbook/ABG_Teasers/QuestBook_ABG_Kingdomteaser_Jade_AllianceJade/QuestBook_ABG_Kingdomteaser_Jade_AllianceJade--1790082657689.png"
+    },
+    {
+      "name": "Worldmap Assets Classic Jade",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/Events/WorldmapAssets_Classic_Jade/WorldmapAssets_Classic_Jade--1793884204580.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Worldmap/Events/WorldmapAssets_Classic_Jade/WorldmapAssets_Classic_Jade--1787815489315.png"
+    }
+  ],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

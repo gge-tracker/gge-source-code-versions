@@ -1,0 +1,952 @@
+{
+  "version": "790.01",
+  "previousVersion": "789.02",
+  "seenAt": "2026-11-17T13:00:15.000Z",
+  "builtAt": "2026-11-16",
+  "official": {
+    "dates": [
+      "2026-11-16"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 2264,
+    "changed": 324,
+    "removed": 0
+  },
+  "summary": {
+    "source": "ai",
+    "headline": "The Jade Desert arrives with new troops, equipment sets and its own chest",
+    "points": [
+      {
+        "text": "A new event, the Jade Guardian's Chest, appears in the files.",
+        "factIds": [
+          "event:new:139"
+        ],
+        "officialLine": "– Jade Guardian's Chest: a new themed gacha, opened with Jade Talismans, with its own reward pool for each phase.",
+        "officialStatus": "covered"
+      },
+      {
+        "text": "New troops with levels 1 to 10: Dune Carrier, Jade Blade Warrior, Jade Tip Archer, Silk Coat Guardian, Silk Veiled Marksman, Stone Archer and Stone Warrior.",
+        "factIds": [
+          "unit:new:dune-carrier",
+          "unit:new:jade-blade-warrior",
+          "unit:new:jade-tip-archer",
+          "unit:new:silk-coat-guardian",
+          "unit:new:silk-veiled-marksman",
+          "unit:new:stone-archer",
+          "unit:new:stone-warrior"
+        ],
+        "officialLine": null,
+        "officialStatus": "not-found"
+      },
+      {
+        "text": "12 new currencies appear, among them Ancient Jade Statuettes, Restored Jade Statuettes and Raw Jadeite.",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": "– Two kinds of statuettes: Ancient Jade Statuettes are kept in your castle and can be looted. Restored Jade Statuettes are safe and can never be taken. Your hideout protects Ancient Statuettes and Jade materials.",
+        "officialStatus": "covered"
+      },
+      {
+        "text": "5 relic build items get new levels in the files.",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "not-found"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:139",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Jade Guardian's Chest",
+      "weight": 100,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "odds:changed:black-friday-gacha-26-pvp-commander",
+      "area": "Chests",
+      "kind": "changed",
+      "title": "Chest odds changed: Black Friday Gacha 26 - PvP Commander",
+      "weight": 98,
+      "lines": [
+        "Added to the pool: Victorious Captain (pull 76)",
+        "Removed from the pool: Victorious Vanguard (pull 76)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:dune-carrier",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Dune Carrier (levels 1 to 10)",
+      "weight": 85,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:jade-blade-warrior",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Jade Blade Warrior (levels 1 to 10)",
+      "weight": 85,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:jade-tip-archer",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Jade Tip Archer (levels 1 to 10)",
+      "weight": 85,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:silk-coat-guardian",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Silk Coat Guardian (levels 1 to 10)",
+      "weight": 85,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:silk-veiled-marksman",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Silk Veiled Marksman (levels 1 to 10)",
+      "weight": 85,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:stone-archer",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Stone Archer (levels 1 to 10)",
+      "weight": 85,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:stone-warrior",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Stone Warrior (levels 1 to 10)",
+      "weight": 85,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "5 build items with new levels",
+      "weight": 80,
+      "lines": [
+        "Relic unit limit flanks attack build item (levels 31 to 60)",
+        "Relic unit limit front attack build item (levels 1 to 30)",
+        "Relic courtyard attack strength build item (levels 61 to 91)",
+        "Relic melee unit attack strength build item (levels 41 to 70)",
+        "Relic ranged unit attack strength build item (levels 31 to 60)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1106",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Conqueror Bronze Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: +2% courtyard attack strength in the Jade Desert",
+        "3 pieces: +5% courtyard attack strength in the Jade Desert",
+        "4 pieces: +10% ranged unit strength when attacking in the Jade Desert",
+        "5 pieces: +10% melee unit strength when attacking in the Jade Desert",
+        "6 pieces: +10% army loot capacity in the Jade Desert",
+        "7 pieces: +100% final assault troop capacity in the Jade Desert",
+        "8 pieces: +1 additional wave(s) in the Jade Desert",
+        "9 pieces: +5% Ancient Statuettes looted from castles and citadels"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1107",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Conqueror Silver Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: +5% courtyard attack strength in the Jade Desert",
+        "3 pieces: +7% courtyard attack strength in the Jade Desert",
+        "4 pieces: +20% ranged unit strength when attacking in the Jade Desert",
+        "5 pieces: +20% melee unit strength when attacking in the Jade Desert",
+        "6 pieces: +15% army loot capacity in the Jade Desert",
+        "7 pieces: +200% final assault troop capacity in the Jade Desert",
+        "8 pieces: +2 additional wave(s) in the Jade Desert",
+        "9 pieces: +7% Ancient Statuettes looted from castles and citadels"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1108",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Conqueror Gold Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: +7% courtyard attack strength in the Jade Desert",
+        "3 pieces: +10% courtyard attack strength in the Jade Desert",
+        "4 pieces: +30% ranged unit strength when attacking in the Jade Desert",
+        "5 pieces: +30% melee unit strength when attacking in the Jade Desert",
+        "6 pieces: +20% army loot capacity in the Jade Desert",
+        "7 pieces: +300% final assault troop capacity in the Jade Desert",
+        "8 pieces: +3 additional wave(s) in the Jade Desert",
+        "9 pieces: +10% Ancient Statuettes looted from castles and citadels"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1109",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Warden Bronze Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: +5% Refinery output in the Jade Desert",
+        "3 pieces: +5% recruitment speed in the Jade Desert",
+        "4 pieces: +10% melee defense strength in the Jade Desert",
+        "5 pieces: +10% ranged defense strength in the Jade Desert",
+        "6 pieces: +5% surviving defenders in the Jade Desert",
+        "7 pieces: +10% unit limit on the wall in the Jade Desert",
+        "8 pieces: -5% currencies lost to attackers in the Jade Desert",
+        "9 pieces: +10 secure storage capacity in the Jade Desert"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1110",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Warden Silver Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: +7% Refinery output in the Jade Desert",
+        "3 pieces: +7% recruitment speed in the Jade Desert",
+        "4 pieces: +20% melee defense strength in the Jade Desert",
+        "5 pieces: +20% ranged defense strength in the Jade Desert",
+        "6 pieces: +8% surviving defenders in the Jade Desert",
+        "7 pieces: +12% unit limit on the wall in the Jade Desert",
+        "8 pieces: -7% currencies lost to attackers in the Jade Desert",
+        "9 pieces: +15 secure storage capacity in the Jade Desert"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1111",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Warden Gold Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: +10% Refinery output in the Jade Desert",
+        "3 pieces: +10% recruitment speed in the Jade Desert",
+        "4 pieces: +30% melee defense strength in the Jade Desert",
+        "5 pieces: +30% ranged defense strength in the Jade Desert",
+        "6 pieces: +10% surviving defenders in the Jade Desert",
+        "7 pieces: +15% unit limit on the wall in the Jade Desert",
+        "8 pieces: -10% currencies lost to attackers in the Jade Desert",
+        "9 pieces: +20 secure storage capacity in the Jade Desert"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1112",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Fortress Breaker Bronze Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: +5% Varnish looted from palace fortresses, +5% Raw Silk looted from palace fortresses, +5% Raw Jadeite looted from palace fortresses",
+        "3 pieces: +10% army travel speed when attacking palace fortresses",
+        "4 pieces: -5% wall protection of palace fortresses",
+        "5 pieces: +5% melee attack strength against palace fortresses",
+        "6 pieces: +10% Varnish looted from palace fortresses, +10% Raw Silk looted from palace fortresses, +10% Raw Jadeite looted from palace fortresses",
+        "7 pieces: +10% courtyard attack strength against palace fortresses",
+        "8 pieces: -30% gate protection of palace fortresses",
+        "9 pieces: -30% wall protection of palace fortresses"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1113",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Fortress Breaker Silver Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: +10% Varnish looted from palace fortresses, +10% Raw Silk looted from palace fortresses, +10% Raw Jadeite looted from palace fortresses",
+        "3 pieces: +10% army travel speed when attacking palace fortresses",
+        "4 pieces: -5% wall protection of palace fortresses",
+        "5 pieces: +5% melee attack strength against palace fortresses",
+        "6 pieces: +15% Varnish looted from palace fortresses, +15% Raw Silk looted from palace fortresses, +15% Raw Jadeite looted from palace fortresses",
+        "7 pieces: +20% courtyard attack strength against palace fortresses",
+        "8 pieces: -50% gate protection of palace fortresses",
+        "9 pieces: -50% wall protection of palace fortresses"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1114",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Fortress Breaker Gold Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: +15% Varnish looted from palace fortresses, +15% Raw Silk looted from palace fortresses, +15% Raw Jadeite looted from palace fortresses",
+        "3 pieces: +10% army travel speed when attacking palace fortresses",
+        "4 pieces: -5% wall protection of palace fortresses",
+        "5 pieces: +5% melee attack strength against palace fortresses",
+        "6 pieces: +20% Varnish looted from palace fortresses, +20% Raw Silk looted from palace fortresses, +20% Raw Jadeite looted from palace fortresses",
+        "7 pieces: +40% courtyard attack strength against palace fortresses",
+        "8 pieces: -75% gate protection of palace fortresses",
+        "9 pieces: -75% wall protection of palace fortresses"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1115",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Caravaneer Bronze Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: +20% army travel speed for Oasis trades",
+        "4 pieces: +5% units returned from Oasis trades",
+        "5 pieces: +5% Restored Jade Statuette received from Oasis trades"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1116",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Caravaneer Silver Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: +25% army travel speed for Oasis trades",
+        "4 pieces: +10% units returned from Oasis trades",
+        "5 pieces: +10% Restored Jade Statuette received from Oasis trades"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1117",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Caravaneer Gold Set",
+      "weight": 75,
+      "lines": [
+        "2 pieces: +30% army travel speed for Oasis trades",
+        "4 pieces: +15% units returned from Oasis trades",
+        "5 pieces: +15% Restored Jade Statuette received from Oasis trades"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "12 new currencies",
+      "weight": 70,
+      "lines": [
+        "Ancient Jade Statuette",
+        "Restored Jade Statuette",
+        "Raw Jadeite",
+        "Jade Arrowheads",
+        "Jade Blades",
+        "Varnish",
+        "Raw Silk",
+        "Silk Veil",
+        "Silk Coat",
+        "Caravan Ingot",
+        "Jade Stones",
+        "Jade Talisman"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:138",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: The Jade Sentinel",
+      "weight": 70,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shield-maiden",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Shield-maiden (level 11)",
+      "weight": 70,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "3 new build items",
+      "weight": 65,
+      "lines": [
+        "Jade Drillmaster (level 4)",
+        "Fortress Raider (level 4)",
+        "Jade Emperor's Hall (level 4)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "10 new decorations",
+      "weight": 65,
+      "lines": [
+        "Decorative item (level 1)",
+        "Exalted Red Imperial Jade Pagoda",
+        "Exalted Green Imperial Jade Pagoda",
+        "Exalted Purple Imperial Jade Pagoda",
+        "Exalted Green Jade Caravanserai",
+        "Exalted Red Jade Caravanserai",
+        "Exalted Purple Jade Caravanserai",
+        "Exalted Green Jade Shrine",
+        "Exalted Red Jade Shrine",
+        "Exalted Purple Jade Shrine"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "2 new chest reward pools",
+      "weight": 60,
+      "lines": [
+        "Beyond the Horizon Jade Gacha 26 (Phase 1)",
+        "Beyond the Horizon Jade Gacha 26 (Phase 2)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "64 new effects",
+      "weight": 55,
+      "lines": [
+        "Mead units combat strength for defense units against Castle Lords",
+        "Units returned from Oasis trades",
+        "Army travel speed for Oasis trades",
+        "Army loot capacity for Oasis trades",
+        "… looted from palace fortresses",
+        "Ancient Statuettes looted from castles and citadels",
+        "Bt H Statuette Fortress Loot Protection",
+        "Bt H Defense Boost Yard",
+        "Bt H Amount Boost Wall",
+        "Bt H Recuitment Speed Boost All",
+        "Tool production speed in the Jade Desert",
+        "Enemy wall protection in the Jade Desert",
+        "Enemy gate protection in the Jade Desert",
+        "Enemy moat protection in the Jade Desert",
+        "Combat strength when attacking in the Jade Desert",
+        "Courtyard attack strength in the Jade Desert",
+        "Army travel speed in the Jade Desert",
+        "Later army detection in the Jade Desert",
+        "Bt H Attack Bonus Unit",
+        "Unit limit on the flanks in the Jade Desert"
+      ],
+      "hiddenLines": 44
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "3 shops with new offers",
+      "weight": 45,
+      "lines": [
+        "Beyond the Horizon Caravan Ingot Shop (9 offers)",
+        "Beyond the Horizon Ruby Shop (30 offers)",
+        "Beyond the Horizon BETA PACKAGE (41 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:battering-ram",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Battering ram",
+      "weight": 45,
+      "lines": [
+        "+0.15% Ancient Jade Statuette looted from palace fortresses"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:fire-trap",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Fire trap",
+      "weight": 45,
+      "lines": [
+        "Bonus Yard Defense Power: 32"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:mantlet",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Mantlet",
+      "weight": 45,
+      "lines": [
+        "+0.15% Ancient Jade Statuette looted from palace fortresses"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:scaling-ladder",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Scaling ladder",
+      "weight": 45,
+      "lines": [
+        "+0.15% Ancient Jade Statuette looted from palace fortresses"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:star-spangled-banner",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Star-spangled banner",
+      "weight": 45,
+      "lines": [
+        "+0.15% Ancient Jade Statuette looted from palace fortresses"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:war-horn",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: War horn",
+      "weight": 45,
+      "lines": [
+        "+20% Ancient Jade Statuette looted from palace fortresses"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:warwagon",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Warwagon (level 3)",
+      "weight": 45,
+      "lines": [
+        "+4 additional wave(s)",
+        "+6% combat strength when attacking"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:wooden-hoarding",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Wooden hoarding (level 10)",
+      "weight": 45,
+      "lines": [
+        "Bonus Wall Capacity: 44",
+        "Bonus Defence Power: 12"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:relic-courtyard-attack-strength-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic courtyard attack strength build item changed",
+      "weight": 20,
+      "lines": [
+        "Level 31, Gives Timber: 1,250 → 310",
+        "Level 31, Gives Straw: 940 → 235",
+        "Level 31, Gives Nails: 625 → 155",
+        "Level 31, Gives Glue: 315 → 75",
+        "Level 32, Gives Timber: 2,500 → 625",
+        "Level 32, Gives Straw: 1,880 → 470",
+        "Level 32, Gives Nails: 1,250 → 310",
+        "Level 32, Gives Glue: 630 → 155",
+        "Level 33, Gives Timber: 3,750 → 935",
+        "Level 33, Gives Straw: 2,820 → 705",
+        "Level 33, Gives Nails: 1,875 → 465",
+        "Level 33, Gives Glue: 945 → 235",
+        "Level 34, Gives Timber: 5,000 → 1,250",
+        "Level 34, Gives Straw: 3,760 → 940",
+        "Level 34, Gives Nails: 2,500 → 625",
+        "Level 34, Gives Glue: 1,260 → 315",
+        "Level 35, Gives Timber: 6,250 → 1,560",
+        "Level 35, Gives Straw: 4,700 → 1,175",
+        "Level 35, Gives Nails: 3,125 → 780",
+        "Level 35, Gives Glue: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-melee-unit-attack-strength-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic melee unit attack strength build item changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Gives Timber: 1,250 → 310",
+        "Level 1, Gives Straw: 940 → 235",
+        "Level 1, Gives Nails: 625 → 155",
+        "Level 1, Gives Glue: 315 → 75",
+        "Level 2, Gives Timber: 2,500 → 625",
+        "Level 2, Gives Straw: 1,880 → 470",
+        "Level 2, Gives Nails: 1,250 → 310",
+        "Level 2, Gives Glue: 630 → 155",
+        "Level 3, Gives Timber: 3,750 → 935",
+        "Level 3, Gives Straw: 2,820 → 705",
+        "Level 3, Gives Nails: 1,875 → 465",
+        "Level 3, Gives Glue: 945 → 235",
+        "Level 4, Gives Timber: 5,000 → 1,250",
+        "Level 4, Gives Straw: 3,760 → 940",
+        "Level 4, Gives Nails: 2,500 → 625",
+        "Level 4, Gives Glue: 1,260 → 315",
+        "Level 5, Gives Timber: 6,250 → 1,560",
+        "Level 5, Gives Straw: 4,700 → 1,175",
+        "Level 5, Gives Nails: 3,125 → 780",
+        "Level 5, Gives Glue: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-ranged-unit-attack-strength-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic ranged unit attack strength build item changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Gives Timber: 1,250 → 310",
+        "Level 1, Gives Straw: 940 → 235",
+        "Level 1, Gives Nails: 625 → 155",
+        "Level 1, Gives Glue: 315 → 75",
+        "Level 2, Gives Timber: 2,500 → 625",
+        "Level 2, Gives Straw: 1,880 → 470",
+        "Level 2, Gives Nails: 1,250 → 310",
+        "Level 2, Gives Glue: 630 → 155",
+        "Level 3, Gives Timber: 3,750 → 935",
+        "Level 3, Gives Straw: 2,820 → 705",
+        "Level 3, Gives Nails: 1,875 → 465",
+        "Level 3, Gives Glue: 945 → 235",
+        "Level 4, Gives Timber: 5,000 → 1,250",
+        "Level 4, Gives Straw: 3,760 → 940",
+        "Level 4, Gives Nails: 2,500 → 625",
+        "Level 4, Gives Glue: 1,260 → 315",
+        "Level 5, Gives Timber: 6,250 → 1,560",
+        "Level 5, Gives Straw: 4,700 → 1,175",
+        "Level 5, Gives Nails: 3,125 → 780",
+        "Level 5, Gives Glue: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-unit-limit-flanks-attack-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic unit limit flanks attack build item changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Gives Timber: 1,250 → 310",
+        "Level 1, Gives Straw: 940 → 235",
+        "Level 1, Gives Nails: 625 → 155",
+        "Level 1, Gives Glue: 315 → 75",
+        "Level 2, Gives Timber: 2,500 → 625",
+        "Level 2, Gives Straw: 1,880 → 470",
+        "Level 2, Gives Nails: 1,250 → 310",
+        "Level 2, Gives Glue: 630 → 155",
+        "Level 3, Gives Timber: 3,750 → 935",
+        "Level 3, Gives Straw: 2,820 → 705",
+        "Level 3, Gives Nails: 1,875 → 465",
+        "Level 3, Gives Glue: 945 → 235",
+        "Level 4, Gives Timber: 5,000 → 1,250",
+        "Level 4, Gives Straw: 3,760 → 940",
+        "Level 4, Gives Nails: 2,500 → 625",
+        "Level 4, Gives Glue: 1,260 → 315",
+        "Level 5, Gives Timber: 6,250 → 1,560",
+        "Level 5, Gives Straw: 4,700 → 1,175",
+        "Level 5, Gives Nails: 3,125 → 780",
+        "Level 5, Gives Glue: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "constructionItems:changed:relic-unit-limit-front-attack-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic unit limit front attack build item changed",
+      "weight": 20,
+      "lines": [
+        "Level 1, Gives Timber: 1,250 → 310",
+        "Level 1, Gives Straw: 940 → 235",
+        "Level 1, Gives Nails: 625 → 155",
+        "Level 1, Gives Glue: 315 → 75",
+        "Level 2, Gives Timber: 2,500 → 625",
+        "Level 2, Gives Straw: 1,880 → 470",
+        "Level 2, Gives Nails: 1,250 → 310",
+        "Level 2, Gives Glue: 630 → 155",
+        "Level 3, Gives Timber: 3,750 → 935",
+        "Level 3, Gives Straw: 2,820 → 705",
+        "Level 3, Gives Nails: 1,875 → 465",
+        "Level 3, Gives Glue: 945 → 235",
+        "Level 4, Gives Timber: 5,000 → 1,250",
+        "Level 4, Gives Straw: 3,760 → 940",
+        "Level 4, Gives Nails: 2,500 → 625",
+        "Level 4, Gives Glue: 1,260 → 315",
+        "Level 5, Gives Timber: 6,250 → 1,560",
+        "Level 5, Gives Straw: 4,700 → 1,175",
+        "Level 5, Gives Nails: 3,125 → 780",
+        "Level 5, Gives Glue: 1,575 → 390"
+      ],
+      "hiddenLines": 100
+    }
+  ],
+  "images": [
+    {
+      "name": "Alliance Crest Layout 20",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Crest/Alliance/AllianceCrestLayout_20/AllianceCrestLayout_20--1794397188640.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Alliance Crest Layout 20 simple",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Crest/Alliance/AllianceCrestLayout_20_simple/AllianceCrestLayout_20_simple--1794397188640.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Alliance Crest Layout 21",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Crest/Alliance/AllianceCrestLayout_21/AllianceCrestLayout_21--1794397188640.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Alliance Crest Layout 21 simple",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Crest/Alliance/AllianceCrestLayout_21_simple/AllianceCrestLayout_21_simple--1794397188640.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Alliance Crest Layout 22",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Crest/Alliance/AllianceCrestLayout_22/AllianceCrestLayout_22--1794397188640.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Alliance Crest Layout 22 simple",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Crest/Alliance/AllianceCrestLayout_22_simple/AllianceCrestLayout_22_simple--1794397188640.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Btn Jade Gacha",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/StatusIcons/Btn_JadeGacha/Btn_JadeGacha--1794397188640.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Castle Message Icons Jade Gacha",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/SeasonGacha/JadeGacha/CastleMessageIconsJadeGacha/CastleMessageIconsJadeGacha--1794397188640.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Collectable Currency Jade Gacha Token",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_JadeGachaToken/Collectable_Currency_JadeGachaToken--1794397188640.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Collectable Currency Jade Gacha Token Drop Shadow",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_JadeGachaToken_DropShadow/Collectable_Currency_JadeGachaToken_DropShadow--1794397188640.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Collectable Currency Jade Stone",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_JadeStone/Collectable_Currency_JadeStone--1794397188640.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 800",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_800/Effect_Icon_800--1794497925196.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 803",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_803/Effect_Icon_803--1794497925196.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 808",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_808/Effect_Icon_808--1794497925196.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 809",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_809/Effect_Icon_809--1794497925196.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 810",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_810/Effect_Icon_810--1794497925196.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Effect Icon 872",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Effects/Effect_Icon_872/Effect_Icon_872--1794239923423.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Event End Teaser 139",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/DistrictGatcha/EventEndTeaser/EventEndTeaser_139/EventEndTeaser_139--1794397188640.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Event Starter Announcement Teaser 139",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/EventAnnouncement/TeaserImages/EventStarterAnnouncementTeaser_139/EventStarterAnnouncementTeaser_139--1794397188640.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Gacha Event Main Animation Active Jade Gacha",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/SeasonGacha/JadeGacha/GachaEventMain_Animation_Active_JadeGacha/GachaEventMain_Animation_Active_JadeGacha--1794399358362.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Gacha Event Main Animation Idle Jade Gacha",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/SeasonGacha/JadeGacha/GachaEventMain_Animation_Idle_JadeGacha/GachaEventMain_Animation_Idle_JadeGacha--1794399358362.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Gacha Event Main Elements Jade Gacha",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/SeasonGacha/JadeGacha/GachaEventMain_Elements_JadeGacha/GachaEventMain_Elements_JadeGacha--1794399358362.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Icon Beta Test Server Banner",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/StatusIcons/Icon_BetaTestServerBanner/Icon_BetaTestServerBanner--1794576745427.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Pivate Prime Day Dynamic Dialog Teaser Image 52",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/PrivateOffer/CastlePrivatePrimeDayDynamicDialog/TeaserImages/PivatePrimeDayDynamicDialog_TeaserImage_52/PivatePrimeDayDynamicDialog_TeaserImage_52--1794397188640.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Rewards Animation Jade Gacha",
+      "kind": "new",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/SeasonGacha/JadeGacha/Rewards_Animation_JadeGacha/Rewards_Animation_JadeGacha--1794397188640.png",
+      "previousUrl": null
+    },
+    {
+      "name": "Btn Alliance Battleground Event Hub",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/StatusIcons/Btn_AllianceBattleground_Event_Hub/Btn_AllianceBattleground_Event_Hub--1794235489609.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/StatusIcons/Btn_AllianceBattleground_Event_Hub/Btn_AllianceBattleground_Event_Hub--1791296308086.png"
+    },
+    {
+      "name": "Castle Alliance Battle Ground Event 3 0",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundEvent_3_0/CastleAllianceBattleGroundEvent_3_0--1794239923423.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundEvent_3_0/CastleAllianceBattleGroundEvent_3_0--1603274148194.png"
+    },
+    {
+      "name": "Castle Alliance Battle Ground Event Blue",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundEvent_Blue/CastleAllianceBattleGroundEvent_Blue--1794577900778.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundEvent_Blue/CastleAllianceBattleGroundEvent_Blue--1793810749567.png"
+    },
+    {
+      "name": "Castle Alliance Battle Ground Pre Build Castle Jade",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundPreBuildCastleJade/CastleAllianceBattleGroundPreBuildCastleJade--1794409756437.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundPreBuildCastleJade/CastleAllianceBattleGroundPreBuildCastleJade--1792601551587.png"
+    },
+    {
+      "name": "Castle Alliance Battle Ground Starter Jade",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundStarter_Jade/CastleAllianceBattleGroundStarter_Jade--1794235489609.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Dialogs/AllianceBattleGrounds/CastleAllianceBattleGroundStarter_Jade/CastleAllianceBattleGroundStarter_Jade--1788510004109.png"
+    },
+    {
+      "name": "Collectable Currency Ancient Jade Statuette",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_AncientJadeStatuette/Collectable_Currency_AncientJadeStatuette--1794235489609.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_AncientJadeStatuette/Collectable_Currency_AncientJadeStatuette--1791464590995.png"
+    },
+    {
+      "name": "Collectable Currency Jade Arrowheads",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_JadeArrowheads/Collectable_Currency_JadeArrowheads--1794235489609.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_JadeArrowheads/Collectable_Currency_JadeArrowheads--1791819495818.png"
+    },
+    {
+      "name": "Collectable Currency Jade Blades",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_JadeBlades/Collectable_Currency_JadeBlades--1794235489609.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_JadeBlades/Collectable_Currency_JadeBlades--1791819495818.png"
+    },
+    {
+      "name": "Collectable Currency Raw Jadeite",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_RawJadeite/Collectable_Currency_RawJadeite--1794235489609.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_RawJadeite/Collectable_Currency_RawJadeite--1791381950662.png"
+    },
+    {
+      "name": "Collectable Currency Restored Jade Statuette",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_RestoredJadeStatuette/Collectable_Currency_RestoredJadeStatuette--1794235489609.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_RestoredJadeStatuette/Collectable_Currency_RestoredJadeStatuette--1791464590995.png"
+    },
+    {
+      "name": "Collectable Currency Silk Veil",
+      "kind": "changed",
+      "url": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_SilkVeil/Collectable_Currency_SilkVeil--1794235489609.png",
+      "previousUrl": "https://empire-html5.goodgamestudios.com/default/assets/itemassets/Collectables/Collectable_Currency_SilkVeil/Collectable_Currency_SilkVeil--1791819495818.png"
+    }
+  ],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}
