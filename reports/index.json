@@ -723,20 +723,22 @@
       "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
     },
     "areNotesChecked": true,
-    "isNotable": false,
+    "isNotable": true,
     "counts": {
       "added": 151,
       "changed": 572,
       "removed": 4533
     },
-    "headline": "Event taken out of the files: Rift Tournament",
+    "headline": "Event reworked: Rift Tournament, now part of Rift Raid",
     "factCount": 11,
     "imageCount": 40,
     "cover": {
       "background": null,
-      "figure": null
+      "figure": "collectablecurrencyriftquestticket"
     },
-    "previews": [],
+    "previews": [
+      "collectablecurrencyriftquestticket"
+    ],
     "keywords": [
       "Rift Tournament"
     ]

@@ -10,7 +10,7 @@
     "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
   },
   "areNotesChecked": true,
-  "isNotable": false,
+  "isNotable": true,
   "counts": {
     "added": 151,
     "changed": 572,
@@ -18,13 +18,13 @@
   },
   "summary": {
     "source": "rules",
-    "headline": "Event taken out of the files: Rift Tournament",
+    "headline": "Event reworked: Rift Tournament, now part of Rift Raid",
     "points": [
       {
         "title": "Rift Tournament",
         "text": "",
         "factIds": [
-          "event:removed:137"
+          "event:reworked:137"
         ],
         "officialLine": null,
         "officialStatus": "unchecked"
@@ -33,17 +33,17 @@
   },
   "facts": [
     {
-      "id": "event:removed:137",
+      "id": "event:reworked:137",
       "area": "Events",
-      "kind": "removed",
-      "title": "Event taken out of the files: Rift Tournament",
+      "kind": "changed",
+      "title": "Event reworked: Rift Tournament, now part of Rift Raid",
       "name": "Rift Tournament",
-      "weight": 72,
+      "weight": 80,
       "isMinor": false,
-      "art": null,
+      "art": "collectablecurrencyriftquestticket",
       "view": {
         "type": "event",
-        "text": null,
+        "text": "Its divisions and alliance ranking continue in Rift Raid, and its quests are gone.",
         "stats": [
           {
             "label": "Open from level",
@@ -52,7 +52,9 @@
         ]
       },
       "about": null,
-      "lines": [],
+      "lines": [
+        "Its divisions and alliance ranking continue in Rift Raid, and its quests are gone."
+      ],
       "hiddenLines": 0
     },
     {
@@ -496,7 +498,7 @@
   ],
   "cover": {
     "background": null,
-    "figure": null
+    "figure": "collectablecurrencyriftquestticket"
   },
   "showcase": [],
   "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
