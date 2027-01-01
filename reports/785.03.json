@@ -61,15 +61,15 @@
       "id": "packages:removed",
       "area": "Shops",
       "kind": "removed",
-      "title": "1 package removed",
-      "name": "1 package removed",
+      "title": "1 shop offer removed",
+      "name": "1 shop offer removed",
       "weight": 55,
       "isMinor": true,
       "art": null,
       "view": null,
       "about": null,
       "lines": [
-        "ARME Questboard QuestTry Purchase"
+        "Rift Tournament, Rift Quest Ticket"
       ],
       "hiddenLines": 0
     },
@@ -99,28 +99,28 @@
       "view": null,
       "about": null,
       "lines": [
-        "Level 1, Reward numbers: 20,355 → 9,402",
+        "Level 1, Rewards: no more 2 Rift Quest Ticket",
         "Level 1, Points needed for the boss rewards: 300 → 5",
-        "Level 2, Reward numbers: 20,356 → 9,403",
+        "Level 2, Rewards: no more 2 Rift Quest Ticket",
         "Level 2, Points needed for the boss rewards: 700 → 15",
-        "Level 3, Reward numbers: 20,357 → 9,404",
+        "Level 3, Rewards: no more 2 Rift Quest Ticket",
         "Level 3, Points needed for the boss rewards: 1,100 → 60",
-        "Level 4, Reward numbers: 20,358 → 9,405",
+        "Level 4, Rewards: no more 2 Rift Quest Ticket",
         "Level 4, Points needed for the boss rewards: 1,500 → 140",
-        "Level 5, Reward numbers: 20,359 → 9,406",
+        "Level 5, Rewards: 35 Ashira's Offering to Ulrich, 2 Rift Quest Ticket → 50 Ashira's Offering to Ulrich",
         "Level 5, Points needed for the boss rewards: 1,900 → 220",
-        "Level 6, Reward numbers: 20,360 → 9,407",
+        "Level 6, Rewards: no more 2 Rift Quest Ticket",
         "Level 6, Points needed for the boss rewards: 2,300 → 330",
-        "Level 7, Reward numbers: 20,361 → 9,408",
+        "Level 7, Rewards: 55 Plaster, 2 Rift Quest Ticket → 80 Plaster",
         "Level 7, Points needed for the boss rewards: 2,700 → 450",
-        "Level 8, Reward numbers: 20,362 → 9,409",
+        "Level 8, Rewards: 40 Ashira's Offering to Ulrich, 2 Rift Quest Ticket → 55 Ashira's Offering to Ulrich",
         "Level 8, Points needed for the boss rewards: 3,100 → 590",
-        "Level 9, Reward numbers: 20,363 → 9,410",
+        "Level 9, Rewards: no more 2 Rift Quest Ticket",
         "Level 9, Points needed for the boss rewards: 3,500 → 850",
-        "Level 10, Reward numbers: 20,364 → 9,411",
+        "Level 10, Rewards: no more 2 Rift Quest Ticket",
         "Level 10, Points needed for the boss rewards: 3,900 → 1,030"
       ],
-      "hiddenLines": 98
+      "hiddenLines": 66
     },
     {
       "id": "raidBossStages:changed:rift-raid-boss-stages",
@@ -168,9 +168,7 @@
       "art": null,
       "view": null,
       "about": null,
-      "lines": [
-        "Alliance quest, other entries remain"
-      ],
+      "lines": [],
       "hiddenLines": 0
     },
     {
@@ -193,40 +191,36 @@
       "id": "currencyClearCompensations:removed",
       "area": "Technical changes",
       "kind": "removed",
-      "title": "5 currency clear compensations removed",
-      "name": "5 currency clear compensations removed",
+      "title": "5 compensations for leftover currency removed",
+      "name": "5 compensations for leftover currency removed",
       "weight": 15,
       "isMinor": true,
       "art": null,
       "view": null,
       "about": null,
-      "lines": [
-        "Currency clear compensation, other entries remain"
-      ],
+      "lines": [],
       "hiddenLines": 0
     },
     {
       "id": "currencyHiddenLists:removed",
       "area": "Technical changes",
       "kind": "removed",
-      "title": "1 currency hidden list removed",
-      "name": "1 currency hidden list removed",
+      "title": "1 currency hidden from players removed",
+      "name": "1 currency hidden from players removed",
       "weight": 15,
       "isMinor": true,
       "art": null,
       "view": null,
       "about": null,
-      "lines": [
-        "Currency hidden list, other entries remain"
-      ],
+      "lines": [],
       "hiddenLines": 0
     },
     {
       "id": "leaguetypeevents:removed",
       "area": "Technical changes",
       "kind": "removed",
-      "title": "12 leaguetypeevents removed",
-      "name": "12 leaguetypeevents removed",
+      "title": "12 event point reward lists removed",
+      "name": "12 event point reward lists removed",
       "weight": 15,
       "isMinor": true,
       "art": null,
@@ -248,9 +242,7 @@
       "art": null,
       "view": null,
       "about": null,
-      "lines": [
-        "Quest, other entries remain"
-      ],
+      "lines": [],
       "hiddenLines": 0
     }
   ],

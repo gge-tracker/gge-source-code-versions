@@ -150,7 +150,7 @@
       "removed": 0
     },
     "headline": "Jade Desert: bigger storage, faster Siege Marshals and new relic levels",
-    "factCount": 34,
+    "factCount": 33,
     "imageCount": 107,
     "cover": {
       "background": null,
@@ -762,7 +762,7 @@
       "changed": 1220,
       "removed": 0
     },
-    "headline": "New event: Raidboss Shop Event",
+    "headline": "New event: Rift Raid shop",
     "factCount": 28,
     "imageCount": 76,
     "cover": {
@@ -778,7 +778,7 @@
       "itemunique379"
     ],
     "keywords": [
-      "Raidboss Shop Event",
+      "Rift Raid shop",
       "Build items with new levels",
       "Anniversary Hall of Legends",
       "Food production build item",
@@ -827,22 +827,22 @@
       "Blade of the Eastern Raiders",
       "Toortsog of the Eastern Raiders",
       "Tablet of the Warlord",
-      "9 piece ARE set Nomad",
+      "9 piece Rift Raid set Nomad",
       "Muramasa dou",
       "Sai of Yoshiro",
       "Ornamental Kabuto of the Muramasa",
       "Face of Okami",
-      "9 piece ARE set Samurai",
+      "9 piece Rift Raid set Samurai",
       "Breastplate of the Golden Lion",
       "Blade of Gerbrandt",
       "Helmet of the Golden Lion",
       "Crown of the wilderness",
-      "9 piece ARE set Berimond",
+      "9 piece Rift Raid set Berimond",
       "Blood gilded breastplate",
       "Crow mace",
       "Blood winged galea",
       "Talon of fate",
-      "9 piece ARE set Glory",
+      "9 piece Rift Raid set Glory",
       "Festive Chest",
       "Festive Cake"
     ]
@@ -1230,7 +1230,7 @@
       "removed": 0
     },
     "headline": "New troop: Cinder-Drake Archer",
-    "factCount": 43,
+    "factCount": 42,
     "imageCount": 16,
     "cover": {
       "background": null,
@@ -1256,9 +1256,9 @@
       "Equipment of the Dragon Vanquisher",
       "New currency",
       "Rift Shard",
-      "RaidBoss3Full",
-      "RaidBoss3Mid",
-      "RaidBoss3Low",
+      "Legendary Dragon (full health)",
+      "Legendary Dragon (half health)",
+      "Legendary Dragon (low health)",
       "Bronze Magmatic Chrono-Vial (All Sides)",
       "Bronze Magmatic Chrono-Vial (Gate)",
       "Bronze Magmatic Chrono-Vial (Left)",

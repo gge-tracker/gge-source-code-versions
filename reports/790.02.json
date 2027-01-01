@@ -386,19 +386,19 @@
       "id": "constructionItems:removed",
       "area": "Build items",
       "kind": "removed",
-      "title": "151 construction items removed",
-      "name": "151 construction items removed",
+      "title": "151 build items removed",
+      "name": "151 build items removed",
       "weight": 55,
       "isMinor": true,
       "art": null,
       "view": null,
       "about": null,
       "lines": [
-        "Relic unit limit flanks attack build item (levels 31 to 60), other entries remain",
-        "Relic unit limit front attack build item (levels 1 to 30), other entries remain",
-        "Relic courtyard attack strength build item (levels 61 to 91), other entries remain",
-        "Relic melee unit attack strength build item (levels 41 to 70), other entries remain",
-        "Relic ranged unit attack strength build item (levels 31 to 60), other entries remain"
+        "Relic unit limit flanks attack build item (levels 31 to 60), others stay",
+        "Relic unit limit front attack build item (levels 1 to 30), others stay",
+        "Relic courtyard attack strength build item (levels 61 to 91), others stay",
+        "Relic melee unit attack strength build item (levels 41 to 70), others stay",
+        "Relic ranged unit attack strength build item (levels 31 to 60), others stay"
       ],
       "hiddenLines": 0
     }

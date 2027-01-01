@@ -21,15 +21,15 @@
       "id": "leaguetypeevents:removed",
       "area": "Technical changes",
       "kind": "removed",
-      "title": "1 leaguetypeevent removed",
-      "name": "1 leaguetypeevent removed",
+      "title": "1 event point reward list removed",
+      "name": "1 event point reward list removed",
       "weight": 15,
       "isMinor": true,
       "art": null,
       "view": null,
       "about": null,
       "lines": [
-        "Rift Raid point rewards, other entries remain"
+        "Rift Raid point rewards, others stay"
       ],
       "hiddenLines": 0
     }

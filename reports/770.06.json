@@ -66,7 +66,7 @@
         "officialStatus": "unchecked"
       },
       {
-        "title": "RaidBoss3Full",
+        "title": "Legendary Dragon (full health)",
         "text": "",
         "factIds": [
           "general:new:134"
@@ -442,7 +442,7 @@
             "text": null
           },
           {
-            "name": "9 piece ARE set - Legendary Dragon 1",
+            "name": "9 piece Rift Raid set - Legendary Dragon 1",
             "art": null,
             "lead": "+1 additional wave(s) in the Rift Raid Event",
             "effects": [
@@ -697,7 +697,7 @@
             "text": null
           },
           {
-            "name": "9 piece ARE set - Legendary Dragon 2",
+            "name": "9 piece Rift Raid set - Legendary Dragon 2",
             "art": null,
             "lead": "+2 additional wave(s) in the Rift Raid Event",
             "effects": [
@@ -952,7 +952,7 @@
             "text": null
           },
           {
-            "name": "9 piece ARE set - Legendary Dragon 3",
+            "name": "9 piece Rift Raid set - Legendary Dragon 3",
             "art": null,
             "lead": "+3 additional wave(s) in the Rift Raid Event",
             "effects": [
@@ -1135,8 +1135,8 @@
       "id": "general:new:134",
       "area": "Generals",
       "kind": "new",
-      "title": "New enemy general: RaidBoss3Full",
-      "name": "RaidBoss3Full",
+      "title": "New enemy general: Legendary Dragon (full health)",
+      "name": "Legendary Dragon (full health)",
       "weight": 70,
       "isMinor": false,
       "art": "generalportrait134",
@@ -1163,8 +1163,8 @@
       "id": "general:new:135",
       "area": "Generals",
       "kind": "new",
-      "title": "New enemy general: RaidBoss3Mid",
-      "name": "RaidBoss3Mid",
+      "title": "New enemy general: Legendary Dragon (half health)",
+      "name": "Legendary Dragon (half health)",
       "weight": 70,
       "isMinor": false,
       "art": "generalportrait135",
@@ -1191,8 +1191,8 @@
       "id": "general:new:136",
       "area": "Generals",
       "kind": "new",
-      "title": "New enemy general: RaidBoss3Low",
-      "name": "RaidBoss3Low",
+      "title": "New enemy general: Legendary Dragon (low health)",
+      "name": "Legendary Dragon (low health)",
       "weight": 70,
       "isMinor": false,
       "art": "generalportrait136",
@@ -1953,10 +1953,10 @@
         "Defense strength for melee defense units in the courtyard when attacking …",
         "Defense strength for ranged defense units in the courtyard when attacking …",
         "Instantly kills … … units from the enemy reserve.",
-        "Seconds to left wall regeneration cooldown after breaching ….",
-        "Seconds to gate regeneration cooldown after breaching ….",
-        "Seconds to right wall regeneration cooldown after breaching ….",
-        "Seconds to all flanks regeneration cooldown after breaching …."
+        "Seconds to left wall regeneration cooldown",
+        "Seconds to gate regeneration cooldown",
+        "Seconds to right wall regeneration cooldown",
+        "Seconds to all flanks regeneration cooldown"
       ],
       "hiddenLines": 0
     },
@@ -1972,9 +1972,9 @@
       "view": null,
       "about": null,
       "lines": [
-        "ARE Blacksmith - Rift Coin Package (8 offers)",
-        "ARE Blacksmith - Ruby Package (16 offers)",
-        "ARE Blacksmith - RiftShard Package (45 offers)"
+        "Master Blacksmith, Rift Coin offers (8 offers)",
+        "Master Blacksmith, Rift Raid ruby offers (16 offers)",
+        "Master Blacksmith, Rift Shard offers (45 offers)"
       ],
       "hiddenLines": 0
     },
@@ -1982,8 +1982,8 @@
       "id": "equipments:bulk:sellriftshard",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "30 equipments changed: Sale price (Rift Shards)",
-      "name": "30 equipments changed: Sale price (Rift Shards)",
+      "title": "30 equipment pieces changed: Sale price (Rift Shards)",
+      "name": "30 equipment pieces changed: Sale price (Rift Shards)",
       "weight": 20,
       "isMinor": true,
       "art": null,
@@ -2041,29 +2041,11 @@
       "hiddenLines": 0
     },
     {
-      "id": "gems:bulk:sellc1-sellpriceoverride-sellriftshard",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "1 gems changed: Sale price (coins), Sell Price Override, Sale price (Rift Shards)",
-      "name": "1 gems changed: Sale price (coins), Sell Price Override, Sale price (Rift Shards)",
-      "weight": 20,
-      "isMinor": true,
-      "art": null,
-      "view": null,
-      "about": null,
-      "lines": [
-        "Gold Sporeguard Relicstone, Sale price (coins): 48 → none",
-        "Gold Sporeguard Relicstone, Sell Price Override: 48 → none",
-        "Gold Sporeguard Relicstone, Sale price (Rift Shards): none → 99"
-      ],
-      "hiddenLines": 0
-    },
-    {
       "id": "gems:bulk:sellc1-sellriftshard",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "23 gems changed: Sale price (coins), Sale price (Rift Shards)",
-      "name": "23 gems changed: Sale price (coins), Sale price (Rift Shards)",
+      "title": "24 gems changed: Sale price (coins), Sale price (Rift Shards)",
+      "name": "24 gems changed: Sale price (coins), Sale price (Rift Shards)",
       "weight": 20,
       "isMinor": true,
       "art": null,
@@ -2091,7 +2073,7 @@
         "Gold Vanguard Amethyst, Sale price (coins): 48 → none",
         "Gold Vanguard Amethyst, Sale price (Rift Shards): none → 297"
       ],
-      "hiddenLines": 26
+      "hiddenLines": 28
     }
   ],
   "images": [

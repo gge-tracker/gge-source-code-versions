@@ -358,7 +358,7 @@
                 "trend": "down"
               },
               {
-                "name": "KingdomCup BON SR3/SL9 Hero",
+                "name": "Phoenix Knight",
                 "art": null,
                 "detail": null,
                 "before": "4.80%",
@@ -1683,7 +1683,7 @@
                 "trend": "down"
               },
               {
-                "name": "KingdomCup BON SR3/SL9 Hero",
+                "name": "Phoenix Knight",
                 "art": null,
                 "detail": null,
                 "before": "3.60%",
@@ -3483,14 +3483,14 @@
       },
       "about": null,
       "lines": [
-        "Wintertide BakeryLegendary",
-        "Wintertide siege workshopLegendary",
-        "Wintertide defense workshopLegendary",
-        "Christmas DwellingLegendary",
-        "Winter marketLegendary",
-        "Winter research towerLegendary",
-        "Winter keepLegendary",
-        "Winter farmLegendary"
+        "Wintertide Bakery (Legendary)",
+        "Wintertide siege workshop (Legendary)",
+        "Wintertide defense workshop (Legendary)",
+        "Christmas Dwelling (Legendary)",
+        "Winter market (Legendary)",
+        "Winter research tower (Legendary)",
+        "Winter keep (Legendary)",
+        "Winter farm (Legendary)"
       ],
       "hiddenLines": 0
     },
@@ -4480,12 +4480,12 @@
       },
       "about": null,
       "lines": [
-        "Wintertide KeepLegendary",
-        "Wintertide BreweryLegendary",
-        "Wintertide Flour MillLegendary",
-        "Wintertide GuardhouseLegendary",
-        "Wintertide QuarryLegendary",
-        "Wintertide StonemasonLegendary"
+        "Wintertide Keep (Legendary)",
+        "Wintertide Brewery (Legendary)",
+        "Wintertide Flour Mill (Legendary)",
+        "Wintertide Guardhouse (Legendary)",
+        "Wintertide Quarry (Legendary)",
+        "Wintertide Stonemason (Legendary)"
       ],
       "hiddenLines": 0
     },
@@ -5087,11 +5087,11 @@
       "hiddenLines": 0
     },
     {
-      "id": "allianceCoatLayouts:changed:alliance-coat-of-arms",
+      "id": "allianceCoatLayouts:changed:alliance-coats-of-arms",
       "area": "Alliance",
       "kind": "changed",
-      "title": "Alliance coat of arms changed",
-      "name": "Alliance coat of arms",
+      "title": "Alliance coats of arms changed",
+      "name": "Alliance coats of arms",
       "weight": 60,
       "isMinor": true,
       "art": null,
@@ -5335,15 +5335,15 @@
       "view": null,
       "about": null,
       "lines": [
-        "Level 11, Tool Category: none → Combo",
-        "Level 11, Building Level: none → 4",
+        "Level 11, Kind of tool: none → Combo",
+        "Level 11, Building level needed: none → 4",
         "Level 11, Speed: none → 30",
         "Level 11, Recruitment time: none → 1 h",
         "Level 11, Metal plates: none → 180",
         "Level 11, Chains: none → 120",
         "Level 11, Cleavage Of Cells Cost: none → 138",
-        "Level 12, Tool Category: none → Combo",
-        "Level 12, Building Level: none → 4",
+        "Level 12, Kind of tool: none → Combo",
+        "Level 12, Building level needed: none → 4",
         "Level 12, Speed: none → 30",
         "Level 12, Recruitment time: none → 1 h",
         "Level 12, Metal plates: none → 180",
@@ -5516,20 +5516,19 @@
       "hiddenLines": 0
     },
     {
-      "id": "packages:changed:beyond-the-horizon-gacha-recycling-shop",
+      "id": "packages:changed:beyond-the-horizon-offering-shard-trades",
       "area": "Shops",
       "kind": "changed",
-      "title": "Beyond the Horizon Gacha Recycling Shop changed",
-      "name": "Beyond the Horizon Gacha Recycling Shop",
+      "title": "Beyond the Horizon, Offering Shard trades changed",
+      "name": "Beyond the Horizon, Offering Shard trades",
       "weight": 55,
       "isMinor": true,
       "art": null,
       "view": null,
       "about": null,
       "lines": [
-        "Package Type: tool → currency",
         "Caravan Ingot: 100 → none",
-        "Unit Amount: 1 → none",
+        "Troops or tools in the offer: 1 → none",
         "Offering Shard: none → 1,200,000",
         "Gives Jade Talisman: none → 100"
       ],
@@ -5539,15 +5538,15 @@
       "id": "packages:removed",
       "area": "Shops",
       "kind": "removed",
-      "title": "41 packages removed",
-      "name": "41 packages removed",
+      "title": "41 shop offers removed",
+      "name": "41 shop offers removed",
       "weight": 55,
       "isMinor": true,
       "art": null,
       "view": null,
       "about": null,
       "lines": [
-        "Beyond the Horizon BETA PACKAGE"
+        "Beyond the Horizon test offers"
       ],
       "hiddenLines": 0
     },
@@ -5812,7 +5811,7 @@
       "view": null,
       "about": null,
       "lines": [
-        "Gacha Recycling (1 offer)",
+        "Master Blacksmith, Offering Shard trades (1 offer)",
         "January Long-Term Point Event Shop - 2026 (81 offers)",
         "February Long-Term Point Event Shop - 2026 (77 offers)"
       ],
@@ -5849,11 +5848,11 @@
       "hiddenLines": 0
     },
     {
-      "id": "quests:changed:quest",
+      "id": "quests:changed:quests",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Quest changed",
-      "name": "Quest",
+      "title": "Quests changed",
+      "name": "Quests",
       "weight": 20,
       "isMinor": true,
       "art": null,
@@ -5861,7 +5860,7 @@
       "about": null,
       "lines": [
         "Gives Jade Blades: 50 → none",
-        "Units: none → 1240+10"
+        "Troops: changed"
       ],
       "hiddenLines": 0
     }

@@ -691,7 +691,7 @@
       "id": "build-item:new",
       "area": "Build items",
       "kind": "new",
-      "title": "New build item: Statuette WardenOrdinary",
+      "title": "New build item: Statuette Warden (Ordinary)",
       "name": "New build item",
       "weight": 65,
       "isMinor": false,
@@ -1075,8 +1075,8 @@
       "id": "units:bulk:effects",
       "area": "Troops and tools",
       "kind": "changed",
-      "title": "14 units changed: Effects",
-      "name": "14 units changed: Effects",
+      "title": "14 troops and tools changed: Effects",
+      "name": "14 troops and tools changed: Effects",
       "weight": 40,
       "isMinor": true,
       "art": null,
@@ -1104,8 +1104,8 @@
       "id": "units:bulk:lootvalue",
       "area": "Troops and tools",
       "kind": "changed",
-      "title": "30 units changed: Loot capacity",
-      "name": "30 units changed: Loot capacity",
+      "title": "30 troops and tools changed: Loot capacity",
+      "name": "30 troops and tools changed: Loot capacity",
       "weight": 40,
       "isMinor": true,
       "art": null,
@@ -1161,7 +1161,7 @@
       "view": null,
       "about": "Only internal numbers of the game changed here: no level, cost or reward.",
       "lines": [
-        "Quests To Finish: 84 of 2641 entries are new, 0 old ones are gone"
+        "Quests already finished: 84 added"
       ],
       "hiddenLines": 0
     },
@@ -1177,41 +1177,41 @@
       "view": null,
       "about": "Only internal numbers of the game changed here: no level, cost or reward.",
       "lines": [
-        "Statuettes Visualization Thresholds: 50, 250, 1250, 5000 → 500, 2500, 12500, 50000"
+        "Statuettes needed for each look: 50 / 250 / 1,250 / 5,000 → 500 / 2,500 / 12,500 / 50,000"
       ],
       "hiddenLines": 0
     },
     {
-      "id": "allianceCitadels:changed:alliance-citadel",
+      "id": "allianceCitadels:changed:alliance-citadel-levels",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Alliance citadel changed",
-      "name": "Alliance citadel",
+      "title": "Alliance citadel levels changed",
+      "name": "Alliance citadel levels",
       "weight": 20,
       "isMinor": true,
       "art": null,
       "view": null,
       "about": null,
       "lines": [
-        "Level 1, Radius: 10 → 12",
-        "Level 2, Radius: 15 → 17",
-        "Level 3, Radius: 20 → 22",
-        "Level 4, Radius: 25 → 27",
-        "Level 5, Radius: 30 → 32",
-        "Level 6, Radius: 35 → 37",
-        "Level 7, Radius: 40 → 42",
-        "Level 8, Radius: 45 → 47",
-        "Level 9, Radius: 50 → 52",
-        "Level 10, Radius: 60 → 57"
+        "Level 1, Protected radius (tiles): 10 → 12",
+        "Level 2, Protected radius (tiles): 15 → 17",
+        "Level 3, Protected radius (tiles): 20 → 22",
+        "Level 4, Protected radius (tiles): 25 → 27",
+        "Level 5, Protected radius (tiles): 30 → 32",
+        "Level 6, Protected radius (tiles): 35 → 37",
+        "Level 7, Protected radius (tiles): 40 → 42",
+        "Level 8, Protected radius (tiles): 45 → 47",
+        "Level 9, Protected radius (tiles): 50 → 52",
+        "Level 10, Protected radius (tiles): 60 → 57"
       ],
       "hiddenLines": 0
     },
     {
-      "id": "craftingRecipes:changed:crafting-recipe",
+      "id": "craftingRecipes:changed:crafting-recipes",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Crafting recipe changed",
-      "name": "Crafting recipe",
+      "title": "Crafting recipes changed",
+      "name": "Crafting recipes",
       "weight": 20,
       "isMinor": true,
       "art": null,
@@ -1245,7 +1245,7 @@
       "view": null,
       "about": null,
       "lines": [
-        "Currency Size: 100 → 250"
+        "Loot capacity used by one piece: 100 → 250"
       ],
       "hiddenLines": 0
     },
@@ -1261,7 +1261,7 @@
       "view": null,
       "about": null,
       "lines": [
-        "Currency Size: 3 → 1"
+        "Loot capacity used by one piece: 3 → 1"
       ],
       "hiddenLines": 0
     },
@@ -1277,7 +1277,7 @@
       "view": null,
       "about": null,
       "lines": [
-        "Currency Size: 3 → 1"
+        "Loot capacity used by one piece: 3 → 1"
       ],
       "hiddenLines": 0
     },
@@ -1293,7 +1293,7 @@
       "view": null,
       "about": null,
       "lines": [
-        "Currency Size: 3 → 1"
+        "Loot capacity used by one piece: 3 → 1"
       ],
       "hiddenLines": 0
     },
@@ -1346,64 +1346,38 @@
       "hiddenLines": 0
     },
     {
-      "id": "quests:changed:quest",
+      "id": "resourceCamps:changed:palace-fortresses",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Quest changed",
-      "name": "Quest",
+      "title": "Palace fortresses changed",
+      "name": "Palace fortresses",
       "weight": 20,
       "isMinor": true,
       "art": null,
       "view": null,
       "about": null,
       "lines": [
-        "Hidden Battle Ground: none → 1",
-        "Hidden Battle Ground: early → 1",
-        "Hidden Battle Ground: late → 1"
+        "Level 70, Resources it holds: 400,000 → 1,000,000",
+        "Level 70, Loot amounts: changed",
+        "Level 80, Resources it holds: 500,000 → 1,250,000",
+        "Level 80, Loot amounts: changed",
+        "Level 90, Resources it holds: 600,000 → 1,500,000",
+        "Level 90, Loot amounts: changed",
+        "Level 100, Resources it holds: 600,000 → 1,500,000",
+        "Level 100, Loot amounts: changed",
+        "Level 110, Resources it holds: 600,000 → 1,500,000",
+        "Level 110, Loot amounts: changed",
+        "Level 120, Resources it holds: 600,000 → 1,500,000",
+        "Level 120, Loot amounts: changed"
       ],
       "hiddenLines": 0
     },
     {
-      "id": "resourceCamps:changed:resource-camp",
+      "id": "trades:changed:oasis-trades",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Resource camp changed",
-      "name": "Resource camp",
-      "weight": 20,
-      "isMinor": true,
-      "art": null,
-      "view": null,
-      "about": null,
-      "lines": [
-        "Level 70, Loot Pool Capacity: 400,000 → 1,000,000",
-        "Level 70, Loot Pool Currency Multiplier: 95+0.2+20000, 93+0.0002+1500 → 95+0.14+33000, 93+0.000333+125",
-        "Level 80, Loot Pool Capacity: 500,000 → 1,250,000",
-        "Level 80, Loot Pool Currency Multiplier: 95+0.2+25000, 93+0.00022+2000 → 95+0.175+40000, 93+0.00045875+150",
-        "Level 90, Loot Pool Capacity: 600,000 → 1,500,000",
-        "Level 90, Loot Pool Currency Multiplier: 95+0.2+30000, 93+0.00024+2500 → 95+0.21+45000, 93+0.0006+175",
-        "Level 100, Loot Pool Capacity: 600,000 → 1,500,000",
-        "Level 100, Loot Pool Currency Multiplier: 95+0.2+35000, 93+0.00026+3000 → 95+0.245+50000, 93+0.00075775+200",
-        "Level 110, Loot Pool Capacity: 600,000 → 1,500,000",
-        "Level 110, Loot Pool Currency Multiplier: 95+.02+40000, 93+0.00028+4000 → 95+0.28+55000, 93+0.000934+250",
-        "Level 120, Loot Pool Capacity: 600,000 → 1,500,000",
-        "Level 120, Loot Pool Currency Multiplier: 95+.02+40000, 93+0.0003+5000 → 95+0.35+60000, 93+0.00125+300",
-        "Level 70, Loot Pool Currency Multiplier: 97+0.2+20000, 93+0.0002+1500 → 97+0.14+33000, 93+0.000333+125",
-        "Level 80, Loot Pool Currency Multiplier: 97+0.2+25000, 93+0.00022+2000 → 97+0.175+40000, 93+0.00045875+150",
-        "Level 90, Loot Pool Currency Multiplier: 97+0.2+30000, 93+0.00024+2500 → 97+0.21+45000, 93+0.0006+175",
-        "Level 100, Loot Pool Currency Multiplier: 97+0.2+35000, 93+0.00026+3000 → 97+0.245+50000, 93+0.00075775+200",
-        "Level 110, Loot Pool Currency Multiplier: 97+.02+40000, 93+0.00028+4000 → 97+0.28+55000, 93+0.000934+250",
-        "Level 120, Loot Pool Currency Multiplier: 97+.02+40000, 93+0.0003+5000 → 97+0.35+60000, 93+0.00125+300",
-        "Level 70, Loot Pool Currency Multiplier: 98+0.2+20000, 93+0.0002+1500 → 98+0.14+33000, 93+0.000333+125",
-        "Level 80, Loot Pool Currency Multiplier: 98+0.2+25000, 93+0.00022+2000 → 98+0.175+40000, 93+0.00045875+150"
-      ],
-      "hiddenLines": 4
-    },
-    {
-      "id": "trades:changed:trade",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "Trade changed",
-      "name": "Trade",
+      "title": "Oasis trades changed",
+      "name": "Oasis trades",
       "weight": 20,
       "isMinor": true,
       "art": null,
@@ -1412,29 +1386,29 @@
       "lines": [
         "Raw Jadeite: 100 → 480",
         "Varnish: 60 → 320",
-        "Resource Consumed: 20 → 40",
+        "Trade limit used: 20 → 40",
         "Raw Silk: 100 → 480"
       ],
       "hiddenLines": 0
     },
     {
-      "id": "tradingCamps:changed:trading-camp",
+      "id": "tradingCamps:changed:oasis-settlements",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Trading camp changed",
-      "name": "Trading camp",
+      "title": "Oasis Settlements changed",
+      "name": "Oasis Settlements",
       "weight": 20,
       "isMinor": true,
       "art": null,
       "view": null,
       "about": null,
       "lines": [
-        "Level 1, Resource Limit: 45,000 → 90,000",
-        "Level 2, Resource Limit: 50,000 → 100,000",
-        "Level 3, Resource Limit: 55,000 → 110,000",
-        "Level 4, Resource Limit: 60,000 → 120,000",
-        "Level 5, Resource Limit: 65,000 → 130,000",
-        "Level 6, Resource Limit: 70,000 → 140,000"
+        "Level 1, Trade limit: 45,000 → 90,000",
+        "Level 2, Trade limit: 50,000 → 100,000",
+        "Level 3, Trade limit: 55,000 → 110,000",
+        "Level 4, Trade limit: 60,000 → 120,000",
+        "Level 5, Trade limit: 65,000 → 130,000",
+        "Level 6, Trade limit: 70,000 → 140,000"
       ],
       "hiddenLines": 0
     }

@@ -63,8 +63,8 @@
       "id": "shop:new",
       "area": "Shops",
       "kind": "new",
-      "title": "Shops with new offers: Gacha Recycling (7 offers)",
-      "name": "Shops with new offers",
+      "title": "Shop with new offers: Master Blacksmith, Offering Shard trades (7 offers)",
+      "name": "Shop with new offers",
       "weight": 45,
       "isMinor": true,
       "art": null,
@@ -77,8 +77,8 @@
       "id": "equipments:bulk:sellofferingshard",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "15 equipments changed: Sale price (Offering Shards)",
-      "name": "15 equipments changed: Sale price (Offering Shards)",
+      "title": "15 equipment pieces changed: Sale price (Offering Shards)",
+      "name": "15 equipment pieces changed: Sale price (Offering Shards)",
       "weight": 20,
       "isMinor": true,
       "art": null,
@@ -115,7 +115,6 @@
       "view": null,
       "about": null,
       "lines": [
-        "Sell Price Override: 48 → none",
         "Sale price (coins): 48 → none",
         "Sale price (Offering Shards): none → 1,095"
       ],
@@ -133,7 +132,6 @@
       "view": null,
       "about": null,
       "lines": [
-        "Sell Price Override: 48 → none",
         "Sale price (coins): 48 → none",
         "Sale price (Offering Shards): none → 1,095"
       ],
@@ -151,7 +149,6 @@
       "view": null,
       "about": null,
       "lines": [
-        "Sell Price Override: 48 → none",
         "Sale price (coins): 48 → none",
         "Sale price (Offering Shards): none → 1,095"
       ],
@@ -169,7 +166,6 @@
       "view": null,
       "about": null,
       "lines": [
-        "Sell Price Override: 48 → none",
         "Sale price (coins): 48 → none",
         "Sale price (Offering Shards): none → 1,095"
       ],
@@ -187,7 +183,6 @@
       "view": null,
       "about": null,
       "lines": [
-        "Sell Price Override: 48 → none",
         "Sale price (coins): 48 → none",
         "Sale price (Offering Shards): none → 50,430"
       ],
@@ -205,7 +200,6 @@
       "view": null,
       "about": null,
       "lines": [
-        "Sell Price Override: 48 → none",
         "Sale price (coins): 48 → none",
         "Sale price (Offering Shards): none → 50,430"
       ],
@@ -223,7 +217,6 @@
       "view": null,
       "about": null,
       "lines": [
-        "Sell Price Override: 48 → none",
         "Sale price (coins): 48 → none",
         "Sale price (Offering Shards): none → 50,430"
       ],
@@ -241,7 +234,6 @@
       "view": null,
       "about": null,
       "lines": [
-        "Sell Price Override: 48 → none",
         "Sale price (coins): 48 → none",
         "Sale price (Offering Shards): none → 50,430"
       ],
@@ -259,7 +251,6 @@
       "view": null,
       "about": null,
       "lines": [
-        "Sell Price Override: 48 → none",
         "Sale price (coins): 48 → none",
         "Sale price (Offering Shards): none → 1,685"
       ],
@@ -277,7 +268,6 @@
       "view": null,
       "about": null,
       "lines": [
-        "Sell Price Override: 48 → none",
         "Sale price (coins): 48 → none",
         "Sale price (Offering Shards): none → 1,685"
       ],
@@ -295,7 +285,6 @@
       "view": null,
       "about": null,
       "lines": [
-        "Sell Price Override: 48 → none",
         "Sale price (coins): 48 → none",
         "Sale price (Offering Shards): none → 1,685"
       ],
@@ -313,7 +302,6 @@
       "view": null,
       "about": null,
       "lines": [
-        "Sell Price Override: 48 → none",
         "Sale price (coins): 48 → none",
         "Sale price (Offering Shards): none → 1,685"
       ],

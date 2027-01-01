@@ -1101,7 +1101,7 @@
       "about": null,
       "lines": [
         "Level 1, Rubies: 350 → 990",
-        "Level 1, Moral: 22 → 10"
+        "Level 1, Morale: 22 → 10"
       ],
       "hiddenLines": 0
     },
@@ -1130,7 +1130,7 @@
       "about": null,
       "lines": [
         "Level 1, Rubies: 650 → 4,990",
-        "Level 1, Moral: 52 → 40"
+        "Level 1, Morale: 52 → 40"
       ],
       "hiddenLines": 0
     },
@@ -1160,14 +1160,14 @@
       "view": null,
       "about": null,
       "lines": [
-        "BerimondAntiRamT2 (1 offer)",
-        "BerimondAntiLadderT2 (1 offer)",
-        "BerimondAntiBundleT2 (1 offer)",
-        "BerimondAntiShieldsT2 (1 offer)",
-        "BerimondAntiRamT3 (1 offer)",
-        "BerimondAntiLadderT3 (1 offer)",
-        "BerimondAntiBundleT3 (1 offer)",
-        "BerimondAntiShieldsT3 (1 offer)"
+        "Crested Claw (1 offer)",
+        "Crested Paw Ladder (1 offer)",
+        "Crested Fanged Bridge (1 offer)",
+        "Crested Berimond Shield (1 offer)",
+        "Crowned Claw (1 offer)",
+        "Crowned Paw Ladder (1 offer)",
+        "Crowned Fanged Bridge (1 offer)",
+        "Crowned Berimond Shield (1 offer)"
       ],
       "hiddenLines": 0
     },
@@ -1197,7 +1197,7 @@
       "view": null,
       "about": null,
       "lines": [
-        "Level 1, Moral: 8 → 3"
+        "Level 1, Morale: 8 → 3"
       ],
       "hiddenLines": 0
     },
@@ -1213,7 +1213,7 @@
       "view": null,
       "about": null,
       "lines": [
-        "Level 1, Moral: 20 → 6"
+        "Level 1, Morale: 20 → 6"
       ],
       "hiddenLines": 0
     },
@@ -1229,20 +1229,37 @@
       "view": null,
       "about": null,
       "lines": [
-        "Level 1, Wood Storage: 7,500 → 100,000",
-        "Level 1, Stone Storage: 7,500 → 100,000",
-        "Level 1, Food Storage: 7,500 → 100,000",
-        "Level 1, Mead Storage: none → 100,000",
-        "Level 1, Beef Storage: none → 100,000"
+        "Level 1, Wood storage: 7,500 → 100,000",
+        "Level 1, Stone storage: 7,500 → 100,000",
+        "Level 1, Food storage: 7,500 → 100,000",
+        "Level 1, Mead storage: none → 100,000",
+        "Level 1, Beef storage: none → 100,000"
       ],
       "hiddenLines": 0
     },
     {
-      "id": "packages:changed:berimondantibundle",
+      "id": "packages:changed:berimond-shield",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "BerimondAntiBundle changed",
-      "name": "BerimondAntiBundle",
+      "title": "Berimond shield changed",
+      "name": "Berimond shield",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Price (rubies): 102 → 21",
+        "Minimum level: 15 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:fanged-bridge",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Fanged bridge changed",
+      "name": "Fanged bridge",
       "weight": 20,
       "isMinor": true,
       "art": null,
@@ -1255,11 +1272,11 @@
       "hiddenLines": 0
     },
     {
-      "id": "packages:changed:berimondantiladder",
+      "id": "packages:changed:paw-ladder",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "BerimondAntiLadder changed",
-      "name": "BerimondAntiLadder",
+      "title": "Paw ladder changed",
+      "name": "Paw ladder",
       "weight": 20,
       "isMinor": true,
       "art": null,
@@ -1272,11 +1289,11 @@
       "hiddenLines": 0
     },
     {
-      "id": "packages:changed:berimondantiram",
+      "id": "packages:changed:the-claw",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "BerimondAntiRam changed",
-      "name": "BerimondAntiRam",
+      "title": "The claw changed",
+      "name": "The claw",
       "weight": 20,
       "isMinor": true,
       "art": null,
@@ -1284,23 +1301,6 @@
       "about": null,
       "lines": [
         "Price (rubies): 96 → 22",
-        "Minimum level: 15 → none"
-      ],
-      "hiddenLines": 0
-    },
-    {
-      "id": "packages:changed:berimondantishields",
-      "area": "Technical changes",
-      "kind": "changed",
-      "title": "BerimondAntiShields changed",
-      "name": "BerimondAntiShields",
-      "weight": 20,
-      "isMinor": true,
-      "art": null,
-      "view": null,
-      "about": null,
-      "lines": [
-        "Price (rubies): 102 → 21",
         "Minimum level: 15 → none"
       ],
       "hiddenLines": 0
@@ -1317,48 +1317,48 @@
       "view": null,
       "about": null,
       "lines": [
-        "Level 50, Lootc1: 22,704 → 22,782",
-        "Level 50, Lootc2: 14 → 5",
-        "Level 50, Loot Wood: 4,090 → 4,308",
-        "Level 50, Loot Stone: 4,424 → 4,235",
-        "Level 50, Loot Food: 6,386 → 6,408",
-        "Level 50, Camp Pos Y: 7 → 28",
-        "Level 50, Attacks Until Destroyed: 27 → 92",
-        "Level 50, Loot Mead: none → 6,408",
-        "Level 50, Loot Beef: none → 6,408",
-        "Level 54, Lootc1: 22,227 → 23,786",
-        "Level 54, Lootc2: 12 → 6",
-        "Level 54, Loot Wood: 4,052 → 4,312",
-        "Level 54, Loot Stone: 4,283 → 4,375",
-        "Level 54, Loot Food: 6,252 → 6,516",
-        "Level 54, Camp Pos Y: 9 → 31",
-        "Level 54, Dungeonlevel: 50 → 54",
-        "Level 54, Attacks Until Destroyed: 60 → 145",
-        "Level 54, Loot Mead: none → 6,516",
-        "Level 54, Loot Beef: none → 6,516",
-        "Level 57, Lootc1: 22,995 → 24,834"
+        "Level 50, Coins to loot: 22,704 → 22,782",
+        "Level 50, Rubies to loot: 14 → 5",
+        "Level 50, Wood to loot: 4,090 → 4,308",
+        "Level 50, Stone to loot: 4,424 → 4,235",
+        "Level 50, Food to loot: 6,386 → 6,408",
+        "Level 50, Attacks before it is destroyed: 27 → 92",
+        "Level 50, Mead to loot: none → 6,408",
+        "Level 50, Beef to loot: none → 6,408",
+        "Level 54, Coins to loot: 22,227 → 23,786",
+        "Level 54, Rubies to loot: 12 → 6",
+        "Level 54, Wood to loot: 4,052 → 4,312",
+        "Level 54, Stone to loot: 4,283 → 4,375",
+        "Level 54, Food to loot: 6,252 → 6,516",
+        "Level 54, Target level: 50 → 54",
+        "Level 54, Attacks before it is destroyed: 60 → 145",
+        "Level 54, Mead to loot: none → 6,516",
+        "Level 54, Beef to loot: none → 6,516",
+        "Level 57, Coins to loot: 22,995 → 24,834",
+        "Level 57, Rubies to loot: 12 → 6",
+        "Level 57, Wood to loot: 4,354 → 4,215"
       ],
-      "hiddenLines": 251
+      "hiddenLines": 222
     },
     {
-      "id": "titles:changed:title",
+      "id": "titles:changed:berimond-titles",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Title changed",
-      "name": "Title",
+      "title": "Berimond titles changed",
+      "name": "Berimond titles",
       "weight": 20,
       "isMinor": true,
       "art": null,
       "view": null,
       "about": null,
       "lines": [
-        "Threshold: 95,000 → 55,000",
-        "Threshold: 145,000 → 75,000",
-        "Threshold: 195,000 → 100,000",
+        "Points needed: 95,000 → 55,000",
+        "Points needed: 145,000 → 75,000",
+        "Points needed: 195,000 → 100,000",
         "added +70% resources plundered when looting",
         "removed +70% resources plundered when looting",
         "+10% combat strength when attacking enemy courtyards → +20% combat strength when attacking enemy courtyards",
-        "added unlocks Valkyrie ranger (level 11)",
+        "now unlocks Valkyrie ranger (level 11)",
         "removed +20% combat strength when attacking enemy courtyards",
         "added +800% combat strength during Rift Raid",
         "removed +50% unit limit on the front"
@@ -1369,8 +1369,8 @@
       "id": "units:bulk:allowedtotravel",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "120 units changed: Kingdoms it can travel to",
-      "name": "120 units changed: Kingdoms it can travel to",
+      "title": "120 troops and tools changed: Kingdoms it can travel to",
+      "name": "120 troops and tools changed: Kingdoms it can travel to",
       "weight": 20,
       "isMinor": true,
       "art": null,
@@ -1404,8 +1404,8 @@
       "id": "units:bulk:recruitmenttime",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "2 units changed: Recruitment time",
-      "name": "2 units changed: Recruitment time",
+      "title": "2 troops and tools changed: Recruitment time",
+      "name": "2 troops and tools changed: Recruitment time",
       "weight": 20,
       "isMinor": true,
       "art": null,

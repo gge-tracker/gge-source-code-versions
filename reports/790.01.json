@@ -4202,9 +4202,9 @@
       },
       "about": null,
       "lines": [
-        "Jade DrillmasterOrdinary",
-        "Fortress RaiderOrdinary",
-        "Jade Emperor's HallOrdinary"
+        "Jade Drillmaster (Ordinary)",
+        "Fortress Raider (Ordinary)",
+        "Jade Emperor's Hall (Ordinary)"
       ],
       "hiddenLines": 0
     },
@@ -4734,7 +4734,7 @@
       "id": "effect:new",
       "area": "Mechanics",
       "kind": "new",
-      "title": "64 new effects",
+      "title": "62 new effects",
       "name": "New effects",
       "weight": 55,
       "isMinor": true,
@@ -4748,10 +4748,10 @@
         "Army loot capacity for Oasis trades",
         "… looted from palace fortresses",
         "Ancient Statuettes looted from castles and citadels",
-        "Bt H Statuette Fortress Loot Protection",
-        "Bt H Defense Boost Yard",
-        "Bt H Amount Boost Wall",
-        "Bt H Recuitment Speed Boost All",
+        "Ancient Statuette loot protection in the Jade Desert",
+        "Courtyard defense strength in the Jade Desert",
+        "Wall defense troop capacity in the Jade Desert",
+        "Recruitment speed in the Jade Desert",
         "Tool production speed in the Jade Desert",
         "Enemy wall protection in the Jade Desert",
         "Enemy gate protection in the Jade Desert",
@@ -4760,10 +4760,10 @@
         "Courtyard attack strength in the Jade Desert",
         "Army travel speed in the Jade Desert",
         "Later army detection in the Jade Desert",
-        "Bt H Attack Bonus Unit",
-        "Unit limit on the flanks in the Jade Desert"
+        "Unit limit on the flanks in the Jade Desert",
+        "Unit limit on the front in the Jade Desert"
       ],
-      "hiddenLines": 44
+      "hiddenLines": 42
     },
     {
       "id": "shop:new",
@@ -4779,7 +4779,7 @@
       "lines": [
         "Beyond the Horizon Caravan Ingot Shop (9 offers)",
         "Beyond the Horizon Ruby Shop (30 offers)",
-        "Beyond the Horizon BETA PACKAGE (41 offers)"
+        "Beyond the Horizon test offers (41 offers)"
       ],
       "hiddenLines": 0
     },
@@ -4834,12 +4834,12 @@
         "statsLevel": null,
         "stats": [],
         "effects": [
-          "Bonus Yard Defense Power: 32"
+          "+32% combat strength when defending the courtyard"
         ]
       },
       "about": null,
       "lines": [
-        "Bonus Yard Defense Power: 32"
+        "+32% combat strength when defending the courtyard"
       ],
       "hiddenLines": 0
     },
@@ -5036,14 +5036,14 @@
           }
         ],
         "effects": [
-          "Bonus Wall Capacity: 44",
-          "Bonus Defence Power: 12"
+          "+44% unit limit on the castle wall",
+          "+12% combat strength for defense units"
         ]
       },
       "about": null,
       "lines": [
-        "Bonus Wall Capacity: 44",
-        "Bonus Defence Power: 12"
+        "+44% unit limit on the castle wall",
+        "+12% combat strength for defense units"
       ],
       "hiddenLines": 0
     }

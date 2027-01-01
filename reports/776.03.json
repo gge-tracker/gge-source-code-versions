@@ -1121,8 +1121,8 @@
       "view": null,
       "about": null,
       "lines": [
-        "ARME Questboard QuestTry Purchase (1 offer)",
-        "ARME Ducat Shop (15 offers)"
+        "Rift Tournament, Rift Quest Ticket (1 offer)",
+        "Rift Tournament, Imperial Ducat offers (15 offers)"
       ],
       "hiddenLines": 0
     },
@@ -1130,8 +1130,8 @@
       "id": "units:bulk:amountperwave",
       "area": "Troops and tools",
       "kind": "changed",
-      "title": "46 units changed: Limit per wave",
-      "name": "46 units changed: Limit per wave",
+      "title": "46 troops and tools changed: Limit per wave",
+      "name": "46 troops and tools changed: Limit per wave",
       "weight": 40,
       "isMinor": true,
       "art": null,
@@ -1165,8 +1165,8 @@
       "id": "units:bulk:amountperwave-deletetoolafterbattle",
       "area": "Troops and tools",
       "kind": "changed",
-      "title": "36 units changed: Limit per wave, Used up after a battle",
-      "name": "36 units changed: Limit per wave, Used up after a battle",
+      "title": "36 troops and tools changed: Limit per wave, Used up after a battle",
+      "name": "36 troops and tools changed: Limit per wave, Used up after a battle",
       "weight": 40,
       "isMinor": true,
       "art": null,
@@ -1291,12 +1291,15 @@
       "view": null,
       "about": null,
       "lines": [
-        "Level 2, Enable Buildings: 3,070 → Enable Buildings: 3,068",
-        "Level 3, Enable Buildings: 3,072 → Enable Buildings: 3,068",
-        "Level 2, Enable Buildings: 3,089 → Enable Buildings: 3,083",
-        "Level 3, Enable Buildings: 3,092 → Enable Buildings: 3,083",
-        "Level 2, Enable Buildings: 3,095 → Enable Buildings: 3,093",
-        "Level 3, Enable Buildings: 3,097 → Enable Buildings: 3,093"
+        "Level 2, now unlocks Dragon hoard",
+        "Level 3, now unlocks Dragon hoard (level 3)",
+        "Level 3, now unlocks Dragon hoard",
+        "Level 2, now unlocks Reinforced Vault",
+        "Level 3, now unlocks Reinforced Vault (level 7)",
+        "Level 3, now unlocks Reinforced Vault",
+        "Level 2, now unlocks Dragon Breath Forge",
+        "Level 3, now unlocks Dragon Breath Forge (level 3)",
+        "Level 3, now unlocks Dragon Breath Forge"
       ],
       "hiddenLines": 0
     }

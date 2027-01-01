@@ -230,11 +230,11 @@
       },
       "about": null,
       "lines": [
-        "Jungle estateLegendary",
-        "Jungle defense workshopLegendary",
-        "Jungle encampmentLegendary",
-        "Jungle hall of legendsLegendary",
-        "Kiwi king barracksLegendary"
+        "Jungle estate (Legendary)",
+        "Jungle defense workshop (Legendary)",
+        "Jungle encampment (Legendary)",
+        "Jungle hall of legends (Legendary)",
+        "Kiwi king barracks (Legendary)"
       ],
       "hiddenLines": 0
     },
@@ -483,13 +483,13 @@
       },
       "about": null,
       "lines": [
-        "Pirate defense workshopLegendary",
-        "Pirate farmLegendary",
-        "Pirate keepLegendary",
-        "Pirate honey gardensLegendary",
-        "Pirate offensive workshopLegendary",
-        "Pirate tavernLegendary",
-        "Jungle keepLegendary"
+        "Pirate defense workshop (Legendary)",
+        "Pirate farm (Legendary)",
+        "Pirate keep (Legendary)",
+        "Pirate honey gardens (Legendary)",
+        "Pirate offensive workshop (Legendary)",
+        "Pirate tavern (Legendary)",
+        "Jungle keep (Legendary)"
       ],
       "hiddenLines": 0
     },
@@ -738,8 +738,8 @@
       "id": "shop:new",
       "area": "Shops",
       "kind": "new",
-      "title": "Shops with new offers: ARE Blacksmith Booster Tools (4 offers)",
-      "name": "Shops with new offers",
+      "title": "Shop with new offers: Master Blacksmith, Rift Raid booster tools (4 offers)",
+      "name": "Shop with new offers",
       "weight": 45,
       "isMinor": true,
       "art": null,

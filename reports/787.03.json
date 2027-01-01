@@ -1121,18 +1121,18 @@
       },
       "about": null,
       "lines": [
-        "Spooky guardhouseLegendary",
-        "Witches' manorLegendary",
-        "Transylvanian farmhouseLegendary",
-        "Spooky Hunting LodgeLegendary",
-        "Halloween FarmhouseLegendary",
-        "Halloween KeepLegendary",
-        "Halloween StablesLegendary",
-        "Halloween StorageLegendary",
-        "Halloween GuardhouseLegendary",
-        "Halloween BakeryLegendary",
-        "Halloween EstateLegendary",
-        "Halloween Hunting LodgeLegendary",
+        "Spooky guardhouse (Legendary)",
+        "Witches' manor (Legendary)",
+        "Transylvanian farmhouse (Legendary)",
+        "Spooky Hunting Lodge (Legendary)",
+        "Halloween Farmhouse (Legendary)",
+        "Halloween Keep (Legendary)",
+        "Halloween Stables (Legendary)",
+        "Halloween Storage (Legendary)",
+        "Halloween Guardhouse (Legendary)",
+        "Halloween Bakery (Legendary)",
+        "Halloween Estate (Legendary)",
+        "Halloween Hunting Lodge (Legendary)",
         "Food production build item (levels 5 to 10)",
         "Relic mead production build item (levels 5 to 10)"
       ],
@@ -1577,18 +1577,18 @@
       },
       "about": null,
       "lines": [
-        "Cursed ApiaryLegendary",
-        "Cursed DrillgroundLegendary",
-        "Cursed EncampmentLegendary",
-        "Cursed Flour MillLegendary",
-        "Cursed SawmillLegendary",
-        "Cursed DwellingLegendary",
-        "Haunted SawmillLegendary",
-        "Haunted DrillgroundLegendary",
-        "Haunted EncampmentLegendary",
-        "Haunted Flour MillLegendary",
-        "Haunted ApiaryLegendary",
-        "Haunted DwellingLegendary"
+        "Cursed Apiary (Legendary)",
+        "Cursed Drillground (Legendary)",
+        "Cursed Encampment (Legendary)",
+        "Cursed Flour Mill (Legendary)",
+        "Cursed Sawmill (Legendary)",
+        "Cursed Dwelling (Legendary)",
+        "Haunted Sawmill (Legendary)",
+        "Haunted Drillground (Legendary)",
+        "Haunted Encampment (Legendary)",
+        "Haunted Flour Mill (Legendary)",
+        "Haunted Apiary (Legendary)",
+        "Haunted Dwelling (Legendary)"
       ],
       "hiddenLines": 0
     },
@@ -2342,7 +2342,7 @@
       },
       "about": null,
       "lines": [
-        "Allowed To Attack: 0+32 → 0+27, 0+35, 0+21, 0+34",
+        "can be used in other places",
         "Glory bonus: none → 2",
         "Khan tablet bonus: none → 1"
       ],
@@ -2447,7 +2447,7 @@
       "view": null,
       "about": null,
       "lines": [
-        "Gacha Recycling (1 offer)",
+        "Master Blacksmith, Offering Shard trades (1 offer)",
         "October Long-Term Point Event Shop - 2026 (81 offers)",
         "November Long-Term Point Event Shop - 2026 (81 offers)",
         "December Long-Term Point Event Shop - 2026 (81 offers)"
@@ -2469,18 +2469,18 @@
       "hiddenLines": 0
     },
     {
-      "id": "characters:changed:character",
+      "id": "characters:changed:princess-beatrice",
       "area": "Technical changes",
       "kind": "changed",
-      "title": "Character changed",
-      "name": "Character",
+      "title": "Princess Beatrice changed",
+      "name": "Princess Beatrice",
       "weight": 20,
       "isMinor": true,
       "art": null,
       "view": null,
       "about": "Only internal numbers of the game changed here: no level, cost or reward.",
       "lines": [
-        "Tombolas: 6003+10003, 6004+10004, 6012+10015 → 6003+10003, 6004+10004, 6012+10015, 6015+10018"
+        "Reward pools: 1 added"
       ],
       "hiddenLines": 0
     }
