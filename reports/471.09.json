@@ -1,0 +1,59 @@
+{
+  "version": "471.09",
+  "previousVersion": "471.07",
+  "seenAt": "2021-04-13T12:37:15.000Z",
+  "builtAt": "2021-04-13",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 30,
+    "changed": 10,
+    "removed": 11
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 2 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "leaguetypeevents:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "4 event point reward lists removed",
+      "name": "4 event point reward lists removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Grand Nobility Prize point rewards, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "7 event level brackets removed",
+      "name": "7 event level brackets removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

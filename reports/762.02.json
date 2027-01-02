@@ -1,0 +1,1024 @@
+{
+  "version": "762.02",
+  "previousVersion": "760.01",
+  "seenAt": "2026-02-12T10:08:37.000Z",
+  "builtAt": "2026-02-10",
+  "official": {
+    "dates": [
+      "2026-02-12"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 335,
+    "changed": 805,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Carnival of Masks",
+    "points": [
+      {
+        "title": "Carnival of Masks",
+        "text": "",
+        "factIds": [
+          "event:new:135"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New chest reward pool",
+        "text": "",
+        "factIds": [
+          "chest:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:135",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Carnival of Masks",
+      "name": "Carnival of Masks",
+      "weight": 100,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlecarnivalgacha",
+      "view": {
+        "type": "event",
+        "text": "Festival Tokens, earned during Carnival celebrations, unlock exclusive rewards. Offer them during the Carnival of Masks event to claim festive prizes!",
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "10"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "barrelworkshopbuildingcarnivalbarrelworkshop",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Carnival Barrel Workshop",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Artisans roll up their sleeves in the bustling workshop, crafting vibrant barrels adorned with colorful patterns, ready to store the sweetness and spirits of the carnival.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barrelworkshopbuildingcarnivalbarrelworkshop",
+            "note": "Legendary",
+            "art": "constructionitemcarnivalbarrelworkshop"
+          },
+          {
+            "name": "Carnival Honey Garden",
+            "lead": "+5,000 honey production per hour",
+            "effects": [
+              "+5,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Golden honeycombs glisten in the sun as buzzing bees dance between blooming flowers, while caretakers prepare sweet treats to delight carnival-goers.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "honeygardensbuildingcarnivalhoneygardens",
+            "note": "Legendary",
+            "art": "constructionitemcarnivalhoneygardens"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Carnival Barrel Workshop (Legendary)",
+        "Carnival Honey Garden (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Carnival Mask",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencycarnivalmask",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Carnival Mask",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Festival Tokens, earned amid music, masks, and merriment, symbolise the spirit of Carnival. Offer them during the Carnival of Masks event to unlock vibrant rewards!",
+            "note": null,
+            "art": "collectablecurrencycarnivalmask"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "10 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "keepbuildingcarnivalkeep",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Carnival Keep",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Behind the laughing lanterns and velvet streamers, your vault stays untouchable—guarded by masked sentries, roving spotlights, and the constant distraction of a carnival that never sleeps.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingcarnivalkeep",
+            "note": "Legendary",
+            "art": "constructionitemcarnivalkeep"
+          },
+          {
+            "name": "Carnival Hall of Legends",
+            "lead": "+40% strength in courtyard when attacking",
+            "effects": [
+              "+40% strength in courtyard when attacking",
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Trophies and banners line the walls, now trimmed with bright ribbons and swaying pennants. Laughter and music mingle with old tales as victories are cheered anew.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendtemplebuildingcarnivalhalloflegends",
+            "note": "Legendary",
+            "art": "constructionitemcarnivalhalloflegends"
+          },
+          {
+            "name": "Carnival Dwelling",
+            "lead": "+25% flank unit limit when attacking",
+            "effects": [
+              "+25% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Laughter fills lantern-lit streets as masked revelers twirl beneath striped tents, raising saucers to a jaunty fiddle.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "pdwellingbuildingcarnivaldwelling",
+            "note": "Legendary",
+            "art": "constructionitemcarnivaldwelling"
+          },
+          {
+            "name": "Carnival Granary",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The granary’s shelves stay tidy and quiet. One curious whisker at the door, and even the boldest nibblers think better of it.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingcarnivalgranary",
+            "note": "Legendary",
+            "art": "constructionitemcarnivalgranary"
+          },
+          {
+            "name": "Masquarade Barel Workshop",
+            "lead": "+30% melee unit strength when attacking",
+            "effects": [
+              "+30% melee unit strength when attacking",
+              "+30% range unit strength when attacking",
+              "+100% army travel speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Behind lacquered doors, staves are steamed and shaped, hoops sing into place, and every barrel is sealed so tight it keeps its secrets and its finest aromas.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barrelworkshopbuildingpremiumcarnivalbarrelworkshop",
+            "note": "Legendary",
+            "art": "constructionitempremiumcarnivalbarrelworkshop"
+          },
+          {
+            "name": "Masquerade Dwelling",
+            "lead": "+5% food production increase",
+            "effects": [
+              "+5% food production increase",
+              "+7,500 honey production per hour",
+              "+25,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Soft purrs and candlewarm laughter fill moonlit lanes. Jeweled masks sway as whiskered dancers toast in porcelain, silver strings weaving old tales anew.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "pdwellingbuildingpremiumcarnivaldwelling",
+            "note": "Legendary",
+            "art": "constructionitempremiumcarnivaldwelling"
+          },
+          {
+            "name": "Masquerade Keep",
+            "lead": "+35% front unit limit when attacking",
+            "effects": [
+              "+35% front unit limit when attacking",
+              "+35% flank unit limit when attacking",
+              "+1 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Beneath prismatic chandeliers and silk cascades, your vault stays untouchable, with velvet sentries, lantern-glow, and revelry that disarms every threat.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingpremiumcarnivalkeep",
+            "note": "Legendary",
+            "art": "constructionitempremiumcarnivalkeep"
+          },
+          {
+            "name": "Masquerade Hall of Legends",
+            "lead": "+50% front unit limit when attacking",
+            "effects": [
+              "+50% front unit limit when attacking",
+              "+50% flank unit limit when attacking",
+              "+2 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Laurels and banners gild the gallery in brocade and ribbons. Music drifts like perfume; each victory gleams anew, awaiting the next crowned name.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendtemplebuildingpremiumcarnivalhalloflegends",
+            "note": "Legendary",
+            "art": "constructionitempremiumcarnivalhalloflegends"
+          },
+          {
+            "name": "Masquerade Granary",
+            "lead": "+35% melee unit strength when attacking",
+            "effects": [
+              "+35% melee unit strength when attacking",
+              "+35% range unit strength when attacking",
+              "+60% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Immaculate, hushed storeroom, every shelf kept with exacting care. Let one curious whisker cross the line, and even bold nibblers flee its quiet rule.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingpremiumcarnivalgranary",
+            "note": "Legendary",
+            "art": "constructionitempremiumcarnivalgranary"
+          },
+          {
+            "name": "Masquerade Honey Gardens",
+            "lead": "+50% recruitment speed",
+            "effects": [
+              "+50% recruitment speed",
+              "+50% bonus production speed for all tools",
+              "+4,000 public order inside your main castle"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Lantern-gold arbors and trellised walks: blossoms lean into night. Jewel-bright bees flit between petals and painted hives; sweet air hums with plenty.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "honeygardensbuildingpremiumcarnivalhoneygardens",
+            "note": "Legendary",
+            "art": "constructionitempremiumcarnivalhoneygardens"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Carnival Keep (Legendary)",
+        "Carnival Hall of Legends (Legendary)",
+        "Carnival Dwelling (Legendary)",
+        "Carnival Granary (Legendary)",
+        "Masquarade Barel Workshop (Legendary)",
+        "Masquerade Dwelling (Legendary)",
+        "Masquerade Keep (Legendary)",
+        "Masquerade Hall of Legends (Legendary)",
+        "Masquerade Granary (Legendary)",
+        "Masquerade Honey Gardens (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "4 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedredcarnivalcanal",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Red Carnival Canal",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredcarnivalcanal"
+          },
+          {
+            "name": "Exalted Purple Carnival Canal",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplecarnivalcanal"
+          },
+          {
+            "name": "Exalted Green Carnival Canal",
+            "lead": "+200 honey production per hour",
+            "effects": [
+              "+200 honey production per hour",
+              "+1,500 castle's honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedgreencarnivalcanal"
+          },
+          {
+            "name": "Exalted Green Jester's Mask",
+            "lead": "+1,875 food production per hour",
+            "effects": [
+              "+1,875 food production per hour",
+              "+1,875 honey production per hour",
+              "+18,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenjestersmask"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Red Carnival Canal",
+        "Exalted Purple Carnival Canal",
+        "Exalted Green Carnival Canal (level 1)",
+        "Exalted Green Jester's Mask"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "New chest reward pool: Carnival of Masks",
+      "name": "New chest reward pool",
+      "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlecarnivalgacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Carnival of Masks",
+            "items": {
+              "title": "Rarest rewards, pull 50+",
+              "list": [
+                {
+                  "name": "15,000 generals XP",
+                  "art": "collectablecurrencygenxp15000",
+                  "detail": "0.20%"
+                },
+                {
+                  "name": "Masquerade Hall of Legends",
+                  "art": "legendtemplebuildingpremiumcarnivalhalloflegends",
+                  "detail": "0.20%"
+                },
+                {
+                  "name": "Masquerade Granary",
+                  "art": "legendfarmbuildingpremiumcarnivalgranary",
+                  "detail": "0.20%"
+                },
+                {
+                  "name": "Masquerade Keep",
+                  "art": "keepbuildingpremiumcarnivalkeep",
+                  "detail": "0.20%"
+                },
+                {
+                  "name": "Masquerade Dwelling",
+                  "art": "pdwellingbuildingpremiumcarnivaldwelling",
+                  "detail": "0.20%"
+                },
+                {
+                  "name": "Masquerade Honey Gardens",
+                  "art": "honeygardensbuildingpremiumcarnivalhoneygardens",
+                  "detail": "0.40%"
+                },
+                {
+                  "name": "Masquarade Barel Workshop",
+                  "art": "barrelworkshopbuildingpremiumcarnivalbarrelworkshop",
+                  "detail": "0.40%"
+                },
+                {
+                  "name": "12,500 generals XP",
+                  "art": "collectablecurrencygenxp12500",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Carnival Mask",
+                  "art": "itemunique967",
+                  "detail": "1.21%"
+                },
+                {
+                  "name": "Flight of the Phoenix statue",
+                  "art": "itemunique712",
+                  "detail": "1.21%"
+                },
+                {
+                  "name": "10,000 generals XP",
+                  "art": "collectablecurrencygenxp10000",
+                  "detail": "1.21%"
+                },
+                {
+                  "name": "Phoenix mask",
+                  "art": "itemunique713",
+                  "detail": "1.21%"
+                },
+                {
+                  "name": "Smuggler's gondola",
+                  "art": "itemunique970",
+                  "detail": "1.21%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "1.21%"
+                },
+                {
+                  "name": "Carnival Keep",
+                  "art": "keepbuildingcarnivalkeep",
+                  "detail": "1.42%"
+                },
+                {
+                  "name": "Carnival Honey Garden",
+                  "art": "honeygardensbuildingcarnivalhoneygardens",
+                  "detail": "0.40%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidlecarnivalgacha"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Feathered Fanfare",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialcarnivalmaskcast",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Feathered Fanfare",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialcarnivalmaskcast"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Carnival Masquerade",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1380",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Carnival Masquerade",
+            "lead": "+8 additional wave(s)",
+            "effects": [
+              "+8 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1380"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique712",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Flight of the Phoenix",
+            "lead": "+8 additional wave(s) in the Rift Raid Event",
+            "effects": [
+              "+8 additional wave(s) in the Rift Raid Event",
+              "+25% courtyard attack combat strength in the Rift Raid Event",
+              "+10% flank unit limit in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique712"
+          },
+          {
+            "name": "Carnival Mask",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique967"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Flight of the Phoenix",
+        "Carnival Mask"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "2 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "February Carnival Gacha (2 offers)",
+        "Stone Mask (2 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:bulk:sellc1",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "31 buildings changed: Sale price (coins)",
+      "name": "31 buildings changed: Sale price (coins)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Supplies, Level 1, Sale price (coins): 37 → 1",
+        "Signpost, Level 1, Sale price (coins): 37 → 1",
+        "Pillory, Level 1, Sale price (coins): 37 → 1",
+        "Outhouse, Level 1, Sale price (coins): 50 → 1",
+        "Cage, Level 1, Sale price (coins): 64 → 1",
+        "Weapons rack, Level 1, Sale price (coins): 79 → 1",
+        "Small well, Level 1, Sale price (coins): 96 → 1",
+        "Witch well, Level 1, Sale price (coins): 114 → 1",
+        "Hanging cage, Level 1, Sale price (coins): 133 → 1",
+        "Carriage, Level 1, Sale price (coins): 154 → 1",
+        "Flagpole, Level 1, Sale price (coins): 176 → 1",
+        "Hero statue, Level 1, Sale price (coins): 199 → 1",
+        "Wheelbarrow, Level 1, Sale price (coins): 294 → 1",
+        "Gallows, Level 1, Sale price (coins): 321 → 1",
+        "Market stall, Level 1, Sale price (coins): 350 → 1",
+        "Sundial, Level 1, Sale price (coins): 532 → 1",
+        "Theater, Level 1, Sale price (coins): 600 → 1",
+        "Ornamental tree, Level 1, Sale price (coins): 119 → 1",
+        "Park, Level 1, Sale price (coins): 3,557 → 1",
+        "Castle garden, Level 1, Sale price (coins): 5,460 → 1"
+      ],
+      "hiddenLines": 11
+    },
+    {
+      "id": "packages:changed:march-long-term-point-event-shop-2025",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "March Long-Term Point Event Shop - 2025 changed",
+      "name": "March Long-Term Point Event Shop - 2025",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Reward5: =minLevel=1 → none"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "gachaeventmainanimationidlecarnivalgacha"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,43 @@
+{
+  "version": "520.07",
+  "previousVersion": "520.04",
+  "seenAt": "2021-11-03T12:15:01.000Z",
+  "builtAt": "2021-10-28",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 4,
+    "changed": 10,
+    "removed": 4
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 1 small technical change",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "4 event level brackets removed",
+      "name": "4 event level brackets removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

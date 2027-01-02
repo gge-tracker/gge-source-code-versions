@@ -1,0 +1,1036 @@
+{
+  "version": "665.01",
+  "previousVersion": "659.02",
+  "seenAt": "2023-12-07T13:11:04.000Z",
+  "builtAt": "2023-12-04",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 154,
+    "changed": 32,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New troop: Candy Cane Protector (level 10)",
+    "points": [
+      {
+        "title": "Candy Cane Protector",
+        "text": "",
+        "factIds": [
+          "unit:new:candy-cane-protector"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Jolly Gingerbread Sniper",
+        "text": "",
+        "factIds": [
+          "unit:new:jolly-gingerbread-sniper"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build item",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "unit:new:candy-cane-protector",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Candy Cane Protector (level 10)",
+      "name": "Candy Cane Protector",
+      "weight": 85,
+      "isMinor": false,
+      "art": "barracksunitgingerbreadmaiden",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee attacker. Ideal against ranged defenders.",
+        "levels": "level 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "325",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "41",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "15",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "63",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:jolly-gingerbread-sniper",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Jolly Gingerbread Sniper (level 10)",
+      "name": "Jolly Gingerbread Sniper",
+      "weight": 85,
+      "isMinor": false,
+      "art": "barracksunitgingerbreadranger",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged attacker. Ideal against ranged defenders.",
+        "levels": "level 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "310",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "28",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "48",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "60",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "workshopbuildingxmasworkshop",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Wintertide siege workshop",
+            "lead": "+10,000 to troop capacity in courtyard defense",
+            "effects": [
+              "+10,000 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "It's often said that the best ways to keep your hands warm during the a winter is to keep them busy building siege tools!",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingxmasworkshop",
+            "note": "Legendary",
+            "art": "constructionitemxmasworkshop"
+          },
+          {
+            "name": "Wintertide defense workshop",
+            "lead": "+1,000 to troop capacity for final assault",
+            "effects": [
+              "+1,000 to troop capacity for final assault"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The need for a strong defense never hibernates, as not even the cold winter will cool the ambitions of your enemies.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingxmasdefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitemxmasdefensiveworkshop"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Wintertide siege workshop (Legendary)",
+        "Wintertide defense workshop (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Winter Stronghold (Legendary)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "strongholdbuildingxmasstronghold",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Winter Stronghold",
+            "lead": "+200 unit limit on the wall",
+            "effects": [
+              "+200 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "When days get shorter, strong walls and hot drinks keep out the cold, raising the spirits of the soldiers.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "strongholdbuildingxmasstronghold",
+            "note": "Legendary",
+            "art": "constructionitemxmasstronghold"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "10 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingbeehivemeadowhoneymead",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted beehive meadow",
+            "lead": "+100 honey production per hour",
+            "effects": [
+              "+100 honey production per hour",
+              "+1,500 honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingbeehivemeadowhoneymead"
+          },
+          {
+            "name": "Exalted Berimond pool",
+            "lead": "+10% XP earned in battle",
+            "effects": [
+              "+10% XP earned in battle",
+              "+10% xP earned by buildings construction"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingpooloftheberimondkingsunspecifiedtheme"
+          },
+          {
+            "name": "Exalted chess garden",
+            "lead": "+75% recruitment speed",
+            "effects": [
+              "+75% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingchesshybrid"
+          },
+          {
+            "name": "Exalted wolf slayer",
+            "lead": "+7% to troop capacity on wall defense",
+            "effects": [
+              "+7% to troop capacity on wall defense"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingslayerofthewolvesdefensecombat"
+          },
+          {
+            "name": "Gingerbread house",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "770"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinggingerbreadhouse"
+          },
+          {
+            "name": "Nutcracker's grotto",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingnutcrackersgrotto"
+          },
+          {
+            "name": "Enchanted wintertide hut",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "790"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingchristmashut"
+          },
+          {
+            "name": "Winter gifts stall",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingxmasgluhweinstand"
+          },
+          {
+            "name": "Winter fountain",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "730"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingchristmaskiosquefountain"
+          },
+          {
+            "name": "Winter carousel",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "410"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingchristmascarousel"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted beehive meadow",
+        "Exalted Berimond pool",
+        "Exalted chess garden (level 1)",
+        "Exalted wolf slayer (level 1)",
+        "Gingerbread house (level 1)",
+        "Nutcracker's grotto (level 1)",
+        "Enchanted wintertide hut (level 1)",
+        "Winter gifts stall",
+        "Winter fountain (level 1)",
+        "Winter carousel (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:colossal-nomad-tablet-chest",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Colossal Nomad Tablet Chest",
+      "name": "Colossal Nomad Tablet Chest",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitcolossalnomadtabletchest",
+      "view": {
+        "type": "unit",
+        "text": "Increases the amount of Khan tablets looted",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:colossal-samurai-token-chest",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Colossal Samurai Token Chest",
+      "name": "Colossal Samurai Token Chest",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitcolossalsamuraitokenchest",
+      "view": {
+        "type": "unit",
+        "text": "Increases the number of samurai tokens looted",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:enormous-nomad-tablet-chest",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Enormous Nomad Tablet Chest",
+      "name": "Enormous Nomad Tablet Chest",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitenormousnomadtabletchest",
+      "view": {
+        "type": "unit",
+        "text": "Increases the amount of Khan tablets looted",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:enormous-samurai-token-chest",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Enormous Samurai Token Chest",
+      "name": "Enormous Samurai Token Chest",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitenormoussamuraitokenchest",
+      "view": {
+        "type": "unit",
+        "text": "Increases the number of samurai tokens looted",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:giant-nomad-tablet-chest",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Giant Nomad Tablet Chest",
+      "name": "Giant Nomad Tablet Chest",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitgiantnomadtabletchest",
+      "view": {
+        "type": "unit",
+        "text": "Increases the amount of Khan tablets looted",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:giant-samurai-token-chest",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Giant Samurai Token Chest",
+      "name": "Giant Samurai Token Chest",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitgiantsamuraitokenchest",
+      "view": {
+        "type": "unit",
+        "text": "Increases the number of samurai tokens looted",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:high-king-s-banner",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: High King's Banner",
+      "name": "High King's Banner",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunithighkingsbanner",
+      "view": {
+        "type": "unit",
+        "text": "Significantly increases the glory points received from battle",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:high-queen-s-banner",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: High Queen's Banner",
+      "name": "High Queen's Banner",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunithighqueensbanner",
+      "view": {
+        "type": "unit",
+        "text": "Significantly increases the glory points received from battle",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:supreme-monarch-s-banner",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Supreme Monarch’s Banner",
+      "name": "Supreme Monarch’s Banner",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitsuprememonarchsbanner",
+      "view": {
+        "type": "unit",
+        "text": "Significantly increases the glory points received from battle",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Giftwrapped Garrison",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialxmascastellan",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Giftwrapped Garrison",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialxmascastellan"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "4 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique898",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Spirit snowflake",
+            "lead": "+13% combat strength when defending the courtyard",
+            "effects": [
+              "+13% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique898"
+          },
+          {
+            "name": "Enchanted snow globe",
+            "lead": "+4 additional wave(s)",
+            "effects": [
+              "+4 additional wave(s)",
+              "+15% unit limit on the front",
+              "+5% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique751"
+          },
+          {
+            "name": "Cloudmaker",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique95"
+          },
+          {
+            "name": "Demon scepter",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique54"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Spirit snowflake",
+        "Enchanted snow globe",
+        "Cloudmaker",
+        "Demon scepter"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "4 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "December Long-Term Point Event Shop - 2023 (48 offers)",
+        "X-Play - BSS Workaround - MB HC Shop (2 offers)",
+        "X-Play - BSS Workaround - MB Gold Shop (19 offers)",
+        "X-Play - BSS Workaround - MB Silver Shop (26 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "1 other reward changed",
+      "name": "1 other reward changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:apprentice-smith",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Apprentice Smith changed",
+      "name": "Apprentice Smith",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Crossplay Min Level: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:apprentice-token-vendor",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Apprentice Token Vendor changed",
+      "name": "Apprentice Token Vendor",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Crossplay Min Level: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:grand-nobility-prize-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Grand Nobility Prize point rewards changed",
+      "name": "Grand Nobility Prize point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Rewards: Wintertide Bakery → 1 Sasaki's Offering to Beatrice, 1 Sasaki's Offering to Beatrice",
+        "Rewards: Wintertide Bakery → 1 Sasaki's Offering to Beatrice, Winter Stronghold"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "barracksunitgingerbreadmaiden"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

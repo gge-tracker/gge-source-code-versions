@@ -1,0 +1,2212 @@
+{
+  "version": "335.01",
+  "previousVersion": "332.11",
+  "seenAt": "2019-03-12T13:10:49.000Z",
+  "builtAt": "2019-03-12",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 129,
+    "changed": 449,
+    "removed": 601
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Build item with new levels: Food storage build item (levels 11 to 15)",
+    "points": [
+      {
+        "title": "Build item with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Garments of the shadow sorcerer",
+        "text": "",
+        "factIds": [
+          "set:new:94"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Garments of the shadow sorcerer",
+        "text": "",
+        "factIds": [
+          "set:new:95"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Training grounds",
+        "text": "",
+        "factIds": [
+          "buildings:changed:training-grounds"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "Build item with new levels: Food storage build item (levels 11 to 15)",
+      "name": "Build item with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "constructionitembakerystorage",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Food storage build item",
+            "lead": "+100,000 food storage capacity",
+            "effects": [
+              "+100,000 food storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 15"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 15,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 11 to 15",
+            "art": "constructionitembakerystorage"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:94",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Garments of the shadow sorcerer",
+      "name": "Garments of the shadow sorcerer",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique642",
+      "view": {
+        "type": "set",
+        "family": "Garments of the shadow sorcerer",
+        "tier": null,
+        "pieces": [
+          {
+            "name": "Sorcerer's sash",
+            "art": "itemunique642",
+            "lead": "+34% combat strength for melee units when defending",
+            "effects": [
+              "+34% combat strength for melee units when defending",
+              "+24% wall protection",
+              "+21% moat protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Blood scimitar",
+            "art": "itemunique643",
+            "lead": "+34% combat strength for ranged units when defending",
+            "effects": [
+              "+34% combat strength for ranged units when defending",
+              "+24% gate protection",
+              "+24% glory points earned when defending"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Mask of darkness",
+            "art": "itemunique644",
+            "lead": "+28% combat strength for melee units when defending",
+            "effects": [
+              "+28% combat strength for melee units when defending",
+              "+22% earlier attack warning",
+              "+20% wall protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Seeing orb",
+            "art": "itemunique645",
+            "lead": "+28% combat strength for ranged units when defending",
+            "effects": [
+              "+28% combat strength for ranged units when defending",
+              "+32% moat protection",
+              "+15% gate protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Equipment 727",
+            "art": null,
+            "lead": "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+            "effects": [
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+10% combat strength for all units stationed in main castles and townships"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Sorcery stone",
+            "art": "itemgemunique391",
+            "lead": "+10% wall protection",
+            "effects": [
+              "+10% wall protection",
+              "+10% earlier attack warning",
+              "+10% combat strength when defending the courtyard against enemy castle lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Shadow spikes",
+            "art": "itemgemunique392",
+            "lead": "+15% gate protection",
+            "effects": [
+              "+15% gate protection",
+              "+10% wall protection",
+              "+15% moat protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Shade splinters",
+            "art": "itemgemunique393",
+            "lead": "+10% earlier attack warning",
+            "effects": [
+              "+10% earlier attack warning",
+              "+15% wall protection",
+              "+10% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Sphere of darkness",
+            "art": "itemgemunique394",
+            "lead": "+10% combat strength when defending the courtyard",
+            "effects": [
+              "+10% combat strength when defending the courtyard",
+              "-15% resources lost after being looted",
+              "+15% gate protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+15% gate protection"
+          },
+          {
+            "pieces": 3,
+            "text": "+15% wall protection"
+          },
+          {
+            "pieces": 4,
+            "text": "+20% unit limit on the castle wall"
+          },
+          {
+            "pieces": 5,
+            "text": "+25% combat strength when defending the courtyard"
+          },
+          {
+            "pieces": 6,
+            "text": "+15% combat strength for melee units when defending against enemy castle lords"
+          },
+          {
+            "pieces": 7,
+            "text": "+30% unit limit on the castle wall when defending against enemy castle lords"
+          },
+          {
+            "pieces": 8,
+            "text": "+15% combat strength for ranged units when defending against enemy castle lords"
+          },
+          {
+            "pieces": 9,
+            "text": "+30% combat strength when defending the courtyard against enemy castle lords"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: +15% gate protection",
+        "3 pieces: +15% wall protection",
+        "4 pieces: +20% unit limit on the castle wall",
+        "5 pieces: +25% combat strength when defending the courtyard",
+        "6 pieces: +15% combat strength for melee units when defending against enemy castle lords",
+        "7 pieces: +30% unit limit on the castle wall when defending against enemy castle lords",
+        "8 pieces: +15% combat strength for ranged units when defending against enemy castle lords",
+        "9 pieces: +30% combat strength when defending the courtyard against enemy castle lords"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:95",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Garments of the shadow sorcerer",
+      "name": "Garments of the shadow sorcerer",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique642",
+      "view": {
+        "type": "set",
+        "family": "Garments of the shadow sorcerer",
+        "tier": null,
+        "pieces": [
+          {
+            "name": "Sorcerer's sash",
+            "art": "itemunique642",
+            "lead": "+34% combat strength for melee units when defending",
+            "effects": [
+              "+34% combat strength for melee units when defending",
+              "+24% wall protection",
+              "+21% moat protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Blood scimitar",
+            "art": "itemunique643",
+            "lead": "+34% combat strength for ranged units when defending",
+            "effects": [
+              "+34% combat strength for ranged units when defending",
+              "+24% gate protection",
+              "+24% glory points earned when defending"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Mask of darkness",
+            "art": "itemunique644",
+            "lead": "+28% combat strength for melee units when defending",
+            "effects": [
+              "+28% combat strength for melee units when defending",
+              "+22% earlier attack warning",
+              "+20% wall protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Seeing orb",
+            "art": "itemunique645",
+            "lead": "+28% combat strength for ranged units when defending",
+            "effects": [
+              "+28% combat strength for ranged units when defending",
+              "+32% moat protection",
+              "+15% gate protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Equipment 732",
+            "art": null,
+            "lead": "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+            "effects": [
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+10% combat strength for all units stationed in main castles and townships"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gem 386",
+            "art": "itemgemunique391",
+            "lead": "+10% wall protection",
+            "effects": [
+              "+10% wall protection",
+              "+10% earlier attack warning",
+              "+10% combat strength when defending the courtyard against enemy castle lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Shadow spikes",
+            "art": "itemgemunique392",
+            "lead": "+15% gate protection",
+            "effects": [
+              "+15% gate protection",
+              "+10% wall protection",
+              "+15% moat protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Shade splinters",
+            "art": "itemgemunique393",
+            "lead": "+10% earlier attack warning",
+            "effects": [
+              "+10% earlier attack warning",
+              "+15% wall protection",
+              "+10% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Sphere of darkness",
+            "art": "itemgemunique394",
+            "lead": "+10% combat strength when defending the courtyard",
+            "effects": [
+              "+10% combat strength when defending the courtyard",
+              "-15% resources lost after being looted",
+              "+15% gate protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+15% gate protection"
+          },
+          {
+            "pieces": 3,
+            "text": "+15% wall protection"
+          },
+          {
+            "pieces": 4,
+            "text": "+20% unit limit on the castle wall"
+          },
+          {
+            "pieces": 5,
+            "text": "+30% combat strength when defending the courtyard"
+          },
+          {
+            "pieces": 6,
+            "text": "+20% combat strength for melee units when defending against enemy castle lords"
+          },
+          {
+            "pieces": 7,
+            "text": "+30% unit limit on the castle wall when defending against enemy castle lords"
+          },
+          {
+            "pieces": 8,
+            "text": "+20% combat strength for ranged units when defending against enemy castle lords"
+          },
+          {
+            "pieces": 9,
+            "text": "+40% combat strength when defending the courtyard against enemy castle lords"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: +15% gate protection",
+        "3 pieces: +15% wall protection",
+        "4 pieces: +20% unit limit on the castle wall",
+        "5 pieces: +30% combat strength when defending the courtyard",
+        "6 pieces: +20% combat strength for melee units when defending against enemy castle lords",
+        "7 pieces: +30% unit limit on the castle wall when defending against enemy castle lords",
+        "8 pieces: +20% combat strength for ranged units when defending against enemy castle lords",
+        "9 pieces: +40% combat strength when defending the courtyard against enemy castle lords"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:training-grounds",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Training grounds changed",
+      "name": "Training grounds",
+      "weight": 70,
+      "isMinor": false,
+      "art": "factionbarracksbuildinglevel1",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "5",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "10",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "15",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "20",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 2, Recruit Speed Boost: none → 5",
+        "Level 3, Recruit Speed Boost: none → 10",
+        "Level 4, Recruit Speed Boost: none → 15",
+        "Level 5, Recruit Speed Boost: none → 20"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "2 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencybees",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Bees",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Busy bees increase the amount of bees you will loot from successful attacks during the Herald of Spring event. You can buy busy bees with rubies from the Herald of Spring event shop.",
+            "note": null,
+            "art": "collectablecurrencybees"
+          },
+          {
+            "name": "Busy bees",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Busy bees increase the amount of bees you will loot from successful attacks during the Herald of Spring event. You can buy busy bees with rubies from the Herald of Spring event shop.",
+            "note": null,
+            "art": "collectablecurrencybusybeesboosterkey"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Bees",
+        "Busy bees"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment_sets:changed:garments-of-the-shadow-sorcerer",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Garments of the shadow sorcerer changed",
+      "name": "Garments of the shadow sorcerer",
+      "weight": 70,
+      "isMinor": false,
+      "art": "itemunique642",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": null,
+            "art": null,
+            "before": "+30%",
+            "after": "+20%",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength for melee units when defending against enemy castle lords",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+10%",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength for ranged units when defending against enemy castle lords",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+10%",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard against enemy castle lords",
+            "note": null,
+            "art": null,
+            "before": "+60%",
+            "after": "+20%",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+30% combat strength when defending the courtyard → +20% combat strength when defending the courtyard",
+        "+20% combat strength for melee units when defending against enemy castle lords → +10% combat strength for melee units when defending against enemy castle lords",
+        "+20% combat strength for ranged units when defending against enemy castle lords → +10% combat strength for ranged units when defending against enemy castle lords",
+        "+60% combat strength when defending the courtyard against enemy castle lords → +20% combat strength when defending the courtyard against enemy castle lords"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "barracksbuildingelvenbarrack",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tree village barracks",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Molded by the old tree, only the strongest warriors emerge from these barracks.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingelvenbarrack",
+            "note": "Unique",
+            "art": "constructionitemelvenbarrack"
+          },
+          {
+            "name": "Tree village hospital",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Even the most injured warriors can find a tranquil place inside the tree village hospital.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hospitalbuildingelvenhospital",
+            "note": "Unique",
+            "art": "constructionitemelvenhospital"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Tree village barracks (Unique)",
+        "Tree village hospital (Unique)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New decoration: March hare's hideout",
+      "name": "New decoration",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingmarchhareshideout",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "March hare's hideout",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "60"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingmarchhareshideout"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:barracks",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Barracks (levels 10 to 13)",
+      "name": "Barracks",
+      "weight": 60,
+      "isMinor": false,
+      "art": "barracksbuildinglevel7",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Barracks",
+            "note": "Levels 10 to 13",
+            "art": "barracksbuildinglevel7",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "180"
+              },
+              {
+                "label": "Size",
+                "value": "6 × 6"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:encampment",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Encampment (levels 8 to 12)",
+      "name": "Encampment",
+      "weight": 60,
+      "isMinor": false,
+      "art": "militarycampbuildinglevel5",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Encampment",
+            "note": "Levels 8 to 12",
+            "art": "militarycampbuildinglevel5",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "100"
+              },
+              {
+                "label": "Size",
+                "value": "6 × 6"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:king-s-banner",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: King's banner",
+      "name": "King's banner",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitkingsbanner",
+      "view": {
+        "type": "unit",
+        "text": "Increases the glory points received from battle",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:king-s-bridge",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: King's bridge",
+      "name": "King's bridge",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitkingsbundles",
+      "view": {
+        "type": "unit",
+        "text": "Reduces the castle moat protection of defenders and increases glory points received.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against moats",
+            "value": "15%",
+            "art": "effectgroupiconmoatgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:king-s-ladder",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: King's ladder",
+      "name": "King's ladder",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitkingsladder",
+      "view": {
+        "type": "unit",
+        "text": "Reduces castle wall protection and increases glory points received.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "20%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:king-s-ram",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: King's ram",
+      "name": "King's ram",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitkingsram",
+      "view": {
+        "type": "unit",
+        "text": "Reduces the castle gate protection of defenders and increases glory points received.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "20%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:king-s-shield",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: King's shield",
+      "name": "King's shield",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitkingsshields",
+      "view": {
+        "type": "unit",
+        "text": "Reduces the strength of ranged defenders and increases the glory points received.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against ranged defenders",
+            "value": "15%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:royal-banner",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Royal banner",
+      "name": "Royal banner",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitroyalbanner",
+      "view": {
+        "type": "unit",
+        "text": "Increases the glory points received from battle.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:royal-bridge",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Royal bridge",
+      "name": "Royal bridge",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitroyalbundles",
+      "view": {
+        "type": "unit",
+        "text": "Reduces the castle moat protection of defenders and increases glory points received.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against moats",
+            "value": "15%",
+            "art": "effectgroupiconmoatgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:royal-ladder",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Royal ladder",
+      "name": "Royal ladder",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitroyalladder",
+      "view": {
+        "type": "unit",
+        "text": "Reduces castle wall protection and increases glory points received.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "20%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:royal-ram",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Royal ram",
+      "name": "Royal ram",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitroyalram",
+      "view": {
+        "type": "unit",
+        "text": "Reduces the castle gate protection of defenders and increases glory points received.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "20%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:royal-shield",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Royal shield",
+      "name": "Royal shield",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitroyalshields",
+      "view": {
+        "type": "unit",
+        "text": "Reduces the strength of ranged defenders and increases the glory points received.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against ranged defenders",
+            "value": "15%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "New effect: Bees when attacking enemy castle lords during the Herald of Spring event",
+      "name": "New effect",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effectCaps:removed",
+      "area": "Mechanics",
+      "kind": "removed",
+      "title": "117 internal entries (effect caps) removed",
+      "name": "117 internal entries (effect caps) removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:removed",
+      "area": "Mechanics",
+      "kind": "removed",
+      "title": "119 effects removed",
+      "name": "119 effects removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Relic Base Offensive Melee Bonus",
+        "Relic Base Offensive Range Bonus",
+        "Relic Base Wall Reduction",
+        "Relic Base Gate Reduction",
+        "Relic Base Moat Reduction",
+        "Relic Base Speed Bonus",
+        "Relic Base Loot Bonus",
+        "Relic Offensive Melee Bonus",
+        "Relic Offensive Range Bonus",
+        "Relic Wall Reduction",
+        "Relic Gate Reduction",
+        "Relic Moat Reduction",
+        "Relic Speed Bonus",
+        "Relic Loot Bonus",
+        "Relic Attack Unit Amount Flank Cap A",
+        "Relic Attack Boost Yard Cap A",
+        "Relic Wall Reduction PVE",
+        "Relic Gate Reduction PVE",
+        "Relic Offensive Melee Bonus PVE",
+        "Relic Offensive Range Bonus PVE"
+      ],
+      "hiddenLines": 99
+    },
+    {
+      "id": "equipments:changed:equipment-646",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Equipment 646 changed",
+      "name": "Equipment 646",
+      "weight": 55,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Combat strength for all units stationed in outposts, capitals, and trading metropolises",
+            "note": null,
+            "art": null,
+            "before": "+25%",
+            "after": "+10%",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength for all units stationed in main castles and townships",
+            "note": null,
+            "art": null,
+            "before": "+15%",
+            "after": "+10%",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+25% combat strength for all units stationed in outposts, capitals, and trading metropolises → +10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+        "+15% combat strength for all units stationed in main castles and townships → +10% combat strength for all units stationed in main castles and townships",
+        "Star Rarity: none → 4",
+        "Star Level: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "relicEffects:removed",
+      "area": "Equipment",
+      "kind": "removed",
+      "title": "119 relic effects removed",
+      "name": "119 relic effects removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:banner-of-triumph",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Banner of triumph changed",
+      "name": "Banner of triumph",
+      "weight": 55,
+      "isMinor": false,
+      "art": "elitetoolunitchampionbanner",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "108",
+            "after": "46",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "108",
+            "after": "46",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 108 → 46",
+        "Temp Server Cost C2: 108 → 46"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:elite-spiked-shield",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Elite spiked shield changed",
+      "name": "Elite spiked shield",
+      "weight": 55,
+      "isMinor": false,
+      "art": "elitetoolunitelitealmondshield",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "203",
+            "after": "80",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "203",
+            "after": "80",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 203 → 80",
+        "Temp Server Cost C2: 203 → 80"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:elite-tonnelon",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Elite tonnelon changed",
+      "name": "Elite tonnelon",
+      "weight": 55,
+      "isMinor": false,
+      "art": "elitetoolunitelitetonnelon",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "185",
+            "after": "70",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "185",
+            "after": "70",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 185 → 70",
+        "Temp Server Cost C2: 185 → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:hero-s-banner",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Hero's banner changed",
+      "name": "Hero's banner",
+      "weight": 55,
+      "isMinor": false,
+      "art": "elitetoolunitelitebanner",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "46",
+            "after": "34",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "46",
+            "after": "34",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 46 → 34",
+        "Temp Server Cost C2: 46 → 34"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:onslaught-bridge",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Onslaught bridge changed",
+      "name": "Onslaught bridge",
+      "weight": 55,
+      "isMinor": false,
+      "art": "elitetoolunitelitecombobundles",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "210",
+            "after": "88",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "210",
+            "after": "88",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 210 → 88",
+        "Temp Server Cost C2: 210 → 88"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:war-banner",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "War banner changed",
+      "name": "War banner",
+      "weight": 55,
+      "isMinor": false,
+      "art": "workshopunitbanner",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "19",
+            "after": "21",
+            "trend": "worse"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "19",
+            "after": "21",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 19 → 21",
+        "Temp Server Cost C2: 19 → 21"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:wolverine-ram",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Wolverine ram changed",
+      "name": "Wolverine ram",
+      "weight": 55,
+      "isMinor": false,
+      "art": "elitetoolunitelitecomboram",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "192",
+            "after": "83",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "192",
+            "after": "83",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 192 → 83",
+        "Temp Server Cost C2: 192 → 83"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new castellan looks",
+      "name": "New castellan looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialspringhoneycomb",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Honeycomb",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialspringhoneycomb"
+          },
+          {
+            "name": "Metal mask",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialmetalmask"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Honeycomb",
+        "Metal mask"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new commander looks",
+      "name": "New commander looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique715",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Frozen blossom",
+            "lead": "+5% bees when attacking enemy castle lords during the Herald of Spring event",
+            "effects": [
+              "+5% bees when attacking enemy castle lords during the Herald of Spring event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "9 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique715"
+          },
+          {
+            "name": "Blooming blossom",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique717"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Frozen blossom",
+        "Blooming blossom"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "11 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Royal banner (1 offer)",
+        "King's banner (1 offer)",
+        "Royal ram (1 offer)",
+        "Royal ladder (1 offer)",
+        "Royal bridge (1 offer)",
+        "Royal shield (1 offer)",
+        "King's ram (1 offer)",
+        "King's ladder (1 offer)",
+        "King's bridge (1 offer)",
+        "King's shield (1 offer)",
+        "Shop offer (35 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "5 other rewards changed",
+      "name": "5 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:blood-scimitar",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Blood scimitar changed",
+      "name": "Blood scimitar",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemunique643",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Star Rarity: none → 4",
+        "Star Level: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:mask-of-darkness",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Mask of darkness changed",
+      "name": "Mask of darkness",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemunique644",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Star Rarity: none → 4",
+        "Star Level: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:seeing-orb",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Seeing orb changed",
+      "name": "Seeing orb",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemunique645",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Star Rarity: none → 4",
+        "Star Level: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:sorcerer-s-sash",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Sorcerer's sash changed",
+      "name": "Sorcerer's sash",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemunique642",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Star Rarity: none → 4",
+        "Star Level: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:shade-splinters",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shade splinters changed",
+      "name": "Shade splinters",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemgemunique393",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Star Rarity: none → 4",
+        "Star Level: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:shadow-spikes",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shadow spikes changed",
+      "name": "Shadow spikes",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemgemunique392",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Star Rarity: none → 4",
+        "Star Level: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:sorcery-stone",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Sorcery stone changed",
+      "name": "Sorcery stone",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemgemunique391",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Star Rarity: none → 4",
+        "Star Level: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:sphere-of-darkness",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Sphere of darkness changed",
+      "name": "Sphere of darkness",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemgemunique394",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Star Rarity: none → 4",
+        "Star Level: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:banner-of-triumph",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Banner of triumph changed",
+      "name": "Banner of triumph",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Price (rubies): 108 → 46"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:elite-spiked-shield",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Elite spiked shield changed",
+      "name": "Elite spiked shield",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Price (rubies): 203 → 80"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:elite-tonnelon",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Elite tonnelon changed",
+      "name": "Elite tonnelon",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Price (rubies): 185 → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:hero-s-banner",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Hero's banner changed",
+      "name": "Hero's banner",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Price (rubies): 46 → 34"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:onslaught-bridge",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Onslaught bridge changed",
+      "name": "Onslaught bridge",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Price (rubies): 210 → 88"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:wolverine-ram",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Wolverine ram changed",
+      "name": "Wolverine ram",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Price (rubies): 192 → 83"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:relic-hammerman",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic hammerman changed",
+      "name": "Relic hammerman",
+      "weight": 20,
+      "isMinor": true,
+      "art": "barracksunitrelichammer",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Building level needed: 7 → 11"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:relic-longbowman",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic longbowman changed",
+      "name": "Relic longbowman",
+      "weight": 20,
+      "isMinor": true,
+      "art": "barracksunitreliclongbow",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Building level needed: 7 → 13"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencies:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 currency removed",
+      "name": "1 currency removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Relic Fragments"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "19 shop offers removed",
+      "name": "19 shop offers removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shop offer, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "quests:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "55 quests removed",
+      "name": "55 quests removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "relicBluePrints:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "19 internal entries (relic blue prints) removed",
+      "name": "19 internal entries (relic blue prints) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "relicCategories:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "7 internal entries (relic categories) removed",
+      "name": "7 internal entries (relic categories) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "relicEffectLists:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "15 internal entries (relic effect lists) removed",
+      "name": "15 internal entries (relic effect lists) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "relicEffectPowerRatings:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "3 internal entries (relic effect power ratings) removed",
+      "name": "3 internal entries (relic effect power ratings) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "relicPowerDistributions:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "100 internal entries (relic power distributions) removed",
+      "name": "100 internal entries (relic power distributions) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "relicTypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "19 internal entries (relic types) removed",
+      "name": "19 internal entries (relic types) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "constructionitembakerystorage"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

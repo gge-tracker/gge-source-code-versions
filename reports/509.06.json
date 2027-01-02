@@ -1,0 +1,2951 @@
+{
+  "version": "509.06",
+  "previousVersion": "506.02",
+  "seenAt": "2021-09-27T14:17:55.000Z",
+  "builtAt": "2021-09-27",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 251,
+    "changed": 467,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "4 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Field cannon",
+        "text": "",
+        "factIds": [
+          "units:changed:field-cannon"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Hookshot cannon",
+        "text": "",
+        "factIds": [
+          "units:changed:hookshot-cannon"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "4 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "keepbuildingwitchesmanor",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Witches' manor",
+            "lead": "+250 unit limit on the wall",
+            "effects": [
+              "+250 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "Many people enter the manor, never to be seen again.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingwitchesmanor",
+            "note": "Legendary",
+            "art": "constructionitemwitchesmanor"
+          },
+          {
+            "name": "Spider storage",
+            "lead": "+60,000 food storage capacity",
+            "effects": [
+              "+60,000 food storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "For reasons unknown, people are using the storage less frequently since the spiders started to help out.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingspiderstorage",
+            "note": "Legendary",
+            "art": "constructionitemspiderstorage"
+          },
+          {
+            "name": "Estate of cowardly spirits",
+            "lead": "+6% recruitment speed",
+            "effects": [
+              "+6% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "The lost souls of the Great Empire's gutless castle lords must spend eternity in the rotting estate of restless spirits.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingestateofcowardlyspirits",
+            "note": "Legendary",
+            "art": "constructionitemestateofcowardlyspirits"
+          },
+          {
+            "name": "Transylvanian stables",
+            "lead": "+24% flank unit limit when attacking",
+            "effects": [
+              "+24% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "The blood red eyes of the Count's stable horses pierce the dark of the Halloween night.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildingtransylvanianstables",
+            "note": "Legendary",
+            "art": "constructionitemtransylvanianstables"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Witches' manor (Legendary)",
+        "Spider storage (Legendary)",
+        "Estate of cowardly spirits (Legendary)",
+        "Transylvanian stables (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:field-cannon",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Field cannon changed",
+      "name": "Field cannon",
+      "weight": 70,
+      "isMinor": false,
+      "art": "dworkshopunitsceatdefwallrange",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Chains",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "60",
+            "after": "50",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged defense bonus (%)",
+            "note": "Level 1",
+            "art": null,
+            "before": "50",
+            "after": "30",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 2",
+            "art": null,
+            "before": "65",
+            "after": "52",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged defense bonus (%)",
+            "note": "Level 2",
+            "art": null,
+            "before": "50",
+            "after": "30",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 3",
+            "art": null,
+            "before": "65",
+            "after": "52",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged defense bonus (%)",
+            "note": "Level 3",
+            "art": null,
+            "before": "55",
+            "after": "35",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 4",
+            "art": null,
+            "before": "65",
+            "after": "54",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged defense bonus (%)",
+            "note": "Level 4",
+            "art": null,
+            "before": "60",
+            "after": "35",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 5",
+            "art": null,
+            "before": "70",
+            "after": "54",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged defense bonus (%)",
+            "note": "Level 5",
+            "art": null,
+            "before": "60",
+            "after": "40",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 6",
+            "art": null,
+            "before": "70",
+            "after": "56",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged defense bonus (%)",
+            "note": "Level 6",
+            "art": null,
+            "before": "65",
+            "after": "40",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 7",
+            "art": null,
+            "before": "70",
+            "after": "56",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged defense bonus (%)",
+            "note": "Level 7",
+            "art": null,
+            "before": "70",
+            "after": "45",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 8",
+            "art": null,
+            "before": "75",
+            "after": "58",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged defense bonus (%)",
+            "note": "Level 8",
+            "art": null,
+            "before": "70",
+            "after": "45",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 9",
+            "art": null,
+            "before": "75",
+            "after": "58",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged defense bonus (%)",
+            "note": "Level 9",
+            "art": null,
+            "before": "75",
+            "after": "50",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 10",
+            "art": null,
+            "before": "75",
+            "after": "60",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged defense bonus (%)",
+            "note": "Level 10",
+            "art": null,
+            "before": "80",
+            "after": "50",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Chains: 48 → none",
+        "Level 1, Leather strips: 48 → none",
+        "Level 1, Wall Bonus: 60 → 50",
+        "Level 1, Ranged defense bonus (%): 50 → 30",
+        "Level 1, Saw: none → 44",
+        "Level 1, Black powder: none → 32",
+        "Level 2, Chains: 48 → none",
+        "Level 2, Leather strips: 48 → none",
+        "Level 2, Wall Bonus: 65 → 52",
+        "Level 2, Ranged defense bonus (%): 50 → 30",
+        "Level 2, Saw: none → 44",
+        "Level 2, Black powder: none → 32",
+        "Level 3, Chains: 48 → none",
+        "Level 3, Leather strips: 48 → none",
+        "Level 3, Wall Bonus: 65 → 52",
+        "Level 3, Ranged defense bonus (%): 55 → 35",
+        "Level 3, Saw: none → 44",
+        "Level 3, Black powder: none → 32",
+        "Level 4, Chains: 48 → none",
+        "Level 4, Leather strips: 48 → none"
+      ],
+      "hiddenLines": 40
+    },
+    {
+      "id": "units:changed:hookshot-cannon",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Hookshot cannon changed",
+      "name": "Hookshot cannon",
+      "weight": 70,
+      "isMinor": false,
+      "art": "workshopunitsceatattwallmelee",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Saw",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "120",
+            "after": "25",
+            "trend": "worse"
+          },
+          {
+            "label": "Melee attack bonus (%)",
+            "note": "Level 1",
+            "art": null,
+            "before": "60",
+            "after": "1",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 2",
+            "art": null,
+            "before": "125",
+            "after": "25",
+            "trend": "worse"
+          },
+          {
+            "label": "Melee attack bonus (%)",
+            "note": "Level 2",
+            "art": null,
+            "before": "60",
+            "after": "2",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 3",
+            "art": null,
+            "before": "130",
+            "after": "26",
+            "trend": "worse"
+          },
+          {
+            "label": "Melee attack bonus (%)",
+            "note": "Level 3",
+            "art": null,
+            "before": "60",
+            "after": "3",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 4",
+            "art": null,
+            "before": "135",
+            "after": "26",
+            "trend": "worse"
+          },
+          {
+            "label": "Melee attack bonus (%)",
+            "note": "Level 4",
+            "art": null,
+            "before": "60",
+            "after": "4",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 5",
+            "art": null,
+            "before": "140",
+            "after": "27",
+            "trend": "worse"
+          },
+          {
+            "label": "Melee attack bonus (%)",
+            "note": "Level 5",
+            "art": null,
+            "before": "60",
+            "after": "5",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 6",
+            "art": null,
+            "before": "140",
+            "after": "27",
+            "trend": "worse"
+          },
+          {
+            "label": "Melee attack bonus (%)",
+            "note": "Level 6",
+            "art": null,
+            "before": "70",
+            "after": "6",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 7",
+            "art": null,
+            "before": "145",
+            "after": "28",
+            "trend": "worse"
+          },
+          {
+            "label": "Melee attack bonus (%)",
+            "note": "Level 7",
+            "art": null,
+            "before": "70",
+            "after": "7",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 8",
+            "art": null,
+            "before": "150",
+            "after": "28",
+            "trend": "worse"
+          },
+          {
+            "label": "Melee attack bonus (%)",
+            "note": "Level 8",
+            "art": null,
+            "before": "70",
+            "after": "8",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 9",
+            "art": null,
+            "before": "155",
+            "after": "30",
+            "trend": "worse"
+          },
+          {
+            "label": "Melee attack bonus (%)",
+            "note": "Level 9",
+            "art": null,
+            "before": "70",
+            "after": "9",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 10",
+            "art": null,
+            "before": "160",
+            "after": "30",
+            "trend": "worse"
+          },
+          {
+            "label": "Melee attack bonus (%)",
+            "note": "Level 10",
+            "art": null,
+            "before": "70",
+            "after": "10",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Saw: 1 → none",
+        "Level 1, Drill: 1 → none",
+        "Level 1, Wall Bonus: 120 → 25",
+        "Level 1, Melee attack bonus (%): 60 → 1",
+        "Level 1, Limit per wave: 1 → 20",
+        "Level 1, Black powder: none → 2",
+        "Level 1, Chains: none → 1",
+        "Level 2, Saw: 1 → none",
+        "Level 2, Drill: 1 → none",
+        "Level 2, Wall Bonus: 125 → 25",
+        "Level 2, Melee attack bonus (%): 60 → 2",
+        "Level 2, Limit per wave: 1 → 21",
+        "Level 2, Black powder: none → 2",
+        "Level 2, Chains: none → 1",
+        "Level 3, Saw: 1 → none",
+        "Level 3, Drill: 1 → none",
+        "Level 3, Wall Bonus: 130 → 26",
+        "Level 3, Melee attack bonus (%): 60 → 3",
+        "Level 3, Limit per wave: 1 → 21",
+        "Level 3, Black powder: none → 2"
+      ],
+      "hiddenLines": 50
+    },
+    {
+      "id": "units:changed:hwacha",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Hwacha changed",
+      "name": "Hwacha",
+      "weight": 70,
+      "isMinor": false,
+      "art": "workshopunitsceatattmoatattrange",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Saw",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "60",
+            "after": "20",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 1",
+            "art": null,
+            "before": "40",
+            "after": "2",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 2",
+            "art": null,
+            "before": "65",
+            "after": "22",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 2",
+            "art": null,
+            "before": "40",
+            "after": "4",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 3",
+            "art": null,
+            "before": "70",
+            "after": "22",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 3",
+            "art": null,
+            "before": "40",
+            "after": "6",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 4",
+            "art": null,
+            "before": "75",
+            "after": "24",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 4",
+            "art": null,
+            "before": "40",
+            "after": "8",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 5",
+            "art": null,
+            "before": "80",
+            "after": "24",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 5",
+            "art": null,
+            "before": "40",
+            "after": "10",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 6",
+            "art": null,
+            "before": "80",
+            "after": "26",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 6",
+            "art": null,
+            "before": "50",
+            "after": "12",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 7",
+            "art": null,
+            "before": "85",
+            "after": "26",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 7",
+            "art": null,
+            "before": "50",
+            "after": "14",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 8",
+            "art": null,
+            "before": "90",
+            "after": "28",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 8",
+            "art": null,
+            "before": "50",
+            "after": "16",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 9",
+            "art": null,
+            "before": "95",
+            "after": "28",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 9",
+            "art": null,
+            "before": "50",
+            "after": "18",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Drill",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent4",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 10",
+            "art": null,
+            "before": "100",
+            "after": "30",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 10",
+            "art": null,
+            "before": "50",
+            "after": "20",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Saw: 1 → none",
+        "Level 1, Drill: 1 → none",
+        "Level 1, Moat Bonus: 60 → 20",
+        "Level 1, Ranged attack bonus (%): 40 → 2",
+        "Level 1, Limit per wave: 1 → 5",
+        "Level 1, Crowbar: none → 6",
+        "Level 1, Black powder: none → 6",
+        "Level 2, Saw: 1 → none",
+        "Level 2, Drill: 1 → none",
+        "Level 2, Moat Bonus: 65 → 22",
+        "Level 2, Ranged attack bonus (%): 40 → 4",
+        "Level 2, Limit per wave: 1 → 6",
+        "Level 2, Crowbar: none → 6",
+        "Level 2, Black powder: none → 6",
+        "Level 3, Saw: 1 → none",
+        "Level 3, Drill: 1 → none",
+        "Level 3, Moat Bonus: 70 → 22",
+        "Level 3, Ranged attack bonus (%): 40 → 6",
+        "Level 3, Limit per wave: 1 → 6",
+        "Level 3, Crowbar: none → 6"
+      ],
+      "hiddenLines": 50
+    },
+    {
+      "id": "units:changed:siege-mortar",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Siege mortar changed",
+      "name": "Siege mortar",
+      "weight": 70,
+      "isMinor": false,
+      "art": "workshopunitsceatattwallattrange",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Saw",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "120",
+            "after": "25",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 1",
+            "art": null,
+            "before": "40",
+            "after": "1",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 2",
+            "art": null,
+            "before": "125",
+            "after": "25",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 2",
+            "art": null,
+            "before": "40",
+            "after": "2",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 3",
+            "art": null,
+            "before": "130",
+            "after": "26",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 3",
+            "art": null,
+            "before": "40",
+            "after": "3",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 4",
+            "art": null,
+            "before": "135",
+            "after": "26",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 4",
+            "art": null,
+            "before": "40",
+            "after": "4",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 5",
+            "art": null,
+            "before": "140",
+            "after": "27",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 5",
+            "art": null,
+            "before": "40",
+            "after": "5",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 6",
+            "art": null,
+            "before": "140",
+            "after": "27",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 6",
+            "art": null,
+            "before": "50",
+            "after": "6",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 7",
+            "art": null,
+            "before": "145",
+            "after": "28",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 7",
+            "art": null,
+            "before": "50",
+            "after": "7",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 8",
+            "art": null,
+            "before": "150",
+            "after": "28",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 8",
+            "art": null,
+            "before": "50",
+            "after": "8",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 9",
+            "art": null,
+            "before": "155",
+            "after": "30",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 9",
+            "art": null,
+            "before": "50",
+            "after": "9",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 10",
+            "art": null,
+            "before": "160",
+            "after": "30",
+            "trend": "worse"
+          },
+          {
+            "label": "Ranged attack bonus (%)",
+            "note": "Level 10",
+            "art": null,
+            "before": "50",
+            "after": "10",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Saw: 1 → none",
+        "Level 1, Wall Bonus: 120 → 25",
+        "Level 1, Ranged attack bonus (%): 40 → 1",
+        "Level 1, Limit per wave: 1 → 20",
+        "Level 1, Screws: none → 2",
+        "Level 2, Saw: 1 → none",
+        "Level 2, Wall Bonus: 125 → 25",
+        "Level 2, Ranged attack bonus (%): 40 → 2",
+        "Level 2, Limit per wave: 1 → 21",
+        "Level 2, Screws: none → 2",
+        "Level 3, Saw: 1 → none",
+        "Level 3, Wall Bonus: 130 → 26",
+        "Level 3, Ranged attack bonus (%): 40 → 3",
+        "Level 3, Limit per wave: 1 → 21",
+        "Level 3, Screws: none → 2",
+        "Level 4, Saw: 1 → none",
+        "Level 4, Wall Bonus: 135 → 26",
+        "Level 4, Ranged attack bonus (%): 40 → 4",
+        "Level 4, Limit per wave: 1 → 22",
+        "Level 4, Screws: none → 2"
+      ],
+      "hiddenLines": 30
+    },
+    {
+      "id": "units:changed:spike-board",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Spike board changed",
+      "name": "Spike board",
+      "weight": 70,
+      "isMinor": false,
+      "art": "dworkshopunitsceatdefwallmelee",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Chains",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "44",
+            "trend": "better"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "60",
+            "after": "70",
+            "trend": "better"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 1",
+            "art": null,
+            "before": "30",
+            "after": "15",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "44",
+            "trend": "better"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 2",
+            "art": null,
+            "before": "65",
+            "after": "72",
+            "trend": "better"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 2",
+            "art": null,
+            "before": "30",
+            "after": "15",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "44",
+            "trend": "better"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 3",
+            "art": null,
+            "before": "65",
+            "after": "72",
+            "trend": "better"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 3",
+            "art": null,
+            "before": "35",
+            "after": "20",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "44",
+            "trend": "better"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 4",
+            "art": null,
+            "before": "65",
+            "after": "74",
+            "trend": "better"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 4",
+            "art": null,
+            "before": "40",
+            "after": "20",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "44",
+            "trend": "better"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 5",
+            "art": null,
+            "before": "70",
+            "after": "74",
+            "trend": "better"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 5",
+            "art": null,
+            "before": "40",
+            "after": "25",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "44",
+            "trend": "better"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 6",
+            "art": null,
+            "before": "70",
+            "after": "76",
+            "trend": "better"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 6",
+            "art": null,
+            "before": "45",
+            "after": "25",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "44",
+            "trend": "better"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 7",
+            "art": null,
+            "before": "70",
+            "after": "76",
+            "trend": "better"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 7",
+            "art": null,
+            "before": "50",
+            "after": "30",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "44",
+            "trend": "better"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 8",
+            "art": null,
+            "before": "75",
+            "after": "78",
+            "trend": "better"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 8",
+            "art": null,
+            "before": "50",
+            "after": "30",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "44",
+            "trend": "better"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 9",
+            "art": null,
+            "before": "75",
+            "after": "78",
+            "trend": "better"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 9",
+            "art": null,
+            "before": "55",
+            "after": "35",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "44",
+            "trend": "better"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 10",
+            "art": null,
+            "before": "75",
+            "after": "80",
+            "trend": "better"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 10",
+            "art": null,
+            "before": "60",
+            "after": "35",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Chains: 48 → 44",
+        "Level 1, Leather strips: 48 → none",
+        "Level 1, Wall Bonus: 60 → 70",
+        "Level 1, Melee defense bonus (%): 30 → 15",
+        "Level 1, Metal plates: none → 32",
+        "Level 2, Chains: 48 → 44",
+        "Level 2, Leather strips: 48 → none",
+        "Level 2, Wall Bonus: 65 → 72",
+        "Level 2, Melee defense bonus (%): 30 → 15",
+        "Level 2, Metal plates: none → 32",
+        "Level 3, Chains: 48 → 44",
+        "Level 3, Leather strips: 48 → none",
+        "Level 3, Wall Bonus: 65 → 72",
+        "Level 3, Melee defense bonus (%): 35 → 20",
+        "Level 3, Metal plates: none → 32",
+        "Level 4, Chains: 48 → 44",
+        "Level 4, Leather strips: 48 → none",
+        "Level 4, Wall Bonus: 65 → 74",
+        "Level 4, Melee defense bonus (%): 40 → 20",
+        "Level 4, Metal plates: none → 32"
+      ],
+      "hiddenLines": 30
+    },
+    {
+      "id": "units:changed:water-mine",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Water mine changed",
+      "name": "Water mine",
+      "weight": 70,
+      "isMinor": false,
+      "art": "dworkshopunitsceatdefmeleemoat",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Chains",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 1",
+            "art": null,
+            "before": "40",
+            "after": "60",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 2",
+            "art": null,
+            "before": "45",
+            "after": "65",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 3",
+            "art": null,
+            "before": "45",
+            "after": "65",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 4",
+            "art": null,
+            "before": "45",
+            "after": "65",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 5",
+            "art": null,
+            "before": "50",
+            "after": "70",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 6",
+            "art": null,
+            "before": "50",
+            "after": "70",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 7",
+            "art": null,
+            "before": "50",
+            "after": "70",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 8",
+            "art": null,
+            "before": "55",
+            "after": "75",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 9",
+            "art": null,
+            "before": "55",
+            "after": "75",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 10",
+            "art": null,
+            "before": "110",
+            "after": "120",
+            "trend": "better"
+          },
+          {
+            "label": "Melee defense bonus (%)",
+            "note": "Level 10",
+            "art": null,
+            "before": "55",
+            "after": "80",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Chains: 48 → none",
+        "Level 1, Leather strips: 48 → none",
+        "Level 1, Melee defense bonus (%): 40 → 60",
+        "Level 1, Slot Types: 1 / 9 → 4 / 9",
+        "Level 1, Black powder: none → 52",
+        "Level 1, Screws: none → 58",
+        "Level 2, Chains: 48 → none",
+        "Level 2, Leather strips: 48 → none",
+        "Level 2, Melee defense bonus (%): 45 → 65",
+        "Level 2, Slot Types: 1 / 9 → 4 / 9",
+        "Level 2, Black powder: none → 52",
+        "Level 2, Screws: none → 58",
+        "Level 3, Chains: 48 → none",
+        "Level 3, Leather strips: 48 → none",
+        "Level 3, Melee defense bonus (%): 45 → 65",
+        "Level 3, Slot Types: 1 / 9 → 4 / 9",
+        "Level 3, Black powder: none → 52",
+        "Level 3, Screws: none → 58",
+        "Level 4, Chains: 48 → none",
+        "Level 4, Leather strips: 48 → none"
+      ],
+      "hiddenLines": 41
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "3 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "barracksbuildingautumnbarracks",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Autumn barracks",
+            "lead": "+48% flank unit limit when attacking",
+            "effects": [
+              "+48% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "The drill master enjoys forcing the soldiers to train on cold and foggy autumn mornings.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingautumnbarracks",
+            "note": "Legendary",
+            "art": "constructionitemautumnbarracks"
+          },
+          {
+            "name": "Transylvanian farmhouse",
+            "lead": "+10,000 food production per hour",
+            "effects": [
+              "+10,000 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "There is no hope beneath the pale sun; only a sinister harvest.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingtransylvanianfarmhouse",
+            "note": "Legendary",
+            "art": "constructionitemtransylvanianfarmhouse"
+          },
+          {
+            "name": "Transylvanian bakery",
+            "lead": "+15,000 food production per hour",
+            "effects": [
+              "+15,000 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Fearful whispers say that the bread baked here contains the ashes of the dead.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingtransylvanianbakery",
+            "note": "Legendary",
+            "art": "constructionitemtransylvanianbakery"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Autumn barracks (Legendary)",
+        "Transylvanian farmhouse (Legendary)",
+        "Transylvanian bakery (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "15 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingtreeofthesummoningred",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tree of decay",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "430"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtreeofthesummoningred"
+          },
+          {
+            "name": "Necromancer's lair",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "580"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingnecromancerscabingreen"
+          },
+          {
+            "name": "Shrine of the forest guardians",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "690"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingspringdeco"
+          },
+          {
+            "name": "The Sleeper of R'lyeh",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "690"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinghalloween"
+          },
+          {
+            "name": "Diorama of the Cataclysm",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "690"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingblackfriday"
+          },
+          {
+            "name": "Dovecote",
+            "lead": "+1,750 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "1,750"
+              },
+              {
+                "label": "Might",
+                "value": "5"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingchicktower"
+          },
+          {
+            "name": "Necromancer's despair",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "450"
+              },
+              {
+                "label": "Fusion level",
+                "value": "440"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingnecromancerscabinred"
+          },
+          {
+            "name": "Tomb of the fallen",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "450"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingdwarfstatue"
+          },
+          {
+            "name": "Festival tower",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "825"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtoweronrocks"
+          },
+          {
+            "name": "Well of love",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "202"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinglovewell"
+          },
+          {
+            "name": "Guardians of the reaper",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "800"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingguardiansofdeath"
+          },
+          {
+            "name": "Grandpa NomNom",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "340"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinggrandpanomnom"
+          },
+          {
+            "name": "Throne of the blue house",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "325"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingthroneofcommunity2"
+          },
+          {
+            "name": "Throne of the black house",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "350"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingthroneofcommunity3"
+          },
+          {
+            "name": "Throne of the teal house",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "400"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingthroneofcommunity4"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Tree of decay",
+        "Necromancer's lair",
+        "Shrine of the forest guardians (level 1)",
+        "The Sleeper of R'lyeh (level 1)",
+        "Diorama of the Cataclysm (level 1)",
+        "Dovecote",
+        "Necromancer's despair",
+        "Tomb of the fallen",
+        "Festival tower",
+        "Well of love",
+        "Guardians of the reaper",
+        "Grandpa NomNom (level 1)",
+        "Throne of the blue house",
+        "Throne of the black house",
+        "Throne of the teal house"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Cultus Maleficarum",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialbaroncthulhu",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Cultus Maleficarum",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialbaroncthulhu"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Remains of the Elder Things",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique929",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Remains of the Elder Things",
+            "lead": "+5% unit limit on the flanks",
+            "effects": [
+              "+5% unit limit on the flanks",
+              "+5% unit limit on the front",
+              "+4 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique929"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique938",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Soul trap",
+            "lead": "+5% unit limit on the flanks",
+            "effects": [
+              "+5% unit limit on the flanks",
+              "+5% unit limit on the front",
+              "+4 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "30 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique938"
+          },
+          {
+            "name": "Ring of ruin",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique700"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Soul trap",
+        "Ring of ruin"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "6 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Collector event Halloween - 2021 (7 offers)",
+        "Quicklime bomb (1 offer)",
+        "Elitemat (1 offer)",
+        "Elitebrazier (1 offer)",
+        "Elitestakes (1 offer)",
+        "Eliteoilsmelter (1 offer)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "researches:changed:researches",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Researches changed",
+      "name": "Researches",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 6, Coins: 1,944,000 → 2,916,000",
+        "Level 7, Coins: 2,160,000 → 3,240,000",
+        "Level 8, Coins: 2,376,000 → 3,564,000",
+        "Level 9, Coins: 2,592,000 → 3,888,000",
+        "Level 10, Coins: 2,808,000 → 4,212,000",
+        "Level 1, no longer unlocks crafting recipes",
+        "Level 2, no longer unlocks crafting recipes",
+        "Level 5, no longer unlocks crafting recipes",
+        "Level 1, Coins: 1,296,000 → none",
+        "Level 2, Coins: 1,620,000 → none",
+        "Level 3, Coins: 1,944,000 → none",
+        "Level 4, Coins: 2,268,000 → none",
+        "Level 5, Coins: 2,592,000 → none",
+        "Level 6, Coins: 4,374,000 → none",
+        "Level 7, Coins: 4,860,000 → none",
+        "Level 8, Coins: 5,346,000 → none",
+        "Level 9, Coins: 5,832,000 → none",
+        "Level 10, Coins: 6,318,000 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "seasonEndRewards:changed:internal-entries-season-end-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (season end rewards) changed",
+      "name": "Internal entries (season end rewards)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "several rewards are different",
+        "Rewards: 30,500 Gold pieces → 5,900 Gold pieces",
+        "Rewards: 29,625 Gold pieces → 5,800 Gold pieces",
+        "Rewards: 28,750 Gold pieces → 5,600 Gold pieces",
+        "Rewards: 17,875 Gold pieces → 3,400 Gold pieces",
+        "Rewards: 29,625 Gold pieces → 5,900 Gold pieces",
+        "Rewards: 28,750 Gold pieces → 5,800 Gold pieces",
+        "Rewards: 27,875 Gold pieces → 5,600 Gold pieces",
+        "Rewards: 17,000 Gold pieces → 3,400 Gold pieces"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "keepbuildingwitchesmanor"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

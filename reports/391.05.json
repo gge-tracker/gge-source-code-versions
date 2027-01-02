@@ -1,0 +1,715 @@
+{
+  "version": "391.05",
+  "previousVersion": "388.06",
+  "seenAt": "2020-02-27T08:52:33.000Z",
+  "builtAt": "2020-02-24",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 77,
+    "changed": 12,
+    "removed": 1
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New troop: Corrupted assassin",
+    "points": [
+      {
+        "title": "Corrupted assassin",
+        "text": "",
+        "factIds": [
+          "unit:new:corrupted-assassin"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Corrupted crossbowman",
+        "text": "",
+        "factIds": [
+          "unit:new:corrupted-crossbowman"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Treasures of the elephant cult",
+        "text": "",
+        "factIds": [
+          "set:new:104"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "unit:new:corrupted-assassin",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Corrupted assassin",
+      "name": "Corrupted assassin",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitcorruptedassassin",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in defense. Ideal against melee attackers.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "15",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "145",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "60",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "15",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          },
+          {
+            "label": "Might",
+            "value": "5"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:corrupted-crossbowman",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Corrupted crossbowman",
+      "name": "Corrupted crossbowman",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitcorruptedcrossbowman",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in defense. Ideal against ranged attackers.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "17",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "67",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "134",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "14",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          },
+          {
+            "label": "Might",
+            "value": "5"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:corrupted-veteran-halberdier",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Corrupted veteran halberdier",
+      "name": "Corrupted veteran halberdier",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitcorruptedelitehalberdier",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in defense. Ideal against melee attackers.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "15",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "145",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "60",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "15",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "32"
+          },
+          {
+            "label": "Might",
+            "value": "5"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:corrupted-veteran-longbowman",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Corrupted veteran longbowman",
+      "name": "Corrupted veteran longbowman",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitcorruptedelitelongbowman",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in defense. Ideal against ranged attackers.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "17",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "67",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "134",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "14",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "32"
+          },
+          {
+            "label": "Might",
+            "value": "5"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:104",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Treasures of the elephant cult",
+      "name": "Treasures of the elephant cult",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique606",
+      "view": {
+        "type": "set",
+        "family": "Treasures of the elephant cult",
+        "tier": null,
+        "pieces": [
+          {
+            "name": "Pachyderm armor",
+            "art": "itemunique606",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Steel tusk",
+            "art": "itemunique613",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Herd master's helmet",
+            "art": "itemunique614",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Spirit of the herd",
+            "art": "itemunique615",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Equipment 786",
+            "art": null,
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 5,
+            "text": "+100% melee unit strength when attacking a Monolith of Corruption, +100% range unit strength when attacking a Monolith of Corruption, -140% wall protection of a Monolith of Corruption, -140% gate protection of a Monolith of Corruption, +100% strength in courtyard of a Monolith of Corruption"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "5 pieces: +100% melee unit strength when attacking a Monolith of Corruption, +100% range unit strength when attacking a Monolith of Corruption, -140% wall protection of a Monolith of Corruption, -140% gate protection of a Monolith of Corruption, +100% strength in courtyard of a Monolith of Corruption"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "2 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencytonic",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tonic",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Tonics can be used to gain additional bonuses when launching decontamination attacks in the Outer Realms. They can be collected by successfully attacking Monoliths of Corruption during the event.",
+            "note": null,
+            "art": "collectablecurrencytonic"
+          },
+          {
+            "name": "Tonic booster",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "+{0} Tonics earned from successful attacks on Monoliths of Corruption during the Outer Realms event.",
+            "note": null,
+            "art": "collectablecurrencytonicbooster"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Tonic",
+        "Tonic booster"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "2 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingrainbowsend",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rainbow's end",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "100"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingrainbowsend"
+          },
+          {
+            "name": "Knight of the red sun",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "180"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingknightoftheredsun"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rainbow's end",
+        "Knight of the red sun"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "14 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Enemy wall protection",
+        "Enemy gate protection",
+        "Enemy wall unit limit",
+        "Enemy melee unit strength",
+        "Enemy range unit strength",
+        "Enemy unit strength",
+        "Enemy strength in courtyard",
+        "Combat strength when attacking",
+        "Melee unit strength when attacking a Monolith of Corruption",
+        "Range unit strength when attacking a Monolith of Corruption",
+        "Wall protection of a Monolith of Corruption",
+        "Gate protection of a Monolith of Corruption",
+        "Strength in courtyard of a Monolith of Corruption",
+        "Tonic Boost"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique409",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Leprechaun mask",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique409"
+          },
+          {
+            "name": "Royal chest",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique734"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Leprechaun mask",
+        "Royal chest"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (13 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "saleDaysLuckyWheelClasses:changed:internal-entries-sale-days-lucky-wheel-classes",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (sale days lucky wheel classes) changed",
+      "name": "Internal entries (sale days lucky wheel classes)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Normal Preview: 1 added"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tempServerSettings:changed:internal-entries-temp-server-settings",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (temp server settings) changed",
+      "name": "Internal entries (temp server settings)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Has Daily Ranking: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:boarding-ladder",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Boarding ladder changed",
+      "name": "Boarding ladder",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitseaqueenladder",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Used up after a battle: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:kraken-banner",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Kraken banner changed",
+      "name": "Kraken banner",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitseaqueenbanner",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Used up after a battle: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:nautical-ballista",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Nautical ballista changed",
+      "name": "Nautical ballista",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitseaqueenballista",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Used up after a battle: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:shark-shield",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shark shield changed",
+      "name": "Shark shield",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitseaqueenshields",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Used up after a battle: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "allianceBattleGroundSkins:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 internal entry (alliance battle ground skins) removed",
+      "name": "1 internal entry (alliance battle ground skins) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "eventunitunitcorruptedassassin"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

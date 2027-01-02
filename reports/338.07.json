@@ -1,0 +1,719 @@
+{
+  "version": "338.07",
+  "previousVersion": "335.05",
+  "seenAt": "2019-05-02T07:04:19.000Z",
+  "builtAt": "2019-04-12",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 631,
+    "changed": 435,
+    "removed": 345
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Prime Sale Expansion",
+    "points": [
+      {
+        "title": "Prime Sale Expansion",
+        "text": "",
+        "factIds": [
+          "event:new:112"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build item with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Royal Capital Battle Phase",
+        "text": "",
+        "factIds": [
+          "event:removed:88"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Relic woodcutter",
+        "text": "",
+        "factIds": [
+          "building:new:relic-woodcutter"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:112",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Prime Sale Expansion",
+      "name": "Prime Sale Expansion",
+      "weight": 100,
+      "isMinor": false,
+      "art": "collectablecurrencyrelicfragments",
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "6"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "Build item with new levels: Wall capacity build item (levels 16 to 20)",
+      "name": "Build item with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "constructionitemkeepunitwallcount",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Wall capacity build item",
+            "lead": "+185 unit limit on the wall",
+            "effects": [
+              "+185 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 20"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 20,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 16 to 20",
+            "art": "constructionitemkeepunitwallcount"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "event:removed:88",
+      "area": "Events",
+      "kind": "removed",
+      "title": "Event taken out of the files: Royal Capital Battle Phase",
+      "name": "Royal Capital Battle Phase",
+      "weight": 72,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "6"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "event:removed:89",
+      "area": "Events",
+      "kind": "removed",
+      "title": "Event taken out of the files: Wheel of Unimaginable Affluence",
+      "name": "Wheel of Unimaginable Affluence",
+      "weight": 72,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": "The battle for the royal capital is currently underway, and alliances from throughout the kingdom are fighting to become the next new rulers. Every alliance with a noble house has its own alliance city. Attack these alliance cities to loot royal coins. The number of royal coins you can loot increases every time you upgrade your city. Remember, attacks on these cities are always anonymous!",
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "6"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Relic Fragments",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyrelicfragments",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic Fragments",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencyrelicfragments"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "bakerybuildingelvenbakery",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tree village bakery",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "This bakery uses the old tradition of baking in a wooden oven to create exquisite food.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingelvenbakery",
+            "note": "Unique",
+            "art": "constructionitemelvenbakery"
+          },
+          {
+            "name": "Old tree research tower",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "This old tree contains ancient wisdom waiting to be discovered.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "researchtowerbuildingelvenresearchtower",
+            "note": "Unique",
+            "art": "constructionitemelvenresearchtower"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Tree village bakery (Unique)",
+        "Old tree research tower (Unique)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-woodcutter",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic woodcutter (levels 1 to 20)",
+      "name": "Relic woodcutter",
+      "weight": 60,
+      "isMinor": false,
+      "art": "relicwoodcutterbuildinglevel3",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic woodcutter",
+            "note": "Levels 1 to 20",
+            "art": "relicwoodcutterbuildinglevel3",
+            "lead": "+300 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "300"
+              },
+              {
+                "label": "Might",
+                "value": "2,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "104 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Food Consumption Boost",
+        "Combat strength when attacking",
+        "Relic Offensive Melee Bonus",
+        "Relic Offensive Range Bonus",
+        "Relic Wall Reduction",
+        "Relic Gate Reduction",
+        "Relic Moat Reduction",
+        "Relic Speed Bonus",
+        "Relic Loot Bonus",
+        "Relic Attack Unit Amount Flank",
+        "Relic Attack Boost Yard",
+        "Relic Wall Reduction PVE",
+        "Relic Gate Reduction PVE",
+        "Relic Offensive Melee Bonus PVE",
+        "Relic Offensive Range Bonus PVE",
+        "Relic Attack Unit Amount Flank PVE",
+        "Relic Attack Boost Yard PVE",
+        "Relic Wall Reduction Cap APVP",
+        "Relic Gate Reduction Cap APVP",
+        "Relic Offensive Melee Bonus PVP"
+      ],
+      "hiddenLines": 84
+    },
+    {
+      "id": "effects:removed",
+      "area": "Mechanics",
+      "kind": "removed",
+      "title": "20 effects removed",
+      "name": "20 effects removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Alliance City Unit Amount",
+        "Alliance City Unit IDs Range",
+        "Alliance City Unit IDs Melee",
+        "Alliance City Wall Level",
+        "Alliance City Gate Level",
+        "Alliance City Moat Level",
+        "Alliance City Tool IDs",
+        "Alliance City Wall Unit Capacity",
+        "Wall Bonus Alliance City",
+        "Gate Bonus Alliance City",
+        "Moat Bonus Alliance City",
+        "Defense Boost Yard Alliance City",
+        "Alliance City Unlock Lord ID",
+        "Attack Boost Yard Alliance City",
+        "Attack Unit Amount Front Alliance City",
+        "Attack Unit Amount Flank Alliance City",
+        "Loot Bonus Alliance City Coins",
+        "Loot Bonus Alliance City Tokens",
+        "Loot Reduction Alliance City Tokens",
+        "Food Production Bonus"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Lost anchor",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspeciallostanchor",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Lost anchor",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspeciallostanchor"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (19 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:grand-nobility-prize-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Grand Nobility Prize point rewards changed",
+      "name": "Grand Nobility Prize point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "some rewards are different"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:shop-offer",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shop offer changed",
+      "name": "Shop offer",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 6 → 10",
+        "Minimum level: none → 30",
+        "Minimum level: 10 → 30",
+        "Minimum level: 20 → 30",
+        "Minimum level: 25 → 30",
+        "Minimum level: 50 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tempServerRankPoints:changed:internal-entries-temp-server-rank-points",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (temp server rank points) changed",
+      "name": "Internal entries (temp server rank points)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Rank: 51 → 101",
+        "Min Rank: 50 → 100"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tempServerRankRewards:changed:internal-entries-temp-server-rank-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (temp server rank rewards) changed",
+      "name": "Internal entries (temp server rank rewards)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Rank: 50 → 100"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:golden-royal-coin-case",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Golden royal coin case changed",
+      "name": "Golden royal coin case",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitelitealliancecitycoinboost",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Royal Capital Coin Booster: 5 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:golden-royal-token-chest",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Golden royal token chest changed",
+      "name": "Golden royal token chest",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitelitealliancecitytokenboost",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Royal Capital Token Booster: 5 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:premium-royal-coin-case",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Premium royal coin case changed",
+      "name": "Premium royal coin case",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitpremiumalliancecitycoinboost",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Royal Capital Coin Booster: 2 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:premium-royal-token-chest",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Premium royal token chest changed",
+      "name": "Premium royal token chest",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitpremiumalliancecitytokenboost",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Royal Capital Token Booster: 2 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:royal-coin-case",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Royal coin case changed",
+      "name": "Royal coin case",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitalliancecitycoinboost",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Royal Capital Coin Booster: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:royal-token-chest",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Royal token chest changed",
+      "name": "Royal token chest",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitalliancecitytokenboost",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Royal Capital Token Booster: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliancebuffs:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "283 internal entries (alliancebuffs) removed",
+      "name": "283 internal entries (alliancebuffs) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencies:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 currencies removed",
+      "name": "2 currencies removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Royal coins",
+        "Royal tokens"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencyBoosters:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 internal entries (currency boosters) removed",
+      "name": "2 internal entries (currency boosters) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "23 shop offers removed",
+      "name": "23 shop offers removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shop offer, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "titles:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 title removed",
+      "name": "1 title removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Glory titles, others stay"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "collectablecurrencyrelicfragments"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

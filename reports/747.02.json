@@ -1,0 +1,5615 @@
+{
+  "version": "747.02",
+  "previousVersion": "746.03",
+  "seenAt": "2025-08-07T09:10:45.000Z",
+  "builtAt": "2025-08-05",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 672,
+    "changed": 1043,
+    "removed": 1
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: King's Banquet",
+    "points": [
+      {
+        "title": "King's Banquet",
+        "text": "",
+        "factIds": [
+          "event:new:131"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Festive Archer",
+        "text": "",
+        "factIds": [
+          "unit:new:festive-archer"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Festive Guardian",
+        "text": "",
+        "factIds": [
+          "unit:new:festive-guardian"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Field hospital",
+        "text": "",
+        "factIds": [
+          "buildings:changed:field-hospital"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Fire station",
+        "text": "",
+        "factIds": [
+          "buildings:changed:fire-station"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:131",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: King's Banquet",
+      "name": "King's Banquet",
+      "weight": 100,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidleanniversarygacha",
+      "view": {
+        "type": "event",
+        "text": "As twilight settles over the marble spires of the kingdom, golden lanterns flicker to life in the Great Hall of Everfest. King Ludwig, benevolent and eccentric, prepares a grand banquet to mark the anniversary of his reign; a celebration whispered about in both taverns and towers. At the heart of this jubilant feast stands the King himself, cloaked in royal velvet and mischief. In his gloved hands rests a towering Cake of Splendor, its tiers shimmering with stardust frosting and candied roses that hum with enchantment. From this divine dessert, slices are carved with precision, each one a Lucky Slice, infused with joy, fortune, and a touch of royal magic.",
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "10"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:festive-archer",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Festive Archer",
+      "name": "Festive Archer",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitanniversarytrooprangedoff",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged attacker",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "372",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "34",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "58",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "60",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:festive-guardian",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Festive Guardian",
+      "name": "Festive Guardian",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitanniversarytroopmeleedef",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee defender",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "41",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "368",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "147",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:festive-huntress",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Festive Huntress",
+      "name": "Festive Huntress",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitanniversarytrooprangeddef",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged defender",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "55",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "138",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "357",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:festive-warrior",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Festive Warrior",
+      "name": "Festive Warrior",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitanniversarytroopmeleeoff",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee attacker",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "390",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "49",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "18",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "63",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "dworkshopbuildinganniversarydefensiveworkshop",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Festive defensive workshop",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The confetti cannons pack quite the punch. Friend and foe alike are invited to celebrate together.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildinganniversarydefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitemanniversarydefensiveworkshop"
+          },
+          {
+            "name": "Majestic anniversary keep",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The Great Empire celebrates its anniversary. No costs were held back to make this a memorable occasion.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildinggenericanniversarykeep",
+            "note": "Legendary",
+            "art": "constructionitemgenericanniversarykeep"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Festive defensive workshop (Legendary)",
+        "Majestic anniversary keep (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:field-hospital",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Field hospital changed",
+      "name": "Field hospital",
+      "weight": 70,
+      "isMinor": false,
+      "art": "factionhospitalbuildinglevel5",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Survive Boost",
+            "note": "Level 1",
+            "art": null,
+            "before": "1",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+1%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 2",
+            "art": null,
+            "before": "2",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+2%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 3",
+            "art": null,
+            "before": "3",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+3%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 4",
+            "art": null,
+            "before": "5",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 5",
+            "art": null,
+            "before": "10",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 6",
+            "art": null,
+            "before": "15",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 7",
+            "art": null,
+            "before": "20",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 7",
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 8",
+            "art": null,
+            "before": "25",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 8",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 9",
+            "art": null,
+            "before": "25",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 9",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 10",
+            "art": null,
+            "before": "25",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 10",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Survive Boost: 1 → none",
+        "Level 1, added +1% more surviving Soldiers after Defense",
+        "Level 2, Survive Boost: 2 → none",
+        "Level 2, added +2% more surviving Soldiers after Defense",
+        "Level 3, Survive Boost: 3 → none",
+        "Level 3, added +3% more surviving Soldiers after Defense",
+        "Level 4, Survive Boost: 5 → none",
+        "Level 4, added +5% more surviving Soldiers after Defense",
+        "Level 5, Survive Boost: 10 → none",
+        "Level 5, added +10% more surviving Soldiers after Defense",
+        "Level 6, Survive Boost: 15 → none",
+        "Level 6, added +15% more surviving Soldiers after Defense",
+        "Level 7, Survive Boost: 20 → none",
+        "Level 7, added +20% more surviving Soldiers after Defense",
+        "Level 8, Survive Boost: 25 → none",
+        "Level 8, added +25% more surviving Soldiers after Defense",
+        "Level 9, Survive Boost: 25 → none",
+        "Level 9, added +25% more surviving Soldiers after Defense",
+        "Level 10, Survive Boost: 25 → none",
+        "Level 10, added +25% more surviving Soldiers after Defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:fire-station",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Fire station changed",
+      "name": "Fire station",
+      "weight": 70,
+      "isMinor": false,
+      "art": "houseoffirebuildinglevel4",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Fire Brigade Boost",
+            "note": "Level 1",
+            "art": null,
+            "before": "10",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Fire damage suffered",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "-10%",
+            "trend": "better"
+          },
+          {
+            "label": "Fire Brigade Boost",
+            "note": "Level 2",
+            "art": null,
+            "before": "20",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Fire damage suffered",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "-20%",
+            "trend": "better"
+          },
+          {
+            "label": "Fire Brigade Boost",
+            "note": "Level 3",
+            "art": null,
+            "before": "30",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Fire damage suffered",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "-30%",
+            "trend": "better"
+          },
+          {
+            "label": "Fire Brigade Boost",
+            "note": "Level 4",
+            "art": null,
+            "before": "40",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Fire damage suffered",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "-40%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Fire Brigade Boost: 10 → none",
+        "Level 1, added -10% fire damage suffered",
+        "Level 2, Fire Brigade Boost: 20 → none",
+        "Level 2, added -20% fire damage suffered",
+        "Level 3, Fire Brigade Boost: 30 → none",
+        "Level 3, added -30% fire damage suffered",
+        "Level 4, Fire Brigade Boost: 40 → none",
+        "Level 4, added -40% fire damage suffered"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:glory-memorial",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Glory memorial changed",
+      "name": "Glory memorial",
+      "weight": 70,
+      "isMinor": false,
+      "art": "glorymemorialbuildinglevel1",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 1",
+            "art": null,
+            "before": "5",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 2",
+            "art": null,
+            "before": "7",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+7%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 3",
+            "art": null,
+            "before": "9",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+9%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 4",
+            "art": null,
+            "before": "11",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+11%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 5",
+            "art": null,
+            "before": "13",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+13%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 6",
+            "art": null,
+            "before": "15",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 7",
+            "art": null,
+            "before": "17",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 7",
+            "art": null,
+            "before": null,
+            "after": "+17%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 8",
+            "art": null,
+            "before": "19",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 8",
+            "art": null,
+            "before": null,
+            "after": "+19%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 9",
+            "art": null,
+            "before": "21",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 9",
+            "art": null,
+            "before": null,
+            "after": "+21%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 10",
+            "art": null,
+            "before": "23",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 10",
+            "art": null,
+            "before": null,
+            "after": "+23%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 11",
+            "art": null,
+            "before": "25",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 11",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 12",
+            "art": null,
+            "before": "27",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 12",
+            "art": null,
+            "before": null,
+            "after": "+27%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 13",
+            "art": null,
+            "before": "29",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 13",
+            "art": null,
+            "before": null,
+            "after": "+29%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 14",
+            "art": null,
+            "before": "31",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 14",
+            "art": null,
+            "before": null,
+            "after": "+31%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 15",
+            "art": null,
+            "before": "33",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 15",
+            "art": null,
+            "before": null,
+            "after": "+33%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 16",
+            "art": null,
+            "before": "35",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 16",
+            "art": null,
+            "before": null,
+            "after": "+35%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 17",
+            "art": null,
+            "before": "37",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 17",
+            "art": null,
+            "before": null,
+            "after": "+37%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 18",
+            "art": null,
+            "before": "39",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 18",
+            "art": null,
+            "before": null,
+            "after": "+39%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 19",
+            "art": null,
+            "before": "41",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 19",
+            "art": null,
+            "before": null,
+            "after": "+41%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 20",
+            "art": null,
+            "before": "43",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 20",
+            "art": null,
+            "before": null,
+            "after": "+43%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 21",
+            "art": null,
+            "before": "45",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 21",
+            "art": null,
+            "before": null,
+            "after": "+45%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 22",
+            "art": null,
+            "before": "48",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 22",
+            "art": null,
+            "before": null,
+            "after": "+48%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 23",
+            "art": null,
+            "before": "51",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 23",
+            "art": null,
+            "before": null,
+            "after": "+51%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 24",
+            "art": null,
+            "before": "54",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 24",
+            "art": null,
+            "before": null,
+            "after": "+54%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 25",
+            "art": null,
+            "before": "57",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 25",
+            "art": null,
+            "before": null,
+            "after": "+57%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 26",
+            "art": null,
+            "before": "60",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 26",
+            "art": null,
+            "before": null,
+            "after": "+60%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 27",
+            "art": null,
+            "before": "63",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 27",
+            "art": null,
+            "before": null,
+            "after": "+63%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 28",
+            "art": null,
+            "before": "66",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 28",
+            "art": null,
+            "before": null,
+            "after": "+66%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 29",
+            "art": null,
+            "before": "69",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 29",
+            "art": null,
+            "before": null,
+            "after": "+69%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 30",
+            "art": null,
+            "before": "72",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 30",
+            "art": null,
+            "before": null,
+            "after": "+72%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 31",
+            "art": null,
+            "before": "75",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 31",
+            "art": null,
+            "before": null,
+            "after": "+75%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 32",
+            "art": null,
+            "before": "78",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 32",
+            "art": null,
+            "before": null,
+            "after": "+78%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 33",
+            "art": null,
+            "before": "81",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 33",
+            "art": null,
+            "before": null,
+            "after": "+81%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 34",
+            "art": null,
+            "before": "84",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 34",
+            "art": null,
+            "before": null,
+            "after": "+84%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 35",
+            "art": null,
+            "before": "87",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 35",
+            "art": null,
+            "before": null,
+            "after": "+87%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 36",
+            "art": null,
+            "before": "90",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 36",
+            "art": null,
+            "before": null,
+            "after": "+90%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 37",
+            "art": null,
+            "before": "93",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 37",
+            "art": null,
+            "before": null,
+            "after": "+93%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 38",
+            "art": null,
+            "before": "96",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 38",
+            "art": null,
+            "before": null,
+            "after": "+96%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 39",
+            "art": null,
+            "before": "99",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 39",
+            "art": null,
+            "before": null,
+            "after": "+99%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 40",
+            "art": null,
+            "before": "102",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 40",
+            "art": null,
+            "before": null,
+            "after": "+102%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 41",
+            "art": null,
+            "before": "105",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 41",
+            "art": null,
+            "before": null,
+            "after": "+105%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 42",
+            "art": null,
+            "before": "108",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 42",
+            "art": null,
+            "before": null,
+            "after": "+108%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 43",
+            "art": null,
+            "before": "111",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 43",
+            "art": null,
+            "before": null,
+            "after": "+111%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 44",
+            "art": null,
+            "before": "114",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 44",
+            "art": null,
+            "before": null,
+            "after": "+114%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 45",
+            "art": null,
+            "before": "117",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 45",
+            "art": null,
+            "before": null,
+            "after": "+117%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 46",
+            "art": null,
+            "before": "120",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 46",
+            "art": null,
+            "before": null,
+            "after": "+120%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 47",
+            "art": null,
+            "before": "123",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 47",
+            "art": null,
+            "before": null,
+            "after": "+123%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 48",
+            "art": null,
+            "before": "126",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 48",
+            "art": null,
+            "before": null,
+            "after": "+126%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 49",
+            "art": null,
+            "before": "129",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 49",
+            "art": null,
+            "before": null,
+            "after": "+129%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 50",
+            "art": null,
+            "before": "132",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 50",
+            "art": null,
+            "before": null,
+            "after": "+132%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 51",
+            "art": null,
+            "before": "135",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 51",
+            "art": null,
+            "before": null,
+            "after": "+135%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 52",
+            "art": null,
+            "before": "138",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 52",
+            "art": null,
+            "before": null,
+            "after": "+138%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 53",
+            "art": null,
+            "before": "141",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 53",
+            "art": null,
+            "before": null,
+            "after": "+141%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 54",
+            "art": null,
+            "before": "144",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 54",
+            "art": null,
+            "before": null,
+            "after": "+144%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 55",
+            "art": null,
+            "before": "147",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 55",
+            "art": null,
+            "before": null,
+            "after": "+147%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 56",
+            "art": null,
+            "before": "150",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 56",
+            "art": null,
+            "before": null,
+            "after": "+150%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 57",
+            "art": null,
+            "before": "154",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 57",
+            "art": null,
+            "before": null,
+            "after": "+154%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 58",
+            "art": null,
+            "before": "158",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 58",
+            "art": null,
+            "before": null,
+            "after": "+158%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 59",
+            "art": null,
+            "before": "162",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 59",
+            "art": null,
+            "before": null,
+            "after": "+162%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 60",
+            "art": null,
+            "before": "166",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 60",
+            "art": null,
+            "before": null,
+            "after": "+166%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 61",
+            "art": null,
+            "before": "170",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 61",
+            "art": null,
+            "before": null,
+            "after": "+170%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 62",
+            "art": null,
+            "before": "174",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 62",
+            "art": null,
+            "before": null,
+            "after": "+174%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 63",
+            "art": null,
+            "before": "178",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 63",
+            "art": null,
+            "before": null,
+            "after": "+178%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 64",
+            "art": null,
+            "before": "182",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 64",
+            "art": null,
+            "before": null,
+            "after": "+182%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 65",
+            "art": null,
+            "before": "186",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 65",
+            "art": null,
+            "before": null,
+            "after": "+186%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 66",
+            "art": null,
+            "before": "190",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 66",
+            "art": null,
+            "before": null,
+            "after": "+190%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 67",
+            "art": null,
+            "before": "194",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 67",
+            "art": null,
+            "before": null,
+            "after": "+194%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 68",
+            "art": null,
+            "before": "198",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 68",
+            "art": null,
+            "before": null,
+            "after": "+198%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 69",
+            "art": null,
+            "before": "202",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 69",
+            "art": null,
+            "before": null,
+            "after": "+202%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 70",
+            "art": null,
+            "before": "206",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 70",
+            "art": null,
+            "before": null,
+            "after": "+206%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 71",
+            "art": null,
+            "before": "210",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 71",
+            "art": null,
+            "before": null,
+            "after": "+210%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 72",
+            "art": null,
+            "before": "214",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 72",
+            "art": null,
+            "before": null,
+            "after": "+214%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 73",
+            "art": null,
+            "before": "218",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 73",
+            "art": null,
+            "before": null,
+            "after": "+218%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 74",
+            "art": null,
+            "before": "222",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 74",
+            "art": null,
+            "before": null,
+            "after": "+222%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 75",
+            "art": null,
+            "before": "226",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 75",
+            "art": null,
+            "before": null,
+            "after": "+226%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 76",
+            "art": null,
+            "before": "230",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 76",
+            "art": null,
+            "before": null,
+            "after": "+230%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 77",
+            "art": null,
+            "before": "234",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 77",
+            "art": null,
+            "before": null,
+            "after": "+234%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 78",
+            "art": null,
+            "before": "238",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 78",
+            "art": null,
+            "before": null,
+            "after": "+238%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 79",
+            "art": null,
+            "before": "242",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 79",
+            "art": null,
+            "before": null,
+            "after": "+242%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 80",
+            "art": null,
+            "before": "246",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 80",
+            "art": null,
+            "before": null,
+            "after": "+246%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 81",
+            "art": null,
+            "before": "250",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 81",
+            "art": null,
+            "before": null,
+            "after": "+250%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 82",
+            "art": null,
+            "before": "255",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 82",
+            "art": null,
+            "before": null,
+            "after": "+255%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 83",
+            "art": null,
+            "before": "260",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 83",
+            "art": null,
+            "before": null,
+            "after": "+260%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 84",
+            "art": null,
+            "before": "265",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 84",
+            "art": null,
+            "before": null,
+            "after": "+265%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 85",
+            "art": null,
+            "before": "270",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 85",
+            "art": null,
+            "before": null,
+            "after": "+270%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 86",
+            "art": null,
+            "before": "275",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 86",
+            "art": null,
+            "before": null,
+            "after": "+275%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 87",
+            "art": null,
+            "before": "280",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 87",
+            "art": null,
+            "before": null,
+            "after": "+280%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 88",
+            "art": null,
+            "before": "285",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 88",
+            "art": null,
+            "before": null,
+            "after": "+285%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 89",
+            "art": null,
+            "before": "290",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 89",
+            "art": null,
+            "before": null,
+            "after": "+290%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 90",
+            "art": null,
+            "before": "295",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 90",
+            "art": null,
+            "before": null,
+            "after": "+295%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 91",
+            "art": null,
+            "before": "300",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 91",
+            "art": null,
+            "before": null,
+            "after": "+300%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 92",
+            "art": null,
+            "before": "305",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 92",
+            "art": null,
+            "before": null,
+            "after": "+305%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 93",
+            "art": null,
+            "before": "310",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 93",
+            "art": null,
+            "before": null,
+            "after": "+310%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 94",
+            "art": null,
+            "before": "315",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 94",
+            "art": null,
+            "before": null,
+            "after": "+315%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 95",
+            "art": null,
+            "before": "320",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 95",
+            "art": null,
+            "before": null,
+            "after": "+320%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 96",
+            "art": null,
+            "before": "325",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 96",
+            "art": null,
+            "before": null,
+            "after": "+325%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 97",
+            "art": null,
+            "before": "330",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 97",
+            "art": null,
+            "before": null,
+            "after": "+330%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 98",
+            "art": null,
+            "before": "335",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 98",
+            "art": null,
+            "before": null,
+            "after": "+335%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 99",
+            "art": null,
+            "before": "340",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 99",
+            "art": null,
+            "before": null,
+            "after": "+340%",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Fame Boost",
+            "note": "Level 100",
+            "art": null,
+            "before": "400",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory bonus",
+            "note": "Level 100",
+            "art": null,
+            "before": null,
+            "after": "+400%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Kingdom Fame Boost: 5 → none",
+        "Level 1, added +5% Glory bonus",
+        "Level 2, Kingdom Fame Boost: 7 → none",
+        "Level 2, added +7% Glory bonus",
+        "Level 3, Kingdom Fame Boost: 9 → none",
+        "Level 3, added +9% Glory bonus",
+        "Level 4, Kingdom Fame Boost: 11 → none",
+        "Level 4, added +11% Glory bonus",
+        "Level 5, Kingdom Fame Boost: 13 → none",
+        "Level 5, added +13% Glory bonus",
+        "Level 6, Kingdom Fame Boost: 15 → none",
+        "Level 6, added +15% Glory bonus",
+        "Level 7, Kingdom Fame Boost: 17 → none",
+        "Level 7, added +17% Glory bonus",
+        "Level 8, Kingdom Fame Boost: 19 → none",
+        "Level 8, added +19% Glory bonus",
+        "Level 9, Kingdom Fame Boost: 21 → none",
+        "Level 9, added +21% Glory bonus",
+        "Level 10, Kingdom Fame Boost: 23 → none",
+        "Level 10, added +23% Glory bonus"
+      ],
+      "hiddenLines": 180
+    },
+    {
+      "id": "buildings:changed:military-hospital",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Military hospital changed",
+      "name": "Military hospital",
+      "weight": 70,
+      "isMinor": false,
+      "art": "hospitalbuildinglevel6",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Survive Boost",
+            "note": "Level 1",
+            "art": null,
+            "before": "1",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+1%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 2",
+            "art": null,
+            "before": "2",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+2%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 3",
+            "art": null,
+            "before": "3",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+3%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 4",
+            "art": null,
+            "before": "5",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 5",
+            "art": null,
+            "before": "10",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 6",
+            "art": null,
+            "before": "15",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 7",
+            "art": null,
+            "before": "20",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 7",
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 8",
+            "art": null,
+            "before": "25",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 8",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 9",
+            "art": null,
+            "before": "25",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 9",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 10",
+            "art": null,
+            "before": "25",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 10",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Survive Boost",
+            "note": "Level 11",
+            "art": null,
+            "before": "25",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "More surviving Soldiers after Defense",
+            "note": "Level 11",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Survive Boost: 1 → none",
+        "Level 1, added +1% more surviving Soldiers after Defense",
+        "Level 2, Survive Boost: 2 → none",
+        "Level 2, added +2% more surviving Soldiers after Defense",
+        "Level 3, Survive Boost: 3 → none",
+        "Level 3, added +3% more surviving Soldiers after Defense",
+        "Level 4, Survive Boost: 5 → none",
+        "Level 4, added +5% more surviving Soldiers after Defense",
+        "Level 5, Survive Boost: 10 → none",
+        "Level 5, added +10% more surviving Soldiers after Defense",
+        "Level 6, Survive Boost: 15 → none",
+        "Level 6, added +15% more surviving Soldiers after Defense",
+        "Level 7, Survive Boost: 20 → none",
+        "Level 7, added +20% more surviving Soldiers after Defense",
+        "Level 8, Survive Boost: 25 → none",
+        "Level 8, added +25% more surviving Soldiers after Defense",
+        "Level 9, Survive Boost: 25 → none",
+        "Level 9, added +25% more surviving Soldiers after Defense",
+        "Level 10, Survive Boost: 25 → none",
+        "Level 10, added +25% more surviving Soldiers after Defense"
+      ],
+      "hiddenLines": 2
+    },
+    {
+      "id": "buildings:changed:oak-of-wisdom",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Oak Of Wisdom changed",
+      "name": "Oak Of Wisdom",
+      "weight": 70,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 1",
+            "art": null,
+            "before": "10",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 2",
+            "art": null,
+            "before": "13",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+13%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 3",
+            "art": null,
+            "before": "16",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+16%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 4",
+            "art": null,
+            "before": "19",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+19%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 5",
+            "art": null,
+            "before": "22",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+22%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 6",
+            "art": null,
+            "before": "25",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 7",
+            "art": null,
+            "before": "28",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 7",
+            "art": null,
+            "before": null,
+            "after": "+28%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 8",
+            "art": null,
+            "before": "31",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 8",
+            "art": null,
+            "before": null,
+            "after": "+31%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 9",
+            "art": null,
+            "before": "34",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 9",
+            "art": null,
+            "before": null,
+            "after": "+34%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 10",
+            "art": null,
+            "before": "37",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 10",
+            "art": null,
+            "before": null,
+            "after": "+37%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 11",
+            "art": null,
+            "before": "40",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 11",
+            "art": null,
+            "before": null,
+            "after": "+40%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 12",
+            "art": null,
+            "before": "43",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 12",
+            "art": null,
+            "before": null,
+            "after": "+43%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 13",
+            "art": null,
+            "before": "46",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 13",
+            "art": null,
+            "before": null,
+            "after": "+46%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 14",
+            "art": null,
+            "before": "49",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 14",
+            "art": null,
+            "before": null,
+            "after": "+49%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 15",
+            "art": null,
+            "before": "52",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 15",
+            "art": null,
+            "before": null,
+            "after": "+52%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 16",
+            "art": null,
+            "before": "55",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 16",
+            "art": null,
+            "before": null,
+            "after": "+55%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 17",
+            "art": null,
+            "before": "58",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 17",
+            "art": null,
+            "before": null,
+            "after": "+58%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 18",
+            "art": null,
+            "before": "61",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 18",
+            "art": null,
+            "before": null,
+            "after": "+61%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 19",
+            "art": null,
+            "before": "64",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 19",
+            "art": null,
+            "before": null,
+            "after": "+64%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 20",
+            "art": null,
+            "before": "67",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 20",
+            "art": null,
+            "before": null,
+            "after": "+67%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 21",
+            "art": null,
+            "before": "70",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 21",
+            "art": null,
+            "before": null,
+            "after": "+70%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 22",
+            "art": null,
+            "before": "73",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 22",
+            "art": null,
+            "before": null,
+            "after": "+73%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 23",
+            "art": null,
+            "before": "76",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 23",
+            "art": null,
+            "before": null,
+            "after": "+76%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 24",
+            "art": null,
+            "before": "79",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 24",
+            "art": null,
+            "before": null,
+            "after": "+79%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 25",
+            "art": null,
+            "before": "82",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 25",
+            "art": null,
+            "before": null,
+            "after": "+82%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 26",
+            "art": null,
+            "before": "85",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 26",
+            "art": null,
+            "before": null,
+            "after": "+85%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 27",
+            "art": null,
+            "before": "88",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 27",
+            "art": null,
+            "before": null,
+            "after": "+88%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 28",
+            "art": null,
+            "before": "91",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 28",
+            "art": null,
+            "before": null,
+            "after": "+91%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 29",
+            "art": null,
+            "before": "94",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 29",
+            "art": null,
+            "before": null,
+            "after": "+94%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 30",
+            "art": null,
+            "before": "97",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 30",
+            "art": null,
+            "before": null,
+            "after": "+97%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 31",
+            "art": null,
+            "before": "100",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 31",
+            "art": null,
+            "before": null,
+            "after": "+100%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 32",
+            "art": null,
+            "before": "103",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 32",
+            "art": null,
+            "before": null,
+            "after": "+103%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 33",
+            "art": null,
+            "before": "106",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 33",
+            "art": null,
+            "before": null,
+            "after": "+106%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 34",
+            "art": null,
+            "before": "109",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 34",
+            "art": null,
+            "before": null,
+            "after": "+109%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 35",
+            "art": null,
+            "before": "112",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 35",
+            "art": null,
+            "before": null,
+            "after": "+112%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 36",
+            "art": null,
+            "before": "115",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 36",
+            "art": null,
+            "before": null,
+            "after": "+115%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 37",
+            "art": null,
+            "before": "118",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 37",
+            "art": null,
+            "before": null,
+            "after": "+118%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 38",
+            "art": null,
+            "before": "121",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 38",
+            "art": null,
+            "before": null,
+            "after": "+121%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 39",
+            "art": null,
+            "before": "124",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 39",
+            "art": null,
+            "before": null,
+            "after": "+124%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 40",
+            "art": null,
+            "before": "128",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 40",
+            "art": null,
+            "before": null,
+            "after": "+128%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 41",
+            "art": null,
+            "before": "132",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 41",
+            "art": null,
+            "before": null,
+            "after": "+132%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 42",
+            "art": null,
+            "before": "136",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 42",
+            "art": null,
+            "before": null,
+            "after": "+136%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 43",
+            "art": null,
+            "before": "140",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 43",
+            "art": null,
+            "before": null,
+            "after": "+140%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 44",
+            "art": null,
+            "before": "144",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 44",
+            "art": null,
+            "before": null,
+            "after": "+144%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 45",
+            "art": null,
+            "before": "148",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 45",
+            "art": null,
+            "before": null,
+            "after": "+148%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 46",
+            "art": null,
+            "before": "152",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 46",
+            "art": null,
+            "before": null,
+            "after": "+152%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 47",
+            "art": null,
+            "before": "156",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 47",
+            "art": null,
+            "before": null,
+            "after": "+156%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 48",
+            "art": null,
+            "before": "160",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 48",
+            "art": null,
+            "before": null,
+            "after": "+160%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 49",
+            "art": null,
+            "before": "164",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 49",
+            "art": null,
+            "before": null,
+            "after": "+164%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 50",
+            "art": null,
+            "before": "168",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 50",
+            "art": null,
+            "before": null,
+            "after": "+168%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 51",
+            "art": null,
+            "before": "172",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 51",
+            "art": null,
+            "before": null,
+            "after": "+172%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 52",
+            "art": null,
+            "before": "176",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 52",
+            "art": null,
+            "before": null,
+            "after": "+176%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 53",
+            "art": null,
+            "before": "180",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 53",
+            "art": null,
+            "before": null,
+            "after": "+180%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 54",
+            "art": null,
+            "before": "184",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 54",
+            "art": null,
+            "before": null,
+            "after": "+184%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 55",
+            "art": null,
+            "before": "188",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 55",
+            "art": null,
+            "before": null,
+            "after": "+188%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 56",
+            "art": null,
+            "before": "192",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 56",
+            "art": null,
+            "before": null,
+            "after": "+192%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 57",
+            "art": null,
+            "before": "196",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 57",
+            "art": null,
+            "before": null,
+            "after": "+196%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 58",
+            "art": null,
+            "before": "200",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 58",
+            "art": null,
+            "before": null,
+            "after": "+200%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 59",
+            "art": null,
+            "before": "204",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 59",
+            "art": null,
+            "before": null,
+            "after": "+204%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 60",
+            "art": null,
+            "before": "208",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 60",
+            "art": null,
+            "before": null,
+            "after": "+208%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 61",
+            "art": null,
+            "before": "212",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 61",
+            "art": null,
+            "before": null,
+            "after": "+212%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 62",
+            "art": null,
+            "before": "216",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 62",
+            "art": null,
+            "before": null,
+            "after": "+216%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 63",
+            "art": null,
+            "before": "220",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 63",
+            "art": null,
+            "before": null,
+            "after": "+220%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 64",
+            "art": null,
+            "before": "224",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 64",
+            "art": null,
+            "before": null,
+            "after": "+224%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 65",
+            "art": null,
+            "before": "228",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 65",
+            "art": null,
+            "before": null,
+            "after": "+228%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 66",
+            "art": null,
+            "before": "232",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 66",
+            "art": null,
+            "before": null,
+            "after": "+232%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 67",
+            "art": null,
+            "before": "236",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 67",
+            "art": null,
+            "before": null,
+            "after": "+236%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 68",
+            "art": null,
+            "before": "240",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 68",
+            "art": null,
+            "before": null,
+            "after": "+240%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 69",
+            "art": null,
+            "before": "245",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 69",
+            "art": null,
+            "before": null,
+            "after": "+245%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 70",
+            "art": null,
+            "before": "250",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 70",
+            "art": null,
+            "before": null,
+            "after": "+250%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 71",
+            "art": null,
+            "before": "255",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 71",
+            "art": null,
+            "before": null,
+            "after": "+255%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 72",
+            "art": null,
+            "before": "260",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 72",
+            "art": null,
+            "before": null,
+            "after": "+260%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 73",
+            "art": null,
+            "before": "265",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 73",
+            "art": null,
+            "before": null,
+            "after": "+265%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 74",
+            "art": null,
+            "before": "270",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 74",
+            "art": null,
+            "before": null,
+            "after": "+270%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 75",
+            "art": null,
+            "before": "275",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 75",
+            "art": null,
+            "before": null,
+            "after": "+275%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 76",
+            "art": null,
+            "before": "280",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 76",
+            "art": null,
+            "before": null,
+            "after": "+280%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 77",
+            "art": null,
+            "before": "285",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 77",
+            "art": null,
+            "before": null,
+            "after": "+285%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 78",
+            "art": null,
+            "before": "290",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 78",
+            "art": null,
+            "before": null,
+            "after": "+290%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 79",
+            "art": null,
+            "before": "295",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 79",
+            "art": null,
+            "before": null,
+            "after": "+295%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 80",
+            "art": null,
+            "before": "300",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 80",
+            "art": null,
+            "before": null,
+            "after": "+300%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 81",
+            "art": null,
+            "before": "305",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 81",
+            "art": null,
+            "before": null,
+            "after": "+305%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 82",
+            "art": null,
+            "before": "310",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 82",
+            "art": null,
+            "before": null,
+            "after": "+310%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 83",
+            "art": null,
+            "before": "315",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 83",
+            "art": null,
+            "before": null,
+            "after": "+315%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 84",
+            "art": null,
+            "before": "320",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 84",
+            "art": null,
+            "before": null,
+            "after": "+320%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 85",
+            "art": null,
+            "before": "325",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 85",
+            "art": null,
+            "before": null,
+            "after": "+325%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 86",
+            "art": null,
+            "before": "330",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 86",
+            "art": null,
+            "before": null,
+            "after": "+330%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 87",
+            "art": null,
+            "before": "335",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 87",
+            "art": null,
+            "before": null,
+            "after": "+335%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 88",
+            "art": null,
+            "before": "340",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 88",
+            "art": null,
+            "before": null,
+            "after": "+340%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 89",
+            "art": null,
+            "before": "345",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 89",
+            "art": null,
+            "before": null,
+            "after": "+345%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 90",
+            "art": null,
+            "before": "350",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 90",
+            "art": null,
+            "before": null,
+            "after": "+350%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 91",
+            "art": null,
+            "before": "355",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 91",
+            "art": null,
+            "before": null,
+            "after": "+355%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 92",
+            "art": null,
+            "before": "360",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 92",
+            "art": null,
+            "before": null,
+            "after": "+360%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 93",
+            "art": null,
+            "before": "365",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 93",
+            "art": null,
+            "before": null,
+            "after": "+365%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 94",
+            "art": null,
+            "before": "370",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 94",
+            "art": null,
+            "before": null,
+            "after": "+370%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 95",
+            "art": null,
+            "before": "375",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 95",
+            "art": null,
+            "before": null,
+            "after": "+375%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 96",
+            "art": null,
+            "before": "380",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 96",
+            "art": null,
+            "before": null,
+            "after": "+380%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 97",
+            "art": null,
+            "before": "385",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 97",
+            "art": null,
+            "before": null,
+            "after": "+385%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 98",
+            "art": null,
+            "before": "390",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 98",
+            "art": null,
+            "before": null,
+            "after": "+390%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 99",
+            "art": null,
+            "before": "395",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 99",
+            "art": null,
+            "before": null,
+            "after": "+395%",
+            "trend": "better"
+          },
+          {
+            "label": "Xp Boost Percentage",
+            "note": "Level 100",
+            "art": null,
+            "before": "400",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Bonus on all experience points earned",
+            "note": "Level 100",
+            "art": null,
+            "before": null,
+            "after": "+400%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Xp Boost Percentage: 10 → none",
+        "Level 1, added +10% Bonus on all experience points earned",
+        "Level 2, Xp Boost Percentage: 13 → none",
+        "Level 2, added +13% Bonus on all experience points earned",
+        "Level 3, Xp Boost Percentage: 16 → none",
+        "Level 3, added +16% Bonus on all experience points earned",
+        "Level 4, Xp Boost Percentage: 19 → none",
+        "Level 4, added +19% Bonus on all experience points earned",
+        "Level 5, Xp Boost Percentage: 22 → none",
+        "Level 5, added +22% Bonus on all experience points earned",
+        "Level 6, Xp Boost Percentage: 25 → none",
+        "Level 6, added +25% Bonus on all experience points earned",
+        "Level 7, Xp Boost Percentage: 28 → none",
+        "Level 7, added +28% Bonus on all experience points earned",
+        "Level 8, Xp Boost Percentage: 31 → none",
+        "Level 8, added +31% Bonus on all experience points earned",
+        "Level 9, Xp Boost Percentage: 34 → none",
+        "Level 9, added +34% Bonus on all experience points earned",
+        "Level 10, Xp Boost Percentage: 37 → none",
+        "Level 10, added +37% Bonus on all experience points earned"
+      ],
+      "hiddenLines": 180
+    },
+    {
+      "id": "buildings:changed:watchtower",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Watchtower changed",
+      "name": "Watchtower",
+      "weight": 70,
+      "isMinor": false,
+      "art": "factionwatchtowerbuildinglevel5",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Sight Radius Bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "10 to 20",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Sight Radius",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Sight Radius Bonus",
+            "note": "Level 2",
+            "art": null,
+            "before": "20 to 40",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Sight Radius",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Sight Radius Bonus",
+            "note": "Level 3",
+            "art": null,
+            "before": "30 to 60",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Sight Radius",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Sight Radius Bonus",
+            "note": "Level 4",
+            "art": null,
+            "before": "40 to 80",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Sight Radius",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+40%",
+            "trend": "better"
+          },
+          {
+            "label": "Sight Radius Bonus",
+            "note": "Level 5",
+            "art": null,
+            "before": "50 to 100",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Sight Radius",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+50%",
+            "trend": "better"
+          },
+          {
+            "label": "Sight Radius Bonus",
+            "note": "Level 6",
+            "art": null,
+            "before": "60",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Sight Radius",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "+60%",
+            "trend": "better"
+          },
+          {
+            "label": "Sight Radius Bonus",
+            "note": "Level 7",
+            "art": null,
+            "before": "70",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Sight Radius",
+            "note": "Level 7",
+            "art": null,
+            "before": null,
+            "after": "+70%",
+            "trend": "better"
+          },
+          {
+            "label": "Sight Radius Bonus",
+            "note": "Level 8",
+            "art": null,
+            "before": "80",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Sight Radius",
+            "note": "Level 8",
+            "art": null,
+            "before": null,
+            "after": "+80%",
+            "trend": "better"
+          },
+          {
+            "label": "Sight Radius Bonus",
+            "note": "Level 9",
+            "art": null,
+            "before": "90",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Sight Radius",
+            "note": "Level 9",
+            "art": null,
+            "before": null,
+            "after": "+90%",
+            "trend": "better"
+          },
+          {
+            "label": "Sight Radius Bonus",
+            "note": "Level 10",
+            "art": null,
+            "before": "100",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Sight Radius",
+            "note": "Level 10",
+            "art": null,
+            "before": null,
+            "after": "+100%",
+            "trend": "better"
+          },
+          {
+            "label": "Sight Radius",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Sight Radius",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+40%",
+            "trend": "better"
+          },
+          {
+            "label": "Sight Radius",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+60%",
+            "trend": "better"
+          },
+          {
+            "label": "Sight Radius",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+80%",
+            "trend": "better"
+          },
+          {
+            "label": "Sight Radius",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+100%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Sight Radius Bonus: 10 → none",
+        "Level 1, added +10% Sight Radius",
+        "Level 2, Sight Radius Bonus: 20 → none",
+        "Level 2, added +20% Sight Radius",
+        "Level 3, Sight Radius Bonus: 30 → none",
+        "Level 3, added +30% Sight Radius",
+        "Level 4, Sight Radius Bonus: 40 → none",
+        "Level 4, added +40% Sight Radius",
+        "Level 5, Sight Radius Bonus: 50 → none",
+        "Level 5, added +50% Sight Radius",
+        "Level 6, Sight Radius Bonus: 60 → none",
+        "Level 6, added +60% Sight Radius",
+        "Level 7, Sight Radius Bonus: 70 → none",
+        "Level 7, added +70% Sight Radius",
+        "Level 8, Sight Radius Bonus: 80 → none",
+        "Level 8, added +80% Sight Radius",
+        "Level 9, Sight Radius Bonus: 90 → none",
+        "Level 9, added +90% Sight Radius",
+        "Level 10, Sight Radius Bonus: 100 → none",
+        "Level 10, added +100% Sight Radius"
+      ],
+      "hiddenLines": 10
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "3 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencykaelrithtoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Kaelrith's Offering to Beatrice",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Exchange with Princess Beatrice in the Generals' Inn to get very valuable rewards. Reward draws always includes shards for Kaelrith. Exchanging Kaelrith's offering can only be done for a limited time!",
+            "note": null,
+            "art": "collectablecurrencykaelrithtoken"
+          },
+          {
+            "name": "Kaelrith's general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of Kaelrith’s draconic might. Use it to unlock or enhance the star rating of General Kaelrith.",
+            "note": null,
+            "art": "collectablecurrencyshardkaelrith"
+          },
+          {
+            "name": "Lucky Slice",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Lucky Slices, brimming with noble sweetness, are cherished by the Royal Court. Offer them during the King's Banquet to earn majestic rewards!",
+            "note": null,
+            "art": "collectablecurrencyluckyslice"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Kaelrith's Offering to Beatrice",
+        "Kaelrith's general shard",
+        "Lucky Slice"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "7 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "pdwellingbuildinganniversarydwelling",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Anniversary Dwelling",
+            "lead": "+5,000 honey production per hour",
+            "effects": [
+              "+5,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Laughter rings through candlelit halls as golden streamers shimmer in the evening glow. Friends raise their glasses in cheer, exchanging warm embraces while music swells and memories are retold.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "pdwellingbuildinganniversarydwelling",
+            "note": "Legendary",
+            "art": "constructionitemanniversarydwelling"
+          },
+          {
+            "name": "Anniversary Storehouse",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The hall overflows with sparkling confections, flowing drinks, and gleaming gifts, ensuring every toast and tale is wrapped in the glow of joyful celebration.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildinganniversarystorehouse",
+            "note": "Legendary",
+            "art": "constructionitemanniversarystorehouse"
+          },
+          {
+            "name": "Anniversary Quarry",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The elegant gilding on the stones not only enhances their brilliance, but also adds a touch of timeless charm befitting the grand occasion.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendquarrybuildinganniversaryquarry",
+            "note": "Legendary",
+            "art": "constructionitemanniversaryquarry"
+          },
+          {
+            "name": "Anniversary Bakery",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "In the bakery, preparations for the grand anniversary are well underway. The sweet aroma of vanilla and sugared fruit drifts through the corridors, drawing guests and revelers in with irresistible warmth.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildinganniversarybakery",
+            "note": "Legendary",
+            "art": "constructionitemanniversarybakery"
+          },
+          {
+            "name": "Anniversary Offensive Workshop",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "In the workshop, sparks fly and hammers ring as craftspeople forge special-edition gear—polished, engraved, and full of anniversary spirit.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildinganniversaryoffworkshop",
+            "note": "Legendary",
+            "art": "constructionitemanniversaryoffworkshop"
+          },
+          {
+            "name": "Anniversary Barrel Workshop",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Artisans roll up their sleeves in the lively workshop, crafting ornate barrels etched with golden filigree, ready to hold the finest wines and delights for the anniversary revels.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barrelworkshopbuildinganniversarybworkshop",
+            "note": "Legendary",
+            "art": "constructionitemanniversarybworkshop"
+          },
+          {
+            "name": "Anniversary Hall of Legends",
+            "lead": "+50% strength in courtyard when attacking",
+            "effects": [
+              "+50% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "What cherished memories and long-kept secrets might be uncovered within this commemorative hall…",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendtemplebuildinganniversaryhol2",
+            "note": "Legendary",
+            "art": "constructionitemanniversaryhol2"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Anniversary Dwelling (Legendary)",
+        "Anniversary Storehouse (Legendary)",
+        "Anniversary Quarry (Legendary)",
+        "Anniversary Bakery (Legendary)",
+        "Anniversary Offensive Workshop (Legendary)",
+        "Anniversary Barrel Workshop (Legendary)",
+        "Anniversary Hall of Legends (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "12 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreenanniversarycake",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Green Anniversary Cake",
+            "lead": "+25,000 honey production per hour",
+            "effects": [
+              "+25,000 honey production per hour",
+              "+25,000 food production per hour",
+              "+250,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "35,200"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenanniversarycake"
+          },
+          {
+            "name": "Exalted Red Anniversary Cake",
+            "lead": "+75% to troop capacity on wall defense",
+            "effects": [
+              "+75% to troop capacity on wall defense",
+              "+60% combat strength when defending the courtyard",
+              "+75,000 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "35,200"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredanniversarycake"
+          },
+          {
+            "name": "Exalted Purple Anniversary Cake",
+            "lead": "+2,000% recruitment speed",
+            "effects": [
+              "+2,000% recruitment speed",
+              "+200% bonus production speed for all tools",
+              "+10% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "35,200"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleanniversarycake"
+          },
+          {
+            "name": "Exalted Green Anniversary Balloon",
+            "lead": "+12,500 honey production per hour",
+            "effects": [
+              "+12,500 honey production per hour",
+              "+12,500 food production per hour",
+              "+125,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "32,000"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenanniversaryballoon"
+          },
+          {
+            "name": "Exalted Red Anniversary Balloon",
+            "lead": "+35% to troop capacity on wall defense",
+            "effects": [
+              "+35% to troop capacity on wall defense",
+              "+30% combat strength when defending the courtyard",
+              "+37,500 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "32,000"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredanniversaryballoon"
+          },
+          {
+            "name": "Exalted Purple Anniversary Balloon",
+            "lead": "+1,000% recruitment speed",
+            "effects": [
+              "+1,000% recruitment speed",
+              "+100% bonus production speed for all tools",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "32,000"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleanniversaryballoon"
+          },
+          {
+            "name": "Exalted Red Sweet Surprise Cake",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredsweetsurprisecake"
+          },
+          {
+            "name": "Exalted Purple Sweet Surprise Cake",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplesweetsurprisecake"
+          },
+          {
+            "name": "Exalted Green Sweet Surprise Cake",
+            "lead": "+200 honey production per hour",
+            "effects": [
+              "+200 honey production per hour",
+              "+1,500 castle's honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedgreensweetsurprisecake"
+          },
+          {
+            "name": "Exalted Green Forging of Fury's Blade",
+            "lead": "+1,875 food production per hour",
+            "effects": [
+              "+1,875 food production per hour",
+              "+1,875 honey production per hour",
+              "+18,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenfuryblade"
+          },
+          {
+            "name": "Exalted Red Forging of Fury's Blade",
+            "lead": "+1,875 food production per hour",
+            "effects": [
+              "+1,875 food production per hour",
+              "+1,875 honey production per hour",
+              "+18,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredfuryblade"
+          },
+          {
+            "name": "Exalted Purple Forging of Fury's Blade",
+            "lead": "+1,875 food production per hour",
+            "effects": [
+              "+1,875 food production per hour",
+              "+1,875 honey production per hour",
+              "+18,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplefuryblade"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Green Anniversary Cake",
+        "Exalted Red Anniversary Cake",
+        "Exalted Purple Anniversary Cake",
+        "Exalted Green Anniversary Balloon",
+        "Exalted Red Anniversary Balloon",
+        "Exalted Purple Anniversary Balloon",
+        "Exalted Red Sweet Surprise Cake",
+        "Exalted Purple Sweet Surprise Cake",
+        "Exalted Green Sweet Surprise Cake (level 1)",
+        "Exalted Green Forging of Fury's Blade",
+        "Exalted Red Forging of Fury's Blade",
+        "Exalted Purple Forging of Fury's Blade"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "New chest reward pool: Anniversary",
+      "name": "New chest reward pool",
+      "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidleanniversarygacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Anniversary",
+            "items": {
+              "title": "Rarest rewards, pull 50+",
+              "list": [
+                {
+                  "name": "15,000 generals XP",
+                  "art": "collectablecurrencygenxp15000",
+                  "detail": "0.55%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "0.91%"
+                },
+                {
+                  "name": "Diana's Offering to Ulrich",
+                  "art": "collectablecurrencydianatoken",
+                  "detail": "1.10%"
+                },
+                {
+                  "name": "10,000 generals XP",
+                  "art": "collectablecurrencygenxp10000",
+                  "detail": "1.17%"
+                },
+                {
+                  "name": "12,500 generals XP",
+                  "art": "collectablecurrencygenxp12500",
+                  "detail": "1.17%"
+                },
+                {
+                  "name": "Anniversary Dwelling",
+                  "art": "pdwellingbuildinganniversarydwelling",
+                  "detail": "0.55%"
+                },
+                {
+                  "name": "Anniversary Storehouse",
+                  "art": "storehousebuildinganniversarystorehouse",
+                  "detail": "1.10%"
+                },
+                {
+                  "name": "Anniversary Quarry",
+                  "art": "legendquarrybuildinganniversaryquarry",
+                  "detail": "1.37%"
+                },
+                {
+                  "name": "Anniversary Bakery",
+                  "art": "bakerybuildinganniversarybakery",
+                  "detail": "1.37%"
+                },
+                {
+                  "name": "Festive defensive workshop",
+                  "art": "dworkshopbuildinganniversarydefensiveworkshop",
+                  "detail": "1.37%"
+                },
+                {
+                  "name": "Anniversary Offensive Workshop",
+                  "art": "workshopbuildinganniversaryoffworkshop",
+                  "detail": "1.37%"
+                },
+                {
+                  "name": "Majestic anniversary keep",
+                  "art": "keepbuildinggenericanniversarykeep",
+                  "detail": "1.37%"
+                },
+                {
+                  "name": "Anniversary Barrel Workshop",
+                  "art": "barrelworkshopbuildinganniversarybworkshop",
+                  "detail": "1.37%"
+                },
+                {
+                  "name": "Anniversary Hall of Legends",
+                  "art": "legendtemplebuildinganniversaryhol2",
+                  "detail": "1.37%"
+                },
+                {
+                  "name": "Anniversary Party Cannon",
+                  "art": "itemunique926",
+                  "detail": "1.37%"
+                },
+                {
+                  "name": "Confetti cannon",
+                  "art": "itemunique1195",
+                  "detail": "1.37%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidleanniversarygacha"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "7 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Attack cooldown after defeating a kingdom NPC target",
+        "Army travel speed",
+        "More surviving Soldiers after Defense",
+        "Sight Radius",
+        "Fire damage suffered",
+        "Bonus on all experience points earned",
+        "Resources plundered when looting"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effectCaps:changed:internal-entries-effect-caps",
+      "area": "Mechanics",
+      "kind": "changed",
+      "title": "Internal entries (effect caps) changed",
+      "name": "Internal entries (effect caps)",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Total Bonus: 70 → 80"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Festive Cake",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialanniversarycakeslicecast",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Festive Cake",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialanniversarycakeslicecast"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Festive Chest",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1312",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Festive Chest",
+            "lead": "+8 additional wave(s)",
+            "effects": [
+              "+8 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1312"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "3 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1196",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Revelry rocket",
+            "lead": "+4 additional wave(s)",
+            "effects": [
+              "+4 additional wave(s)",
+              "+15% unit limit on the front",
+              "+5% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1196"
+          },
+          {
+            "name": "Anniversary Party Cannon",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique926"
+          },
+          {
+            "name": "Anniversary Frosted Cake",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique923"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Revelry rocket",
+        "Anniversary Party Cannon",
+        "Anniversary Frosted Cake"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Lucky Slice (2 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "characters:changed:princess-beatrice",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Princess Beatrice changed",
+      "name": "Princess Beatrice",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Reward pools: 1 added"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:glory-bonus",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Glory bonus changed",
+      "name": "Glory bonus",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Works against players: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:glory-points-earned-when-attacking-foreign-and-bloodcrow-cas",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Glory points earned when attacking foreign and Bloodcrow castles changed",
+      "name": "Glory points earned when attacking foreign and Bloodcrow castles",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Works against players: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:honor-points-earned-in-battle",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Honor points earned in battle changed",
+      "name": "Honor points earned in battle",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Works against players: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:nomad-hunter",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Nomad Hunter changed",
+      "name": "Nomad Hunter",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 30 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:nomad-invasion",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Nomad Invasion changed",
+      "name": "Nomad Invasion",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 30 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:nomad-invasion-vendor",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Nomad invasion vendor changed",
+      "name": "Nomad invasion vendor",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 30 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:kaelrith",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Kaelrith changed",
+      "name": "Kaelrith",
+      "weight": 20,
+      "isMinor": true,
+      "art": "generalportrait125",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Is Preview: yes → no"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "globalEffects:changed:internal-entries-global-effects",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (global effects) changed",
+      "name": "Internal entries (global effects)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "added -50% attack cooldown after defeating a kingdom NPC target",
+        "removed -50% attack cooldown after defeating a kingdom NPC target",
+        "added +60% army travel speed",
+        "removed +60% army travel speed",
+        "added +1,000% army travel speed",
+        "removed +1,000% army travel speed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:nomad-invasion-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Nomad Invasion point rewards changed",
+      "name": "Nomad Invasion point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Difficulty Max Points: changed",
+        "Difficulty Scaling Needed Points For Rewards: changed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:nomad-eds-shop-2023-khan-tablets",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Nomad EDS Shop (2023) - Khan Tablets changed",
+      "name": "Nomad EDS Shop (2023) - Khan Tablets",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 30 → 10",
+        "Minimum level: 60 → 10",
+        "Minimum level: none → 10",
+        "Minimum level: 70 → 10",
+        "Minimum level: 40 → 10",
+        "Minimum level: 50 → 10",
+        "Minimum level: 45 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "quests:changed:quests",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Quests changed",
+      "name": "Quests",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Required Level: 30 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "titles:changed:berimond-titles",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Berimond titles changed",
+      "name": "Berimond titles",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "added +70% resources plundered when looting",
+        "removed +70% resources plundered when looting"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 event level bracket removed",
+      "name": "1 event level bracket removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "gachaeventmainanimationidleanniversarygacha"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

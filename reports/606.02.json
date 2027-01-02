@@ -1,0 +1,93 @@
+{
+  "version": "606.02",
+  "previousVersion": "603.02",
+  "seenAt": "2023-04-13T09:12:12.000Z",
+  "builtAt": "2023-04-12",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 35,
+    "changed": 77,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New decoration: Downfall of the giants (level 1)",
+    "points": [
+      {
+        "title": "New decoration",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New decoration: Downfall of the giants (level 1)",
+      "name": "New decoration",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingfallengiantred",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Downfall of the giants",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "820"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingfallengiantred"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "36 other rewards changed",
+      "name": "36 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingfallengiantred"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

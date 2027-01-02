@@ -1,0 +1,167 @@
+{
+  "version": "701.02",
+  "previousVersion": "693.01",
+  "seenAt": "2024-03-13T10:24:22.000Z",
+  "builtAt": "2024-03-08",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 6,
+    "changed": 48,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New decoration: Exalted Shamrock pub (level 1)",
+    "points": [
+      {
+        "title": "New decoration",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New decoration: Exalted Shamrock pub (level 1)",
+      "name": "New decoration",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingstpatricksdecowitheffect",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Shamrock pub",
+            "lead": "+150% recruitment speed",
+            "effects": [
+              "+150% recruitment speed",
+              "+4% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingstpatricksdecowitheffect"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:winter-stronghold",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Winter Stronghold changed",
+      "name": "Winter Stronghold",
+      "weight": 60,
+      "isMinor": true,
+      "art": "constructionitemxmasstronghold",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 4, Removal cost (coins): none → 7,200"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "3 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Recruitment speed",
+        "Recruitment coin cost",
+        "Tool production speed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "daimyoTownships:changed:internal-entries-daimyo-townships",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (daimyo townships) changed",
+      "name": "Internal entries (daimyo townships)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 81, Unit Capacity: 1,400 → 1,500",
+        "Level 82, Unit Capacity: 1,400 → 1,500",
+        "Level 83, Unit Capacity: 1,420 → 1,520",
+        "Level 84, Unit Capacity: 1,420 → 1,520",
+        "Level 85, Unit Capacity: 1,440 → 1,540",
+        "Level 86, Unit Capacity: 1,440 → 1,540",
+        "Level 87, Unit Capacity: 1,460 → 1,560",
+        "Level 88, Unit Capacity: 1,460 → 1,560",
+        "Level 89, Unit Capacity: 1,500 → 1,600",
+        "Level 90, Unit Capacity: 1,500 → 1,600",
+        "Level 91, Unit Capacity: 2,400 → 2,500",
+        "Level 92, Unit Capacity: 2,400 → 2,500",
+        "Level 93, Unit Capacity: 2,420 → 2,520",
+        "Level 94, Unit Capacity: 2,420 → 2,520",
+        "Level 95, Unit Capacity: 2,440 → 2,540",
+        "Level 96, Unit Capacity: 2,440 → 2,540",
+        "Level 97, Unit Capacity: 2,460 → 2,560",
+        "Level 98, Unit Capacity: 2,460 → 2,560",
+        "Level 99, Unit Capacity: 2,500 → 2,600",
+        "Level 100, Unit Capacity: 2,500 → 2,600"
+      ],
+      "hiddenLines": 10
+    },
+    {
+      "id": "quests:changed:quests",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Quests changed",
+      "name": "Quests",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "the goal is different"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingstpatricksdecowitheffect"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

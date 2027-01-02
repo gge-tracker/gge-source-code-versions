@@ -1,0 +1,28 @@
+{
+  "version": "436.11",
+  "previousVersion": "433.07",
+  "seenAt": "2020-11-04T16:14:17.000Z",
+  "builtAt": "2020-11-04",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 4,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only internal changes in the game files",
+    "points": []
+  },
+  "facts": [],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

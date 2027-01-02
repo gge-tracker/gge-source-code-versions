@@ -1,0 +1,205 @@
+{
+  "version": "733.01",
+  "previousVersion": "732.04",
+  "seenAt": "2025-04-09T11:40:48.000Z",
+  "builtAt": "2025-04-09",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 4,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Imperial tulip changed",
+    "points": [
+      {
+        "title": "Imperial tulip",
+        "text": "",
+        "factIds": [
+          "equipments:changed:imperial-tulip"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Leprechaun mask",
+        "text": "",
+        "factIds": [
+          "equipments:changed:leprechaun-mask"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "equipments:changed:imperial-tulip",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Imperial tulip changed",
+      "name": "Imperial tulip",
+      "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1105",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Additional wave(s)",
+            "note": null,
+            "art": null,
+            "before": "+7",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": null,
+            "art": null,
+            "before": "+5%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "removed +7 additional wave(s)",
+        "removed +5% combat strength when attacking enemy courtyards"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:leprechaun-mask",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Leprechaun mask changed",
+      "name": "Leprechaun mask",
+      "weight": 55,
+      "isMinor": false,
+      "art": "itemunique409",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Additional wave(s)",
+            "note": null,
+            "art": null,
+            "before": "+6",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": null,
+            "art": null,
+            "before": "+25%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "removed +6 additional wave(s)",
+        "removed +25% combat strength when attacking enemy courtyards"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:sir-gilligan-s-refuge",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Sir Gilligan's refuge changed",
+      "name": "Sir Gilligan's refuge",
+      "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1117",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Additional wave(s)",
+            "note": null,
+            "art": null,
+            "before": "+4",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": "+15%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Unit limit on the flanks",
+            "note": null,
+            "art": null,
+            "before": "+5%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "removed +4 additional wave(s)",
+        "removed +15% unit limit on the front",
+        "removed +5% unit limit on the flanks"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:wilderness-insignia",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Wilderness Insignia changed",
+      "name": "Wilderness Insignia",
+      "weight": 55,
+      "isMinor": false,
+      "art": "itemunique745",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": null,
+            "art": null,
+            "before": "+45%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Food production in the castle where the equipped castellan is stationed",
+            "note": null,
+            "art": null,
+            "before": "+25,000",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "removed +45% combat strength when defending the courtyard",
+        "removed +25,000 food production in the castle where the equipped castellan is stationed"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "itemunique1105"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

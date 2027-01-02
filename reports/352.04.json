@@ -1,0 +1,1000 @@
+{
+  "version": "352.04",
+  "previousVersion": "347.06",
+  "seenAt": "2019-08-05T07:35:41.000Z",
+  "builtAt": "2019-07-24",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 306,
+    "changed": 155,
+    "removed": 54
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Relic Enchanter Prime Sale",
+    "points": [
+      {
+        "title": "Relic Enchanter Prime Sale",
+        "text": "",
+        "factIds": [
+          "event:new:88"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Rage bonus for attacking Khan camps",
+        "text": "",
+        "factIds": [
+          "alliance-boost:changed:12"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Attack cooldown for for Khan camps",
+        "text": "",
+        "factIds": [
+          "alliance-boost:changed:13"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decoration",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:88",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Relic Enchanter Prime Sale",
+      "name": "Relic Enchanter Prime Sale",
+      "weight": 100,
+      "isMinor": false,
+      "art": "btnrelicenchanterprimesalehub",
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "70"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliance-boost:changed:12",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Rage bonus for attacking Khan camps",
+      "name": "Rage bonus for attacking Khan camps",
+      "weight": 88,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Coal",
+            "note": "5 levels",
+            "art": null,
+            "before": "4,235,000",
+            "after": "423,500",
+            "trend": "better"
+          },
+          {
+            "label": "Iron",
+            "note": "5 levels",
+            "art": null,
+            "before": "4,235,000",
+            "after": "423,500",
+            "trend": "better"
+          },
+          {
+            "label": "Coins",
+            "note": "5 levels",
+            "art": null,
+            "before": "42,350,000",
+            "after": "4,235,000",
+            "trend": "better"
+          },
+          {
+            "label": "Fury doubloon",
+            "note": "5 levels",
+            "art": "collectablecurrencyfurydoubloon",
+            "before": "450",
+            "after": "45",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Coal, total of the 5 changed levels: 4,235,000 → 423,500",
+        "Iron, total of the 5 changed levels: 4,235,000 → 423,500",
+        "Coins, total of the 5 changed levels: 42,350,000 → 4,235,000",
+        "Fury doubloon, total of the 5 changed levels: 450 → 45"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliance-boost:changed:13",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Attack cooldown for for Khan camps",
+      "name": "Attack cooldown for for Khan camps",
+      "weight": 88,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Stone",
+            "note": "5 levels",
+            "art": null,
+            "before": "42,350,000",
+            "after": "4,235,000",
+            "trend": "better"
+          },
+          {
+            "label": "Oil",
+            "note": "5 levels",
+            "art": null,
+            "before": "3,025,000",
+            "after": "302,500",
+            "trend": "better"
+          },
+          {
+            "label": "Glass",
+            "note": "5 levels",
+            "art": null,
+            "before": "3,025,000",
+            "after": "302,500",
+            "trend": "better"
+          },
+          {
+            "label": "Time doubloon",
+            "note": "5 levels",
+            "art": "collectablecurrencytimedoubloon",
+            "before": "450",
+            "after": "45",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Stone, total of the 5 changed levels: 42,350,000 → 4,235,000",
+        "Oil, total of the 5 changed levels: 3,025,000 → 302,500",
+        "Glass, total of the 5 changed levels: 3,025,000 → 302,500",
+        "Time doubloon, total of the 5 changed levels: 450 → 45"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliance-boost:changed:14",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Attack cooldown for nomad camps",
+      "name": "Attack cooldown for nomad camps",
+      "weight": 88,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Wood",
+            "note": "5 levels",
+            "art": null,
+            "before": "42,350,000",
+            "after": "4,235,000",
+            "trend": "better"
+          },
+          {
+            "label": "Oil",
+            "note": "5 levels",
+            "art": null,
+            "before": "3,025,000",
+            "after": "302,500",
+            "trend": "better"
+          },
+          {
+            "label": "Glass",
+            "note": "5 levels",
+            "art": null,
+            "before": "3,025,000",
+            "after": "302,500",
+            "trend": "better"
+          },
+          {
+            "label": "Time doubloon",
+            "note": "5 levels",
+            "art": "collectablecurrencytimedoubloon",
+            "before": "450",
+            "after": "45",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Wood, total of the 5 changed levels: 42,350,000 → 4,235,000",
+        "Oil, total of the 5 changed levels: 3,025,000 → 302,500",
+        "Glass, total of the 5 changed levels: 3,025,000 → 302,500",
+        "Time doubloon, total of the 5 changed levels: 450 → 45"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "6 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyessence",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Essences",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Essences are used to determine the rewards you receive at the end of the Elemental Knights event. You can loot essences by attacking enemies during the event. Any essences you still have in your possession after the event has ended will be lost.",
+            "note": null,
+            "art": "collectablecurrencyessence"
+          },
+          {
+            "name": "Essence booster",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Essence boosters increase the amount of essences you loot from successful attacks during the Elemental Knights event. You can buy essence boosters with rubies from the Elemental Knights event shop.",
+            "note": null,
+            "art": "collectablecurrencyessenceboosterkey"
+          },
+          {
+            "name": "Deco Catalyst13",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst14",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst15",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst16",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Essences",
+        "Essence booster",
+        "Deco Catalyst13",
+        "Deco Catalyst14",
+        "Deco Catalyst15",
+        "Deco Catalyst16"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "dworkshopbuildingpiratesdefensiveworkshop",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirates' defense workshop",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Even the roughest of seas can't weaken the hulls, masts and sails produced in this workshop.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingpiratesdefensiveworkshop",
+            "note": "Unique",
+            "art": "constructionitempiratesdefensiveworkshop"
+          },
+          {
+            "name": "Pirates' tavern",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Come all you young sailor men, listen to me, I'll sing you a song of the fish in the sea.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildingpiratestavern",
+            "note": "Unique",
+            "art": "constructionitempiratestavern"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Pirates' defense workshop (Unique)",
+        "Pirates' tavern (Unique)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New decoration: Knight of the red sun",
+      "name": "New decoration",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingknightoftheredsun",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Knight of the red sun",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "80"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingknightoftheredsun"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:armory",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Armory (levels 1 to 20)",
+      "name": "Armory",
+      "weight": 60,
+      "isMinor": false,
+      "art": "armorybuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Armory",
+            "note": "Levels 1 to 20",
+            "art": "armorybuildinglevel1",
+            "lead": "+500 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "500"
+              },
+              {
+                "label": "Might",
+                "value": "750"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-quarry",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic quarry (levels 1 to 20)",
+      "name": "Relic quarry",
+      "weight": 60,
+      "isMinor": false,
+      "art": "relicquarrybuildinglevel3",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic quarry",
+            "note": "Levels 1 to 20",
+            "art": "relicquarrybuildinglevel3",
+            "lead": "+300 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "300"
+              },
+              {
+                "label": "Might",
+                "value": "2,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relicus",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relicus (levels 1 to 25)",
+      "name": "Relicus",
+      "weight": 60,
+      "isMinor": false,
+      "art": "relicenchanterbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relicus",
+            "note": "Levels 1 to 25",
+            "art": "relicenchanterbuildinglevel1",
+            "lead": "+750 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "750"
+              },
+              {
+                "label": "Might",
+                "value": "1,240"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "New effect: Essences when attacking enemy castle lords during the Elemental Knights event",
+      "name": "New effect",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:banner-of-triumph",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Banner of triumph changed",
+      "name": "Banner of triumph",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Samurai tokens: 8 → none",
+        "Samurai medals: 8 → 5"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:composite-bowman",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Composite bowman changed",
+      "name": "Composite bowman",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Samurai tokens: 7 → 3",
+        "Samurai medals: 7 → 3"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:flame-bearer",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Flame bearer changed",
+      "name": "Flame bearer",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Samurai tokens: 7 → 3",
+        "Samurai medals: 7 → 3"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:shop-offer",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Shop offer changed",
+      "name": "Shop offer",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Samurai tokens: 100 → 20",
+        "Samurai medals: 100 → 20",
+        "Stock: 10 → 25",
+        "Stock: 100 → 200"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:the-splendor-of-berimond",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "The splendor of Berimond changed",
+      "name": "The splendor of Berimond",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Samurai tokens: 6 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:removed",
+      "area": "Troops and tools",
+      "kind": "removed",
+      "title": "5 troops and tools removed",
+      "name": "5 troops and tools removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Daimyo Defense Tool Gate",
+        "Daimyo Defense Tool Wall",
+        "Daimyo Defense Tool Moat",
+        "Daimyo Defense Tool Ranged",
+        "Daimyo Defense Tool Chalk Bomb"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new castellan looks",
+      "name": "New castellan looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialicedlava",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Iced lava cup",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialicedlava"
+          },
+          {
+            "name": "Flower Bracelet",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialflowerbracelet"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Iced lava cup",
+        "Flower Bracelet"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new commander looks",
+      "name": "New commander looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique735",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sand Golem",
+            "lead": "+5% essences when attacking enemy castle lords during the Elemental Knights event",
+            "effects": [
+              "+5% essences when attacking enemy castle lords during the Elemental Knights event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "9 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique735"
+          },
+          {
+            "name": "Tornado",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique737"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Sand Golem",
+        "Tornado"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment pieces and gem: Beer barrel",
+      "name": "New equipment pieces and gem",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique742",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Beer barrel",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique742"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (18 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencies:changed:relic-splinters",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic splinters changed",
+      "name": "Relic splinters",
+      "weight": 20,
+      "isMinor": true,
+      "art": "collectablecurrencyrelicfragment",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Name: RelicFragments → RelicFragment"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "pointeventquests:changed:internal-entries-pointeventquests",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (pointeventquests) changed",
+      "name": "Internal entries (pointeventquests)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Points Per Tier: 1 → 1 / 1",
+        "the goal is different"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tempServerRankPoints:changed:internal-entries-temp-server-rank-points",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (temp server rank points) changed",
+      "name": "Internal entries (temp server rank points)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Rank: 100,001 → 50,001",
+        "Rank Points: 100 → 80",
+        "Min Rank: 100,000 → 50,000",
+        "Max Rank: 75,001 → 40,001",
+        "Rank Points: 150 → 90",
+        "Min Rank: 75,000 → 40,000",
+        "Max Rank: 50,001 → 30,001",
+        "Rank Points: 200 → 100",
+        "Min Rank: 50,000 → 30,000",
+        "Rank Points: 250 → 110",
+        "Max Rank: 10,001 → 20,001",
+        "Rank Points: 300 → 120",
+        "Min Rank: 10,000 → 20,000",
+        "Max Rank: 5,001 → 17,501",
+        "Rank Points: 350 → 130",
+        "Min Rank: 5,000 → 17,500",
+        "Max Rank: 2,501 → 15,001",
+        "Rank Points: 400 → 140",
+        "Min Rank: 2,500 → 15,000",
+        "Max Rank: 1,001 → 12,501"
+      ],
+      "hiddenLines": 16
+    },
+    {
+      "id": "packages:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "16 shop offers removed",
+      "name": "16 shop offers removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "The splendor of Berimond, others stay",
+        "Banner of triumph, others stay",
+        "Flame bearer, others stay",
+        "Composite bowman, others stay",
+        "Shop offer, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tempServerRankRewards:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "26 internal entries (temp server rank rewards) removed",
+      "name": "26 internal entries (temp server rank rewards) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tempServerSettings:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "7 internal entries (temp server settings) removed",
+      "name": "7 internal entries (temp server settings) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "btnrelicenchanterprimesalehub"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

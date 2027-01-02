@@ -1,0 +1,45 @@
+{
+  "version": "494.08",
+  "previousVersion": "494.07",
+  "seenAt": "2021-08-04T11:30:04.000Z",
+  "builtAt": "2021-08-04",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 1412,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 1 small technical change",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "packages:changed:inner-district",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Inner District changed",
+      "name": "Inner District",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Valid Kingdoms: none → 0 / 1 / 2 / 3 / 4"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

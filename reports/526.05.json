@@ -1,0 +1,971 @@
+{
+  "version": "526.05",
+  "previousVersion": "520.08",
+  "seenAt": "2021-11-23T12:12:33.000Z",
+  "builtAt": "2021-11-19",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 304,
+    "changed": 186,
+    "removed": 6
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "4 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Xmas LTPE Camp",
+        "text": "",
+        "factIds": [
+          "building:new:xmas-ltpe-camp"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "4 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "farmbuildingwinterfarm",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Winter farm",
+            "lead": "+1,000 food production per hour",
+            "effects": [
+              "+1,000 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Produces food for your people during the brutal cold of winter.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "farmbuildingwinterfarm",
+            "note": "Legendary",
+            "art": "constructionitemwinterfarm"
+          },
+          {
+            "name": "Winter bakery",
+            "lead": "+10,000 food storage capacity",
+            "effects": [
+              "+10,000 food storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The King ordered to keep the bread fresh by any means necessary and this is the result of his order.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingwinterbakery",
+            "note": "Legendary",
+            "art": "constructionitemwinterbakery"
+          },
+          {
+            "name": "Winter storehouse",
+            "lead": "+2,000 mead production per hour",
+            "effects": [
+              "+2,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Keeps your hard earned resources protected against the merciless chill of winter.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingwinterstorehouse",
+            "note": "Legendary",
+            "art": "constructionitemwinterstorehouse"
+          },
+          {
+            "name": "The manor of dark manners",
+            "lead": "+110,000 mead storage capacity",
+            "effects": [
+              "+110,000 mead storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Ordinary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "2 days"
+              }
+            ],
+            "text": "This ghoulish estate provides surprisingly comfortable refuge for those willing to ignore its grotesques facade.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "common",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingestatealien",
+            "note": "Ordinary",
+            "art": "constructionitemestatealien"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Winter farm (Legendary)",
+        "Winter bakery (Legendary)",
+        "Winter storehouse (Legendary)",
+        "The manor of dark manners (Ordinary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Wintertide charms",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyxmasltpetoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Wintertide charms",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A festive charm of rare value. Can be exchanged for rewards at the Master Blacksmith for a limited time.",
+            "note": null,
+            "art": "collectablecurrencyxmasltpetoken"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "workshopbuildingxmasworkshop",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Wintertide siege workshop",
+            "lead": "+24% flank unit limit when attacking",
+            "effects": [
+              "+24% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": "It's often said that the best ways to keep your hands warm during the a winter is to keep them busy building siege tools!",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingxmasworkshop",
+            "note": "Legendary",
+            "art": "constructionitemxmasworkshop"
+          },
+          {
+            "name": "Wintertide defense workshop",
+            "lead": "+100 unit limit on the wall",
+            "effects": [
+              "+100 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Rare"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": "The need for a strong defense never hibernates, as not even the cold winter will cool the ambitions of your enemies.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "rare",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingxmasdefensiveworkshop",
+            "note": "Rare",
+            "art": "constructionitemxmasdefensiveworkshop"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Wintertide siege workshop (Legendary)",
+        "Wintertide defense workshop (Rare)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:the-manor-of-dark-manners",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "The manor of dark manners changed",
+      "name": "The manor of dark manners",
+      "weight": 65,
+      "isMinor": false,
+      "art": "constructionitemestatealien",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Duration",
+            "note": "Level 2",
+            "art": null,
+            "before": "86,400",
+            "after": "259,200",
+            "trend": "worse"
+          },
+          {
+            "label": "Unboosted food production",
+            "note": "Level 2",
+            "art": null,
+            "before": "2,500",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Duration",
+            "note": "Level 3",
+            "art": null,
+            "before": "129,600",
+            "after": "345,600",
+            "trend": "worse"
+          },
+          {
+            "label": "Unboosted food production",
+            "note": "Level 3",
+            "art": null,
+            "before": "5,000",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Duration",
+            "note": "Level 4",
+            "art": null,
+            "before": "172,800",
+            "after": "432,000",
+            "trend": "worse"
+          },
+          {
+            "label": "Unboosted food production",
+            "note": "Level 4",
+            "art": null,
+            "before": "7,500",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 2, Duration: 86,400 → 259,200",
+        "Level 2, Unboosted food production: 2,500 → none",
+        "Level 2, Mead storage: none → 130,000",
+        "Level 3, Duration: 129,600 → 345,600",
+        "Level 3, Unboosted food production: 5,000 → none",
+        "Level 3, Mead storage: none → 150,000",
+        "Level 4, Duration: 172,800 → 432,000",
+        "Level 4, Unboosted food production: 7,500 → none",
+        "Level 4, Mead storage: none → 170,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "6 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildinghuntersrest",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Hunter's rest",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "530"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinghuntersrest"
+          },
+          {
+            "name": "Taming of the wild",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "620"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtamingofthewild"
+          },
+          {
+            "name": "Gold turtle hut",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "700"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinggoldturtlehut"
+          },
+          {
+            "name": "Jubilee market",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "300"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingxmasfruitcart"
+          },
+          {
+            "name": "Eternally slumbering tyrant",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "710"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingsleepingdragon"
+          },
+          {
+            "name": "Gingerbread house",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinggingerbreadhouse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Hunter's rest",
+        "Taming of the wild",
+        "Gold turtle hut (level 1)",
+        "Jubilee market (level 1)",
+        "Eternally slumbering tyrant (level 1)",
+        "Gingerbread house (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:xmas-ltpe-camp",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Xmas LTPE Camp",
+      "name": "Xmas LTPE Camp",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventbuildingxmasltpecamp",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Xmas LTPE Camp",
+            "note": null,
+            "art": "eventbuildingxmasltpecamp",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "8 × 8"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:flamethrower",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Flamethrower changed",
+      "name": "Flamethrower",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Silver pieces: 180 → none",
+        "Gold pieces: none → 63"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Winter Wreath",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialwinterbaron",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Winter Wreath",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialwinterbaron"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Candy Cane Crest",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique948",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Candy Cane Crest",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique948"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "4 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique959",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Nutcracker's snow globe",
+            "lead": "+5% unit limit on the flanks",
+            "effects": [
+              "+5% unit limit on the flanks",
+              "+5% unit limit on the front",
+              "+4 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique959"
+          },
+          {
+            "name": "Demonic tree fetish",
+            "lead": "+10% unit limit on the flanks when attacking foreign and Bloodcrow castles",
+            "effects": [
+              "+10% unit limit on the flanks when attacking foreign and Bloodcrow castles",
+              "+50% glory points earned when attacking foreign and Bloodcrow castles",
+              "+4 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique704"
+          },
+          {
+            "name": "Hunting knife",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique705"
+          },
+          {
+            "name": "Hunter's axe",
+            "lead": "+5% unit limit on the flanks",
+            "effects": [
+              "+5% unit limit on the flanks",
+              "+5% unit limit on the front",
+              "+4 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique706"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Nutcracker's snow globe",
+        "Demonic tree fetish",
+        "Hunting knife",
+        "Hunter's axe"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "16 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Collector event Christmas 2021 (2 offers)",
+        "Xmas Deco Tier 3 (3 offers)",
+        "SalesDay WoF Tickets (2 offers)",
+        "Sceat Tokens (1 offer)",
+        "Legendary Tokens (2 offers)",
+        "Legendary Materials (2 offers)",
+        "Equipment Appearence General (3 offers)",
+        "Inner District (2 offers)",
+        "Temporary build items (3 offers)",
+        "Horsetail standard (1 offer)",
+        "Gift: Timeskips (1 offer)",
+        "Gift: HorsetailBanner (1 offer)",
+        "Gift: Holly Baron (1 offer)",
+        "Shop offer (1 offer)",
+        "CI Farmhouse (1 offer)",
+        "Timeskips 24h (1 offer)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "1 other reward changed",
+      "name": "1 other reward changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "achievements:changed:achievements",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Achievements changed",
+      "name": "Achievements",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Hide Icon Text: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:timeless-king",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Timeless king changed",
+      "name": "Timeless king",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingtimelessking",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sale price (coins): 205,440 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:collector-event-10-year-anniversary",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Collector event 10 Year Anniversary changed",
+      "name": "Collector event 10 Year Anniversary",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Price (rubies): 2,000 → 12,500"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "saleDaysLuckyWheelClasses:changed:internal-entries-sale-days-lucky-wheel-classes",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (sale days lucky wheel classes) changed",
+      "name": "Internal entries (sale days lucky wheel classes)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Normal Preview: 4 added, 4 removed",
+        "Normal Preview: 5 added, 5 removed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:spear-trap",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Spear trap changed",
+      "name": "Spear trap",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Slot Types: 1 / 2 / 9 → 6",
+        "Level 2, Slot Types: 1 / 2 / 9 → 6",
+        "Level 3, Slot Types: 1 / 2 / 9 → 6",
+        "Level 4, Slot Types: 1 / 2 / 9 → 6",
+        "Level 5, Slot Types: 1 / 2 / 9 → 6",
+        "Level 6, Slot Types: 1 / 2 / 9 → 6",
+        "Level 7, Slot Types: 1 / 2 / 9 → 6",
+        "Level 8, Slot Types: 1 / 2 / 9 → 6",
+        "Level 9, Slot Types: 1 / 2 / 9 → 6",
+        "Level 10, Slot Types: 1 / 2 / 9 → 6"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "6 event level brackets removed",
+      "name": "6 event level brackets removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "farmbuildingwinterfarm"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

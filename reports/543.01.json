@@ -1,0 +1,732 @@
+{
+  "version": "543.01",
+  "previousVersion": "537.02",
+  "seenAt": "2022-02-22T12:43:15.000Z",
+  "builtAt": "2022-02-16",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 65,
+    "changed": 503,
+    "removed": 2
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New build item: Unworldly guardhouse (Unique)",
+    "points": [
+      {
+        "title": "New build item",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New commander look",
+        "text": "",
+        "factIds": [
+          "look:new:commander"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Unworldly guardhouse (Unique)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "guardpostbuildingalienguardhouse",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Unworldly guardhouse",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "\"Abandon all hope all ye who enter this bastion of despair.\" - Dante",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingalienguardhouse",
+            "note": "Unique",
+            "art": "constructionitemalienguardhouse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "5 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingrainbowsend",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rainbow's end",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingrainbowsend"
+          },
+          {
+            "name": "Merry leprechaun",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "260"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingleprechaunfloat"
+          },
+          {
+            "name": "Leprechaun's Hideout",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "100"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingleprechaunshideout"
+          },
+          {
+            "name": "Totems of the ancestors",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "730"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingvikingtotems"
+          },
+          {
+            "name": "Shamrock pub",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingshamrocktavern"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rainbow's end (level 1)",
+        "Merry leprechaun (level 1)",
+        "Leprechaun's Hideout (level 1)",
+        "Totems of the ancestors (level 1)",
+        "Shamrock pub (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Olafson's shield",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialbaronviking",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Olafson's shield",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialbaronviking"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Gjallarhorn",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique973",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Gjallarhorn",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique973"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:cherry-blossom-guardian",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Cherry blossom guardian changed",
+      "name": "Cherry blossom guardian",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingdragonball",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sale price (coins): 200,548 → 205,440"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:guardians-of-the-reaper",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Guardians of the reaper changed",
+      "name": "Guardians of the reaper",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingguardiansofdeath",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sale price (coins): 200,548 → 205,440"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:well-of-solitude",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Well of solitude changed",
+      "name": "Well of solitude",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingsingledaytwo",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sale price (coins): 200,548 → 205,440"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:well-of-treachery",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Well of treachery changed",
+      "name": "Well of treachery",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingsingledayone",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sale price (coins): 200,548 → 205,440"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "eventAutoScalingCamps:changed:internal-entries-event-auto-scaling-camps",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (event auto scaling camps) changed",
+      "name": "Internal entries (event auto scaling camps)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Troop Capacity: 420 → 462",
+        "Max Troop Capacity: 440 → 484",
+        "Max Troop Capacity: 460 → 506",
+        "Max Troop Capacity: 480 → 528",
+        "Max Troop Capacity: 500 → 550",
+        "Max Troop Capacity: 520 → 572",
+        "Max Troop Capacity: 540 → 594",
+        "Max Troop Capacity: 560 → 616",
+        "Max Troop Capacity: 580 → 638",
+        "Max Troop Capacity: 600 → 660",
+        "Max Troop Capacity: 620 → 682",
+        "Max Troop Capacity: 640 → 704",
+        "Max Troop Capacity: 660 → 726",
+        "Max Troop Capacity: 680 → 748",
+        "Max Troop Capacity: 700 → 770",
+        "Max Troop Capacity: 720 → 792",
+        "Max Troop Capacity: 740 → 814",
+        "Max Troop Capacity: 760 → 836",
+        "Max Troop Capacity: 780 → 858",
+        "Max Troop Capacity: 800 → 880"
+      ],
+      "hiddenLines": 267
+    },
+    {
+      "id": "eventAutoScalingLordEffects:changed:internal-entries-event-auto-scaling-lord-effects",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (event auto scaling lord effects) changed",
+      "name": "Internal entries (event auto scaling lord effects)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Min Value: 15 → 30",
+        "Max Value: 35 → 60",
+        "Min Value: 15 → 21",
+        "Max Value: 35 → 42",
+        "Min Value: 0 → 26",
+        "Max Value: 15 → 51",
+        "Min Value: 0 → 5",
+        "Max Value: 15 → 10",
+        "Min Value: 25 → 60",
+        "Max Value: 45 → 120",
+        "Min Value: 25 → 42",
+        "Max Value: 45 → 84",
+        "Min Value: 5 → 51",
+        "Max Value: 20 → 102",
+        "Min Value: 5 → 10",
+        "Min Value: 35 → 104",
+        "Max Value: 60 → 138",
+        "Min Value: 35 → 73",
+        "Max Value: 60 → 96",
+        "Min Value: 10 → 89"
+      ],
+      "hiddenLines": 68
+    },
+    {
+      "id": "eventAutoScalings:changed:internal-entries-event-auto-scalings",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (event auto scalings) changed",
+      "name": "Internal entries (event auto scalings)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Default Wall Tools: 637 → none",
+        "Default Gate Tools: 626 → none",
+        "Default Moat Tools: 634 → none",
+        "Default Range Tools: 629 → none",
+        "Default Melee Tools: 730 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:assault-flame-thrower",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Assault flame thrower changed",
+      "name": "Assault flame thrower",
+      "weight": 20,
+      "isMinor": true,
+      "art": "workshopunitsceatsuppattpoweryard",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Slot Types: 10 → 9 / 10",
+        "Level 2, Slot Types: 10 → 9 / 10",
+        "Level 3, Slot Types: 10 → 9 / 10",
+        "Level 4, Slot Types: 10 → 9 / 10",
+        "Level 5, Slot Types: 10 → 9 / 10",
+        "Level 6, Slot Types: 10 → 9 / 10",
+        "Level 7, Slot Types: 10 → 9 / 10",
+        "Level 8, Slot Types: 10 → 9 / 10",
+        "Level 9, Slot Types: 10 → 9 / 10",
+        "Level 10, Slot Types: 10 → 9 / 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:explosive-arrows",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Explosive arrows changed",
+      "name": "Explosive arrows",
+      "weight": 20,
+      "isMinor": true,
+      "art": "dworkshopunitsceatsuppdefkillrangedattackers",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Slot Types: 6 → 6 / 9",
+        "Level 2, Slot Types: 6 → 6 / 9",
+        "Level 3, Slot Types: 6 → 6 / 9",
+        "Level 4, Slot Types: 6 → 6 / 9",
+        "Level 5, Slot Types: 6 → 6 / 9",
+        "Level 6, Slot Types: 6 → 6 / 9",
+        "Level 7, Slot Types: 6 → 6 / 9",
+        "Level 8, Slot Types: 6 → 6 / 9",
+        "Level 9, Slot Types: 6 → 6 / 9",
+        "Level 10, Slot Types: 6 → 6 / 9"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:fire-trap",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Fire trap changed",
+      "name": "Fire trap",
+      "weight": 20,
+      "isMinor": true,
+      "art": "dworkshopunitsceatsuppdefdefensepoweryard",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Slot Types: 6 → 6 / 9",
+        "Level 2, Slot Types: 6 → 6 / 9",
+        "Level 3, Slot Types: 6 → 6 / 9",
+        "Level 4, Slot Types: 6 → 6 / 9",
+        "Level 5, Slot Types: 6 → 6 / 9",
+        "Level 6, Slot Types: 6 → 6 / 9",
+        "Level 7, Slot Types: 6 → 6 / 9",
+        "Level 8, Slot Types: 6 → 6 / 9",
+        "Level 9, Slot Types: 6 → 6 / 9",
+        "Level 10, Slot Types: 6 → 6 / 9"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:hand-cannon",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Hand cannon changed",
+      "name": "Hand cannon",
+      "weight": 20,
+      "isMinor": true,
+      "art": "workshopunitsceatsuppattattackpower",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Slot Types: 10 → 9 / 10",
+        "Level 2, Slot Types: 10 → 9 / 10",
+        "Level 3, Slot Types: 10 → 9 / 10",
+        "Level 4, Slot Types: 10 → 9 / 10",
+        "Level 5, Slot Types: 10 → 9 / 10",
+        "Level 6, Slot Types: 10 → 9 / 10",
+        "Level 7, Slot Types: 10 → 9 / 10",
+        "Level 8, Slot Types: 10 → 9 / 10",
+        "Level 9, Slot Types: 10 → 9 / 10",
+        "Level 10, Slot Types: 10 → 9 / 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:mobile-cauldron",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Mobile cauldron changed",
+      "name": "Mobile cauldron",
+      "weight": 20,
+      "isMinor": true,
+      "art": "dworkshopunitsceatsuppdefkillmeleeattackers",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Slot Types: 6 → 6 / 9",
+        "Level 2, Slot Types: 6 → 6 / 9",
+        "Level 3, Slot Types: 6 → 6 / 9",
+        "Level 4, Slot Types: 6 → 6 / 9",
+        "Level 5, Slot Types: 6 → 6 / 9",
+        "Level 6, Slot Types: 6 → 6 / 9",
+        "Level 7, Slot Types: 6 → 6 / 9",
+        "Level 8, Slot Types: 6 → 6 / 9",
+        "Level 9, Slot Types: 6 → 6 / 9",
+        "Level 10, Slot Types: 6 → 6 / 9"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:organ-cannon",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Organ cannon changed",
+      "name": "Organ cannon",
+      "weight": 20,
+      "isMinor": true,
+      "art": "workshopunitsceatsuppkillrangeddef",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Slot Types: 10 → 9 / 10",
+        "Level 2, Slot Types: 10 → 9 / 10",
+        "Level 3, Slot Types: 10 → 9 / 10",
+        "Level 4, Slot Types: 10 → 9 / 10",
+        "Level 5, Slot Types: 10 → 9 / 10",
+        "Level 6, Slot Types: 10 → 9 / 10",
+        "Level 7, Slot Types: 10 → 9 / 10",
+        "Level 8, Slot Types: 10 → 9 / 10",
+        "Level 9, Slot Types: 10 → 9 / 10",
+        "Level 10, Slot Types: 10 → 9 / 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:shrapnel-bomb",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shrapnel bomb changed",
+      "name": "Shrapnel bomb",
+      "weight": 20,
+      "isMinor": true,
+      "art": "workshopunitsceatsuppkillmeleedef",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Slot Types: 10 → 9 / 10",
+        "Level 2, Slot Types: 10 → 9 / 10",
+        "Level 3, Slot Types: 10 → 9 / 10",
+        "Level 4, Slot Types: 10 → 9 / 10",
+        "Level 5, Slot Types: 10 → 9 / 10",
+        "Level 6, Slot Types: 10 → 9 / 10",
+        "Level 7, Slot Types: 10 → 9 / 10",
+        "Level 8, Slot Types: 10 → 9 / 10",
+        "Level 9, Slot Types: 10 → 9 / 10",
+        "Level 10, Slot Types: 10 → 9 / 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:spear-trap",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Spear trap changed",
+      "name": "Spear trap",
+      "weight": 20,
+      "isMinor": true,
+      "art": "dworkshopunitsceatsuppdefkillattackers",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Slot Types: 6 → 6 / 9",
+        "Level 2, Slot Types: 6 → 6 / 9",
+        "Level 3, Slot Types: 6 → 6 / 9",
+        "Level 4, Slot Types: 6 → 6 / 9",
+        "Level 5, Slot Types: 6 → 6 / 9",
+        "Level 6, Slot Types: 6 → 6 / 9",
+        "Level 7, Slot Types: 6 → 6 / 9",
+        "Level 8, Slot Types: 6 → 6 / 9",
+        "Level 9, Slot Types: 6 → 6 / 9",
+        "Level 10, Slot Types: 6 → 6 / 9"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:warwagon",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Warwagon changed",
+      "name": "Warwagon",
+      "weight": 20,
+      "isMinor": true,
+      "art": "workshopunitsceatsuppattwaves",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Slot Types: 10 → 9 / 10",
+        "Level 2, Slot Types: 10 → 9 / 10",
+        "Level 3, Slot Types: 10 → 9 / 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:wooden-hoarding",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Wooden hoarding changed",
+      "name": "Wooden hoarding",
+      "weight": 20,
+      "isMinor": true,
+      "art": "dworkshopunitsceatsuppdefwallamount",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Slot Types: 6 → 6 / 9",
+        "Level 2, Slot Types: 6 → 6 / 9",
+        "Level 3, Slot Types: 6 → 6 / 9",
+        "Level 4, Slot Types: 6 → 6 / 9",
+        "Level 5, Slot Types: 6 → 6 / 9",
+        "Level 6, Slot Types: 6 → 6 / 9",
+        "Level 7, Slot Types: 6 → 6 / 9",
+        "Level 8, Slot Types: 6 → 6 / 9",
+        "Level 9, Slot Types: 6 → 6 / 9",
+        "Level 10, Slot Types: 6 → 6 / 9"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 event level brackets removed",
+      "name": "2 event level brackets removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "guardpostbuildingalienguardhouse"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

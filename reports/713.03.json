@@ -1,0 +1,1057 @@
+{
+  "version": "713.03",
+  "previousVersion": "712.01",
+  "seenAt": "2024-07-30T09:13:16.000Z",
+  "builtAt": "2024-07-25",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 148,
+    "changed": 322,
+    "removed": 1
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "4 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Encampment",
+        "text": "",
+        "factIds": [
+          "building:new:encampment"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "4 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "constructionitemunboostedbeefproduction",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Beef production build item",
+            "lead": "+2,500 beef production per hour",
+            "effects": [
+              "+2,500 beef production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Epic"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 15"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "epic",
+              "level": 15,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 1 to 15",
+            "art": "constructionitemunboostedbeefproduction"
+          },
+          {
+            "name": "Festive Guardhouse",
+            "lead": "+50% resources plundered when looting NPC targets",
+            "effects": [
+              "+50% resources plundered when looting NPC targets"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Guards and prisoners alike have a good time celebrating the Empire's anniversary.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingpartyguardhouse",
+            "note": "Legendary",
+            "art": "constructionitempartyguardhouse"
+          },
+          {
+            "name": "Anniversary Estate",
+            "lead": "+1,250% recruitment speed",
+            "effects": [
+              "+1,250% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Laughter and upbeat music surround this festive estate. Perfect timing, the celebration has just started.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildinganniversaryestate",
+            "note": "Legendary",
+            "art": "constructionitemanniversaryestate"
+          },
+          {
+            "name": "Palace of the Grand Anniversary Party",
+            "lead": "+30% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+            "effects": [
+              "+30% combat strength for all units stationed in outposts, capitals, and trading metropolises"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "A palace built for a party... a perfect setting to celebrate 10 years of the Great Empire.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildinganniversarykeep",
+            "note": "Legendary",
+            "art": "constructionitemanniversarykeep"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Beef production build item (levels 1 to 15)",
+        "Festive Guardhouse (Legendary)",
+        "Anniversary Estate (Legendary)",
+        "Palace of the Grand Anniversary Party (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "legendfarmbuildingholgranary",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Dragonscale Granary",
+            "lead": "+10,000 beef production per hour",
+            "effects": [
+              "+10,000 beef production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "It doesn't require any explanation that the dragonscale material keeps rodents away from the stored goods.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingholgranary",
+            "note": "Legendary",
+            "art": "constructionitemholgranary"
+          },
+          {
+            "name": "Dragonscale Toolsmith",
+            "lead": "+10,000 beef production per hour",
+            "effects": [
+              "+10,000 beef production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The toolsmith hammers loudly in this new, shiny building. The metalic sounds echo on the precious dragonscale roof.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "toolsmithbuildingholtoolsmith",
+            "note": "Legendary",
+            "art": "constructionitemholtoolsmith"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Dragonscale Granary (Legendary)",
+        "Dragonscale Toolsmith (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "4 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedshabbylivestockhut",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Shabby Livestock Hut",
+            "lead": "+2,400 beef production per hour",
+            "effects": [
+              "+2,400 beef production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedshabbylivestockhut"
+          },
+          {
+            "name": "Exalted Livestock Hut",
+            "lead": "+6,000 beef production per hour",
+            "effects": [
+              "+6,000 beef production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedlivestockhut"
+          },
+          {
+            "name": "Exalted Sturdy Livestock Hut",
+            "lead": "+12,000 beef production per hour",
+            "effects": [
+              "+12,000 beef production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedsturdylivestockhut"
+          },
+          {
+            "name": "Royal Desert Table",
+            "lead": "+720 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "720"
+              },
+              {
+                "label": "Might",
+                "value": "350"
+              },
+              {
+                "label": "Size",
+                "value": "3 × 3"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingroyaldeserttable"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Shabby Livestock Hut",
+        "Exalted Livestock Hut",
+        "Exalted Sturdy Livestock Hut",
+        "Royal Desert Table"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:encampment",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Encampment (levels 13 to 15)",
+      "name": "Encampment",
+      "weight": 60,
+      "isMinor": false,
+      "art": "militarycampbuildinglevel6",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Encampment",
+            "note": "Levels 13 to 15",
+            "art": "militarycampbuildinglevel6",
+            "lead": "+1,250 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "1,250"
+              },
+              {
+                "label": "Might",
+                "value": "250"
+              },
+              {
+                "label": "Size",
+                "value": "6 × 6"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:flour-mill",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Flour mill (levels 7 to 8)",
+      "name": "Flour mill",
+      "weight": 60,
+      "isMinor": false,
+      "art": "millbuildinglevel6",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Flour mill",
+            "note": "Levels 7 to 8",
+            "art": "millbuildinglevel6",
+            "lead": "+2,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "2,000"
+              },
+              {
+                "label": "Might",
+                "value": "71"
+              },
+              {
+                "label": "Size",
+                "value": "6 × 9"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:imperial-council-hall",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Imperial Council Hall (levels 1 to 10)",
+      "name": "Imperial Council Hall",
+      "weight": 60,
+      "isMinor": false,
+      "art": "imperialcouncilhallbuildinglevel5",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Imperial Council Hall",
+            "note": "Levels 1 to 10",
+            "art": "imperialcouncilhallbuildinglevel5",
+            "lead": "+2,500 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "2,500"
+              },
+              {
+                "label": "Might",
+                "value": "401"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-barrel-workshop",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic barrel workshop (levels 7 to 8)",
+      "name": "Relic barrel workshop",
+      "weight": 60,
+      "isMinor": false,
+      "art": "barrelworkshopbuildinglevel5",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic barrel workshop",
+            "note": "Levels 7 to 8",
+            "art": "barrelworkshopbuildinglevel5",
+            "lead": "+2,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "2,000"
+              },
+              {
+                "label": "Might",
+                "value": "75"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-honey-gardens",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic honey gardens (levels 7 to 8)",
+      "name": "Relic honey gardens",
+      "weight": 60,
+      "isMinor": false,
+      "art": "honeygardensbuildinglevel5",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic honey gardens",
+            "note": "Levels 7 to 8",
+            "art": "honeygardensbuildinglevel5",
+            "lead": "+2,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "2,000"
+              },
+              {
+                "label": "Might",
+                "value": "75"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:beef-production-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Beef production build item changed",
+      "name": "Beef production build item",
+      "weight": 60,
+      "isMinor": false,
+      "art": "constructionitemunboostedbeefproduction",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Removal cost (coins)",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,400",
+            "after": "69",
+            "trend": "better"
+          },
+          {
+            "label": "Removal cost (coins)",
+            "note": "Level 1",
+            "art": null,
+            "before": "10,000",
+            "after": "69",
+            "trend": "better"
+          },
+          {
+            "label": "Beef production per hour",
+            "note": "Level 1",
+            "art": null,
+            "before": "+69,420",
+            "after": "+69",
+            "trend": "worse"
+          },
+          {
+            "label": "Timber when disassembled",
+            "note": "Levels 1 to 1",
+            "art": "collectablecurrencycommontimber",
+            "before": "2,500",
+            "after": "69",
+            "trend": "worse"
+          },
+          {
+            "label": "Straw when disassembled",
+            "note": "Levels 1 to 1",
+            "art": "collectablecurrencycommonstraw",
+            "before": "1,880",
+            "after": "69",
+            "trend": "worse"
+          },
+          {
+            "label": "Nails when disassembled",
+            "note": "Levels 1 to 1",
+            "art": "collectablecurrencyrarenails",
+            "before": "1,250",
+            "after": "69",
+            "trend": "worse"
+          },
+          {
+            "label": "Glue when disassembled",
+            "note": "Levels 1 to 1",
+            "art": "collectablecurrencyrareglue",
+            "before": "630",
+            "after": "69",
+            "trend": "worse"
+          },
+          {
+            "label": "Cobblestone when disassembled",
+            "note": "Levels 1 to 1",
+            "art": "collectablecurrencyepiccobblestone",
+            "before": "250",
+            "after": "69",
+            "trend": "worse"
+          },
+          {
+            "label": "Fabric when disassembled",
+            "note": "Levels 1 to 1",
+            "art": "collectablecurrencylegendaryfabric",
+            "before": "10",
+            "after": "69",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Removal cost (coins): 1,400 → 69",
+        "Level 1, Timber when disassembled: 2,500 → 69",
+        "Level 1, Straw when disassembled: 1,880 → 69",
+        "Level 1, Nails when disassembled: 1,250 → 69",
+        "Level 1, Glue when disassembled: 630 → 69",
+        "Level 1, Cobblestone when disassembled: 250 → 69",
+        "Level 1, Fabric when disassembled: 10 → 69",
+        "Level 1, Removal cost (coins): 10,000 → 69",
+        "Level 1, +69,420 beef production per hour → +69 beef production per hour"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:beef-capacity-bonus",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Beef Capacity Bonus changed",
+      "name": "Beef Capacity Bonus",
+      "weight": 55,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Duration",
+            "note": "Level 1",
+            "art": null,
+            "before": "86,400",
+            "after": "1",
+            "trend": "better"
+          },
+          {
+            "label": "Beef storage capacity",
+            "note": "Level 1",
+            "art": null,
+            "before": "+4,206",
+            "after": "+69",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Duration: 86,400 → 1",
+        "Level 1, +4,206 beef storage capacity → +69 beef storage capacity"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:beef-production-boost",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Beef Production Boost changed",
+      "name": "Beef Production Boost",
+      "weight": 55,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Removal cost (coins)",
+            "note": "Level 1",
+            "art": null,
+            "before": "10,000",
+            "after": "69",
+            "trend": "better"
+          },
+          {
+            "label": "Beef Production Boost",
+            "note": "Level 1",
+            "art": null,
+            "before": "+42,069%",
+            "after": "+69%",
+            "trend": "worse"
+          },
+          {
+            "label": "Timber when disassembled",
+            "note": "Level 1",
+            "art": "collectablecurrencycommontimber",
+            "before": "150",
+            "after": "69",
+            "trend": "worse"
+          },
+          {
+            "label": "Straw when disassembled",
+            "note": "Level 1",
+            "art": "collectablecurrencycommonstraw",
+            "before": "100",
+            "after": "69",
+            "trend": "worse"
+          },
+          {
+            "label": "Nails when disassembled",
+            "note": "Level 1",
+            "art": "collectablecurrencyrarenails",
+            "before": "75",
+            "after": "69",
+            "trend": "worse"
+          },
+          {
+            "label": "Glue when disassembled",
+            "note": "Level 1",
+            "art": "collectablecurrencyrareglue",
+            "before": "50",
+            "after": "69",
+            "trend": "better"
+          },
+          {
+            "label": "Cobblestone when disassembled",
+            "note": "Level 1",
+            "art": "collectablecurrencyepiccobblestone",
+            "before": "25",
+            "after": "69",
+            "trend": "better"
+          },
+          {
+            "label": "Fabric when disassembled",
+            "note": "Level 1",
+            "art": "collectablecurrencylegendaryfabric",
+            "before": "5",
+            "after": "69",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Removal cost (coins): 10,000 → 69",
+        "Level 1, Timber when disassembled: 150 → 69",
+        "Level 1, Straw when disassembled: 100 → 69",
+        "Level 1, Nails when disassembled: 75 → 69",
+        "Level 1, Glue when disassembled: 50 → 69",
+        "Level 1, Cobblestone when disassembled: 25 → 69",
+        "Level 1, Fabric when disassembled: 5 → 69",
+        "Level 1, +42,069% beef Production Boost → +69% beef Production Boost"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "New effect: Bonus to beef production per hour",
+      "name": "New effect",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1140",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Anniversary party badge",
+            "lead": "+6 additional wave(s)",
+            "effects": [
+              "+6 additional wave(s)",
+              "+30% combat strength for melee units",
+              "+30% combat strength for ranged units"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1140"
+          },
+          {
+            "name": "Anniversary Party Cannon",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique926"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Anniversary party badge",
+        "Anniversary Party Cannon"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "5 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Beef (7 offers)",
+        "Soft Currency - Cheap (1 offer)",
+        "Soft Currency - Normal (1 offer)",
+        "Soft Currency - Expensive (1 offer)",
+        "Soft Currency - Expensive Unlimited (1 offer)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:refinery",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Refinery changed",
+      "name": "Refinery",
+      "weight": 20,
+      "isMinor": true,
+      "art": "refinerybuildinglevel5",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 5, Sceat Skill Locked: none → 382",
+        "Level 5, Effect Locked: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "researches:changed:researches",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Researches changed",
+      "name": "Researches",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Min Research Tower Level: 2 → 3",
+        "Level 1, Required Buildings: 203 / 204 / 94 / 258 / 2,989 → 204 / 94 / 258 / 2,989",
+        "Level 2, Min Research Tower Level: 2 → 3",
+        "Level 2, Required Buildings: 203 / 204 / 94 / 258 / 2,989 → 204 / 94 / 258 / 2,989",
+        "Level 3, Min Research Tower Level: 2 → 3",
+        "Level 3, Required Buildings: 203 / 204 / 94 / 258 / 2,989 → 204 / 94 / 258 / 2,989",
+        "Level 4, Min Research Tower Level: 2 → 3",
+        "Level 4, Required Buildings: 203 / 204 / 94 / 258 / 2,989 → 204 / 94 / 258 / 2,989",
+        "Level 5, Min Research Tower Level: 2 → 3",
+        "Level 5, Required Buildings: 203 / 204 / 94 / 258 / 2,989 → 204 / 94 / 258 / 2,989",
+        "Level 6, Min Research Tower Level: 2 → 3",
+        "Level 6, Required Buildings: 203 / 204 / 94 / 258 / 2,989 → 204 / 94 / 258 / 2,989",
+        "Level 7, Min Research Tower Level: 2 → 3",
+        "Level 7, Required Buildings: 203 / 204 / 94 / 258 / 2,989 → 204 / 94 / 258 / 2,989",
+        "Level 8, Min Research Tower Level: 2 → 3",
+        "Level 8, Required Buildings: 203 / 204 / 94 / 258 / 2,989 → 204 / 94 / 258 / 2,989",
+        "Level 9, Min Research Tower Level: 2 → 3",
+        "Level 9, Required Buildings: 203 / 204 / 94 / 258 / 2,989 → 204 / 94 / 258 / 2,989",
+        "Level 10, Min Research Tower Level: 2 → 3",
+        "Level 10, Required Buildings: 203 / 204 / 94 / 258 / 2,989 → 204 / 94 / 258 / 2,989"
+      ],
+      "hiddenLines": 19
+    },
+    {
+      "id": "sceatSkills:changed:hall-of-legends-skills",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Hall of Legends skills changed",
+      "name": "Hall of Legends skills",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Preview: yes → no",
+        "Level 1, unlocks The Keep (level 8) → unlocks Flour mill (level 7)",
+        "Level 1, unlocks The Keep (level 8) → unlocks Relic honey gardens (level 7)",
+        "Level 1, unlocks The Keep (level 8) → unlocks Relic barrel workshop (level 7)",
+        "Level 1, unlocks The Keep (level 8) → unlocks Encampment (level 13)",
+        "Level 1, unlocks The Keep (level 8) → unlocks Imperial Council Hall",
+        "Level 2, Is Preview: yes → no",
+        "Level 2, Required Buildings: 2,987 → 3,078",
+        "Level 2, unlocks The Keep (level 8) → unlocks Imperial Council Hall (level 7)",
+        "Level 2, now unlocks Imperial Council Hall",
+        "Level 3, Is Preview: yes → no",
+        "Level 3, Required Buildings: 2,987 → 3,081",
+        "Level 3, unlocks The Keep (level 8) → unlocks Imperial Council Hall (level 10)",
+        "Level 3, now unlocks Imperial Council Hall",
+        "Level 3, now unlocks Imperial Council Hall (level 7)",
+        "Level 1, now unlocks Refinery (level 5)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "slums:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 internal entry (slums) removed",
+      "name": "1 internal entry (slums) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "constructionitemunboostedbeefproduction"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

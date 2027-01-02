@@ -1,0 +1,1103 @@
+{
+  "version": "655.01",
+  "previousVersion": "650.01",
+  "seenAt": "2023-11-02T09:21:49.000Z",
+  "builtAt": "2023-10-27",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 412,
+    "changed": 307,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Alliance boost: Attack cooldown for for Khan camps",
+    "points": [
+      {
+        "title": "Attack cooldown for for Khan camps",
+        "text": "",
+        "factIds": [
+          "alliance-boost:changed:13"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Attack cooldown for nomad camps",
+        "text": "",
+        "factIds": [
+          "alliance-boost:changed:14"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build item with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "alliance-boost:changed:13",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Attack cooldown for for Khan camps",
+      "name": "Attack cooldown for for Khan camps",
+      "weight": 88,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Attack cooldown for for Khan camps",
+            "note": "Level 5",
+            "art": null,
+            "before": "-33%",
+            "after": "-34%",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 5: -33% Attack cooldown for for Khan camps → -34% Attack cooldown for for Khan camps"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliance-boost:changed:14",
+      "area": "Alliance",
+      "kind": "changed",
+      "title": "Alliance boost: Attack cooldown for nomad camps",
+      "name": "Attack cooldown for nomad camps",
+      "weight": 88,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Attack cooldown for nomad camps",
+            "note": "Level 5",
+            "art": null,
+            "before": "-33%",
+            "after": "-34%",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 5: -33% Attack cooldown for nomad camps → -34% Attack cooldown for nomad camps"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "Build item with new levels: Giants' forest sawmill (Legendary)",
+      "name": "Build item with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "lumbermillbuildinggiantsforestlumbermill",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Giants' forest sawmill",
+            "lead": "+200% recruitment speed",
+            "effects": [
+              "+200% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The trunks of the western shore's giant trees are large enough to house entire workshops.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "lumbermillbuildinggiantsforestlumbermill",
+            "note": "Legendary",
+            "art": "constructionitemgiantsforestlumbermill"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Fire Wyrm tokens",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencydragonriderltpetoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fire Wyrm tokens",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "This token was made from precious red gold, melted in dragon fire. Can be exchanged for rewards at the Master Blacksmith for a limited time.",
+            "note": null,
+            "art": "collectablecurrencydragonriderltpetoken"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "5 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "tavernbuildingnomadtavern",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Nomads tavern",
+            "lead": "+40% combat strength when attacking Foreign castles (build item effect)",
+            "effects": [
+              "+40% combat strength when attacking Foreign castles (build item effect)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The nomads cherish the rules of hospitality. Guests feast on fermented mare's milk and juicy yak roast.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildingnomadtavern",
+            "note": "Legendary",
+            "art": "constructionitemnomadtavern"
+          },
+          {
+            "name": "Nomads Guardhouse",
+            "lead": "+40% combat strength when attacking Bloodcrow castles (build item effect)",
+            "effects": [
+              "+40% combat strength when attacking Bloodcrow castles (build item effect)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "While the nomads treat defeated foes with honor, saboteurs, spies, and traitors should not expect any mercy.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingnomadguardhouse",
+            "note": "Legendary",
+            "art": "constructionitemnomadguardhouse"
+          },
+          {
+            "name": "Samurai tavern",
+            "lead": "+40% combat strength when attacking nomad camps (build item effect)",
+            "effects": [
+              "+40% combat strength when attacking nomad camps (build item effect)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "\"Lantern's soft glow - Samurai's sake flows - Old tales of war.\"",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildingsamuraitavern",
+            "note": "Legendary",
+            "art": "constructionitemsamuraitavern"
+          },
+          {
+            "name": "Samurai Guardhouse",
+            "lead": "+40% combat strength when attacking Berimond Invasion targets (build item effect)",
+            "effects": [
+              "+40% combat strength when attacking Berimond Invasion targets (build item effect)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The Sunrise Kingdoms' dreaded Rōshigumi guard force is known for its relentlessness and brutal efficiency.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingsamuraiguardhouse",
+            "note": "Legendary",
+            "art": "constructionitemsamuraiguardhouse"
+          },
+          {
+            "name": "Dragon rider hospital",
+            "lead": "+1,000 to troop capacity for final assault",
+            "effects": [
+              "+1,000 to troop capacity for final assault"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The healers are skilled in treating bite wounds, severe burns, and all kinds of fall damage.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hospitalbuildingdragonriderhospital",
+            "note": "Legendary",
+            "art": "constructionitemdragonriderhospital"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Nomads tavern (Legendary)",
+        "Nomads Guardhouse (Legendary)",
+        "Samurai tavern (Legendary)",
+        "Samurai Guardhouse (Legendary)",
+        "Dragon rider hospital (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "21 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingdragonriderdragonnest",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Dragon hatchery",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingdragonriderdragonnest"
+          },
+          {
+            "name": "Fire Peaks cabin",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "400"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingdragonridercabin"
+          },
+          {
+            "name": "The Devil's brewery",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "740"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingfountaingold"
+          },
+          {
+            "name": "Well of treachery",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "750"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingsingledayone"
+          },
+          {
+            "name": "Well of solitude",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "750"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingsingledaytwo"
+          },
+          {
+            "name": "Diorama of the Cataclysm",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingblackfriday"
+          },
+          {
+            "name": "Skull fountain",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingskullfountain"
+          },
+          {
+            "name": "Tomb of the three-eyed Khan",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "750"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtombofthethreeeyedkhan"
+          },
+          {
+            "name": "Dovecote",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "400"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingchicktower"
+          },
+          {
+            "name": "Autumn gobbler's refuge",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinggoldenegghut"
+          },
+          {
+            "name": "Spring of elation",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingbluesalesfountain"
+          },
+          {
+            "name": "Nomad totem",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "360"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingtortoisetotem"
+          },
+          {
+            "name": "Terracotta soldiers",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "730"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingterracottasoldiers"
+          },
+          {
+            "name": "Saga of the Terror Bird",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "730"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingsagaterrorbird"
+          },
+          {
+            "name": "The warrior eagle",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "730"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingkhanshrine"
+          },
+          {
+            "name": "Horsetail banner",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "120"
+              },
+              {
+                "label": "Size",
+                "value": "3 × 3"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinghorsetailflag"
+          },
+          {
+            "name": "Fountain of inner peace",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "425"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingsamuraidecofountain"
+          },
+          {
+            "name": "Pagoda garden",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "550"
+              },
+              {
+                "label": "Fusion level",
+                "value": "730"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingpagodagarden"
+          },
+          {
+            "name": "Temple of harmony",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "850"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingsamuraitemple"
+          },
+          {
+            "name": "Hanami teahouse",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "725"
+              },
+              {
+                "label": "Fusion level",
+                "value": "730"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinghanamiteahouse"
+          },
+          {
+            "name": "Cherry blossom guardian",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "750"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingdragonball"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Dragon hatchery (level 1)",
+        "Fire Peaks cabin (level 1)",
+        "The Devil's brewery (level 1)",
+        "Well of treachery (level 1)",
+        "Well of solitude (level 1)",
+        "Diorama of the Cataclysm (level 1)",
+        "Skull fountain",
+        "Tomb of the three-eyed Khan",
+        "Dovecote",
+        "Autumn gobbler's refuge (level 1)",
+        "Spring of elation (level 1)",
+        "Nomad totem (level 1)",
+        "Terracotta soldiers (level 1)",
+        "Saga of the Terror Bird (level 1)",
+        "The warrior eagle (level 1)",
+        "Horsetail banner",
+        "Fountain of inner peace",
+        "Pagoda garden",
+        "Temple of harmony",
+        "Hanami teahouse"
+      ],
+      "hiddenLines": 1
+    },
+    {
+      "id": "building:new:dragonrider-ltpe-camp",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Dragonrider LTPE Camp",
+      "name": "Dragonrider LTPE Camp",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventbuildingdragonriderltpecamp",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Dragonrider LTPE Camp",
+            "note": null,
+            "art": "eventbuildingdragonriderltpecamp",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "8 × 8"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "4 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Combat strength when attacking Foreign castles (build item effect)",
+        "Combat strength when attacking Bloodcrow castles (build item effect)",
+        "Combat strength when attacking nomad camps (build item effect)",
+        "Combat strength when attacking Berimond Invasion targets (build item effect)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Autumn egg",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialturkeycastellan",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Autumn egg",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialturkeycastellan"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Harvest feast gobbler",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique2009",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Harvest feast gobbler",
+            "lead": "+4 additional wave(s)",
+            "effects": [
+              "+4 additional wave(s)",
+              "+15% unit limit on the front",
+              "+5% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique2009"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment pieces and gem: Fylgja totem",
+      "name": "New equipment pieces and gem",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique976",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fylgja totem",
+            "lead": "+7% combat strength when defending the courtyard",
+            "effects": [
+              "+7% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique976"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "5 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Nomad EDS Shop (2023) - Khan Tablets (90 offers)",
+        "Nomad EDS Shop (2023) - Khan Medals (17 offers)",
+        "EDS Samurai 2023 - Token Vendor (59 offers)",
+        "Daimyo Shop - Autoscaling (17 offers)",
+        "November Long-Term Point Event Shop - 2023 (42 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "272 other rewards changed",
+      "name": "272 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "lumbermillbuildinggiantsforestlumbermill"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,28 @@
+{
+  "version": "520.08",
+  "previousVersion": "520.07",
+  "seenAt": "2021-11-08T12:12:44.000Z",
+  "builtAt": "2021-10-28",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 6,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only internal changes in the game files",
+    "points": []
+  },
+  "facts": [],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

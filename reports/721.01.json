@@ -1,0 +1,871 @@
+{
+  "version": "721.01",
+  "previousVersion": "720.02",
+  "seenAt": "2024-11-13T10:36:59.000Z",
+  "builtAt": "2024-11-11",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 404,
+    "changed": 103,
+    "removed": 16
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Fatal Flora Trap",
+    "points": [
+      {
+        "title": "Fatal Flora Trap",
+        "text": "",
+        "factIds": [
+          "event:new:126"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Glacial Amazon Archer",
+        "text": "",
+        "factIds": [
+          "unit:new:glacial-amazon-archer"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Glacial Amazon Guardian",
+        "text": "",
+        "factIds": [
+          "unit:new:glacial-amazon-guardian"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:126",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Fatal Flora Trap",
+      "name": "Fatal Flora Trap",
+      "weight": 100,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlegachadeco2x2",
+      "view": {
+        "type": "event",
+        "text": "A massive carnivorous plant has taken root in front of the Fatal Flora Garden, and it seems to have developed a taste for your soldiers! But fear not—your resourceful townspeople have created a snack that the plant simply can’t resist. By feeding it Soldier Biscuits, you’ll be generously rewarded. Feeding the Plant: Each feeding will grant you rewards - the highly coveted Fatal Flora Decorations. Not only do these decorations have ample Public Order value for their size, but they can also grant additional effects to your kingdom! Fatal Flora Decorations can be placed in the Fatal Flora Garden Decoration District, boosting both the PO and might value of the district itself.",
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "10"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:glacial-amazon-archer",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Glacial Amazon Archer",
+      "name": "Glacial Amazon Archer",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitglacialamazonarcher",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged attacker",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "372",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "34",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "58",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "60",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:glacial-amazon-guardian",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Glacial Amazon Guardian",
+      "name": "Glacial Amazon Guardian",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitglacialamazonguardian",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee defender",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "41",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "368",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "147",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:glacial-amazon-huntress",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Glacial Amazon Huntress",
+      "name": "Glacial Amazon Huntress",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitglacialamazonhuntress",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged defender",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "55",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "138",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "357",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:glacial-amazon-warrior",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Glacial Amazon Warrior",
+      "name": "Glacial Amazon Warrior",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitglacialamazonwarrior",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee attacker",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "390",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "49",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "18",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "63",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "legendquarrybuildingwinterquarry",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Winter quarry",
+            "lead": "+45% strength in courtyard when attacking",
+            "effects": [
+              "+45% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The additional ice layer on the stones not only increases their durability, but also provides an exquisite glaze.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendquarrybuildingwinterquarry",
+            "note": "Legendary",
+            "art": "constructionitemwinterquarry"
+          },
+          {
+            "name": "Winter estate",
+            "lead": "-15% research resource costs",
+            "effects": [
+              "-15% research resource costs"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "This icy estate offers a sanctuary for peaceful reflection during the biting winter season.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingwinterestate",
+            "note": "Legendary",
+            "art": "constructionitemwinterestate"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Winter quarry (Legendary)",
+        "Winter estate (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Soldier Biscuit",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencysoldierbiscuit",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Soldier Biscuit",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Soldier Biscuits are a special currency crafted by your townspeople to feed the hungry carnivorous plant in front of the Fatal Flora Garden. Use it to feed the plant and reap the rewards.",
+            "note": null,
+            "art": "collectablecurrencysoldierbiscuit"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "6 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingfatalbiteweed",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Biteweed",
+            "lead": "+165 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "165"
+              },
+              {
+                "label": "Might",
+                "value": "1,200"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 2"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingfatalbiteweed"
+          },
+          {
+            "name": "Fatal Blooming Fang",
+            "lead": "+182 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "182"
+              },
+              {
+                "label": "Might",
+                "value": "7,200"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 2"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingfatalbloomingfang"
+          },
+          {
+            "name": "Fatal Devouring Beauty",
+            "lead": "+1,000 beef production per hour",
+            "effects": [
+              "+1,000 beef production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "200"
+              },
+              {
+                "label": "Might",
+                "value": "21,600"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 2"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingfataldevouringbeautygreen"
+          },
+          {
+            "name": "Exalted Green Frost Fountain",
+            "lead": "+15,000 honey production per hour",
+            "effects": [
+              "+15,000 honey production per hour",
+              "+15,000 food production per hour",
+              "+150,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "33,600"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenfrostfountain"
+          },
+          {
+            "name": "Exalted Red Frost Fountain",
+            "lead": "+10% to troop capacity on wall defense",
+            "effects": [
+              "+10% to troop capacity on wall defense",
+              "+40% combat strength when defending the courtyard",
+              "+60,000 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "33,600"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredfrostfountain"
+          },
+          {
+            "name": "Exalted Purple Frost Fountain",
+            "lead": "XP earned in battle: +100%",
+            "effects": [
+              "XP earned in battle: +100%",
+              "+100% xP earned by buildings construction",
+              "+40% market barrows capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "26,000"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplefrostfountain"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Fatal Biteweed",
+        "Fatal Blooming Fang",
+        "Fatal Devouring Beauty (level 1)",
+        "Exalted Green Frost Fountain",
+        "Exalted Red Frost Fountain",
+        "Exalted Purple Frost Fountain"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "New chest reward pool: Fatal Flora Trap",
+      "name": "New chest reward pool",
+      "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlegachadeco2x2",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Flora Trap",
+            "note": null,
+            "art": "gachaeventmainanimationidlegachadeco2x2"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:wintertide-defense-workshop",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Wintertide defense workshop changed",
+      "name": "Wintertide defense workshop",
+      "weight": 60,
+      "isMinor": false,
+      "art": "constructionitemxmasdefensiveworkshop",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity for final assault",
+            "note": "Level 4",
+            "art": null,
+            "before": "+15,000",
+            "after": "+1,500",
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity for final assault",
+            "note": "Level 3",
+            "art": null,
+            "before": "+15,000",
+            "after": "+1,500",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 4, +15,000 to troop capacity for final assault → +1,500 to troop capacity for final assault",
+        "Level 3, +15,000 to troop capacity for final assault → +1,500 to troop capacity for final assault"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:fatal-tiny-bite-bud",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Fatal Tiny Bite Bud changed",
+      "name": "Fatal Tiny Bite Bud",
+      "weight": 55,
+      "isMinor": true,
+      "art": "decobuildingfataltinybitebud",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Maximum Count: 6 → 10",
+        "Level 1, Build time: none → 10 min",
+        "Level 1, Sell Soldier Biscuit: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:wintertide-siege-workshop",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Wintertide siege workshop changed",
+      "name": "Wintertide siege workshop",
+      "weight": 55,
+      "isMinor": false,
+      "art": "constructionitemxmasworkshop",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity for final assault",
+            "note": "Level 4",
+            "art": null,
+            "before": "+5,000",
+            "after": "+500",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 4, +5,000 to troop capacity for final assault → +500 to troop capacity for final assault"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:removed",
+      "area": "Mechanics",
+      "kind": "removed",
+      "title": "7 effects removed",
+      "name": "7 effects removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Enemy wall protection, others stay",
+        "Enemy gate protection, others stay",
+        "Enemy wall unit limit",
+        "Enemy melee unit strength",
+        "Enemy range unit strength",
+        "Enemy unit strength",
+        "Enemy strength in courtyard"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:add-to-effects-formula",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Add to effects formula changed",
+      "name": "Add to effects formula",
+      "weight": 55,
+      "isMinor": false,
+      "art": "itemunique852",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "… earned when attacking event targets",
+            "note": null,
+            "art": null,
+            "before": "+100% Khan tablets earned when attacking event targets",
+            "after": "+100%",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+100% Khan tablets earned when attacking event targets → +100% … earned when attacking event targets"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1104",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Harvest feast gobbler",
+            "lead": "+6 additional wave(s)",
+            "effects": [
+              "+6 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1104"
+          },
+          {
+            "name": "Autumn egg",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique2011"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Harvest feast gobbler",
+        "Autumn egg"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (2 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chargesCampEffects:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "7 internal entries (charges camp effects) removed",
+      "name": "7 internal entries (charges camp effects) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chargesCamps:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 internal entry (charges camps) removed",
+      "name": "1 internal entry (charges camps) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chargesPVPEffects:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 internal entry (charges pvp effects) removed",
+      "name": "1 internal entry (charges pvp effects) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "gachaeventmainanimationidlegachadeco2x2"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

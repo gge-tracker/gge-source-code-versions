@@ -1,0 +1,465 @@
+{
+  "version": "600.02",
+  "previousVersion": "593.07",
+  "seenAt": "2023-03-30T08:24:14.000Z",
+  "builtAt": "2023-03-24",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 97,
+    "changed": 675,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Build item with new levels: Rosewood barracks (Legendary)",
+    "points": [
+      {
+        "title": "Build item with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build item",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New commander look",
+        "text": "",
+        "factIds": [
+          "look:new:commander"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gem",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "Build item with new levels: Rosewood barracks (Legendary)",
+      "name": "Build item with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "barracksbuildingrosewoodbarracks",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rosewood barracks",
+            "lead": "+24% flank unit limit when attacking",
+            "effects": [
+              "+24% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Roses may be pretty, but their thorns cut deep.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingrosewoodbarracks",
+            "note": "Legendary",
+            "art": "constructionitemrosewoodbarracks"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Spring Stronghold (Legendary)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "strongholdbuildingspringstronghold",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Spring Stronghold",
+            "lead": "+24% strength in courtyard when attacking",
+            "effects": [
+              "+24% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "When days get longer nature's spirit awakes again, raising the spirits of the soldiers.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "strongholdbuildingspringstronghold",
+            "note": "Legendary",
+            "art": "constructionitemspringstronghold"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "7 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildinggoldenweekshrine",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Koi pond patio",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "770"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinggoldenweekshrine"
+          },
+          {
+            "name": "Cobra king's triumph",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "770"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingsnakethrone"
+          },
+          {
+            "name": "Forest predator's ruin",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "440"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingspringtower"
+          },
+          {
+            "name": "Swamp predator's ruin",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingspringtower2"
+          },
+          {
+            "name": "Throne of the blue house",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "580"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingthroneofcommunity2"
+          },
+          {
+            "name": "Throne of the black house",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "630"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingthroneofcommunity3"
+          },
+          {
+            "name": "Throne of the teal house",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingthroneofcommunity4"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Koi pond patio (level 1)",
+        "Cobra king's triumph (level 1)",
+        "Forest predator's ruin (level 1)",
+        "Swamp predator's ruin (level 1)",
+        "Throne of the blue house",
+        "Throne of the black house",
+        "Throne of the teal house"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Snake eater's hide",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1187",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Snake eater's hide",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1187"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment pieces and gem: Imperial tulip",
+      "name": "New equipment pieces and gem",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1105",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Imperial tulip",
+            "lead": "+7% combat strength when defending the courtyard",
+            "effects": [
+              "+7% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1105"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "2 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "master Blacksmith (12 offers)",
+        "April Long-Term Point Event Shop - 2023 (43 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:grand-nobility-prize-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Grand Nobility Prize point rewards changed",
+      "name": "Grand Nobility Prize point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Rewards: The Broken Egg tavern → 2 Offering to Beatrice",
+        "Rewards: The Broken Egg tavern → Spring Stronghold"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "barracksbuildingrosewoodbarracks"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

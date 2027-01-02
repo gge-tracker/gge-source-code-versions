@@ -1,0 +1,324 @@
+{
+  "version": "718.01",
+  "previousVersion": "717.02",
+  "seenAt": "2024-10-01T11:06:27.000Z",
+  "builtAt": "2024-09-26",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 252,
+    "changed": 328,
+    "removed": 1
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "4 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "4 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "guardpostbuildingspookyguardhouse",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Spooky guardhouse",
+            "lead": "+200 unit limit on the wall",
+            "effects": [
+              "+200 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Ice-cold fog surrounds this guardhouse, and cries of pain and cruel laughter can be heard from miles away.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingspookyguardhouse",
+            "note": "Legendary",
+            "art": "constructionitemspookyguardhouse"
+          },
+          {
+            "name": "Dragon rider hospital",
+            "lead": "+25% strength in courtyard when attacking",
+            "effects": [
+              "+25% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The healers are skilled in treating bite wounds, severe burns, and all kinds of fall damage.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hospitalbuildingdragonriderhospital",
+            "note": "Legendary",
+            "art": "constructionitemdragonriderhospital"
+          },
+          {
+            "name": "Wintertide siege workshop",
+            "lead": "+5,000 to troop capacity for final assault",
+            "effects": [
+              "+5,000 to troop capacity for final assault"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "It's often said that the best ways to keep your hands warm during the a winter is to keep them busy building siege tools!",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingxmasworkshop",
+            "note": "Legendary",
+            "art": "constructionitemxmasworkshop"
+          },
+          {
+            "name": "Wintertide defense workshop",
+            "lead": "+30 to troop capacity in courtyard defense",
+            "effects": [
+              "+30 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The need for a strong defense never hibernates, as not even the cold winter will cool the ambitions of your enemies.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingxmasdefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitemxmasdefensiveworkshop"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Spooky guardhouse (Legendary)",
+        "Dragon rider hospital (Legendary)",
+        "Wintertide siege workshop (Legendary)",
+        "Wintertide defense workshop (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "4 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Oktober Long-Term Point Event Shop - 2024 (60 offers)",
+        "Shop offer (1 offer)",
+        "November Long-Term Point Event Shop - 2024 (61 offers)",
+        "December  Long-Term Point Event Shop - 2024 (61 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "3 other rewards changed",
+      "name": "3 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:guardhouse",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Guardhouse changed",
+      "name": "Guardhouse",
+      "weight": 20,
+      "isMinor": true,
+      "art": "guardpostbuildinglevel4",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 5, Required Legend Level: 21 → 1",
+        "Level 6, Required Legend Level: 170 → 2",
+        "Level 7, Required Legend Level: 459 → 3"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:marketplace",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Marketplace changed",
+      "name": "Marketplace",
+      "weight": 20,
+      "isMinor": true,
+      "art": "marketbuildinglevel8",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 9, Required Legend Level: 795 → 370"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:refinery",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Refinery changed",
+      "name": "Refinery",
+      "weight": 20,
+      "isMinor": true,
+      "art": "refinerybuildinglevel5",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Required Legend Level: 790 → 360",
+        "Level 2, Required Legend Level: 790 → 365",
+        "Level 3, Required Legend Level: 790 → 370",
+        "Level 4, Required Legend Level: 790 → 375",
+        "Level 5, Required Legend Level: 790 → 950"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:research-tower",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Research tower changed",
+      "name": "Research tower",
+      "weight": 20,
+      "isMinor": true,
+      "art": "researchtowerbuildinglevel5",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 5, Required Legend Level: 815 → 410"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "researches:changed:researches",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Researches changed",
+      "name": "Researches",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Research Duration: 108,000 → 135,000",
+        "Level 1, Global Server Research Duration: 108,000 → 135,000",
+        "Level 1, Research Duration: 129,600 → 162,000",
+        "Level 1, Global Server Research Duration: 129,600 → 162,000",
+        "Level 1, Coins: 1,080,000 → 1,350,000",
+        "Level 1, Coins: 1,296,000 → 1,620,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "sceatSkillTiers:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 internal entry (sceat skill tiers) removed",
+      "name": "1 internal entry (sceat skill tiers) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "guardpostbuildingspookyguardhouse"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

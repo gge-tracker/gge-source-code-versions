@@ -1,0 +1,1463 @@
+{
+  "version": "754.01",
+  "previousVersion": "753.01",
+  "seenAt": "2025-10-14T08:39:54.000Z",
+  "builtAt": "2025-10-10",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1849,
+    "changed": 0,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Halloween Banquet",
+    "points": [
+      {
+        "title": "Halloween Banquet",
+        "text": "",
+        "factIds": [
+          "event:new:132"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Forlorn ranger",
+        "text": "",
+        "factIds": [
+          "unit:new:forlorn-ranger"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Forsaken maiden",
+        "text": "",
+        "factIds": [
+          "unit:new:forsaken-maiden"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:132",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Halloween Banquet",
+      "name": "Halloween Banquet",
+      "weight": 100,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlehalloweengacha",
+      "view": {
+        "type": "event",
+        "text": "As dusk settles over the violet towers of the kingdom, a haze of lilac mist drapes the streets, and pale lanterns flicker to life like whispers of forgotten spells. Inside the Grand Hall, bathed in twilight and amethyst flame, King Ludwig prepares his most curious celebration yet, the Halloween Banquet. At the heart of the hall stands the King himself, cloaked in velvet and mischief. In his gloved hands he cradles a Bewitched Pumpkin, its carved face alight with a pulse of living magic. It hums softly, its grin widening as though it can already sense the sweetness to come. This night, the King does not ask for gold or glory.",
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "10"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "10 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "hunterbuildinghalloweenhunter",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Spooky Hunting Lodge",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Terrible beasts stalk through the foggy autumn forests... only the most courageous hunters dare to face them.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hunterbuildinghalloweenhunter",
+            "note": "Legendary",
+            "art": "constructionitemhalloweenhunter"
+          },
+          {
+            "name": "Dragon rider hospital",
+            "lead": "+80,000 mead production per hour",
+            "effects": [
+              "+80,000 mead production per hour",
+              "+8,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The healers are skilled in treating bite wounds, severe burns, and all kinds of fall damage.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hospitalbuildingdragonriderhospital",
+            "note": "Legendary",
+            "art": "constructionitemdragonriderhospital"
+          },
+          {
+            "name": "Wintertide defense workshop",
+            "lead": "+80,000 mead production per hour",
+            "effects": [
+              "+80,000 mead production per hour",
+              "+8,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The need for a strong defense never hibernates, as not even the cold winter will cool the ambitions of your enemies.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingxmasdefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitemxmasdefensiveworkshop"
+          },
+          {
+            "name": "Estate of cowardly spirits",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The lost souls of the Great Empire's gutless castle lords must spend eternity in the rotting estate of restless spirits.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingestateofcowardlyspirits",
+            "note": "Legendary",
+            "art": "constructionitemestateofcowardlyspirits"
+          },
+          {
+            "name": "Spider storage",
+            "lead": "+5,000 honey production per hour",
+            "effects": [
+              "+5,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "For reasons unknown, people are using the storage less frequently since the spiders started to help out.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingspiderstorage",
+            "note": "Legendary",
+            "art": "constructionitemspiderstorage"
+          },
+          {
+            "name": "Transylvanian bakery",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Fearful whispers say that the bread baked here contains the ashes of the dead.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingtransylvanianbakery",
+            "note": "Legendary",
+            "art": "constructionitemtransylvanianbakery"
+          },
+          {
+            "name": "Transylvanian farmhouse",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "There is no hope beneath the pale sun; only a sinister harvest.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingtransylvanianfarmhouse",
+            "note": "Legendary",
+            "art": "constructionitemtransylvanianfarmhouse"
+          },
+          {
+            "name": "Spooky guardhouse",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Ice-cold fog surrounds this guardhouse, and cries of pain and cruel laughter can be heard from miles away.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingspookyguardhouse",
+            "note": "Legendary",
+            "art": "constructionitemspookyguardhouse"
+          },
+          {
+            "name": "Witches' manor",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Many people enter the manor, never to be seen again.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingwitchesmanor",
+            "note": "Legendary",
+            "art": "constructionitemwitchesmanor"
+          },
+          {
+            "name": "Transylvanian stables",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The blood red eyes of the Count's stable horses pierce the dark of the Halloween night.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildingtransylvanianstables",
+            "note": "Legendary",
+            "art": "constructionitemtransylvanianstables"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Spooky Hunting Lodge (Legendary)",
+        "Dragon rider hospital (Legendary)",
+        "Wintertide defense workshop (Legendary)",
+        "Estate of cowardly spirits (Legendary)",
+        "Spider storage (Legendary)",
+        "Transylvanian bakery (Legendary)",
+        "Transylvanian farmhouse (Legendary)",
+        "Spooky guardhouse (Legendary)",
+        "Witches' manor (Legendary)",
+        "Transylvanian stables (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Sweet Treat",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencysweettreat",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sweet Treat",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Sweet Treats, dripping with spectral delight, are celebrated by the Moonlit Court. Offer them at the Halloween Banquet to earn enchanting rewards!",
+            "note": null,
+            "art": "collectablecurrencysweettreat"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:forlorn-ranger",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Forlorn ranger",
+      "name": "Forlorn ranger",
+      "weight": 70,
+      "isMinor": false,
+      "art": "eventunitunithalloween2025trooprangedoff",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged attacker",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "372",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "34",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "58",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "60",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:forsaken-maiden",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Forsaken maiden",
+      "name": "Forsaken maiden",
+      "weight": 70,
+      "isMinor": false,
+      "art": "eventunitunithalloween2025troopmeleeoff",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee attacker",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "390",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "49",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "18",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "63",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "8 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "legendfarmbuildingpremiumhalloweenfarmhouse",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Halloween Farmhouse",
+            "lead": "+10,000 food production per hour",
+            "effects": [
+              "+10,000 food production per hour",
+              "+7,500 honey production per hour",
+              "+25,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Shrouded in violet haze, the farmhouse stands firm, sheltering life and echoing softly with clucks.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingpremiumhalloweenfarmhouse",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenfarmhouse"
+          },
+          {
+            "name": "Halloween Keep",
+            "lead": "+35% front unit limit when attacking",
+            "effects": [
+              "+35% front unit limit when attacking",
+              "+35% flank unit limit when attacking",
+              "+1 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Keeps your treasures safe within, shrouded by swirling purple mists and the watchful veil of witch’s smoke.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingpremiumhalloweenkeep",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenkeep"
+          },
+          {
+            "name": "Halloween Stables",
+            "lead": "+35% front unit limit when attacking",
+            "effects": [
+              "+35% front unit limit when attacking",
+              "+35% flank unit limit when attacking",
+              "+1 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The wings of shadowed bats stir the purple mists as the stable waits, silent under the Halloween moon.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildingpremiumhalloweenstables",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenstables"
+          },
+          {
+            "name": "Halloween Storage",
+            "lead": "+35% front unit limit when attacking",
+            "effects": [
+              "+35% front unit limit when attacking",
+              "+35% flank unit limit when attacking",
+              "+1 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Webs weave through every corner, guarding the stored treasures in their silent, eight-legged watch",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingpremiumhalloweenstorage",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenstorage"
+          },
+          {
+            "name": "Halloween Guardhouse",
+            "lead": "+35% melee unit strength when attacking",
+            "effects": [
+              "+35% melee unit strength when attacking",
+              "+35% range unit strength when attacking",
+              "+60% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Purple fog drifts low as the guardhouse burns bright with the wicked smiles of countless pumpkins.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingpremiumhalloweenguardhouse",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenguardhouse"
+          },
+          {
+            "name": "Halloween Bakery",
+            "lead": "+10,000 food production per hour",
+            "effects": [
+              "+10,000 food production per hour",
+              "+7,500 honey production per hour",
+              "+25,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "In the bakery, pumpkins roast and spice drifts on the purple mist, filling the air with a warm, mischievous sweetness that beckons all who wander near.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingpremiumhalloweenbakery",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenbakery"
+          },
+          {
+            "name": "Halloween Estate",
+            "lead": "+50% recruitment speed",
+            "effects": [
+              "+50% recruitment speed",
+              "+50% bonus production speed for all tools",
+              "+4,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "This skull-adorned estate stands solemn amidst swirling purple mists, a quiet place to ponder the mysteries of Halloween night.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingpremiumhalloweenestate",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenestate"
+          },
+          {
+            "name": "Halloween Hunting Lodge",
+            "lead": "+35% melee unit strength when attacking",
+            "effects": [
+              "+35% melee unit strength when attacking",
+              "+35% range unit strength when attacking",
+              "+60% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The lodge rises among twisted trees, adorned with skulls and snares, a base for those who brave the Halloween night.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hunterbuildingpremiumhalloweenhunter",
+            "note": "Legendary",
+            "art": "constructionitempremiumhalloweenhunter"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Halloween Farmhouse (Legendary)",
+        "Halloween Keep (Legendary)",
+        "Halloween Stables (Legendary)",
+        "Halloween Storage (Legendary)",
+        "Halloween Guardhouse (Legendary)",
+        "Halloween Bakery (Legendary)",
+        "Halloween Estate (Legendary)",
+        "Halloween Hunting Lodge (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "9 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildinghalloweensludgecrypt",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Defiled crypt",
+            "lead": "+4,350 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,350"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinghalloweensludgecrypt"
+          },
+          {
+            "name": "Dragon hatchery",
+            "lead": "+4,350 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,350"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingdragonriderdragonnest"
+          },
+          {
+            "name": "Fabulous holidays",
+            "lead": "+4,350 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,350"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingxmasunicorn"
+          },
+          {
+            "name": "Poisoned spider pond",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinghalloweenwell"
+          },
+          {
+            "name": "Haunted atelier",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingdarkroomhalloween"
+          },
+          {
+            "name": "Headsman's lair",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingheadsmanslair"
+          },
+          {
+            "name": "Exalted Red Spooky Crypt",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredspookycrypt"
+          },
+          {
+            "name": "Exalted Purple Spooky Crypt",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplespookycrypt"
+          },
+          {
+            "name": "Exalted Green Spooky Crypt",
+            "lead": "+1,875 food production per hour",
+            "effects": [
+              "+1,875 food production per hour",
+              "+1,875 honey production per hour",
+              "+18,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedgreenspookycrypt"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Defiled crypt",
+        "Dragon hatchery",
+        "Fabulous holidays",
+        "Poisoned spider pond",
+        "Haunted atelier",
+        "Headsman's lair",
+        "Exalted Red Spooky Crypt",
+        "Exalted Purple Spooky Crypt",
+        "Exalted Green Spooky Crypt (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "New chest reward pool: Halloween",
+      "name": "New chest reward pool",
+      "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlehalloweengacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Halloween",
+            "items": {
+              "title": "Rarest rewards, pull 50+",
+              "list": [
+                {
+                  "name": "Halloween Farmhouse",
+                  "art": "legendfarmbuildingpremiumhalloweenfarmhouse",
+                  "detail": "0.20%"
+                },
+                {
+                  "name": "Halloween Stables",
+                  "art": "stablebuildingpremiumhalloweenstables",
+                  "detail": "0.30%"
+                },
+                {
+                  "name": "Halloween Storage",
+                  "art": "storehousebuildingpremiumhalloweenstorage",
+                  "detail": "0.30%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "0.30%"
+                },
+                {
+                  "name": "Halloween Bakery",
+                  "art": "bakerybuildingpremiumhalloweenbakery",
+                  "detail": "0.30%"
+                },
+                {
+                  "name": "Halloween Guardhouse",
+                  "art": "guardpostbuildingpremiumhalloweenguardhouse",
+                  "detail": "0.30%"
+                },
+                {
+                  "name": "Halloween Keep",
+                  "art": "keepbuildingpremiumhalloweenkeep",
+                  "detail": "0.30%"
+                },
+                {
+                  "name": "Tainted brain",
+                  "art": "itemunique1078",
+                  "detail": "1.00%"
+                },
+                {
+                  "name": "Dead or alive poster",
+                  "art": "itemunique699",
+                  "detail": "1.00%"
+                },
+                {
+                  "name": "12,500 generals XP",
+                  "art": "collectablecurrencygenxp12500",
+                  "detail": "1.00%"
+                },
+                {
+                  "name": "Calavera Skull",
+                  "art": "itemunique1154",
+                  "detail": "1.00%"
+                },
+                {
+                  "name": "Ring of ruin",
+                  "art": "itemunique700",
+                  "detail": "1.00%"
+                },
+                {
+                  "name": "Estate of cowardly spirits",
+                  "art": "estatebuildingestateofcowardlyspirits",
+                  "detail": "1.30%"
+                },
+                {
+                  "name": "Transylvanian bakery",
+                  "art": "bakerybuildingtransylvanianbakery",
+                  "detail": "1.30%"
+                },
+                {
+                  "name": "Transylvanian farmhouse",
+                  "art": "legendfarmbuildingtransylvanianfarmhouse",
+                  "detail": "1.30%"
+                },
+                {
+                  "name": "Spooky guardhouse",
+                  "art": "guardpostbuildingspookyguardhouse",
+                  "detail": "1.30%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidlehalloweengacha"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "3 new castellan looks",
+      "name": "New castellan looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialhalloweenring2025",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Ghastly Eye",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialhalloweenring2025"
+          },
+          {
+            "name": "Dragonrider Tooth",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialvikingbaron2025"
+          },
+          {
+            "name": "Christmas Warhammer",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialsnowflakehouse2025"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Ghastly Eye",
+        "Dragonrider Tooth",
+        "Christmas Warhammer"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "6 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique700",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Ring of ruin",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique700"
+          },
+          {
+            "name": "Olafson's shield",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique976"
+          },
+          {
+            "name": "Spirit snowflake",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique898"
+          },
+          {
+            "name": "Wand of disguise",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique309"
+          },
+          {
+            "name": "Soul candle",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique854"
+          },
+          {
+            "name": "Soul trap",
+            "lead": "+8 additional wave(s)",
+            "effects": [
+              "+8 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique697"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Ring of ruin",
+        "Olafson's shield",
+        "Spirit snowflake",
+        "Wand of disguise",
+        "Soul candle",
+        "Soul trap"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "4 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "October Long-Term Point Event Shop - 2025 (77 offers)",
+        "November Long-Term Point Event Shop - 2025 (77 offers)",
+        "December Long-Term Point Event Shop - 2025 (77 offers)",
+        "Halloween Gacha (2 offers)"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "gachaeventmainanimationidlehalloweengacha"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

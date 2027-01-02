@@ -1,0 +1,46 @@
+{
+  "version": "385.15",
+  "previousVersion": "385.14",
+  "seenAt": "2019-12-17T15:51:45.000Z",
+  "builtAt": "2019-12-17",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 1,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 1 small technical change",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "leaguetypeevents:changed:war-of-the-realms-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "War of the Realms point rewards changed",
+      "name": "War of the Realms point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Needed Points For Rewards: changed",
+        "some rewards are different"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,191 @@
+{
+  "version": "547.03",
+  "previousVersion": "547.02",
+  "seenAt": "2022-03-11T12:12:56.000Z",
+  "builtAt": "2022-03-04",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 20,
+    "changed": 205,
+    "removed": 12
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 7 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "packages:changed:nomad-eds-shop-2022-khan-tablets",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Nomad EDS Shop (2022) - Khan Tablets changed",
+      "name": "Nomad EDS Shop (2022) - Khan Tablets",
+      "weight": 70,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Khan tablets: 45 → 1",
+        "Troops or tools in the offer: 10 → none",
+        "Amount C1: none → 150",
+        "Khan tablets: 2,340 → 195",
+        "Troops or tools in the offer: 100 → 25",
+        "Minimum level: 70 → 30",
+        "Stock: 25 → none",
+        "Khan tablets: 4,680 → 45",
+        "Troops or tools in the offer: 100 → 10",
+        "Khan tablets: 9,360 → 45",
+        "Khan tablets: 18,720 → 2,340",
+        "Khan tablets: 95 → 9,360",
+        "Troops or tools in the offer: 1 → 100",
+        "Minimum level: 30 → 70",
+        "Stock: none → 25",
+        "Khan tablets: 25 → 18,720",
+        "Khan tablets: 15 → 95",
+        "Troops or tools in the offer: 5 → 1",
+        "Khan tablets: 20 → 25",
+        "Khan tablets: 10,000 → 15"
+      ],
+      "hiddenLines": 60
+    },
+    {
+      "id": "packages:changed:construction-material-rare2",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Construction Material: Rare2 changed",
+      "name": "Construction Material: Rare2",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Khan tablets: 195 → 110",
+        "Troops or tools in the offer: 25 → none",
+        "Minimum level: 30 → 45",
+        "Gives Farming tools: none → 5",
+        "Stock: none → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:nomadtablet-to-silver",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "NomadTablet to Silver changed",
+      "name": "NomadTablet to Silver",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Khan tablets: 1 → 10,000",
+        "Amount C1: 150 → none",
+        "Minimum level: 30 → 60",
+        "Gives Silver pieces: none → 1,000",
+        "Stock: none → 2"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "2 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Construction Material: Common1 (1 offer)",
+        "Nomad EDS Shop (2022) - Khan Tablets (19 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:horsetail-banner",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Horsetail banner changed",
+      "name": "Horsetail banner",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildinghorsetailflag",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Fusion level: 15 → none",
+        "Level 1, Is Fusion Source: yes → no",
+        "Level 1, Is Fusion Target: yes → no",
+        "Level 1, Public order: none → 175",
+        "Level 1, Fusion level: 30 → none",
+        "Level 1, Public order: none → 250",
+        "Level 1, Fusion level: 65 → none",
+        "Level 1, Public order: none → 425",
+        "Level 1, Fusion level: 85 → none",
+        "Level 1, Public order: none → 525",
+        "Level 1, Fusion level: 105 → none",
+        "Level 1, Public order: none → 625"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:nomad-totem",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Nomad totem changed",
+      "name": "Nomad totem",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingtortoisetotem",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Fusion level: 77 → none",
+        "Level 1, Is Fusion Source: yes → no",
+        "Level 1, Is Fusion Target: yes → no",
+        "Level 1, Public order: none → 485",
+        "Level 1, Fusion level: 125 → none",
+        "Level 1, Public order: none → 725",
+        "Level 1, Fusion level: 225 → none",
+        "Level 1, Public order: none → 1,225",
+        "Level 1, Fusion level: 280 → none",
+        "Level 1, Public order: none → 1,500",
+        "Level 1, Fusion level: 330 → none",
+        "Level 1, Public order: none → 1,750"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "12 shop offers removed",
+      "name": "12 shop offers removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Nomad EDS Shop (2022) - Khan Tablets, others stay"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

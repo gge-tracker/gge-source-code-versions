@@ -1,0 +1,1238 @@
+{
+  "version": "559.04",
+  "previousVersion": "553.05",
+  "seenAt": "2022-05-31T08:43:42.000Z",
+  "builtAt": "2022-05-25",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 809,
+    "changed": 318,
+    "removed": 82
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "2 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Renegade sail ripper",
+        "text": "",
+        "factIds": [
+          "unit:new:renegade-sail-ripper"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Renegade swashbuckler",
+        "text": "",
+        "factIds": [
+          "unit:new:renegade-swashbuckler"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build item",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "barracksbuildingberimondbarracks",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Berimond barracks",
+            "lead": "+250 unit limit on the wall",
+            "effects": [
+              "+250 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The pride of Berimond will inspire brave men to join your noble cause.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingberimondbarracks",
+            "note": "Legendary",
+            "art": "constructionitemberimondbarracks"
+          },
+          {
+            "name": "Jungle estate",
+            "lead": "+48% flank unit limit when attacking",
+            "effects": [
+              "+48% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Hidden from prying eyes, your castellans survey the battlefield.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingtropicalsummerkiwiestate",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerkiwiestate"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Berimond barracks (Legendary)",
+        "Jungle estate (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Majestic token",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencynewkingltpetoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Majestic token",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A majestic token of unfathomable value. Can be exchanged for rewards at the Master Blacksmith for a limited time.",
+            "note": null,
+            "art": "collectablecurrencynewkingltpetoken"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effectCaps:changed:internal-entries-effect-caps",
+      "area": "Mechanics",
+      "kind": "changed",
+      "title": "Internal entries (effect caps) changed",
+      "name": "Internal entries (effect caps)",
+      "weight": 70,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Total Bonus: 120 → 140",
+        "Max Total Bonus: 140 → 160",
+        "Max Total Bonus: 100 → 120",
+        "Max Total Bonus: 90 → 100",
+        "Max Total Bonus: 40 → 50",
+        "Max Total Bonus: 30 → 50",
+        "Max Total Bonus: 80 → 100",
+        "Max Total Bonus: 20 → 60",
+        "Max Total Bonus: 20 → 40",
+        "Max Total Bonus: 40 → 60",
+        "Max Total Bonus: 42 → 60",
+        "Max Total Bonus: 114 → 120",
+        "Max Total Bonus: 20 → 30",
+        "Max Total Bonus: 20 → 25"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:renegade-sail-ripper",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Renegade sail ripper",
+      "name": "Renegade sail ripper",
+      "weight": 70,
+      "isMinor": false,
+      "art": "eventunitunitrenegadepiraterange",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against melee defenders. Causes lots of fire damage",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "195",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "20",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "28",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "50",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          },
+          {
+            "label": "Might",
+            "value": "8"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:renegade-swashbuckler",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Renegade swashbuckler",
+      "name": "Renegade swashbuckler",
+      "weight": 70,
+      "isMinor": false,
+      "art": "eventunitunitrenegadepiratemelee",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against ranged defenders. Causes lots of fire damage",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "220",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "24",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "8",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "45",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          },
+          {
+            "label": "Might",
+            "value": "9"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Tropical tavern (Legendary)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "tavernbuildingsummertavern",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tropical tavern",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Serves chilled cider during muggy summer nights, to make tipsy peasant spill their lords' secrets.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildingsummertavern",
+            "note": "Legendary",
+            "art": "constructionitemsummertavern"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "8 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildinglizardslide",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Lizard's cove",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "740"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinglizardslide"
+          },
+          {
+            "name": "Abyss exposition",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "740"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingrecoloursummer"
+          },
+          {
+            "name": "Flat earth fountain",
+            "lead": "+1,500 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "1,500"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "4 × 4"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingflatearth"
+          },
+          {
+            "name": "Elephant's fountain",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "530"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingelephantsfountain"
+          },
+          {
+            "name": "Mighty crystal palace",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "630"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingcrystalpalace"
+          },
+          {
+            "name": "The Once and Future Kings",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingonceandfuturekings"
+          },
+          {
+            "name": "Monument of the eternal empire",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingnewkingtower"
+          },
+          {
+            "name": "Lost king's hedge maze",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "300"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingnewkingmazegarden"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Lizard's cove (level 1)",
+        "Abyss exposition (level 1)",
+        "Flat earth fountain",
+        "Elephant's fountain",
+        "Mighty crystal palace",
+        "The Once and Future Kings (level 1)",
+        "Monument of the eternal empire (level 1)",
+        "Lost king's hedge maze (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "relicEffects:changed:relic-effects",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Relic effects changed",
+      "name": "Relic effects",
+      "weight": 60,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Effect Value Keys: 40 added"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:huge-nomad-tablet-chest",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Huge Nomad tablet chest",
+      "name": "Huge Nomad tablet chest",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunithugekhantabletchest",
+      "view": {
+        "type": "unit",
+        "text": "Increases the amount of Khan tablets looted",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:huge-samurai-token-chest",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Huge Samurai token chest",
+      "name": "Huge Samurai token chest",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunithugesamuraitokenchest",
+      "view": {
+        "type": "unit",
+        "text": "Increases the number of samurai tokens looted",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:large-nomad-tablet-chest",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Large Nomad tablet chest",
+      "name": "Large Nomad tablet chest",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitlargekhantabletchest",
+      "view": {
+        "type": "unit",
+        "text": "Increases the amount of Khan tablets looted",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:large-samurai-token-chest",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Large Samurai token chest",
+      "name": "Large Samurai token chest",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitlargesamuraitokenchest",
+      "view": {
+        "type": "unit",
+        "text": "Increases the number of samurai tokens looted",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "56 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Relic Attack Unit Amount Front",
+        "Relic Attack Bonus",
+        "Relic Attack Boost Front",
+        "Relic Attack Boost Flank",
+        "Relic Attack Support Units",
+        "Relic Attack Unit Amount Front PVE",
+        "Relic Moat Reduction PVE",
+        "Relic Coin Loot Boost PVE",
+        "Relic Nomad Tablet Boost Nomad",
+        "Relic Samurai Token Boost Samurai",
+        "Relic Faction Point Gain Boost Berimond",
+        "Relic Attack Unit Amount Front PVP",
+        "Relic Stealth Bonus PvP",
+        "Relic Moat Reduction PVP",
+        "Relic Fire Boost PVP",
+        "Relic Fame Offense Bonus PVP",
+        "Relic Fame Offense Bonus Alien",
+        "Relic Attack Unit Amount Front Nomad",
+        "Relic Moat Reduction Nomad",
+        "Relic Attack Unit Amount Front Samurai"
+      ],
+      "hiddenLines": 36
+    },
+    {
+      "id": "equipments:removed",
+      "area": "Equipment",
+      "kind": "removed",
+      "title": "1 equipment piece removed",
+      "name": "1 equipment piece removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Harvest feast gobbler"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Sir Gilligan's refuge",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialbaronsummer",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sir Gilligan's refuge",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialbaronsummer"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Emperor's spice",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1113",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Emperor's spice",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1113"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "3 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique842",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Summer Collect Event Temporary General Skin - 2022 Variant",
+            "lead": "+20% unit limit on the flanks",
+            "effects": [
+              "+20% unit limit on the flanks",
+              "+20% unit limit on the front",
+              "+4 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique842"
+          },
+          {
+            "name": "Summer Collect Event Temporary Baron Skin - 2022 Variant",
+            "lead": "+5% food production in the castle where the equipped castellan is stationed",
+            "effects": [
+              "+5% food production in the castle where the equipped castellan is stationed",
+              "+1,000 food production in the castle where the equipped castellan is stationed",
+              "+20% mead production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique843"
+          },
+          {
+            "name": "Emperor's chess set",
+            "lead": "+100 food production in the castle where the equipped castellan is stationed",
+            "effects": [
+              "+100 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique750"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Summer Collect Event Temporary General Skin - 2022 Variant",
+        "Summer Collect Event Temporary Baron Skin - 2022 Variant",
+        "Emperor's chess set"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "18 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Summer Collector Event 2022 (12 offers)",
+        "Shop offer (17 offers)",
+        "Trade District (2 offers)",
+        "FoodCI  (1 offer)",
+        "Timeskips 24h (1 offer)",
+        "Relic Gen 2 Rand - Shop 800&870 (1 offer)",
+        "Relic Gen 2 Commander Hero - Shop 800&870 (1 offer)",
+        "Relic Gen 2 Castellan Hero - Shop 800&870 (1 offer)",
+        "Relic Gen 2 PvE Gem Nomad Tablet Boost - Shop 800&870 (1 offer)",
+        "Equipment Appearence General (1 offer)",
+        "Ranged Horrors (2 offers)",
+        "Horsetail standard (1 offer)",
+        "Tickets (2 offers)",
+        "Shop 800&870 Sceats (1 offer)",
+        "Shop 800&870 Legendary Tokens (1 offer)",
+        "Shop 800&870 Legendary Materials (1 offer)",
+        "Legendary Tokens (1 offer)",
+        "Legendary Materials (1 offer)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-bakery",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic bakery changed",
+      "name": "Relic bakery",
+      "weight": 20,
+      "isMinor": true,
+      "art": "bgbakerybuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sell Legendary Material: 100 → 175",
+        "Level 1, Sell Legendary Token: none → 35",
+        "Level 2, Sell Legendary Material: 125 → 200",
+        "Level 2, Sell Legendary Token: none → 40",
+        "Level 3, Sell Legendary Material: 150 → 600",
+        "Level 3, Sell Legendary Token: none → 120",
+        "Level 4, Sell Legendary Material: 175 → 1,200",
+        "Level 4, Sell Legendary Token: none → 240",
+        "Level 5, Sell Legendary Material: 200 → 2,000",
+        "Level 5, Sell Legendary Token: none → 400"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-inner-district",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic inner district changed",
+      "name": "Relic inner district",
+      "weight": 20,
+      "isMinor": true,
+      "art": "innerdistrictbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sell Legendary Material: 100 → 200",
+        "Level 1, Sell Legendary Token: none → 50",
+        "Level 2, Sell Legendary Material: 125 → 200",
+        "Level 2, Sell Legendary Token: none → 50",
+        "Level 3, Sell Legendary Material: 150 → 400",
+        "Level 3, Sell Legendary Token: none → 100",
+        "Level 4, Sell Legendary Material: 175 → 800",
+        "Level 4, Sell Legendary Token: none → 200",
+        "Level 5, Sell Legendary Material: 200 → 1,200",
+        "Level 5, Sell Legendary Token: none → 300",
+        "Level 6, Sell Legendary Material: 225 → 2,000",
+        "Level 6, Sell Legendary Token: none → 500",
+        "Level 7, Sell Legendary Material: 250 → 2,800",
+        "Level 7, Sell Legendary Token: none → 700",
+        "Level 8, Sell Legendary Material: 275 → 4,400",
+        "Level 8, Sell Legendary Token: none → 1,100",
+        "Level 9, Sell Legendary Material: 300 → 6,000",
+        "Level 9, Sell Legendary Token: none → 1,500",
+        "Level 10, Sell Legendary Material: 325 → 9,200",
+        "Level 10, Sell Legendary Token: none → 2,300"
+      ],
+      "hiddenLines": 6
+    },
+    {
+      "id": "buildings:changed:relic-military-district",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic military district changed",
+      "name": "Relic military district",
+      "weight": 20,
+      "isMinor": true,
+      "art": "militarydistrictbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sell Legendary Token: 100 → 50",
+        "Level 1, Sell Legendary Material: none → 200",
+        "Level 2, Sell Legendary Token: 125 → 50",
+        "Level 2, Sell Legendary Material: none → 200",
+        "Level 3, Sell Legendary Token: 150 → 100",
+        "Level 3, Sell Legendary Material: none → 400",
+        "Level 4, Sell Legendary Token: 175 → 200",
+        "Level 4, Sell Legendary Material: none → 800",
+        "Level 5, Sell Legendary Token: 200 → 300",
+        "Level 5, Sell Legendary Material: none → 1,200",
+        "Level 6, Sell Legendary Token: 225 → 500",
+        "Level 6, Sell Legendary Material: none → 2,000",
+        "Level 7, Sell Legendary Token: 250 → 700",
+        "Level 7, Sell Legendary Material: none → 2,800",
+        "Level 8, Sell Legendary Token: 275 → 1,100",
+        "Level 8, Sell Legendary Material: none → 4,400",
+        "Level 9, Sell Legendary Token: 300 → 1,500",
+        "Level 9, Sell Legendary Material: none → 6,000",
+        "Level 10, Sell Legendary Token: 325 → 2,300",
+        "Level 10, Sell Legendary Material: none → 9,200"
+      ],
+      "hiddenLines": 2
+    },
+    {
+      "id": "buildings:changed:relic-storehouse",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic storehouse changed",
+      "name": "Relic storehouse",
+      "weight": 20,
+      "isMinor": true,
+      "art": "bgstorehousebuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sell Legendary Token: 100 → 35",
+        "Level 1, Sell Legendary Material: none → 175",
+        "Level 2, Sell Legendary Token: 125 → 40",
+        "Level 2, Sell Legendary Material: none → 200",
+        "Level 3, Sell Legendary Token: 150 → 120",
+        "Level 3, Sell Legendary Material: none → 600",
+        "Level 4, Sell Legendary Token: 175 → 240",
+        "Level 4, Sell Legendary Material: none → 1,200",
+        "Level 5, Sell Legendary Token: 200 → 400",
+        "Level 5, Sell Legendary Material: none → 2,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-trade-district",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic trade district changed",
+      "name": "Relic trade district",
+      "weight": 20,
+      "isMinor": true,
+      "art": "tradedistrictbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sell Legendary Material: 100 → 200",
+        "Level 1, Sell Legendary Token: none → 50",
+        "Level 2, Sell Legendary Material: 125 → 200",
+        "Level 2, Sell Legendary Token: none → 50",
+        "Level 3, Sell Legendary Material: 150 → 400",
+        "Level 3, Sell Legendary Token: none → 100",
+        "Level 4, Sell Legendary Material: 175 → 800",
+        "Level 4, Sell Legendary Token: none → 200",
+        "Level 5, Sell Legendary Material: 200 → 1,200",
+        "Level 5, Sell Legendary Token: none → 300",
+        "Level 6, Sell Legendary Material: 225 → 2,000",
+        "Level 6, Sell Legendary Token: none → 500",
+        "Level 7, Sell Legendary Material: 250 → 2,800",
+        "Level 7, Sell Legendary Token: none → 700",
+        "Level 8, Sell Legendary Material: 275 → 4,400",
+        "Level 8, Sell Legendary Token: none → 1,100",
+        "Level 9, Sell Legendary Material: 300 → 6,000",
+        "Level 9, Sell Legendary Token: none → 1,500",
+        "Level 10, Sell Legendary Material: 325 → 9,200",
+        "Level 10, Sell Legendary Token: none → 2,300"
+      ],
+      "hiddenLines": 6
+    },
+    {
+      "id": "sceatSkills:changed:hall-of-legends-skills",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Hall of Legends skills changed",
+      "name": "Hall of Legends skills",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Required Buildings: 830 / 831 → 455 / 456"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:veteran-halberdier",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Veteran halberdier changed",
+      "name": "Veteran halberdier",
+      "weight": 20,
+      "isMinor": true,
+      "art": "barracksunitelitehalberd",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 0, Building level needed: 4 → 6",
+        "Level 1, Building level needed: 4 → 6",
+        "Level 2, Building level needed: 4 → 6",
+        "Level 3, Building level needed: 4 → 6",
+        "Level 4, Building level needed: 4 → 6",
+        "Level 5, Building level needed: 4 → 6",
+        "Level 6, Building level needed: 4 → 6",
+        "Level 7, Building level needed: 4 → 6",
+        "Level 8, Building level needed: 4 → 6",
+        "Level 9, Building level needed: 4 → 6",
+        "Level 10, Building level needed: 4 → 6"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:veteran-heavy-crossbowman",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Veteran heavy crossbowman changed",
+      "name": "Veteran heavy crossbowman",
+      "weight": 20,
+      "isMinor": true,
+      "art": "barracksuniteliteheavycrossbowman",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 0, Building level needed: 5 → 6",
+        "Level 1, Building level needed: 5 → 6",
+        "Level 2, Building level needed: 5 → 6",
+        "Level 3, Building level needed: 5 → 6",
+        "Level 4, Building level needed: 5 → 6",
+        "Level 5, Building level needed: 5 → 6",
+        "Level 6, Building level needed: 5 → 6",
+        "Level 7, Building level needed: 5 → 6",
+        "Level 8, Building level needed: 5 → 6",
+        "Level 9, Building level needed: 5 → 6",
+        "Level 10, Building level needed: 5 → 6"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:veteran-longbowman",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Veteran longbowman changed",
+      "name": "Veteran longbowman",
+      "weight": 20,
+      "isMinor": true,
+      "art": "barracksunitelitelongbowman",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 0, Building level needed: 5 → 6",
+        "Level 1, Building level needed: 5 → 6",
+        "Level 2, Building level needed: 5 → 6",
+        "Level 3, Building level needed: 5 → 6",
+        "Level 4, Building level needed: 5 → 6",
+        "Level 5, Building level needed: 5 → 6",
+        "Level 6, Building level needed: 5 → 6",
+        "Level 7, Building level needed: 5 → 6",
+        "Level 8, Building level needed: 5 → 6",
+        "Level 9, Building level needed: 5 → 6",
+        "Level 10, Building level needed: 5 → 6"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:veteran-two-handed-swordsman",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Veteran two-handed swordsman changed",
+      "name": "Veteran two-handed swordsman",
+      "weight": 20,
+      "isMinor": true,
+      "art": "barracksunitelitetwohandedsword",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 0, Building level needed: 4 → 6",
+        "Level 1, Building level needed: 4 → 6",
+        "Level 2, Building level needed: 4 → 6",
+        "Level 3, Building level needed: 4 → 6",
+        "Level 4, Building level needed: 4 → 6",
+        "Level 5, Building level needed: 4 → 6",
+        "Level 6, Building level needed: 4 → 6",
+        "Level 7, Building level needed: 4 → 6",
+        "Level 8, Building level needed: 4 → 6",
+        "Level 9, Building level needed: 4 → 6",
+        "Level 10, Building level needed: 4 → 6"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "relicPowerDistributions:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "81 internal entries (relic power distributions) removed",
+      "name": "81 internal entries (relic power distributions) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "barracksbuildingberimondbarracks"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

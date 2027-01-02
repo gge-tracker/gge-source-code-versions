@@ -1,0 +1,257 @@
+{
+  "version": "785.02",
+  "previousVersion": "783.01",
+  "seenAt": "2026-09-08T09:07:26.000Z",
+  "builtAt": "2026-09-02",
+  "official": {
+    "dates": [
+      "2026-09-08"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 151,
+    "changed": 515,
+    "removed": 4593
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Event reworked: Rift Tournament, now part of Rift Raid",
+    "points": [
+      {
+        "title": "Rift Tournament",
+        "text": "",
+        "factIds": [
+          "event:reworked:137"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:reworked:137",
+      "area": "Events",
+      "kind": "changed",
+      "title": "Event reworked: Rift Tournament, now part of Rift Raid",
+      "name": "Rift Tournament",
+      "weight": 80,
+      "isMinor": false,
+      "art": "collectablecurrencyriftquestticket",
+      "view": {
+        "type": "event",
+        "text": "Its divisions and alliance ranking continue in Rift Raid, and its quests are gone.",
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "70"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Its divisions and alliance ranking continue in Rift Raid, and its quests are gone."
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:removed",
+      "area": "Shops",
+      "kind": "removed",
+      "title": "1 shop offer removed",
+      "name": "1 shop offer removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Rift Tournament, Rift Quest Ticket"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "raidBossLevels:changed:rift-raid-boss-levels",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Rift Raid boss levels changed",
+      "name": "Rift Raid boss levels",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Rewards: no more 2 Rift Quest Ticket",
+        "Level 1, Points needed for the boss rewards: 300 → 5",
+        "Level 2, Rewards: no more 2 Rift Quest Ticket",
+        "Level 2, Points needed for the boss rewards: 700 → 15",
+        "Level 3, Rewards: no more 2 Rift Quest Ticket",
+        "Level 3, Points needed for the boss rewards: 1,100 → 60",
+        "Level 4, Rewards: no more 2 Rift Quest Ticket",
+        "Level 4, Points needed for the boss rewards: 1,500 → 140",
+        "Level 5, Rewards: 35 Ashira's Offering to Ulrich, 2 Rift Quest Ticket → 50 Ashira's Offering to Ulrich",
+        "Level 5, Points needed for the boss rewards: 1,900 → 220",
+        "Level 6, Rewards: no more 2 Rift Quest Ticket",
+        "Level 6, Points needed for the boss rewards: 2,300 → 330",
+        "Level 7, Rewards: 55 Plaster, 2 Rift Quest Ticket → 80 Plaster",
+        "Level 7, Points needed for the boss rewards: 2,700 → 450",
+        "Level 8, Rewards: 40 Ashira's Offering to Ulrich, 2 Rift Quest Ticket → 55 Ashira's Offering to Ulrich",
+        "Level 8, Points needed for the boss rewards: 3,100 → 590",
+        "Level 9, Rewards: no more 2 Rift Quest Ticket",
+        "Level 9, Points needed for the boss rewards: 3,500 → 850",
+        "Level 10, Rewards: no more 2 Rift Quest Ticket",
+        "Level 10, Points needed for the boss rewards: 3,900 → 1,030"
+      ],
+      "hiddenLines": 66
+    },
+    {
+      "id": "raidBossStages:changed:rift-raid-boss-stages",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Rift Raid boss stages changed",
+      "name": "Rift Raid boss stages",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Points for courtyard fights (factor): 1,000 → 10",
+        "Points for wall fights (factor): 100 → 5",
+        "Points for courtyard fights (factor): 1,000 → 23",
+        "Points for wall fights (factor): 100 → 12",
+        "Points for courtyard fights (factor): 1,000 → 62",
+        "Points for wall fights (factor): 100 → 31",
+        "Points for courtyard fights (factor): 1,000 → 155",
+        "Points for wall fights (factor): 100 → 78",
+        "Points for courtyard fights (factor): 1,000 → 249",
+        "Points for wall fights (factor): 100 → 125",
+        "Points for courtyard fights (factor): 1,000 → 364",
+        "Points for wall fights (factor): 100 → 182",
+        "Points for courtyard fights (factor): 1,000 → 500",
+        "Points for wall fights (factor): 100 → 250",
+        "Points for courtyard fights (factor): 1,000 → 657",
+        "Points for wall fights (factor): 100 → 329",
+        "Points for courtyard fights (factor): 1,000 → 939",
+        "Points for wall fights (factor): 100 → 470",
+        "Points for courtyard fights (factor): 1,000 → 1,149",
+        "Points for wall fights (factor): 100 → 575"
+      ],
+      "hiddenLines": 96
+    },
+    {
+      "id": "allianceQuests:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2,256 alliance quests removed",
+      "name": "2,256 alliance quests removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencies:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 currency removed",
+      "name": "1 currency removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Rift Quest Ticket"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencyClearCompensations:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "5 compensations for leftover currency removed",
+      "name": "5 compensations for leftover currency removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencyHiddenLists:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 currency hidden from players removed",
+      "name": "1 currency hidden from players removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "12 event point reward lists removed",
+      "name": "12 event point reward lists removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Rift Tournament point rewards"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "quests:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2,256 quests removed",
+      "name": "2,256 quests removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "rewards:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "60 rewards removed",
+      "name": "60 rewards removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "collectablecurrencyriftquestticket"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

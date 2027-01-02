@@ -1,0 +1,398 @@
+{
+  "version": "372.08",
+  "previousVersion": "369.14",
+  "seenAt": "2019-10-29T10:10:07.000Z",
+  "builtAt": "2019-10-25",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 29,
+    "changed": 200,
+    "removed": 8
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Build item with new levels: Winter farm (Unique)",
+    "points": [
+      {
+        "title": "Build item with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Quick Attack",
+        "text": "",
+        "factIds": [
+          "units:changed:quick-attack"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gem",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "Build item with new levels: Winter farm (Unique)",
+      "name": "Build item with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "farmbuildingwinterfarm",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Winter farm",
+            "lead": "+100 public order",
+            "effects": [
+              "+100 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Produces food for your people during the brutal cold of winter.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "farmbuildingwinterfarm",
+            "note": "Unique",
+            "art": "constructionitemwinterfarm"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:quick-attack",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Quick Attack changed",
+      "name": "Quick Attack",
+      "weight": 55,
+      "isMinor": false,
+      "art": "quickattackunitquickattack",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Melee Attack",
+            "note": null,
+            "art": null,
+            "before": "1,000,000",
+            "after": "400,000",
+            "trend": "worse"
+          },
+          {
+            "label": "Range Attack",
+            "note": null,
+            "art": null,
+            "before": "1,000,000",
+            "after": "400,000",
+            "trend": "worse"
+          },
+          {
+            "label": "Melee Defence",
+            "note": null,
+            "art": null,
+            "before": "1,000,000",
+            "after": "400,000",
+            "trend": "worse"
+          },
+          {
+            "label": "Range Defence",
+            "note": null,
+            "art": null,
+            "before": "1,000,000",
+            "after": "400,000",
+            "trend": "worse"
+          },
+          {
+            "label": "Loot capacity",
+            "note": null,
+            "art": null,
+            "before": "20",
+            "after": "200",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Melee Attack: 1,000,000 → 400,000",
+        "Range Attack: 1,000,000 → 400,000",
+        "Melee Defence: 1,000,000 → 400,000",
+        "Range Defence: 1,000,000 → 400,000",
+        "Loot capacity: 20 → 200"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment pieces and gem: Statuette of the Ancient One",
+      "name": "New equipment pieces and gem",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique746",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Statuette of the Ancient One",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "108000 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique746"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (24 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:bulk:constructionexpert",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "7 buildings changed: Construction Expert",
+      "name": "7 buildings changed: Construction Expert",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Dwelling, Level 11, Construction Expert: 1 → none",
+        "Dwelling, Level 12, Construction Expert: 1 → none",
+        "Marketplace, Level 7, Construction Expert: 1 → none",
+        "Marketplace, Level 8, Construction Expert: 1 → none",
+        "Guardhouse, Level 7, Construction Expert: 1 → none",
+        "Town house, Level 11, Construction Expert: 1 → none",
+        "Town house, Level 12, Construction Expert: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:bulk:initialfusionlevel",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "9 buildings changed: Fusion level",
+      "name": "9 buildings changed: Fusion level",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "The Scorpion, Level 1, Fusion level: 44 → 48",
+        "The Archer, Level 1, Fusion level: 44 → 48",
+        "The Mountain Sea-goat, Level 1, Fusion level: 44 → 48",
+        "The Water-bearer, Level 1, Fusion level: 44 → 48",
+        "The Fish, Level 1, Fusion level: 44 → 48",
+        "The Ram, Level 1, Fusion level: 44 → 48",
+        "The Bull, Level 1, Fusion level: 44 → 48",
+        "The Great twins, Level 1, Fusion level: 44 → 48",
+        "The Crab, Level 1, Fusion level: 44 → 48"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:bulk:minlevel",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "29 events changed: Minimum level",
+      "name": "29 events changed: Minimum level",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Nomad Invasion, Minimum level: 10 → 40",
+        "Samurai Invasion, Minimum level: 10 → 40",
+        "War of the Realms, Minimum level: 10 → 50",
+        "Bloodcrow invasion, Minimum level: 10 → 50",
+        "Berimond Invasion, Minimum level: 10 → 50",
+        "Attack of the shapeshifters, Minimum level: 30 → 40",
+        "Shapeshifter Activity Shop, Minimum level: 30 → 40",
+        "Shapeshifter Ranking Shop, Minimum level: 30 → 40",
+        "Collector Event, Minimum level: 10 → 15",
+        "Collector Shop, Minimum level: 10 → 15",
+        "Traveling merchant: event, Minimum level: 6 → 30",
+        "Nomad Hunter, Minimum level: 10 → 40",
+        "Nomad invasion vendor, Minimum level: 10 → 40",
+        "Samurai armorer, Minimum level: 6 → 40",
+        "Berimond Armorer, Minimum level: 10 → 30",
+        "Armorer, Minimum level: 6 → 5",
+        "Gift Peddler, Minimum level: 8 → 15",
+        "Nobility Contest, Minimum level: 6 → 8",
+        "Shadow Mercenaries, Minimum level: 6 → 15",
+        "Shady Lady, Minimum level: 10 → 25"
+      ],
+      "hiddenLines": 8
+    },
+    {
+      "id": "packages:changed:shop-offer",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shop offer changed",
+      "name": "Shop offer",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Stock: 5 → 25",
+        "Stock: 5 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "rerollCosts:changed:internal-entries-reroll-costs",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (reroll costs) changed",
+      "name": "Internal entries (reroll costs)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "C2 Cost: 2,400 → 1,210",
+        "C2 Cost: 3,600 → 1,240",
+        "C2 Cost: 6,000 → 1,270",
+        "C2 Cost: 9,600 → 1,340",
+        "C2 Cost: 15,600 → 1,440",
+        "C2 Cost: 25,200 → 1,630",
+        "C2 Cost: 40,800 → 1,970",
+        "C2 Cost: 66,000 → 2,650",
+        "C2 Cost: 106,800 → 4,100",
+        "C2 Cost: 172,800 → 7,750",
+        "C2 Cost: 279,600 → 15,500",
+        "C2 Cost: 452,400 → 31,000",
+        "C2 Cost: 732,000 → 62,000",
+        "C2 Cost: 1,184,400 → 124,000",
+        "C2 Cost: 1,916,400 → 248,010",
+        "C2 Cost: 3,100,800 → 496,020",
+        "C2 Cost: 5,017,200 → 992,030",
+        "C2 Cost: 8,118,000 → 1,984,060",
+        "C2 Cost: 13,135,200 → 3,968,120",
+        "C2 Cost: 350 → 7,936,250"
+      ],
+      "hiddenLines": 1
+    },
+    {
+      "id": "researches:changed:researches",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Researches changed",
+      "name": "Researches",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Only With Research Expert: 1 → none",
+        "Level 2, Only With Research Expert: 1 → none",
+        "Level 3, Only With Research Expert: 1 → none",
+        "Level 4, Only With Research Expert: 1 → none",
+        "Level 5, Only With Research Expert: 1 → none",
+        "Level 6, Only With Research Expert: 1 → none",
+        "Level 7, Only With Research Expert: 1 → none",
+        "Level 8, Only With Research Expert: 1 → none",
+        "Level 9, Only With Research Expert: 1 → none",
+        "Level 10, Only With Research Expert: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "8 event point reward lists removed",
+      "name": "8 event point reward lists removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Nomad Invasion point rewards, others stay"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "farmbuildingwinterfarm"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

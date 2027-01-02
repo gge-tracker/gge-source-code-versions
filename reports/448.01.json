@@ -1,0 +1,438 @@
+{
+  "version": "448.01",
+  "previousVersion": "445.04",
+  "seenAt": "2020-12-17T10:46:56.000Z",
+  "builtAt": "2020-12-17",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 15,
+    "changed": 8,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New build item: Winter research tower (Unique)",
+    "points": [
+      {
+        "title": "New build item",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Winter research tower (Unique)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "researchtowerbuildingwinterresearchtower",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Winter research tower",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The cold and clear winter skies offer perfect conditions for the masters' astronomical research.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "researchtowerbuildingwinterresearchtower",
+            "note": "Unique",
+            "art": "constructionitemwinterresearchtower"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "14 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingwintericeyetiblue",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Ice-sealed terror",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "500"
+              },
+              {
+                "label": "Fusion level",
+                "value": "500"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingwintericeyetiblue"
+          },
+          {
+            "name": "The frozen emperor",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "600"
+              },
+              {
+                "label": "Fusion level",
+                "value": "520"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingwintericeyetigold"
+          },
+          {
+            "name": "Empire's defender - year 1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "500"
+              },
+              {
+                "label": "Fusion level",
+                "value": "480"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversary1year"
+          },
+          {
+            "name": "Empire's defender - year 2",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "600"
+              },
+              {
+                "label": "Fusion level",
+                "value": "500"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversary2year"
+          },
+          {
+            "name": "Empire's defender - year 3",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "700"
+              },
+              {
+                "label": "Fusion level",
+                "value": "520"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversary3year"
+          },
+          {
+            "name": "Empire's defender - year 4",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "800"
+              },
+              {
+                "label": "Fusion level",
+                "value": "540"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversary4year"
+          },
+          {
+            "name": "Empire's defender - year 5",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "900"
+              },
+              {
+                "label": "Fusion level",
+                "value": "560"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversary5year"
+          },
+          {
+            "name": "Empire's defender - year 6",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "580"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversary6year"
+          },
+          {
+            "name": "Empire's defender - year 7",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,100"
+              },
+              {
+                "label": "Fusion level",
+                "value": "600"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversary7year"
+          },
+          {
+            "name": "Empire's defender - year 8",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,200"
+              },
+              {
+                "label": "Fusion level",
+                "value": "620"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversary8year"
+          },
+          {
+            "name": "Empire's defender - year 9",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,300"
+              },
+              {
+                "label": "Fusion level",
+                "value": "640"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversary9year"
+          },
+          {
+            "name": "Empire's defender - year 10",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "660"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversary10year"
+          },
+          {
+            "name": "Empire's defender - year 11",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,500"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversary11year"
+          },
+          {
+            "name": "Empire's defender - year 12",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,600"
+              },
+              {
+                "label": "Fusion level",
+                "value": "700"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversary12year"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Ice-sealed terror",
+        "The frozen emperor",
+        "Empire's defender - year 1",
+        "Empire's defender - year 2",
+        "Empire's defender - year 3",
+        "Empire's defender - year 4",
+        "Empire's defender - year 5",
+        "Empire's defender - year 6",
+        "Empire's defender - year 7",
+        "Empire's defender - year 8",
+        "Empire's defender - year 9",
+        "Empire's defender - year 10",
+        "Empire's defender - year 11",
+        "Empire's defender - year 12"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "researchtowerbuildingwinterresearchtower"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

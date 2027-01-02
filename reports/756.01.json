@@ -1,0 +1,1254 @@
+{
+  "version": "756.01",
+  "previousVersion": "755.01",
+  "seenAt": "2025-11-11T10:07:23.000Z",
+  "builtAt": "2025-11-07",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 382,
+    "changed": 743,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Midnight Market",
+    "points": [
+      {
+        "title": "Midnight Market",
+        "text": "",
+        "factIds": [
+          "event:new:134"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build item with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New chest reward pool",
+        "text": "",
+        "factIds": [
+          "chest:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:134",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Midnight Market",
+      "name": "Midnight Market",
+      "weight": 100,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidleblackfridaygacha",
+      "view": {
+        "type": "event",
+        "text": "As dusk deepens over the cobbled streets of the kingdom, the night stirs with quiet anticipation. Golden lanterns sway above crowded stalls, their light glinting off jewels, silks, and coin alike. Beneath the velvet canopy of the Midnight Market, whispers of fortune weave through the air, all centering on one figure. At the heart of the bazaar stands the Midnight Market Merchant, draped in fine fabrics that shimmer like oil and gold. His eyes gleam with knowing amusement as he tends to his grand chest, a vault said to hold treasures from every corner of the realm: rare relics, lost heirlooms, and curiosities beyond price.",
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "10"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "Build item with new levels: Sword Brothers' keep (Legendary)",
+      "name": "Build item with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "keepbuildingblackleaguekeep",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sword Brothers' keep",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "In ancient time the sword bothers' mighty bastion kept all invaders from entering the great Empire.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingblackleaguekeep",
+            "note": "Legendary",
+            "art": "constructionitemblackleaguekeep"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Merchants Key",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencymerchantskey",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Merchants Key",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Merchant’s Keys, adorned with gilded markings, are coveted by the Midnight Market Merchant. Offer them at his chest to unveil treasures few have ever seen!",
+            "note": null,
+            "art": "collectablecurrencymerchantskey"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "9 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "pdwellingbuildingblackfridaydwelling",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Luxury Dwelling",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Golden beams gleam beneath a roof of midnight tiles, their glow flickering like embers in the dark. Laughter and chatter spill from within, where friends gather amid a glow of luxury, toasting to fortune beneath the golden light.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "pdwellingbuildingblackfridaydwelling",
+            "note": "Legendary",
+            "art": "constructionitemblackfridaydwelling"
+          },
+          {
+            "name": "Luxury Greenhouse",
+            "lead": "+5,000 honey production per hour",
+            "effects": [
+              "+5,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Beneath a roof of midnight tiles and gilded beams, sunlight filters through glass to bathe the air in gentle warmth. Among the glow, life stirs, a sanctuary of calm where gold and green thrive in quiet harmony.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicfarmbuildingblackfridaygreenhouse",
+            "note": "Legendary",
+            "art": "constructionitemblackfridaygreenhouse"
+          },
+          {
+            "name": "Luxury Hall of Legends",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "What echoes of glory and golden triumph linger beneath the shadowed arches of this radiant hall…",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendtemplebuildingblackfridaylegend",
+            "note": "Legendary",
+            "art": "constructionitemblackfridaylegend"
+          },
+          {
+            "name": "Luxury Barracks",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Within these luxurious halls, the clash of steel resounds like music. Under a gilded glow, soldiers train with unwavering focus, their strength tempered into brilliance worthy of legend.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingblackfridaybarracks",
+            "note": "Legendary",
+            "art": "constructionitemblackfridaybarracks"
+          },
+          {
+            "name": "Luxury Estate",
+            "lead": "+70% front unit limit when attacking",
+            "effects": [
+              "+70% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "A lavish estate of refined design, where elegance shines in every corner and calm grandeur fills each room.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingblackfridayestate",
+            "note": "Legendary",
+            "art": "constructionitemblackfridayestate"
+          },
+          {
+            "name": "Luxury Bakery",
+            "lead": "+45% strength in courtyard when attacking",
+            "effects": [
+              "+45% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Golden light dances across counters and shelves, where the scent of pastries and sweet confections lingers, tempting all who pass with a taste of luxury.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingblackfridaybakery",
+            "note": "Legendary",
+            "art": "constructionitemblackfridaybakery"
+          },
+          {
+            "name": "Luxury Stonemason",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Golden accents gleam across arches and counters, where masterful stonemasons craft their art, transforming raw stone into treasures that bear the mark of elegance and skill.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stonemasonbuildingblackfridaystonemason",
+            "note": "Legendary",
+            "art": "constructionitemblackfridaystonemason"
+          },
+          {
+            "name": "Luxury Windmill",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Sunlight glints along polished beams as the windmill’s sails rotate, their measured motion a quiet symphony of craftsmanship and enduring elegance.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "millbuildingblackfridaywindmill",
+            "note": "Legendary",
+            "art": "constructionitemblackfridaywindmill"
+          },
+          {
+            "name": "Luxury Quarry",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "A luxurious quarry where stone is shaped with precision, each block gleaming subtly under golden highlights, ready for grand construction.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "quarrybuildingblackfridayquarry",
+            "note": "Legendary",
+            "art": "constructionitemblackfridayquarry"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Luxury Dwelling (Legendary)",
+        "Luxury Greenhouse (Legendary)",
+        "Luxury Hall of Legends (Legendary)",
+        "Luxury Barracks (Legendary)",
+        "Luxury Estate (Legendary)",
+        "Luxury Bakery (Legendary)",
+        "Luxury Stonemason (Legendary)",
+        "Luxury Windmill (Legendary)",
+        "Luxury Quarry (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:autumn-barracks",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Autumn barracks changed",
+      "name": "Autumn barracks",
+      "weight": 65,
+      "isMinor": false,
+      "art": "constructionitemautumnbarracks",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Unit limit on the wall",
+            "note": "Level 4",
+            "art": null,
+            "before": "+300",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Unit limit on the wall",
+            "note": "Level 3",
+            "art": null,
+            "before": "+250",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Unit limit on the wall",
+            "note": "Level 2",
+            "art": null,
+            "before": "+200",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 4, removed +300 unit limit on the wall",
+        "Level 4, Unit Wall Count: none → 300",
+        "Level 3, removed +250 unit limit on the wall",
+        "Level 3, Unit Wall Count: none → 250",
+        "Level 2, removed +200 unit limit on the wall",
+        "Level 2, Unit Wall Count: none → 200"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "17 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreenlightmemorialfountain",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Green Light Memorial Fountain",
+            "lead": "+12,500 honey production per hour",
+            "effects": [
+              "+12,500 honey production per hour",
+              "+12,500 food production per hour",
+              "+125,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenlightmemorialfountain"
+          },
+          {
+            "name": "Exalted Green Shadow Memorial Fountain",
+            "lead": "+12,500 honey production per hour",
+            "effects": [
+              "+12,500 honey production per hour",
+              "+12,500 food production per hour",
+              "+125,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenshadowmemorialfountain"
+          },
+          {
+            "name": "Exalted Red Light Memorial Fountain",
+            "lead": "+38% to troop capacity on wall defense",
+            "effects": [
+              "+38% to troop capacity on wall defense",
+              "+30% combat strength when defending the courtyard",
+              "+37,500 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredlightmemorialfountain"
+          },
+          {
+            "name": "Exalted Red Shadow Memorial Fountain",
+            "lead": "+38% to troop capacity on wall defense",
+            "effects": [
+              "+38% to troop capacity on wall defense",
+              "+30% combat strength when defending the courtyard",
+              "+37,500 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredshadowmemorialfountain"
+          },
+          {
+            "name": "Exalted Purple Light Memorial Fountain",
+            "lead": "+1,000% recruitment speed",
+            "effects": [
+              "+1,000% recruitment speed",
+              "+100% bonus production speed for all tools",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplelightmemorialfountain"
+          },
+          {
+            "name": "Exalted Purple Shadow Memorial Fountain",
+            "lead": "+1,000% recruitment speed",
+            "effects": [
+              "+1,000% recruitment speed",
+              "+100% bonus production speed for all tools",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleshadowmemorialfountain"
+          },
+          {
+            "name": "Exalted Green Cerulean Garden of Abundance",
+            "lead": "+6,250 honey production per hour",
+            "effects": [
+              "+6,250 honey production per hour",
+              "+6,250 food production per hour",
+              "+62,500 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenceruleangardenofabundance"
+          },
+          {
+            "name": "Exalted Green Ruby Garden of Abundance",
+            "lead": "+6,250 honey production per hour",
+            "effects": [
+              "+6,250 honey production per hour",
+              "+6,250 food production per hour",
+              "+62,500 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenrubygardenofabundance"
+          },
+          {
+            "name": "Exalted Red Cerulean Garden of Abundance",
+            "lead": "+18% to troop capacity on wall defense",
+            "effects": [
+              "+18% to troop capacity on wall defense",
+              "+15% combat strength when defending the courtyard",
+              "+18,750 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredceruleangardenofabundance"
+          },
+          {
+            "name": "Exalted Red Ruby Garden of Abundance",
+            "lead": "+18% to troop capacity on wall defense",
+            "effects": [
+              "+18% to troop capacity on wall defense",
+              "+15% combat strength when defending the courtyard",
+              "+18,750 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredrubygardenofabundance"
+          },
+          {
+            "name": "Exalted Purple Cerulean Garden of Abundance",
+            "lead": "+500% recruitment speed",
+            "effects": [
+              "+500% recruitment speed",
+              "+50% bonus production speed for all tools",
+              "+2% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 5"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleceruleangardenofabundance"
+          },
+          {
+            "name": "Exalted Purple Ruby Garden of Abundance",
+            "lead": "+500% recruitment speed",
+            "effects": [
+              "+500% recruitment speed",
+              "+50% bonus production speed for all tools",
+              "+2% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplerubygardenofabundance"
+          },
+          {
+            "name": "Exalted Red Spring of elation",
+            "lead": "+5% melee unit strength when attacking",
+            "effects": [
+              "+5% melee unit strength when attacking",
+              "+5% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,100"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedredspringofelation"
+          },
+          {
+            "name": "Exalted Purple Spring of elation",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplespringofelation"
+          },
+          {
+            "name": "Exalted Green Spring of elation",
+            "lead": "+200 honey production per hour",
+            "effects": [
+              "+200 honey production per hour",
+              "+1,500 castle's honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedgreenspringofelation"
+          },
+          {
+            "name": "Exalted Green Royal pleasure nook",
+            "lead": "+1,875 food production per hour",
+            "effects": [
+              "+1,875 food production per hour",
+              "+1,875 honey production per hour",
+              "+18,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenroyalpleasurenook"
+          },
+          {
+            "name": "Royal pleasure nook",
+            "lead": "+4,450 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingblackfriday22"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Green Light Memorial Fountain",
+        "Exalted Green Shadow Memorial Fountain",
+        "Exalted Red Light Memorial Fountain",
+        "Exalted Red Shadow Memorial Fountain",
+        "Exalted Purple Light Memorial Fountain",
+        "Exalted Purple Shadow Memorial Fountain",
+        "Exalted Green Cerulean Garden of Abundance",
+        "Exalted Green Ruby Garden of Abundance",
+        "Exalted Red Cerulean Garden of Abundance",
+        "Exalted Red Ruby Garden of Abundance",
+        "Exalted Purple Cerulean Garden of Abundance",
+        "Exalted Purple Ruby Garden of Abundance",
+        "Exalted Red Spring of elation (level 1)",
+        "Exalted Purple Spring of elation",
+        "Exalted Green Spring of elation (level 1)",
+        "Exalted Green Royal pleasure nook",
+        "Royal pleasure nook"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "New chest reward pool: Midnight Market",
+      "name": "New chest reward pool",
+      "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidleblackfridaygacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Midnight Market",
+            "items": {
+              "title": "Rarest rewards, pull 50+",
+              "list": [
+                {
+                  "name": "15,000 generals XP",
+                  "art": "collectablecurrencygenxp15000",
+                  "detail": "0.30%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "0.55%"
+                },
+                {
+                  "name": "Barin's Offering to Ulrich",
+                  "art": "collectablecurrencybarintoken",
+                  "detail": "0.85%"
+                },
+                {
+                  "name": "12,500 generals XP",
+                  "art": "collectablecurrencygenxp12500",
+                  "detail": "0.95%"
+                },
+                {
+                  "name": "Diana's Offering to Ulrich",
+                  "art": "collectablecurrencydianatoken",
+                  "detail": "0.95%"
+                },
+                {
+                  "name": "10,000 generals XP",
+                  "art": "collectablecurrencygenxp10000",
+                  "detail": "1.20%"
+                },
+                {
+                  "name": "Autumn egg",
+                  "art": "itemunique2011",
+                  "detail": "1.25%"
+                },
+                {
+                  "name": "Cloudmaker",
+                  "art": "itemunique95",
+                  "detail": "1.25%"
+                },
+                {
+                  "name": "Harvest feast gobbler",
+                  "art": "itemunique2009",
+                  "detail": "1.40%"
+                },
+                {
+                  "name": "Demon scepter",
+                  "art": "itemunique54",
+                  "detail": "1.40%"
+                },
+                {
+                  "name": "Luxury Dwelling",
+                  "art": "pdwellingbuildingblackfridaydwelling",
+                  "detail": "1.15%"
+                },
+                {
+                  "name": "Luxury Greenhouse",
+                  "art": "relicfarmbuildingblackfridaygreenhouse",
+                  "detail": "0.40%"
+                },
+                {
+                  "name": "Luxury Hall of Legends",
+                  "art": "legendtemplebuildingblackfridaylegend",
+                  "detail": "1.50%"
+                },
+                {
+                  "name": "Luxury Barracks",
+                  "art": "barracksbuildingblackfridaybarracks",
+                  "detail": "1.50%"
+                },
+                {
+                  "name": "Luxury Estate",
+                  "art": "estatebuildingblackfridayestate",
+                  "detail": "1.50%"
+                },
+                {
+                  "name": "Luxury Bakery",
+                  "art": "bakerybuildingblackfridaybakery",
+                  "detail": "1.50%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidleblackfridaygacha"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Luxury Stone",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialblackfriday2025cast",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Luxury Stone",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialblackfriday2025cast"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Luxury Banner",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1383",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Luxury Banner",
+            "lead": "+8 additional wave(s)",
+            "effects": [
+              "+8 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1383"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment pieces and gem: Harvest feast gobbler",
+      "name": "New equipment pieces and gem",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique2009",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Harvest feast gobbler",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique2009"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Black Friday Gacha (2 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "gachaeventmainanimationidleblackfridaygacha"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

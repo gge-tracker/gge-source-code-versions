@@ -1,0 +1,206 @@
+{
+  "version": "581.01",
+  "previousVersion": "580.01",
+  "seenAt": "2022-12-01T10:07:55.000Z",
+  "builtAt": "2022-11-23",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 14,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Large tents changed",
+    "points": [
+      {
+        "title": "Large tents",
+        "text": "",
+        "factIds": [
+          "buildings:changed:large-tents"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Small tents",
+        "text": "",
+        "factIds": [
+          "buildings:changed:small-tents"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "buildings:changed:large-tents",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Large tents changed",
+      "name": "Large tents",
+      "weight": 70,
+      "isMinor": false,
+      "art": "factionpunittentbuildinglevel4",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+7",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+10",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+13",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+16",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +7 to troop capacity in courtyard defense",
+        "Level 2, added +10 to troop capacity in courtyard defense",
+        "Level 3, added +13 to troop capacity in courtyard defense",
+        "Level 4, added +16 to troop capacity in courtyard defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:small-tents",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Small tents changed",
+      "name": "Small tents",
+      "weight": 70,
+      "isMinor": false,
+      "art": "factionunittentbuildinglevel4",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+4",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+6",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+8",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+10",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +4 to troop capacity in courtyard defense",
+        "Level 2, added +6 to troop capacity in courtyard defense",
+        "Level 3, added +8 to troop capacity in courtyard defense",
+        "Level 4, added +10 to troop capacity in courtyard defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:main-tent",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Main tent changed",
+      "name": "Main tent",
+      "weight": 55,
+      "isMinor": false,
+      "art": "factionmaintentbuildinglevel1",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+200",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +200 to troop capacity in courtyard defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "allianceTowers:changed:internal-entries-alliance-towers",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (alliance towers) changed",
+      "name": "Internal entries (alliance towers)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, added +1,000 to troop capacity in courtyard defense",
+        "Level 2, added +2,000 to troop capacity in courtyard defense",
+        "Level 3, added +3,000 to troop capacity in courtyard defense",
+        "Level 4, added +4,000 to troop capacity in courtyard defense",
+        "Level 5, added +5,000 to troop capacity in courtyard defense"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "factionpunittentbuildinglevel4"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

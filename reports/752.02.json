@@ -1,0 +1,162 @@
+{
+  "version": "752.02",
+  "previousVersion": "750.01",
+  "seenAt": "2025-09-23T09:08:19.000Z",
+  "builtAt": "2025-09-19",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 25,
+    "changed": 3,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New levels: Fatal Flora Trap (levels 302 to 326)",
+    "points": [
+      {
+        "title": "Fatal Flora Trap",
+        "text": "",
+        "factIds": [
+          "building:new:fatal-flora-trap"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Exalted Red Beer Pavilon",
+        "text": "",
+        "factIds": [
+          "buildings:changed:exalted-red-beer-pavilon"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "building:new:fatal-flora-trap",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Fatal Flora Trap (levels 302 to 326)",
+      "name": "Fatal Flora Trap",
+      "weight": 60,
+      "isMinor": false,
+      "art": "decodistrict2x2buildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Flora Trap",
+            "note": "Levels 302 to 326",
+            "art": "decodistrict2x2buildinglevel1",
+            "lead": "+3,650 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,650"
+              },
+              {
+                "label": "Might",
+                "value": "1,587,500"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-red-beer-pavilon",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Red Beer Pavilon changed",
+      "name": "Exalted Red Beer Pavilon",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedredbeerpavilon",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+35%",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+35%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +35% to troop capacity on wall defense",
+        "Level 1, removed +35% to troop capacity on wall defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-red-keg-forest",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Red Keg Forest changed",
+      "name": "Exalted Red Keg Forest",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedredkegforest",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+75%",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+75%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +75% to troop capacity on wall defense",
+        "Level 1, removed +75% to troop capacity on wall defense"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decodistrict2x2buildinglevel1"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

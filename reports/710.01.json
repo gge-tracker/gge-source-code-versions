@@ -1,0 +1,594 @@
+{
+  "version": "710.01",
+  "previousVersion": "709.03",
+  "seenAt": "2024-07-01T11:09:39.000Z",
+  "builtAt": "2024-06-25",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 245,
+    "changed": 15,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "5 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New commander look",
+        "text": "",
+        "factIds": [
+          "look:new:commander"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "5 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "stablebuildingpiratesstable",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirates' stable",
+            "lead": "+10% flank unit limit when attacking",
+            "effects": [
+              "+10% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Peg legs aren't ideal for long distance treks, which is why pirates favor horse back.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildingpiratesstable",
+            "note": "Legendary",
+            "art": "constructionitempiratesstable"
+          },
+          {
+            "name": "Pirates Mill",
+            "lead": "+25% strength in courtyard when attacking",
+            "effects": [
+              "+25% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Grain ships are always an easy target. Alyssa's crew used this improvised mill to process their nourishing loot.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "millbuildingpiratesmill",
+            "note": "Legendary",
+            "art": "constructionitempiratesmill"
+          },
+          {
+            "name": "Festive Guardhouse",
+            "lead": "+10% front unit limit when attacking",
+            "effects": [
+              "+10% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Guards and prisoners alike have a good time celebrating the Empire's anniversary.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingpartyguardhouse",
+            "note": "Legendary",
+            "art": "constructionitempartyguardhouse"
+          },
+          {
+            "name": "Festive defensive workshop",
+            "lead": "+25% strength in courtyard when attacking",
+            "effects": [
+              "+25% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The confetti cannons pack quite the punch. Friend and foe alike are invited to celebrate together.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildinganniversarydefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitemanniversarydefensiveworkshop"
+          },
+          {
+            "name": "Beer Tower",
+            "lead": "+25% flank unit limit when attacking",
+            "effects": [
+              "+25% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Cheers to innovation! Here the kegs of knowledge ferment and ideas flow freely.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "researchtowerbuildingoctoberfesttower",
+            "note": "Legendary",
+            "art": "constructionitemoctoberfesttower"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Pirates' stable (Legendary)",
+        "Pirates Mill (Legendary)",
+        "Festive Guardhouse (Legendary)",
+        "Festive defensive workshop (Legendary)",
+        "Beer Tower (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "marketbuildingoctoberfestmarket",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Oktoberfest Market",
+            "lead": "+10% strength in courtyard when attacking",
+            "effects": [
+              "+10% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Let's trade beers and compliments between traditional dresses!",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "marketbuildingoctoberfestmarket",
+            "note": "Legendary",
+            "art": "constructionitemoctoberfestmarket"
+          },
+          {
+            "name": "Dragon rider siege workshop",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Swift and strong in one! This is how best Dragonrider armor needs to be forged.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingdragonridersiegeworkshop",
+            "note": "Legendary",
+            "art": "constructionitemdragonridersiegeworkshop"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Oktoberfest Market (Legendary)",
+        "Dragon rider siege workshop (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "7 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingspiralstoneofthesunlitshore",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Spiral Stone of the Sunlit Shore",
+            "lead": "+150 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "150"
+              },
+              {
+                "label": "Might",
+                "value": "80"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 2"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingspiralstoneofthesunlitshore"
+          },
+          {
+            "name": "Exalted Red Lava Shrine of Duality",
+            "lead": "+14% to troop capacity on wall defense",
+            "effects": [
+              "+14% to troop capacity on wall defense",
+              "+12% combat strength when defending the courtyard",
+              "+40,000 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,800"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredlavashrineofduality"
+          },
+          {
+            "name": "Exalted Purple Lava Shrine of Duality",
+            "lead": "+50% XP earned in battle",
+            "effects": [
+              "+50% XP earned in battle",
+              "+50% xP earned by buildings construction",
+              "+20% market barrows capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "13,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplelavashrineofduality"
+          },
+          {
+            "name": "Exalted Green Lava Shrine of Duality",
+            "lead": "+5,500 food production per hour",
+            "effects": [
+              "+5,500 food production per hour",
+              "+5,500 honey production per hour",
+              "+55,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "13,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenlavashrineofduality"
+          },
+          {
+            "name": "Shipwreck Cove",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingshipwreckcove"
+          },
+          {
+            "name": "Anniversary party celebration",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinganniversaryparty"
+          },
+          {
+            "name": "Oktoberfest beer garden",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingoctoberfestparty"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Spiral Stone of the Sunlit Shore",
+        "Exalted Red Lava Shrine of Duality",
+        "Exalted Purple Lava Shrine of Duality",
+        "Exalted Green Lava Shrine of Duality",
+        "Shipwreck Cove (level 1)",
+        "Anniversary party celebration (level 1)",
+        "Oktoberfest beer garden (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: General Melon",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialsummerappearence",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "General Melon",
+            "lead": "+6 additional wave(s)",
+            "effects": [
+              "+6 additional wave(s)",
+              "+30% combat strength for melee units",
+              "+30% combat strength for ranged units"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialsummerappearence"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "3 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "July Long-Term Point Event Shop - 2024 (60 offers)",
+        "August Long-Term Point Event Shop - 2024 (60 offers)",
+        "September Long-Term Point Event Shop - 2024 (60 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "3 other rewards changed",
+      "name": "3 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "stablebuildingpiratesstable"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

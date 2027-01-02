@@ -1,0 +1,435 @@
+{
+  "version": "462.04",
+  "previousVersion": "457.04",
+  "seenAt": "2021-03-08T14:39:03.000Z",
+  "builtAt": "2021-03-08",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 23,
+    "changed": 74,
+    "removed": 489
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "7 new decorations",
+    "points": [
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Springtime blossom",
+        "text": "",
+        "factIds": [
+          "equipments:changed:springtime-blossom"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "7 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingrainbowleprechaunfloat",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rainbow leprechaun",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,100"
+              },
+              {
+                "label": "Fusion level",
+                "value": "540"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingrainbowleprechaunfloat"
+          },
+          {
+            "name": "Merry leprechaun",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "900"
+              },
+              {
+                "label": "Fusion level",
+                "value": "500"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingleprechaunfloat"
+          },
+          {
+            "name": "Rainbow's end",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "800"
+              },
+              {
+                "label": "Fusion level",
+                "value": "480"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingrainbowsend"
+          },
+          {
+            "name": "Pond of the Nymph",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "700"
+              },
+              {
+                "label": "Fusion level",
+                "value": "460"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingpondofthenymph"
+          },
+          {
+            "name": "Shamrock pub",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "600"
+              },
+              {
+                "label": "Fusion level",
+                "value": "440"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingshamrocktavern"
+          },
+          {
+            "name": "Shrine of the forest guardians",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "520"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingspringdeco"
+          },
+          {
+            "name": "Celebration of Spring",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,100"
+              },
+              {
+                "label": "Fusion level",
+                "value": "540"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingcelebrationofspring"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rainbow leprechaun (level 1)",
+        "Merry leprechaun (level 1)",
+        "Rainbow's end",
+        "Pond of the Nymph",
+        "Shamrock pub",
+        "Shrine of the forest guardians (level 1)",
+        "Celebration of Spring (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:springtime-blossom",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Springtime blossom changed",
+      "name": "Springtime blossom",
+      "weight": 60,
+      "isMinor": false,
+      "art": "itemunique913",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Unit limit on the castle wall",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+25%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+20% unit limit on the castle wall → +25% unit limit on the castle wall"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Springtime blossom",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialspringtimeblossom",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Springtime blossom",
+            "lead": "+10% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+10% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+25% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialspringtimeblossom"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Evergreen clover",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique910",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Evergreen clover",
+            "lead": "+20% unit limit on the flanks",
+            "effects": [
+              "+20% unit limit on the flanks",
+              "+3 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique910"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "5 other rewards changed",
+      "name": "5 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "pointeventquests:changed:internal-entries-pointeventquests",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (pointeventquests) changed",
+      "name": "Internal entries (pointeventquests)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Points Per Tier: 1 / 1 → 1 / 1 / 10",
+        "Needed Points For Reward1: 20 → 500",
+        "Needed Points For Reward2: 248 → 1,500",
+        "Needed Points For Reward3: 1,100 → 3,000",
+        "the goal is different",
+        "Needed Points For Reward1: 1 → 2",
+        "Needed Points For Reward2: 8 → 12",
+        "Needed Points For Reward3: 12 → 200",
+        "Needed Points For Reward1: 40 → 1,500",
+        "Needed Points For Reward2: 480 → 4,500",
+        "Needed Points For Reward3: 1,440 → 9,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "433 event point reward lists removed",
+      "name": "433 event point reward lists removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "War of the Realms point rewards, others stay",
+        "Bloodcrow invasion point rewards, others stay",
+        "Nomad Invasion point rewards, others stay",
+        "Samurai Invasion point rewards, others stay",
+        "Battle for Berimond point rewards, others stay",
+        "Grand Nobility Prize point rewards, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "56 event level brackets removed",
+      "name": "56 event level brackets removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingrainbowleprechaunfloat"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,1286 @@
+{
+  "version": "457.02",
+  "previousVersion": "452.05",
+  "seenAt": "2021-02-11T17:40:08.000Z",
+  "builtAt": "2021-02-11",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 237,
+    "changed": 188,
+    "removed": 1
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "27 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Aquamarine hideout",
+        "text": "",
+        "factIds": [
+          "building:new:aquamarine-hideout"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Olafson's shield",
+        "text": "",
+        "factIds": [
+          "equipments:changed:olafson-s-shield"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "27 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "constructionitembakerystorage",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Food storage build item",
+            "lead": "+500,000 food storage capacity",
+            "effects": [
+              "+500,000 food storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 35"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 35,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 26 to 35",
+            "art": "constructionitembakerystorage"
+          },
+          {
+            "name": "Wall capacity build item",
+            "lead": "+510 unit limit on the wall",
+            "effects": [
+              "+510 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 35"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 35,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 26 to 35",
+            "art": "constructionitemkeepunitwallcount"
+          },
+          {
+            "name": "Base food production build item",
+            "lead": "+379 food production bonus",
+            "effects": [
+              "+379 food production bonus"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 40"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 40,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 31 to 40",
+            "art": "constructionitemfoodproduction"
+          },
+          {
+            "name": "Winter bakery",
+            "lead": "+10,000 food production per hour",
+            "effects": [
+              "+10,000 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "The King ordered to keep the bread fresh by any means necessary and this is the result of his order.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingwinterbakery",
+            "note": "Legendary",
+            "art": "constructionitemwinterbakery"
+          },
+          {
+            "name": "Winter barracks",
+            "lead": "+2,500 mead production per hour",
+            "effects": [
+              "+2,500 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "Soldiers who train in the icy barracks are able to withstand the harshest conditions.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingwinterbarracks",
+            "note": "Legendary",
+            "art": "constructionitemwinterbarracks"
+          },
+          {
+            "name": "Winter estate",
+            "lead": "-25% feast costs",
+            "effects": [
+              "-25% feast costs"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "This icy estate offers a sanctuary for peaceful reflection during the biting winter season.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingwinterestate",
+            "note": "Legendary",
+            "art": "constructionitemwinterestate"
+          },
+          {
+            "name": "Winter farm",
+            "lead": "+6,000 mead storage capacity",
+            "effects": [
+              "+6,000 mead storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "Produces food for your people during the brutal cold of winter.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "farmbuildingwinterfarm",
+            "note": "Legendary",
+            "art": "constructionitemwinterfarm"
+          },
+          {
+            "name": "Winter hospital",
+            "lead": "+10,000 food production per hour",
+            "effects": [
+              "+10,000 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "Doctor Bonebreaker's special spicy hot cocoa helps patients to fully recover in the cold season.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hospitalbuildingwinterhospital",
+            "note": "Legendary",
+            "art": "constructionitemwinterhospital"
+          },
+          {
+            "name": "Winter keep",
+            "lead": "+2,500 mead production per hour",
+            "effects": [
+              "+2,500 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "Staunch protection against the bitter bite of the empire's long winters.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingwinterkeep",
+            "note": "Legendary",
+            "art": "constructionitemwinterkeep"
+          },
+          {
+            "name": "Winter market",
+            "lead": "+1,000 honey production per hour",
+            "effects": [
+              "+1,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "Guards are on the lookout for a band of green-clad elves and a jolly bearded man hiding gift boxes in the market stalls.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "marketbuildingwintermarket",
+            "note": "Legendary",
+            "art": "constructionitemwintermarket"
+          },
+          {
+            "name": "Winter flour mill",
+            "lead": "+1,000 honey production per hour",
+            "effects": [
+              "+1,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "The winter may be harsh, but that doesn't mean your people should go hungry.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "millbuildingwintermill",
+            "note": "Legendary",
+            "art": "constructionitemwintermill"
+          },
+          {
+            "name": "Winter quarry",
+            "lead": "+6,000 food storage capacity",
+            "effects": [
+              "+6,000 food storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "The additional ice layer on the stones not only increases their durability, but also provides an exquisite glaze.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendquarrybuildingwinterquarry",
+            "note": "Legendary",
+            "art": "constructionitemwinterquarry"
+          },
+          {
+            "name": "Winter research tower",
+            "lead": "-25% feast costs",
+            "effects": [
+              "-25% feast costs"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "The cold and clear winter skies offer perfect conditions for the masters' astronomical research.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "researchtowerbuildingwinterresearchtower",
+            "note": "Legendary",
+            "art": "constructionitemwinterresearchtower"
+          },
+          {
+            "name": "Winter stonemason",
+            "lead": "+10,000 food production per hour",
+            "effects": [
+              "+10,000 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "A stonemason's work is never done, not even when the lands are engulfed by ice.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stonemasonbuildingwinterstonemason",
+            "note": "Legendary",
+            "art": "constructionitemwinterstonemason"
+          },
+          {
+            "name": "Winter storehouse",
+            "lead": "+2,500 mead production per hour",
+            "effects": [
+              "+2,500 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "Keeps your hard earned resources protected against the merciless chill of winter.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingwinterstorehouse",
+            "note": "Legendary",
+            "art": "constructionitemwinterstorehouse"
+          },
+          {
+            "name": "Winter siege workshop",
+            "lead": "+1,000 honey production per hour",
+            "effects": [
+              "+1,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "Massive snowfalls have forced the siege engineers to place the siege tools on skids.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingwinterworkshop",
+            "note": "Legendary",
+            "art": "constructionitemwinterworkshop"
+          },
+          {
+            "name": "Tree village bakery",
+            "lead": "+100% melee unit strength when attacking",
+            "effects": [
+              "+100% melee unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "This bakery uses the old tradition of baking in a wooden oven to create exquisite food.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingelvenbakery",
+            "note": "Legendary",
+            "art": "constructionitemelvenbakery"
+          },
+          {
+            "name": "Tree village barracks",
+            "lead": "+250 unit limit on the wall",
+            "effects": [
+              "+250 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "Molded by the old tree, only the strongest warriors emerge from these barracks.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingelvenbarrack",
+            "note": "Legendary",
+            "art": "constructionitemelvenbarrack"
+          },
+          {
+            "name": "Old tree estate",
+            "lead": "+150 hospital space",
+            "effects": [
+              "+150 hospital space"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "The old tree estate offers shelter for humans and animals alike.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingelvenestate",
+            "note": "Legendary",
+            "art": "constructionitemelvenestate"
+          },
+          {
+            "name": "Old tree farmhouse",
+            "lead": "+8 troops per recruitment queue slot",
+            "effects": [
+              "+8 troops per recruitment queue slot"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "The flavour of the food produced in this farmhouse is enriched by ancient spirits inside the tree.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingelvenfarm",
+            "note": "Legendary",
+            "art": "constructionitemelvenfarm"
+          },
+          {
+            "name": "Tree village hospital",
+            "lead": "+60% front unit limit when attacking",
+            "effects": [
+              "+60% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "Even the most injured warriors can find a tranquil place inside the tree village hospital.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hospitalbuildingelvenhospital",
+            "note": "Legendary",
+            "art": "constructionitemelvenhospital"
+          },
+          {
+            "name": "Old tree keep",
+            "lead": "+60% strength in courtyard when attacking",
+            "effects": [
+              "+60% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "This tree offers a strong foundation for the keep to stand for centuries to come.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingelvenkeep",
+            "note": "Legendary",
+            "art": "constructionitemelvenkeep"
+          },
+          {
+            "name": "Hollow tree market",
+            "lead": "-35% recruitment costs",
+            "effects": [
+              "-35% recruitment costs"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "The tree might seems dry, but the wares are fresh.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "marketbuildingelvenmarketplace",
+            "note": "Legendary",
+            "art": "constructionitemelvenmarketplace"
+          },
+          {
+            "name": "Tree village quarry",
+            "lead": "+10% recruitment speed",
+            "effects": [
+              "+10% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "Using stones to store stones seemed like a waste, so the building was made out of wood.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendquarrybuildingelvenquarry",
+            "note": "Legendary",
+            "art": "constructionitemelvenquarry"
+          },
+          {
+            "name": "Old tree research tower",
+            "lead": "+100% treatment speed",
+            "effects": [
+              "+100% treatment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "This old tree contains ancient wisdom waiting to be discovered.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "researchtowerbuildingelvenresearchtower",
+            "note": "Legendary",
+            "art": "constructionitemelvenresearchtower"
+          },
+          {
+            "name": "Tree village stonemason",
+            "lead": "+100% range unit strength when attacking",
+            "effects": [
+              "+100% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "Thanks to the wire rope in the old tree, the work got much more comfortable for everybody.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stonemasonbuildingelvenstonemason",
+            "note": "Legendary",
+            "art": "constructionitemelvenstonemason"
+          },
+          {
+            "name": "Old tree storehouse",
+            "lead": "+60% flank unit limit when attacking",
+            "effects": [
+              "+60% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "Resources kept in the old tree storage are protected by nature itself.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingelvenstorage",
+            "note": "Legendary",
+            "art": "constructionitemelvenstorage"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Food storage build item (levels 26 to 35)",
+        "Wall capacity build item (levels 26 to 35)",
+        "Base food production build item (levels 31 to 40)",
+        "Winter bakery (Legendary)",
+        "Winter barracks (Legendary)",
+        "Winter estate (Legendary)",
+        "Winter farm (Legendary)",
+        "Winter hospital (Legendary)",
+        "Winter keep (Legendary)",
+        "Winter market (Legendary)",
+        "Winter flour mill (Legendary)",
+        "Winter quarry (Legendary)",
+        "Winter research tower (Legendary)",
+        "Winter stonemason (Legendary)",
+        "Winter storehouse (Legendary)",
+        "Winter siege workshop (Legendary)",
+        "Tree village bakery (Legendary)",
+        "Tree village barracks (Legendary)",
+        "Old tree estate (Legendary)",
+        "Old tree farmhouse (Legendary)"
+      ],
+      "hiddenLines": 7
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "4 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyrareboosterconsumable",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rare build item booster",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Apply to a temporary build item to boost its effect and reset its timer to 36 hours.",
+            "note": null,
+            "art": "collectablecurrencyrareboosterconsumable"
+          },
+          {
+            "name": "Epic build item booster",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Apply to a temporary build item to boost its effect and reset its timer to 48 hours.",
+            "note": null,
+            "art": "collectablecurrencyepicboosterconsumable"
+          },
+          {
+            "name": "Legendary build item booster",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Apply to a temporary build item to boost its effect and reset its timer to 60 hours.",
+            "note": null,
+            "art": "collectablecurrencylegendaryboosterconsumable"
+          },
+          {
+            "name": "Cargo points",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "The total number of cargo points of your alliance members determines which rewards you will receive when the moon storm arrives.",
+            "note": null,
+            "art": "collectablecurrencycargopoints"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rare build item booster",
+        "Epic build item booster",
+        "Legendary build item booster",
+        "Cargo points"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:aquamarine-hideout",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Aquamarine hideout (levels 5 to 10)",
+      "name": "Aquamarine hideout",
+      "weight": 60,
+      "isMinor": false,
+      "art": "aquamarinerelicbuildinglevel3",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Aquamarine hideout",
+            "note": "Levels 5 to 10",
+            "art": "aquamarinerelicbuildinglevel3",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "484"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:olafson-s-shield",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Olafson's shield changed",
+      "name": "Olafson's shield",
+      "weight": 60,
+      "isMinor": false,
+      "art": "itemunique908",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Unit limit on the castle wall",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+25%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+20% unit limit on the castle wall → +25% unit limit on the castle wall"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:removed",
+      "area": "Shops",
+      "kind": "removed",
+      "title": "1 shop offer removed",
+      "name": "1 shop offer removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Trade district"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique911",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Evergreen clover",
+            "lead": "+20% unit limit on the flanks",
+            "effects": [
+              "+20% unit limit on the flanks",
+              "+3 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique911"
+          },
+          {
+            "name": "Springtime blossom",
+            "lead": "+10% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+10% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique913"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Evergreen clover",
+        "Springtime blossom"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Temporary build items (48 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "1 other reward changed",
+      "name": "1 other reward changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:storehouse",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Storehouse changed",
+      "name": "Storehouse",
+      "weight": 20,
+      "isMinor": true,
+      "art": "storehousebuildinglevel8",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Aquamarine Storage: 1,700 → 25,000",
+        "Level 2, Aquamarine Storage: 6,000 → 50,000",
+        "Level 3, Aquamarine Storage: 12,500 → 75,000",
+        "Level 4, Aquamarine Storage: 23,000 → 125,000",
+        "Level 5, Aquamarine Storage: 40,000 → 275,000",
+        "Level 6, Aquamarine Storage: 60,000 → 450,000",
+        "Level 7, Aquamarine Storage: 80,000 → 600,000",
+        "Level 8, Aquamarine Storage: 100,000 → 700,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "dailyactivities:changed:internal-entries-dailyactivities",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (dailyactivities) changed",
+      "name": "Internal entries (dailyactivities)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Gives Duty points:: 5 → 30",
+        "Gives Duty points:: 10 → 60",
+        "Gives Duty points:: 25 → 150"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "isles:changed:internal-entries-isles",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (isles) changed",
+      "name": "Internal entries (isles)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 70, Loot Cargo Points: none → 200",
+        "Level 70, Max Diff Loot Cargo Points: none → 150",
+        "Level 70, Loot Cargo Points: none → 500",
+        "Level 70, Max Diff Loot Cargo Points: none → 250",
+        "Level 70, Loot Cargo Points: none → 150",
+        "Level 70, Max Diff Loot Cargo Points: none → 75",
+        "Level 70, Loot Cargo Points: none → 350",
+        "Level 70, Max Diff Loot Cargo Points: none → 200",
+        "Level 60, Loot Cargo Points: none → 50",
+        "Level 60, Max Diff Loot Cargo Points: none → 25",
+        "Level 70, Loot Cargo Points: none → 100",
+        "Level 80, Loot Cargo Points: none → 140",
+        "Level 80, Max Diff Loot Cargo Points: none → 70",
+        "Level 40, Loot Cargo Points: none → 12",
+        "Level 40, Max Diff Loot Cargo Points: none → 6",
+        "Level 50, Loot Cargo Points: none → 27",
+        "Level 50, Max Diff Loot Cargo Points: none → 12",
+        "Level 60, Loot Cargo Points: none → 60",
+        "Level 60, Max Diff Loot Cargo Points: none → 30",
+        "Level 70, Loot Cargo Points: none → 120"
+      ],
+      "hiddenLines": 3
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "constructionitembakerystorage"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

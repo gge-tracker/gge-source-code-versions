@@ -1,0 +1,437 @@
+{
+  "version": "619.02",
+  "previousVersion": "617.01",
+  "seenAt": "2023-06-08T08:28:53.000Z",
+  "builtAt": "2023-06-07",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 326,
+    "changed": 291,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New general: Tom",
+    "points": [
+      {
+        "title": "Tom",
+        "text": "",
+        "factIds": [
+          "general:new:107"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Alice",
+        "text": "",
+        "factIds": [
+          "general:new:108"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decoration",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Maya LTPE Camp",
+        "text": "",
+        "factIds": [
+          "building:new:maya-ltpe-camp"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "general:new:107",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New general: Tom",
+      "name": "Tom",
+      "weight": 95,
+      "isMinor": false,
+      "art": "generalportrait107",
+      "view": {
+        "type": "general",
+        "isEnemy": false,
+        "rarity": "rare",
+        "summary": "Steadfast defender and loyal protector.",
+        "quote": "\"A soldier’s worth is not measured by the strength of his sword, but by the size of his heart.\"",
+        "story": "In the shadow of legends, every great warrior begins as a humble squire. For young Tom, that shadow is cast by none other than the mighty Horatio, the protector of the North and a figure of renown throughout the Empire. But where others might falter under such a towering presence, Tom thrives—an eager, optimistic squire determined to forge his own destiny. For years, Tom has been a steadfast assistant to Horatio, sharpening his swords, polishing his armor, and ensuring the veteran general is ready for every battle. Though his duties often seem mundane, Tom performs them with tireless dedication and an unwavering smile.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Rare"
+          },
+          {
+            "label": "Highest level",
+            "value": "60"
+          },
+          {
+            "label": "Highest star rating",
+            "value": "5"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:108",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New general: Alice",
+      "name": "Alice",
+      "weight": 95,
+      "isMinor": false,
+      "art": "generalportrait108",
+      "view": {
+        "type": "general",
+        "isEnemy": false,
+        "rarity": "rare",
+        "summary": "Inventive attacker and strategic disruptor.",
+        "quote": "\"A clever mind is the sharpest weapon on the battlefield.\"",
+        "story": "In the quiet hours when most rest their weary heads, Alice’s workshop buzzes with life, a symphony of gears turning, sparks flying, and ideas taking shape. The twin sister of Tom, Alice is as brilliant and inventive as her brother is determined and steadfast. Yet their paths couldn’t be more different. While Tom polishes swords and dreams of knighthood, Alice wields wrenches and blueprints, carving her own destiny as a master of innovation. As the apprentice to the renowned engineer Hasan, Alice learned that wars are not won by strength alone, but by strategy, creativity, and a dash of ingenuity.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Rare"
+          },
+          {
+            "label": "Highest level",
+            "value": "60"
+          },
+          {
+            "label": "Highest star rating",
+            "value": "5"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Sasaki's Offering to Beatrice",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencysasakitoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sasaki's Offering to Beatrice",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Exchange with Princess Beatrice in the Generals' Inn to get very valuable rewards. Reward draws always includes shards for Sasaki. Exchanging Sasaki's offering can only be done for a limited time!",
+            "note": null,
+            "art": "collectablecurrencysasakitoken"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New decoration: Knight of the red sun",
+      "name": "New decoration",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingknightoftheredsun",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Knight of the red sun",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "700"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingknightoftheredsun"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:maya-ltpe-camp",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Maya LTPE Camp",
+      "name": "Maya LTPE Camp",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventbuildingmayaltpecamp",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Maya LTPE Camp",
+            "note": null,
+            "art": "eventbuildingmayaltpecamp",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "8 × 8"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:demise-of-the-sky-despot",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Demise of the sky despot changed",
+      "name": "Demise of the sky despot",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingfalconrecolour",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "0",
+            "after": "1,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Width: 8 → 5",
+        "Level 1, Height: 8 → 10",
+        "Level 1, Might Value: 0 → 1,000",
+        "Level 1, Temp Server Destructable: 0 → 1",
+        "Level 1, Maximum Count: 1 → none",
+        "Level 1, Storeable: none → 1",
+        "Level 1, Building Ground Type: none → DECO",
+        "Level 1, Build time: none → 10 min",
+        "Level 1, Fusion level: none → 630",
+        "Level 1, Is Fusion Source: no → yes",
+        "Level 1, Is Fusion Target: no → yes",
+        "Level 1, Sale price (coins): none → 200,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "5 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Endless Practice",
+        "Way of the Sword",
+        "Mind Clarity Even Wave",
+        "The Wayof Perfection",
+        "Mind Clarity Odd Wave"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:sasaki",
+      "area": "Generals",
+      "kind": "changed",
+      "title": "Sasaki changed",
+      "name": "Sasaki",
+      "weight": 55,
+      "isMinor": true,
+      "art": "generalportrait105",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Attack Slots: 101,051 / 101,052 / 101,053 / 101,054 / 101,055 → 101,051 / 101,052 / 101,053 / 101,054",
+        "Defense Slots: 101,056 / 101,057 / 101,058 / 101,059 / 101,060 → 101,056 / 101,057 / 101,058 / 101,059",
+        "Is Preview: yes → no"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (1 offer)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "30 other rewards changed",
+      "name": "30 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "characters:changed:princess-beatrice",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Princess Beatrice changed",
+      "name": "Princess Beatrice",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Spin Rarities: 1 / 1 / 1 / 1 → 1 / 1 / 1 / 2",
+        "Reward pools: 1 added"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generalAbilities:changed:general-abilities",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "General abilities changed",
+      "name": "General abilities",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Affects Enemy Army: none → 1",
+        "Level 2, Affects Enemy Army: none → 1",
+        "Level 3, Affects Enemy Army: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generalAbilityEffects:changed:internal-entries-general-ability-effects",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (general ability effects) changed",
+      "name": "Internal entries (general ability effects)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Priority: 2 → 1",
+        "Priority: 3 → 1",
+        "Priority: 4 → 2",
+        "Priority: 5 → 2",
+        "Priority: 6 → 2",
+        "Priority: 7 → 3",
+        "Priority: 8 → 3",
+        "Priority: 9 → 3",
+        "Priority: 13 → 5",
+        "Priority: 14 → 5",
+        "Priority: 15 → 5",
+        "Priority: 19 → 7",
+        "Priority: 20 → 7",
+        "Priority: 21 → 7",
+        "Priority: 36 → 13",
+        "Priority: 37 → 13",
+        "Priority: 38 → 13",
+        "Priority: 39 → 14",
+        "Priority: 40 → 14",
+        "Priority: 41 → 14"
+      ],
+      "hiddenLines": 111
+    },
+    {
+      "id": "quests:changed:quests",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Quests changed",
+      "name": "Quests",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Hidden Temp Server: none → 1"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": "generalsbackground107",
+    "figure": "general107animated"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

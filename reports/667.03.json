@@ -1,0 +1,409 @@
+{
+  "version": "667.03",
+  "previousVersion": "665.01",
+  "seenAt": "2023-12-14T09:30:04.000Z",
+  "builtAt": "2023-12-13",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 444,
+    "changed": 956,
+    "removed": 396
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New enemy general: Ushkal",
+    "points": [
+      {
+        "title": "Ushkal",
+        "text": "",
+        "factIds": [
+          "general:new:109"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Akechi",
+        "text": "",
+        "factIds": [
+          "general:new:110"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Winter Stronghold",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:winter-stronghold"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "general:new:109",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Ushkal",
+      "name": "Ushkal",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait109",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": "Thunder of the Steppes",
+        "quote": "“Hide in your fortresses, cower behind your walls. But know this, you are merely a small creature atop a high tree, trembling as the tide sweeps away all beneath. We are that flood, and like water, no force can hold us back!”",
+        "story": "From the mysterious lands beyond the Fire Peaks, from plains unseen and untamed, comes the formidable figure of Ushkal. The loyal general of the Great Khan leads the nomadic hordes through the continent, their horses hooves like thunder, their determination as unyielding as the mountains themselves. The nomads under Ushkal's command are as restless as the winds that sweep across their unseen homeland. They recognize no borders, no confines of kingdoms and empires, only the endless expanse of the world that stretches before them. They are creatures of freedom and fierce independence, taking what they need and going where they please.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:110",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Akechi",
+      "name": "Akechi",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait110",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": "The Iron Shogun",
+        "quote": null,
+        "story": "From the heart of the Sunrise Kingdoms, where cherry blossoms dance in the wind and the warrior code of Bushido is law, emerges a formidable figure: Akechi, the Iron Shogun. A man of sharp contrast, he appreciates the tranquility of bonsai trees and the artful expression of kabuki theater. Akechi appears refined, his words are elegant and subtly cruel, insults and mockery carefully veiled behind the veneer of politeness. Yet, behind this façade of cultured sophistication, resides an ambitious warlord whose understanding of Bushido has been twisted by a lust for power. To Akechi, the path of the warrior is one of ceaseless battle and conquest.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:111",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Baba Varjúka",
+      "name": "Baba Varjúka",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait111",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": "The Dread Matriarch",
+        "quote": "\"Fair turns foul, and foul turns fair / the foolish remain unaware / Soon, our nemesis despair / our rule they shan't forbear!”",
+        "story": "Amidst the nobility of the Empire, a corrupt cabal casts a long, dark shadow. This is the sinister world of the Bloodcrows, led by the Twisted Matriarch, Baba Varjúka. A distorted reflection of the Empire’s nobility, she is a perverse parody of the grandeur and honor they embody, replacing these virtues with deceit and treachery. Baba Varjúka may hold the appearance of a noblewoman, but the cruel glint in her eyes and the venom in her words reveal a nature far from honorable. She moves among her enemies with the grace of a highborn lady, her words dripping with veiled threats and hollow courtesies.She embodies deceit where others bear honor, treachery where others engage in noble combat.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:112",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Nukh'raia",
+      "name": "Nukh'raia",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait112",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": "Otherworldly Marauder",
+        "quote": null,
+        "story": "From a dimension far removed from our comprehension, a formless shadow emerges beyond the veil of reality. Bathed in a pulsating purple light, a manifestation of an otherworldly threat materializes. These are the Strangers, mirror images of us, yet corrupted and disquieting. Their existence is a paradox. Leading these entities from a realm beyond the reach of our understanding is Nukh'raia, the Otherworldly Marauder. Nukh'raia is a grotesque inversion of a general, a chilling corruption of the human form that disturbs as much as it frightens. Their presence causes the bravest of hearts to quiver, as though reality itself buckles and shivers under their cold, calculating gaze.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:113",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Leopold III",
+      "name": "Leopold III",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait113",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": "Rightful king of Berimond",
+        "quote": "“Let the roar of House Gerbrandt echo through the heart of Berimond!\"",
+        "story": "In the war-torn realm of Berimond, a figure of regal bearing and unyielding resolve stands firm - Leopold III of House Gerbrandt. The sigil of the lion, etched in vibrant red, speaks of his fierce courage and the royal lineage he fervently claims to uphold. Whispers among his men speak of a savage lion's attack, its mark on Leopold’s face a constant reminder of his battle-hardened past. His feline features and regal bearing mask a mind of both calculating ambition and finely controlled rage. Masterful in his approach to warfare, Leopold exercises a lion's patience, preferring strategic maneuvers to brute force.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:114",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Grimbert of Ursidae",
+      "name": "Grimbert of Ursidae",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait114",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": "Rightful king of Berimond",
+        "quote": "\"Let the strength of Ursidae surge through the veins of Berimond!\"",
+        "story": "Amid the strife and chaos of Berimond, a warrior of raw power and unparalleled vigor stands against the tides of war - Grimbert of House Ursidae. The sigil of the bear, rendered in striking blue, encapsulates his indomitable strength and the daring nobility he earned through blood and valor. Grimbert, with his burly form, flaming red hair and rough features, is often mistaken as a mere brute, yet beneath this facade lies a cunning mind capable of surprising the most adept of tacticians. Renowned for his direct and relentless approach to warfare, Grimbert believes in a show of power to crush his enemy's will.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:115",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: The Robber Barons",
+      "name": "The Robber Barons",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait115",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": "Scourge of the Empire",
+        "quote": "\"Many names, many faces, but one dark purpose – greed knows no bounds.\"",
+        "story": "As one navigates through the rugged landscapes of the Great Empire, scattered castles and towers dot the terrain, their menacing silhouettes stark against the skyline. Not the bastions of justice, but fortresses of fear, these are the domains of the Robber Barons. Whether cloaked in the darkness of the woods, nestled in mountain crags, or lurking in the foggy marshes, the Robber Barons command from their ill-gotten keeps, their eyes always hungry for the wealth and lands of others. Names like Bolko, Gamareth, and Karasek have been whispered among the subjects of the Empire, each name bringing with it a chill of dread.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:116",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Sultan al-Killah",
+      "name": "Sultan al-Killah",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait116",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": "Despot of the Burning Sands",
+        "quote": "\"Every grain of sand in this desert knows my name. Soon, you will too.\"",
+        "story": "In the sun-drenched kingdom of the Burning Sands, beyond the Great Empire's southern border, one man rules with an iron fist and a heart as cold as the desert night. That man is Sultan al-Killah. This cruel and vain sultan holds the Burning Sands in a tight grip of fear. He takes what he desires without hesitation, his greed only matched by his arrogance. The jewel of his eye, his treasured emerald collection, is a glaring testament to his vanity. But for a long time, a most precious gem has eluded his collection: the fair Princess Fiorella, a maiden from the Great Empire. As an adversary, Sultan al-Killah is not a foe to be underestimated.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:117",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Olafsson",
+      "name": "Olafsson",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait117",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": "The Barbarian King",
+        "quote": "\"Where the weak cower, the strong take. I am the strongest.\"",
+        "story": "North of the Great Empire, where the biting winds of the Everwinter Glacier howl through frozen fjords and icy mountains, rules a king as harsh and unyielding as the land he commands: Olafsson the Barbarian King. A boisterous bruiser and a warlord of unyielding cruelty, Olafson’s philosophy is simple: the strength of one's arm and the edge of one's blade determine one's worth. With a booming laugh that rings across the icy tundra, he leads his Northmen in thunderous charges and lightning-quick raids. His axe, a fearsome weapon as cold and merciless as the northern winds, has cleaved many a foe in two.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:118",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Yigris",
+      "name": "Yigris",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait118",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": "Lady of the Flames",
+        "quote": "\"They call this place a wasteland, but it's merely the crucible from which the future will be forged.\"",
+        "story": "To the east of the Great Empire, the landscape drastically transforms. Mighty volcanoes dominate the horizon, their fiery hearts spewing grey ash and streams of lava. Dominating this harsh landscape are the mighty towers and fortresses of the dragon cult, guarded by the fiery beasts themselves, their dark and forbidding magic controlling these dreadful creatures of legend. Amidst these volatile lands, one woman rules with ruthless certainty: Yigris, Lady of the Flames. As lean as the dagger she wields with deadly precision, Yigris's quick wit and biting mockery can sting as much as her poisons.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:winter-stronghold",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Winter Stronghold changed",
+      "name": "Winter Stronghold",
+      "weight": 60,
+      "isMinor": false,
+      "art": "constructionitemxmasstronghold",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Duration",
+            "note": "Level 4",
+            "art": null,
+            "before": "2,419,200 to 2,419,200",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 4, Duration: 2,419,200 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "lords:changed:enemy-commanders",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Enemy commanders changed",
+      "name": "Enemy commanders",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Schattenangriffe Levelx: none → >70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "dungeons:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "381 robber baron castles removed",
+      "name": "381 robber baron castles removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "emptyAreas:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "15 internal entries (empty areas) removed",
+      "name": "15 internal entries (empty areas) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": "generalsbackground109",
+    "figure": "general109animated"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,2850 @@
+{
+  "version": "533.05",
+  "previousVersion": "532.03",
+  "seenAt": "2021-12-14T10:41:43.000Z",
+  "builtAt": "2021-12-09",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 21,
+    "changed": 174,
+    "removed": 1
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Assault flame thrower changed",
+    "points": [
+      {
+        "title": "Assault flame thrower",
+        "text": "",
+        "factIds": [
+          "units:changed:assault-flame-thrower"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Explosive arrows",
+        "text": "",
+        "factIds": [
+          "units:changed:explosive-arrows"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Winter stonemason",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:winter-stonemason"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Demonic tree fetish",
+        "text": "",
+        "factIds": [
+          "equipments:changed:demonic-tree-fetish"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "units:changed:assault-flame-thrower",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Assault flame thrower changed",
+      "name": "Assault flame thrower",
+      "weight": 70,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Chains",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 1",
+            "art": null,
+            "before": "+10%",
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 2",
+            "art": null,
+            "before": "+11%",
+            "after": "+21%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 3",
+            "art": null,
+            "before": "+12%",
+            "after": "+22%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 4",
+            "art": null,
+            "before": "+13%",
+            "after": "+23%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 5",
+            "art": null,
+            "before": "+14%",
+            "after": "+24%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 6",
+            "art": null,
+            "before": "+15%",
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 7",
+            "art": null,
+            "before": "+16%",
+            "after": "+26%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 8",
+            "art": null,
+            "before": "+17%",
+            "after": "+27%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 9",
+            "art": null,
+            "before": "+18%",
+            "after": "+28%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 10",
+            "art": null,
+            "before": "+20%",
+            "after": "+30%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Chains: 48 → none",
+        "Level 1, Leather strips: 48 → none",
+        "Level 1, +10% combat strength when attacking enemy courtyards → +20% combat strength when attacking enemy courtyards",
+        "Level 1, Black powder: none → 140",
+        "Level 1, Screws: none → 230",
+        "Level 2, Chains: 48 → none",
+        "Level 2, Leather strips: 48 → none",
+        "Level 2, +11% combat strength when attacking enemy courtyards → +21% combat strength when attacking enemy courtyards",
+        "Level 2, Black powder: none → 140",
+        "Level 2, Screws: none → 230",
+        "Level 3, Chains: 48 → none",
+        "Level 3, Leather strips: 48 → none",
+        "Level 3, +12% combat strength when attacking enemy courtyards → +22% combat strength when attacking enemy courtyards",
+        "Level 3, Black powder: none → 140",
+        "Level 3, Screws: none → 230",
+        "Level 4, Chains: 48 → none",
+        "Level 4, Leather strips: 48 → none",
+        "Level 4, +13% combat strength when attacking enemy courtyards → +23% combat strength when attacking enemy courtyards",
+        "Level 4, Black powder: none → 140",
+        "Level 4, Screws: none → 230"
+      ],
+      "hiddenLines": 30
+    },
+    {
+      "id": "units:changed:explosive-arrows",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Explosive arrows changed",
+      "name": "Explosive arrows",
+      "weight": 70,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Instantly kills a number of ranged attackers in the courtyard battle",
+            "note": "Level 1",
+            "art": null,
+            "before": "30",
+            "after": "100",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 1",
+            "art": null,
+            "before": "+5%",
+            "after": "+1%",
+            "trend": "worse"
+          },
+          {
+            "label": "Instantly kills a number of ranged attackers in the courtyard battle",
+            "note": "Level 2",
+            "art": null,
+            "before": "40",
+            "after": "105",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 2",
+            "art": null,
+            "before": "+5%",
+            "after": "+2%",
+            "trend": "worse"
+          },
+          {
+            "label": "Instantly kills a number of ranged attackers in the courtyard battle",
+            "note": "Level 3",
+            "art": null,
+            "before": "50",
+            "after": "110",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 3",
+            "art": null,
+            "before": "+5%",
+            "after": "+3%",
+            "trend": "worse"
+          },
+          {
+            "label": "Instantly kills a number of ranged attackers in the courtyard battle",
+            "note": "Level 4",
+            "art": null,
+            "before": "60",
+            "after": "115",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 4",
+            "art": null,
+            "before": "+5%",
+            "after": "+4%",
+            "trend": "worse"
+          },
+          {
+            "label": "Instantly kills a number of ranged attackers in the courtyard battle",
+            "note": "Level 5",
+            "art": null,
+            "before": "70",
+            "after": "120",
+            "trend": "better"
+          },
+          {
+            "label": "Instantly kills a number of ranged attackers in the courtyard battle",
+            "note": "Level 6",
+            "art": null,
+            "before": "80",
+            "after": "125",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 6",
+            "art": null,
+            "before": "+5%",
+            "after": "+6%",
+            "trend": "better"
+          },
+          {
+            "label": "Instantly kills a number of ranged attackers in the courtyard battle",
+            "note": "Level 7",
+            "art": null,
+            "before": "90",
+            "after": "130",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 7",
+            "art": null,
+            "before": "+5%",
+            "after": "+7%",
+            "trend": "better"
+          },
+          {
+            "label": "Instantly kills a number of ranged attackers in the courtyard battle",
+            "note": "Level 8",
+            "art": null,
+            "before": "100",
+            "after": "135",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 8",
+            "art": null,
+            "before": "+5%",
+            "after": "+8%",
+            "trend": "better"
+          },
+          {
+            "label": "Instantly kills a number of ranged attackers in the courtyard battle",
+            "note": "Level 9",
+            "art": null,
+            "before": "110",
+            "after": "140",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 9",
+            "art": null,
+            "before": "+5%",
+            "after": "+9%",
+            "trend": "better"
+          },
+          {
+            "label": "Instantly kills a number of ranged attackers in the courtyard battle",
+            "note": "Level 10",
+            "art": null,
+            "before": "120",
+            "after": "150",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 10",
+            "art": null,
+            "before": "+5%",
+            "after": "+10%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Instantly kills a number of ranged attackers in the courtyard battle: 30 → Instantly kills a number of ranged attackers in the courtyard battle: 100",
+        "Level 1, +5% combat strength when defending the courtyard → +1% combat strength when defending the courtyard",
+        "Level 2, Instantly kills a number of ranged attackers in the courtyard battle: 40 → Instantly kills a number of ranged attackers in the courtyard battle: 105",
+        "Level 2, +5% combat strength when defending the courtyard → +2% combat strength when defending the courtyard",
+        "Level 3, Instantly kills a number of ranged attackers in the courtyard battle: 50 → Instantly kills a number of ranged attackers in the courtyard battle: 110",
+        "Level 3, +5% combat strength when defending the courtyard → +3% combat strength when defending the courtyard",
+        "Level 4, Instantly kills a number of ranged attackers in the courtyard battle: 60 → Instantly kills a number of ranged attackers in the courtyard battle: 115",
+        "Level 4, +5% combat strength when defending the courtyard → +4% combat strength when defending the courtyard",
+        "Level 5, Instantly kills a number of ranged attackers in the courtyard battle: 70 → Instantly kills a number of ranged attackers in the courtyard battle: 120",
+        "Level 6, Instantly kills a number of ranged attackers in the courtyard battle: 80 → Instantly kills a number of ranged attackers in the courtyard battle: 125",
+        "Level 6, +5% combat strength when defending the courtyard → +6% combat strength when defending the courtyard",
+        "Level 7, Instantly kills a number of ranged attackers in the courtyard battle: 90 → Instantly kills a number of ranged attackers in the courtyard battle: 130",
+        "Level 7, +5% combat strength when defending the courtyard → +7% combat strength when defending the courtyard",
+        "Level 8, Instantly kills a number of ranged attackers in the courtyard battle: 100 → Instantly kills a number of ranged attackers in the courtyard battle: 135",
+        "Level 8, +5% combat strength when defending the courtyard → +8% combat strength when defending the courtyard",
+        "Level 9, Instantly kills a number of ranged attackers in the courtyard battle: 110 → Instantly kills a number of ranged attackers in the courtyard battle: 140",
+        "Level 9, +5% combat strength when defending the courtyard → +9% combat strength when defending the courtyard",
+        "Level 10, Instantly kills a number of ranged attackers in the courtyard battle: 120 → Instantly kills a number of ranged attackers in the courtyard battle: 150",
+        "Level 10, +5% combat strength when defending the courtyard → +10% combat strength when defending the courtyard"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:fire-trap",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Fire trap changed",
+      "name": "Fire trap",
+      "weight": 70,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 1",
+            "art": null,
+            "before": "+10%",
+            "after": "+23%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 2",
+            "art": null,
+            "before": "+11%",
+            "after": "+24%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 3",
+            "art": null,
+            "before": "+12%",
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 4",
+            "art": null,
+            "before": "+13%",
+            "after": "+26%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 5",
+            "art": null,
+            "before": "+14%",
+            "after": "+27%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 6",
+            "art": null,
+            "before": "+15%",
+            "after": "+28%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 7",
+            "art": null,
+            "before": "+16%",
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 8",
+            "art": null,
+            "before": "+17%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 9",
+            "art": null,
+            "before": "+18%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 10",
+            "art": null,
+            "before": "+20%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, +10% combat strength when defending the courtyard → +23% combat strength when defending the courtyard",
+        "Level 2, +11% combat strength when defending the courtyard → +24% combat strength when defending the courtyard",
+        "Level 3, +12% combat strength when defending the courtyard → +25% combat strength when defending the courtyard",
+        "Level 4, +13% combat strength when defending the courtyard → +26% combat strength when defending the courtyard",
+        "Level 5, +14% combat strength when defending the courtyard → +27% combat strength when defending the courtyard",
+        "Level 6, +15% combat strength when defending the courtyard → +28% combat strength when defending the courtyard",
+        "Level 7, +16% combat strength when defending the courtyard → +30% combat strength when defending the courtyard",
+        "Level 8, removed +17% combat strength when defending the courtyard",
+        "Level 9, removed +18% combat strength when defending the courtyard",
+        "Level 10, removed +20% combat strength when defending the courtyard"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:hand-cannon",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Hand cannon changed",
+      "name": "Hand cannon",
+      "weight": 70,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Chains",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Kills a number of defenders in the courtyard",
+            "note": "Level 1",
+            "art": null,
+            "before": "50",
+            "after": "300",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+1%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Kills a number of defenders in the courtyard",
+            "note": "Level 2",
+            "art": null,
+            "before": "51",
+            "after": "350",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+2%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Kills a number of defenders in the courtyard",
+            "note": "Level 3",
+            "art": null,
+            "before": "52",
+            "after": "400",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+3%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Kills a number of defenders in the courtyard",
+            "note": "Level 4",
+            "art": null,
+            "before": "53",
+            "after": "450",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+4%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Kills a number of defenders in the courtyard",
+            "note": "Level 5",
+            "art": null,
+            "before": "54",
+            "after": "500",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Kills a number of defenders in the courtyard",
+            "note": "Level 6",
+            "art": null,
+            "before": "55",
+            "after": "550",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "+6%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Kills a number of defenders in the courtyard",
+            "note": "Level 7",
+            "art": null,
+            "before": "56",
+            "after": "600",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 7",
+            "art": null,
+            "before": null,
+            "after": "+7%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Kills a number of defenders in the courtyard",
+            "note": "Level 8",
+            "art": null,
+            "before": "57",
+            "after": "650",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 8",
+            "art": null,
+            "before": null,
+            "after": "+8%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Kills a number of defenders in the courtyard",
+            "note": "Level 9",
+            "art": null,
+            "before": "58",
+            "after": "700",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 9",
+            "art": null,
+            "before": null,
+            "after": "+9%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Kills a number of defenders in the courtyard",
+            "note": "Level 10",
+            "art": null,
+            "before": "59",
+            "after": "750",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 10",
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Chains: 48 → none",
+        "Level 1, Leather strips: 48 → 180",
+        "Level 1, Kills a number of defenders in the courtyard: 50 → Kills a number of defenders in the courtyard: 300",
+        "Level 1, added +1% combat strength when attacking enemy courtyards",
+        "Level 1, Crowbar: none → 120",
+        "Level 2, Chains: 48 → none",
+        "Level 2, Leather strips: 48 → 180",
+        "Level 2, Kills a number of defenders in the courtyard: 51 → Kills a number of defenders in the courtyard: 350",
+        "Level 2, added +2% combat strength when attacking enemy courtyards",
+        "Level 2, Crowbar: none → 120",
+        "Level 3, Chains: 48 → none",
+        "Level 3, Leather strips: 48 → 180",
+        "Level 3, Kills a number of defenders in the courtyard: 52 → Kills a number of defenders in the courtyard: 400",
+        "Level 3, added +3% combat strength when attacking enemy courtyards",
+        "Level 3, Crowbar: none → 120",
+        "Level 4, Chains: 48 → none",
+        "Level 4, Leather strips: 48 → 180",
+        "Level 4, Kills a number of defenders in the courtyard: 53 → Kills a number of defenders in the courtyard: 450",
+        "Level 4, added +4% combat strength when attacking enemy courtyards",
+        "Level 4, Crowbar: none → 120"
+      ],
+      "hiddenLines": 30
+    },
+    {
+      "id": "units:changed:mobile-cauldron",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Mobile cauldron changed",
+      "name": "Mobile cauldron",
+      "weight": 70,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Kill Attacking Melee Troops Yard",
+            "note": "Level 1",
+            "art": null,
+            "before": "30",
+            "after": "100",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 1",
+            "art": null,
+            "before": "+5%",
+            "after": "+1%",
+            "trend": "worse"
+          },
+          {
+            "label": "Kill Attacking Melee Troops Yard",
+            "note": "Level 2",
+            "art": null,
+            "before": "40",
+            "after": "105",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 2",
+            "art": null,
+            "before": "+6%",
+            "after": "+2%",
+            "trend": "worse"
+          },
+          {
+            "label": "Kill Attacking Melee Troops Yard",
+            "note": "Level 3",
+            "art": null,
+            "before": "50",
+            "after": "110",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 3",
+            "art": null,
+            "before": "+7%",
+            "after": "+3%",
+            "trend": "worse"
+          },
+          {
+            "label": "Kill Attacking Melee Troops Yard",
+            "note": "Level 4",
+            "art": null,
+            "before": "60",
+            "after": "115",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 4",
+            "art": null,
+            "before": "+8%",
+            "after": "+4%",
+            "trend": "worse"
+          },
+          {
+            "label": "Kill Attacking Melee Troops Yard",
+            "note": "Level 5",
+            "art": null,
+            "before": "70",
+            "after": "120",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 5",
+            "art": null,
+            "before": "+9%",
+            "after": "+5%",
+            "trend": "worse"
+          },
+          {
+            "label": "Kill Attacking Melee Troops Yard",
+            "note": "Level 6",
+            "art": null,
+            "before": "80",
+            "after": "125",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 6",
+            "art": null,
+            "before": "+10%",
+            "after": "+6%",
+            "trend": "worse"
+          },
+          {
+            "label": "Kill Attacking Melee Troops Yard",
+            "note": "Level 7",
+            "art": null,
+            "before": "90",
+            "after": "130",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 7",
+            "art": null,
+            "before": "+11%",
+            "after": "+7%",
+            "trend": "worse"
+          },
+          {
+            "label": "Kill Attacking Melee Troops Yard",
+            "note": "Level 8",
+            "art": null,
+            "before": "100",
+            "after": "135",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 8",
+            "art": null,
+            "before": "+12%",
+            "after": "+8%",
+            "trend": "worse"
+          },
+          {
+            "label": "Kill Attacking Melee Troops Yard",
+            "note": "Level 9",
+            "art": null,
+            "before": "110",
+            "after": "140",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 9",
+            "art": null,
+            "before": "+13%",
+            "after": "+9%",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 10",
+            "art": null,
+            "before": "+14%",
+            "after": "+10%",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Kill Attacking Melee Troops Yard: 30 → Kill Attacking Melee Troops Yard: 100",
+        "Level 1, +5% combat strength when defending the courtyard → +1% combat strength when defending the courtyard",
+        "Level 2, Kill Attacking Melee Troops Yard: 40 → Kill Attacking Melee Troops Yard: 105",
+        "Level 2, +6% combat strength when defending the courtyard → +2% combat strength when defending the courtyard",
+        "Level 3, Kill Attacking Melee Troops Yard: 50 → Kill Attacking Melee Troops Yard: 110",
+        "Level 3, +7% combat strength when defending the courtyard → +3% combat strength when defending the courtyard",
+        "Level 4, Kill Attacking Melee Troops Yard: 60 → Kill Attacking Melee Troops Yard: 115",
+        "Level 4, +8% combat strength when defending the courtyard → +4% combat strength when defending the courtyard",
+        "Level 5, Kill Attacking Melee Troops Yard: 70 → Kill Attacking Melee Troops Yard: 120",
+        "Level 5, +9% combat strength when defending the courtyard → +5% combat strength when defending the courtyard",
+        "Level 6, Kill Attacking Melee Troops Yard: 80 → Kill Attacking Melee Troops Yard: 125",
+        "Level 6, +10% combat strength when defending the courtyard → +6% combat strength when defending the courtyard",
+        "Level 7, Kill Attacking Melee Troops Yard: 90 → Kill Attacking Melee Troops Yard: 130",
+        "Level 7, +11% combat strength when defending the courtyard → +7% combat strength when defending the courtyard",
+        "Level 8, Kill Attacking Melee Troops Yard: 100 → Kill Attacking Melee Troops Yard: 135",
+        "Level 8, +12% combat strength when defending the courtyard → +8% combat strength when defending the courtyard",
+        "Level 9, Kill Attacking Melee Troops Yard: 110 → Kill Attacking Melee Troops Yard: 140",
+        "Level 9, +13% combat strength when defending the courtyard → +9% combat strength when defending the courtyard",
+        "Level 10, +14% combat strength when defending the courtyard → +10% combat strength when defending the courtyard"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:organ-cannon",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Organ cannon changed",
+      "name": "Organ cannon",
+      "weight": 70,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Chains",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of ranged defenders in the courtyard",
+            "note": "Level 1",
+            "art": null,
+            "before": "100",
+            "after": "275",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 1",
+            "art": null,
+            "before": "+5%",
+            "after": "+1%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of ranged defenders in the courtyard",
+            "note": "Level 2",
+            "art": null,
+            "before": "110",
+            "after": "300",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 2",
+            "art": null,
+            "before": "+6%",
+            "after": "+2%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of ranged defenders in the courtyard",
+            "note": "Level 3",
+            "art": null,
+            "before": "120",
+            "after": "325",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 3",
+            "art": null,
+            "before": "+7%",
+            "after": "+3%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of ranged defenders in the courtyard",
+            "note": "Level 4",
+            "art": null,
+            "before": "130",
+            "after": "350",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 4",
+            "art": null,
+            "before": "+8%",
+            "after": "+4%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of ranged defenders in the courtyard",
+            "note": "Level 5",
+            "art": null,
+            "before": "140",
+            "after": "375",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 5",
+            "art": null,
+            "before": "+9%",
+            "after": "+5%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of ranged defenders in the courtyard",
+            "note": "Level 6",
+            "art": null,
+            "before": "150",
+            "after": "400",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 6",
+            "art": null,
+            "before": "+10%",
+            "after": "+6%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of ranged defenders in the courtyard",
+            "note": "Level 7",
+            "art": null,
+            "before": "160",
+            "after": "425",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 7",
+            "art": null,
+            "before": "+11%",
+            "after": "+7%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of ranged defenders in the courtyard",
+            "note": "Level 8",
+            "art": null,
+            "before": "170",
+            "after": "450",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 8",
+            "art": null,
+            "before": "+12%",
+            "after": "+8%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of ranged defenders in the courtyard",
+            "note": "Level 9",
+            "art": null,
+            "before": "180",
+            "after": "475",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 9",
+            "art": null,
+            "before": "+13%",
+            "after": "+9%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of ranged defenders in the courtyard",
+            "note": "Level 10",
+            "art": null,
+            "before": "190",
+            "after": "500",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 10",
+            "art": null,
+            "before": "+14%",
+            "after": "+10%",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Chains: 48 → none",
+        "Level 1, Leather strips: 48 → none",
+        "Level 1, Kills a number of ranged defenders in the courtyard: 100 → Kills a number of ranged defenders in the courtyard: 275",
+        "Level 1, +5% combat strength when attacking enemy courtyards → +1% combat strength when attacking enemy courtyards",
+        "Level 1, Crowbar: none → 180",
+        "Level 1, Black powder: none → 120",
+        "Level 2, Chains: 48 → none",
+        "Level 2, Leather strips: 48 → none",
+        "Level 2, Kills a number of ranged defenders in the courtyard: 110 → Kills a number of ranged defenders in the courtyard: 300",
+        "Level 2, +6% combat strength when attacking enemy courtyards → +2% combat strength when attacking enemy courtyards",
+        "Level 2, Crowbar: none → 180",
+        "Level 2, Black powder: none → 120",
+        "Level 3, Chains: 48 → none",
+        "Level 3, Leather strips: 48 → none",
+        "Level 3, Kills a number of ranged defenders in the courtyard: 120 → Kills a number of ranged defenders in the courtyard: 325",
+        "Level 3, +7% combat strength when attacking enemy courtyards → +3% combat strength when attacking enemy courtyards",
+        "Level 3, Crowbar: none → 180",
+        "Level 3, Black powder: none → 120",
+        "Level 4, Chains: 48 → none",
+        "Level 4, Leather strips: 48 → none"
+      ],
+      "hiddenLines": 40
+    },
+    {
+      "id": "units:changed:shrapnel-bomb",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Shrapnel bomb changed",
+      "name": "Shrapnel bomb",
+      "weight": 70,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Chains",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of melee defenders in the courtyard",
+            "note": "Level 1",
+            "art": null,
+            "before": "100",
+            "after": "275",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 1",
+            "art": null,
+            "before": "+5%",
+            "after": "+1%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of melee defenders in the courtyard",
+            "note": "Level 2",
+            "art": null,
+            "before": "110",
+            "after": "300",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 2",
+            "art": null,
+            "before": "+6%",
+            "after": "+2%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of melee defenders in the courtyard",
+            "note": "Level 3",
+            "art": null,
+            "before": "120",
+            "after": "325",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 3",
+            "art": null,
+            "before": "+7%",
+            "after": "+3%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of melee defenders in the courtyard",
+            "note": "Level 4",
+            "art": null,
+            "before": "130",
+            "after": "350",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 4",
+            "art": null,
+            "before": "+8%",
+            "after": "+4%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of melee defenders in the courtyard",
+            "note": "Level 5",
+            "art": null,
+            "before": "140",
+            "after": "375",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 5",
+            "art": null,
+            "before": "+9%",
+            "after": "+5%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of melee defenders in the courtyard",
+            "note": "Level 6",
+            "art": null,
+            "before": "150",
+            "after": "400",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 6",
+            "art": null,
+            "before": "+10%",
+            "after": "+6%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of melee defenders in the courtyard",
+            "note": "Level 7",
+            "art": null,
+            "before": "160",
+            "after": "425",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 7",
+            "art": null,
+            "before": "+11%",
+            "after": "+7%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of melee defenders in the courtyard",
+            "note": "Level 8",
+            "art": null,
+            "before": "170",
+            "after": "450",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 8",
+            "art": null,
+            "before": "+12%",
+            "after": "+8%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of melee defenders in the courtyard",
+            "note": "Level 9",
+            "art": null,
+            "before": "180",
+            "after": "475",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 9",
+            "art": null,
+            "before": "+13%",
+            "after": "+9%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "180",
+            "trend": "worse"
+          },
+          {
+            "label": "Leather strips",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent6",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Kills a number of melee defenders in the courtyard",
+            "note": "Level 10",
+            "art": null,
+            "before": "190",
+            "after": "500",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": "Level 10",
+            "art": null,
+            "before": "+14%",
+            "after": "+10%",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Chains: 48 → 180",
+        "Level 1, Leather strips: 48 → none",
+        "Level 1, Kills a number of melee defenders in the courtyard: 100 → Kills a number of melee defenders in the courtyard: 275",
+        "Level 1, +5% combat strength when attacking enemy courtyards → +1% combat strength when attacking enemy courtyards",
+        "Level 1, Black powder: none → 120",
+        "Level 2, Chains: 48 → 180",
+        "Level 2, Leather strips: 48 → none",
+        "Level 2, Kills a number of melee defenders in the courtyard: 110 → Kills a number of melee defenders in the courtyard: 300",
+        "Level 2, +6% combat strength when attacking enemy courtyards → +2% combat strength when attacking enemy courtyards",
+        "Level 2, Black powder: none → 120",
+        "Level 3, Chains: 48 → 180",
+        "Level 3, Leather strips: 48 → none",
+        "Level 3, Kills a number of melee defenders in the courtyard: 120 → Kills a number of melee defenders in the courtyard: 325",
+        "Level 3, +7% combat strength when attacking enemy courtyards → +3% combat strength when attacking enemy courtyards",
+        "Level 3, Black powder: none → 120",
+        "Level 4, Chains: 48 → 180",
+        "Level 4, Leather strips: 48 → none",
+        "Level 4, Kills a number of melee defenders in the courtyard: 130 → Kills a number of melee defenders in the courtyard: 350",
+        "Level 4, +8% combat strength when attacking enemy courtyards → +4% combat strength when attacking enemy courtyards",
+        "Level 4, Black powder: none → 120"
+      ],
+      "hiddenLines": 30
+    },
+    {
+      "id": "units:changed:spear-trap",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Spear trap changed",
+      "name": "Spear trap",
+      "weight": 70,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 1",
+            "art": null,
+            "before": "50",
+            "after": "130",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+4%",
+            "trend": "better"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 2",
+            "art": null,
+            "before": "51",
+            "after": "140",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 3",
+            "art": null,
+            "before": "52",
+            "after": "150",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+6%",
+            "trend": "better"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 4",
+            "art": null,
+            "before": "53",
+            "after": "160",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+7%",
+            "trend": "better"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 5",
+            "art": null,
+            "before": "54",
+            "after": "170",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+8%",
+            "trend": "better"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 6",
+            "art": null,
+            "before": "55",
+            "after": "180",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "+9%",
+            "trend": "better"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 7",
+            "art": null,
+            "before": "56",
+            "after": "200",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 7",
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 8",
+            "art": null,
+            "before": "57",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 9",
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 9",
+            "art": null,
+            "before": "58",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 10",
+            "art": null,
+            "before": null,
+            "after": "+21%",
+            "trend": "better"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 10",
+            "art": null,
+            "before": "59",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Instantly kills a number of enemy attackers in the courtyard battle: 50 → Instantly kills a number of enemy attackers in the courtyard battle: 130",
+        "Level 1, added +4% combat strength when defending the courtyard",
+        "Level 2, Instantly kills a number of enemy attackers in the courtyard battle: 51 → Instantly kills a number of enemy attackers in the courtyard battle: 140",
+        "Level 2, added +5% combat strength when defending the courtyard",
+        "Level 3, Instantly kills a number of enemy attackers in the courtyard battle: 52 → Instantly kills a number of enemy attackers in the courtyard battle: 150",
+        "Level 3, added +6% combat strength when defending the courtyard",
+        "Level 4, Instantly kills a number of enemy attackers in the courtyard battle: 53 → Instantly kills a number of enemy attackers in the courtyard battle: 160",
+        "Level 4, added +7% combat strength when defending the courtyard",
+        "Level 5, Instantly kills a number of enemy attackers in the courtyard battle: 54 → Instantly kills a number of enemy attackers in the courtyard battle: 170",
+        "Level 5, added +8% combat strength when defending the courtyard",
+        "Level 6, Instantly kills a number of enemy attackers in the courtyard battle: 55 → Instantly kills a number of enemy attackers in the courtyard battle: 180",
+        "Level 6, added +9% combat strength when defending the courtyard",
+        "Level 7, Instantly kills a number of enemy attackers in the courtyard battle: 56 → Instantly kills a number of enemy attackers in the courtyard battle: 200",
+        "Level 7, added +10% combat strength when defending the courtyard",
+        "Level 8, removed Instantly kills a number of enemy attackers in the courtyard battle: 57",
+        "Level 9, added +20% combat strength when defending the courtyard",
+        "Level 9, removed Instantly kills a number of enemy attackers in the courtyard battle: 58",
+        "Level 10, added +21% combat strength when defending the courtyard",
+        "Level 10, removed Instantly kills a number of enemy attackers in the courtyard battle: 59"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:wooden-hoarding",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Wooden hoarding changed",
+      "name": "Wooden hoarding",
+      "weight": 70,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 1",
+            "art": null,
+            "before": "+10%",
+            "after": "+340%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 1",
+            "art": null,
+            "before": "+5%",
+            "after": "+2%",
+            "trend": "worse"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 2",
+            "art": null,
+            "before": "+12%",
+            "after": "+360%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 2",
+            "art": null,
+            "before": "+5%",
+            "after": "+3%",
+            "trend": "worse"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 3",
+            "art": null,
+            "before": "+14%",
+            "after": "+380%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 3",
+            "art": null,
+            "before": "+5%",
+            "after": "+4%",
+            "trend": "worse"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 4",
+            "art": null,
+            "before": "+16%",
+            "after": "+400%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 5",
+            "art": null,
+            "before": "+18%",
+            "after": "+420%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 5",
+            "art": null,
+            "before": "+5%",
+            "after": "+6%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 6",
+            "art": null,
+            "before": "+20%",
+            "after": "+440%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 6",
+            "art": null,
+            "before": "+5%",
+            "after": "+7%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 7",
+            "art": null,
+            "before": "+22%",
+            "after": "+460%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 7",
+            "art": null,
+            "before": "+5%",
+            "after": "+8%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 8",
+            "art": null,
+            "before": "+24%",
+            "after": "+480%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 8",
+            "art": null,
+            "before": "+5%",
+            "after": "+9%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 9",
+            "art": null,
+            "before": "+26%",
+            "after": "+500%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 9",
+            "art": null,
+            "before": "+5%",
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 10",
+            "art": null,
+            "before": "+35%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 10",
+            "art": null,
+            "before": "+5%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, +10% unit limit on the castle wall → +340% unit limit on the castle wall",
+        "Level 1, +5% combat strength for defense units → +2% combat strength for defense units",
+        "Level 2, +12% unit limit on the castle wall → +360% unit limit on the castle wall",
+        "Level 2, +5% combat strength for defense units → +3% combat strength for defense units",
+        "Level 3, +14% unit limit on the castle wall → +380% unit limit on the castle wall",
+        "Level 3, +5% combat strength for defense units → +4% combat strength for defense units",
+        "Level 4, +16% unit limit on the castle wall → +400% unit limit on the castle wall",
+        "Level 5, +18% unit limit on the castle wall → +420% unit limit on the castle wall",
+        "Level 5, +5% combat strength for defense units → +6% combat strength for defense units",
+        "Level 6, +20% unit limit on the castle wall → +440% unit limit on the castle wall",
+        "Level 6, +5% combat strength for defense units → +7% combat strength for defense units",
+        "Level 7, +22% unit limit on the castle wall → +460% unit limit on the castle wall",
+        "Level 7, +5% combat strength for defense units → +8% combat strength for defense units",
+        "Level 8, +24% unit limit on the castle wall → +480% unit limit on the castle wall",
+        "Level 8, +5% combat strength for defense units → +9% combat strength for defense units",
+        "Level 9, +26% unit limit on the castle wall → +500% unit limit on the castle wall",
+        "Level 9, +5% combat strength for defense units → +10% combat strength for defense units",
+        "Level 10, removed +35% unit limit on the castle wall",
+        "Level 10, removed +5% combat strength for defense units"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "3 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "stablebuildingalienstable",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Unworldly stables",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The grotesque beasts houses in these stables smell of brimstone and decay, yet are swift as death itself.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildingalienstable",
+            "note": "Legendary",
+            "art": "constructionitemalienstable"
+          },
+          {
+            "name": "Unworldly research tower",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The scholars residing in this monstrosity gaze at the unforgiving stars in search of forbidden knowledge.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "researchtowerbuildingalienresearchtower",
+            "note": "Legendary",
+            "art": "constructionitemalienresearchtower"
+          },
+          {
+            "name": "The manor of dark manners",
+            "lead": "+170,000 mead storage capacity",
+            "effects": [
+              "+170,000 mead storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "This ghoulish estate provides surprisingly comfortable refuge for those willing to ignore its grotesques facade.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingestatealien",
+            "note": "Legendary",
+            "art": "constructionitemestatealien"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Unworldly stables (Legendary)",
+        "Unworldly research tower (Legendary)",
+        "The manor of dark manners (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:winter-stonemason",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Winter stonemason changed",
+      "name": "Winter stonemason",
+      "weight": 65,
+      "isMinor": false,
+      "art": "constructionitemwinterstonemason",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Duration",
+            "note": "Level 1",
+            "art": null,
+            "before": "259,200",
+            "after": "86,400",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted food production",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "2,500",
+            "trend": "better"
+          },
+          {
+            "label": "Duration",
+            "note": "Level 2",
+            "art": null,
+            "before": "345,600",
+            "after": "129,600",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted food production",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "5,000",
+            "trend": "better"
+          },
+          {
+            "label": "Duration",
+            "note": "Level 3",
+            "art": null,
+            "before": "432,000",
+            "after": "172,800",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted food production",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "7,500",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Duration: 259,200 → 86,400",
+        "Level 1, Mead storage: 130,000 → none",
+        "Level 1, Unboosted food production: none → 2,500",
+        "Level 2, Duration: 345,600 → 129,600",
+        "Level 2, Mead storage: 150,000 → none",
+        "Level 2, Unboosted food production: none → 5,000",
+        "Level 3, Duration: 432,000 → 172,800",
+        "Level 3, Mead storage: 170,000 → none",
+        "Level 3, Unboosted food production: none → 7,500"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "3 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingnutcrackersgrotto",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Nutcracker's grotto",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "180"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingnutcrackersgrotto"
+          },
+          {
+            "name": "Love parkour",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "710"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingloverparkour"
+          },
+          {
+            "name": "Crouching tiger",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "710"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingchinesetiger"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Nutcracker's grotto",
+        "Love parkour (level 1)",
+        "Crouching tiger (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:warwagon",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Warwagon changed",
+      "name": "Warwagon",
+      "weight": 65,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Chains",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "230",
+            "trend": "worse"
+          },
+          {
+            "label": "Black powder",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent2",
+            "before": "8",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": "+5%",
+            "after": "+1%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "230",
+            "trend": "worse"
+          },
+          {
+            "label": "Black powder",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent2",
+            "before": "8",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Combat strength when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": "+5%",
+            "after": "+3%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "230",
+            "trend": "worse"
+          },
+          {
+            "label": "Black powder",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent2",
+            "before": "8",
+            "after": null,
+            "trend": "neutral"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Chains: 48 → 230",
+        "Level 1, Black powder: 8 → none",
+        "Level 1, +5% combat strength when attacking → +1% combat strength when attacking",
+        "Level 1, Metal plates: none → 140",
+        "Level 2, Chains: 48 → 230",
+        "Level 2, Black powder: 8 → none",
+        "Level 2, +5% combat strength when attacking → +3% combat strength when attacking",
+        "Level 2, Metal plates: none → 140",
+        "Level 3, Chains: 48 → 230",
+        "Level 3, Black powder: 8 → none",
+        "Level 3, Metal plates: none → 140"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:removed",
+      "area": "Build items",
+      "kind": "removed",
+      "title": "1 build item removed",
+      "name": "1 build item removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "The manor of dark manners, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:demonic-tree-fetish",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Demonic tree fetish changed",
+      "name": "Demonic tree fetish",
+      "weight": 55,
+      "isMinor": false,
+      "art": "itemunique704",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Unit limit on the flanks",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the flanks when attacking foreign and Bloodcrow castles",
+            "note": null,
+            "art": null,
+            "before": "+10%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Glory points earned when attacking foreign and Bloodcrow castles",
+            "note": null,
+            "art": null,
+            "before": "+50%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Duration",
+            "note": null,
+            "art": null,
+            "before": "24",
+            "after": "168",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "added +20% unit limit on the flanks",
+        "added +20% unit limit on the front",
+        "removed +10% unit limit on the flanks when attacking foreign and Bloodcrow castles",
+        "removed +50% glory points earned when attacking foreign and Bloodcrow castles",
+        "Duration: 24 → 168"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Kiss of death",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialbarontortureoflove",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Kiss of death",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialbarontortureoflove"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Love trap",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique961",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Love trap",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique961"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:timeless-king",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Timeless king changed",
+      "name": "Timeless king",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingtimelessking",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sale price (coins): none → 205,440"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "stablebuildingalienstable"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

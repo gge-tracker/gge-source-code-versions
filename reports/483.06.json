@@ -1,0 +1,425 @@
+{
+  "version": "483.06",
+  "previousVersion": "483.04",
+  "seenAt": "2021-06-29T10:10:03.000Z",
+  "builtAt": "2021-06-01",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 10,
+    "changed": 14,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "3 new decorations",
+    "points": [
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "The Bull",
+        "text": "",
+        "factIds": [
+          "buildings:changed:the-bull"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "3 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingoctopuscarouselred",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirate merry-go-round",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "600"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingoctopuscarouselred"
+          },
+          {
+            "name": "Octopus carousel",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "590"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingoctopuscarouselcyan"
+          },
+          {
+            "name": "Spirit elephants fountain",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "500"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingspiritelephantsfountain"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Pirate merry-go-round (level 1)",
+        "Octopus carousel (level 1)",
+        "Spirit elephants fountain (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:the-bull",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "The Bull changed",
+      "name": "The Bull",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingzodiactaurus",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,000",
+            "after": "750",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Might Value: 1,000 → 750",
+        "Level 1, Fusion level: 560 → 440",
+        "Level 1, Build time: none → 10 min"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:the-crab",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "The Crab changed",
+      "name": "The Crab",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingzodiaccancer",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,000",
+            "after": "650",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Might Value: 1,000 → 650",
+        "Level 1, Fusion level: 600 → 380",
+        "Level 1, Build time: none → 10 min"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:the-fish",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "The Fish changed",
+      "name": "The Fish",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingzodiacpisces",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,000",
+            "after": "900",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Might Value: 1,000 → 900",
+        "Level 1, Fusion level: 590 → 520",
+        "Level 1, Build time: none → 10 min"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:the-great-twins",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "The Great twins changed",
+      "name": "The Great twins",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingzodiacgemini",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,000",
+            "after": "700",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Might Value: 1,000 → 700",
+        "Level 1, Fusion level: 550 → 400",
+        "Level 1, Build time: none → 10 min"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:the-lion",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "The Lion changed",
+      "name": "The Lion",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingzodiacleo",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,000",
+            "after": "600",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Might Value: 1,000 → 600",
+        "Level 1, Fusion level: 580 → 340",
+        "Level 1, Build time: none → 10 min"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:the-maiden",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "The Maiden changed",
+      "name": "The Maiden",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingzodiacvirgo",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,000",
+            "after": "500",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Might Value: 1,000 → 500",
+        "Level 1, Fusion level: 570 → 280",
+        "Level 1, Sale price (coins): 135,240 → 205,440",
+        "Level 1, Build time: none → 10 min"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:the-ram",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "The Ram changed",
+      "name": "The Ram",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingzodiacaries",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,000",
+            "after": "850",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Might Value: 1,000 → 850",
+        "Level 1, Fusion level: 570 → 480",
+        "Level 1, Build time: none → 10 min"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:the-scales",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "The Scales changed",
+      "name": "The Scales",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingzodiaclibra",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,000",
+            "after": "450",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Might Value: 1,000 → 450",
+        "Level 1, Fusion level: 560 → 240",
+        "Level 1, Sale price (coins): 135,240 → 205,440",
+        "Level 1, Build time: none → 10 min"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:the-scorpion",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "The Scorpion changed",
+      "name": "The Scorpion",
+      "weight": 55,
+      "isMinor": true,
+      "art": "decobuildingzodiacscorpion",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Fusion level: 495 → 580",
+        "Level 1, Build time: none → 10 min"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:the-water-bearer",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "The Water-bearer changed",
+      "name": "The Water-bearer",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingzodiacaquarius",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,000",
+            "after": "1,100",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Might Value: 1,000 → 1,100",
+        "Level 1, Fusion level: 500 → 640",
+        "Level 1, Build time: none → 10 min"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingoctopuscarouselred"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

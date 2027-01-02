@@ -1,0 +1,1166 @@
+{
+  "version": "717.01",
+  "previousVersion": "716.02",
+  "seenAt": "2024-09-18T09:11:21.000Z",
+  "builtAt": "2024-09-12",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 332,
+    "changed": 794,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New troop: Bavarian Brewer",
+    "points": [
+      {
+        "title": "Bavarian Brewer",
+        "text": "",
+        "factIds": [
+          "unit:new:bavarian-brewer"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Cask Marksmann",
+        "text": "",
+        "factIds": [
+          "unit:new:cask-marksmann"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build item with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Relic food district",
+        "text": "",
+        "factIds": [
+          "building:new:relic-food-district"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "unit:new:bavarian-brewer",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Bavarian Brewer",
+      "name": "Bavarian Brewer",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitbavarianbrewer",
+      "view": {
+        "type": "unit",
+        "text": "Oktoberfest ranged defender",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "55",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "138",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "357",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:cask-marksmann",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Cask Marksmann",
+      "name": "Cask Marksmann",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitcaskmarksmann",
+      "view": {
+        "type": "unit",
+        "text": "Oktoberfest ranged attacker",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "372",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "34",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "58",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "60",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:pretzel-guardian",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Pretzel Guardian",
+      "name": "Pretzel Guardian",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitpretzelguardian",
+      "view": {
+        "type": "unit",
+        "text": "Oktoberfest melee defender",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "41",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "368",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "147",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:stein-smasher",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Stein Smasher",
+      "name": "Stein Smasher",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitsteinsmasher",
+      "view": {
+        "type": "unit",
+        "text": "Oktoberfest melee attacker",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "390",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "49",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "18",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "63",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "Build item with new levels: Oktoberfest Market (Legendary)",
+      "name": "Build item with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "marketbuildingoctoberfestmarket",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Oktoberfest Market",
+            "lead": "+70% range unit strength when attacking",
+            "effects": [
+              "+70% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Let's trade beers and compliments between traditional dresses!",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "marketbuildingoctoberfestmarket",
+            "note": "Legendary",
+            "art": "constructionitemoctoberfestmarket"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "hunterbuildingoctoberfesthunter",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Oktoberfest Hunter",
+            "lead": "+45% strength in courtyard when attacking",
+            "effects": [
+              "+45% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Who cares if they still catch any game, these guys know how to dress traditionally.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hunterbuildingoctoberfesthunter",
+            "note": "Legendary",
+            "art": "constructionitemoctoberfesthunter"
+          },
+          {
+            "name": "Oktoberfest Guardhouse",
+            "lead": "-15% research resource costs",
+            "effects": [
+              "-15% research resource costs"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Unfortunately, the guards don't get any beer during their watch. Seems water in beermugs does satisfy them.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingoctoberfestguardhouse",
+            "note": "Legendary",
+            "art": "constructionitemoctoberfestguardhouse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Oktoberfest Hunter (Legendary)",
+        "Oktoberfest Guardhouse (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "4 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingoktoberfestfair",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Oktoberfest Fair",
+            "lead": "+150% recruitment speed",
+            "effects": [
+              "+150% recruitment speed",
+              "+4% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingoktoberfestfair"
+          },
+          {
+            "name": "Exalted Green Oktoberfest Garden",
+            "lead": "+15,000 honey production per hour",
+            "effects": [
+              "+15,000 honey production per hour",
+              "+15,000 food production per hour",
+              "+150,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "33,600"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenoktoberfestgarden"
+          },
+          {
+            "name": "Exalted Red Oktoberfest Garden",
+            "lead": "+10% to troop capacity on wall defense",
+            "effects": [
+              "+10% to troop capacity on wall defense",
+              "+40% combat strength when defending the courtyard",
+              "+60,000 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "33,600"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredoktoberfestgarden"
+          },
+          {
+            "name": "Exalted Purple Oktoberfest Garden",
+            "lead": "XP earned in battle: +100%",
+            "effects": [
+              "XP earned in battle: +100%",
+              "+100% xP earned by buildings construction",
+              "+40% market barrows capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "26,000"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleoktoberfestgarden"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Oktoberfest Fair",
+        "Exalted Green Oktoberfest Garden",
+        "Exalted Red Oktoberfest Garden",
+        "Exalted Purple Oktoberfest Garden"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-food-district",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic food district (levels 1 to 11)",
+      "name": "Relic food district",
+      "weight": 60,
+      "isMinor": false,
+      "art": "fooddistrictbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic food district",
+            "note": "Levels 1 to 11",
+            "art": "fooddistrictbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "425"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "28 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Bonus to castle's honey storage capacity",
+        "Bonus to castle's food storage capacity",
+        "Bonus to market barrows speed between your own castles and landmarks",
+        "Bonus to market barrows capacity",
+        "XP earned in battle: +…%",
+        "Bonus to XP earned by buildings construction",
+        "Alliance support troop capacity",
+        "Combat strength when attacking enemy courtyards",
+        "Troop capacity on wall defense",
+        "Bonus to wood production in a Great Empire castle",
+        "Bonus to stone production in a Great Empire castle",
+        "Bonus to iron production in castle",
+        "Bonus to wood production in an Everwinter Glacier castle",
+        "Bonus to stone production in an Everwinter Glacier castle",
+        "Bonus to coal production in castle",
+        "Bonus to wood production in a Burning Sand castle",
+        "Bonus to stone production in a Burning Sand castle",
+        "Bonus to olive oil production in castle",
+        "Bonus to wood production in a Fire Peaks castle",
+        "Bonus to stone production in a Fire Peaks castle"
+      ],
+      "hiddenLines": 8
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1127",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Battle brew",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1127"
+          },
+          {
+            "name": "Beer barrel",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique742"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Battle brew",
+        "Beer barrel"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Mead District (1 offer)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:bulk:areaspecificeffects-maximumcount",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "33 buildings changed: Area Specific Effects, Maximum Count",
+      "name": "33 buildings changed: Area Specific Effects, Maximum Count",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Exalted beehive meadow, Level 1, added +100 honey production per hour",
+        "Exalted beehive meadow, Level 1, added +1,500 castle's honey storage capacity",
+        "Exalted beehive meadow, Level 1, removed +100 honey production per hour",
+        "Exalted beehive meadow, Level 1, removed +1,500 honey storage capacity",
+        "Exalted beehive meadow, Level 1, Maximum Count: 10 → none",
+        "Exalted banquet table, Level 1, added +300 food production per hour",
+        "Exalted banquet table, Level 1, added +5,000 castle's food storage capacity",
+        "Exalted banquet table, Level 1, removed +300 food production in the castle where the equipped castellan is stationed",
+        "Exalted banquet table, Level 1, removed +5,000 food storage capacity in the castle where the equipped castellan is stationed",
+        "Exalted banquet table, Level 1, Maximum Count: 10 → none",
+        "Exalted chess garden, Level 1, added +5% market barrows speed between your own castles and landmarks",
+        "Exalted chess garden, Level 1, added +5% market barrows capacity",
+        "Exalted chess garden, Level 1, removed +5% market barrows speed between your own castles and landmarks",
+        "Exalted chess garden, Level 1, removed +5% market barrows capacity",
+        "Exalted chess garden, Level 1, Maximum Count: 10 → none",
+        "Exalted Berimond pool, Level 1, added XP earned in battle: +10%",
+        "Exalted Berimond pool, Level 1, added +10% xP earned by buildings construction",
+        "Exalted Berimond pool, Level 1, removed +10% XP earned in battle",
+        "Exalted Berimond pool, Level 1, removed +10% xP earned by buildings construction",
+        "Exalted Berimond pool, Level 1, Maximum Count: 10 → none"
+      ],
+      "hiddenLines": 86
+    },
+    {
+      "id": "buildings:bulk:maximumcount",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "1 building changed: Maximum Count",
+      "name": "1 building changed: Maximum Count",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Exalted timeless king, Level 1, Maximum Count: 10 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:bulk:requiredlegendlevel",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "258 buildings changed: Required Legend Level",
+      "name": "258 buildings changed: Required Legend Level",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Guard, Level 6, Required Legend Level: 250 → 55",
+        "Guard, Level 7, Required Legend Level: 685 → 60",
+        "Moat, Level 2, Required Legend Level: 250 → 65",
+        "Moat, Level 3, Required Legend Level: 705 → 75",
+        "Moat, Level 4, Required Legend Level: 750 → 85",
+        "Castle moat, Level 2, Required Legend Level: 250 → 65",
+        "Castle moat, Level 3, Required Legend Level: 705 → 75",
+        "Castle moat, Level 4, Required Legend Level: 750 → 85",
+        "Castle wall, Level 6, Required Legend Level: 150 → 70",
+        "Castle wall, Level 7, Required Legend Level: 675 → 80",
+        "Castle wall, Level 8, Required Legend Level: 750 → 90",
+        "Castle gate, Level 6, Required Legend Level: 150 → 55",
+        "Castle gate, Level 7, Required Legend Level: 695 → 65",
+        "Castle gate, Level 8, Required Legend Level: 750 → 75",
+        "The Keep, Level 6, Required Legend Level: 650 → 30",
+        "The Keep, Level 7, Required Legend Level: 785 → 350",
+        "Barracks, Level 14, Required Legend Level: 665 → 50",
+        "Barracks, Level 15, Required Legend Level: 665 → 50",
+        "Siege workshop, Level 4, Required Legend Level: 805 → 390",
+        "Defense workshop, Level 4, Required Legend Level: 810 → 400"
+      ],
+      "hiddenLines": 234
+    },
+    {
+      "id": "buildings:bulk:requiredlegendlevel-storeable",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "11 buildings changed: Required Legend Level, Storeable",
+      "name": "11 buildings changed: Required Legend Level, Storeable",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Relic mead district, Level 1, Required Legend Level: 660 → 45",
+        "Relic mead district, Level 1, Storeable: none → 1",
+        "Relic mead district, Level 2, Required Legend Level: 660 → 45",
+        "Relic mead district, Level 2, Storeable: none → 1",
+        "Relic mead district, Level 3, Required Legend Level: 660 → 45",
+        "Relic mead district, Level 3, Storeable: none → 1",
+        "Relic mead district, Level 4, Required Legend Level: 660 → 45",
+        "Relic mead district, Level 4, Storeable: none → 1",
+        "Relic mead district, Level 5, Required Legend Level: 660 → 45",
+        "Relic mead district, Level 5, Storeable: none → 1",
+        "Relic mead district, Level 6, Required Legend Level: 660 → 45",
+        "Relic mead district, Level 6, Storeable: none → 1",
+        "Relic mead district, Level 7, Required Legend Level: 660 → 45",
+        "Relic mead district, Level 7, Storeable: none → 1",
+        "Relic mead district, Level 8, Required Legend Level: 660 → 45",
+        "Relic mead district, Level 8, Storeable: none → 1",
+        "Relic mead district, Level 9, Required Legend Level: 660 → 45",
+        "Relic mead district, Level 9, Storeable: none → 1",
+        "Relic mead district, Level 10, Required Legend Level: 660 → 45",
+        "Relic mead district, Level 10, Storeable: none → 1"
+      ],
+      "hiddenLines": 2
+    },
+    {
+      "id": "constructionItems:changed:beef-production-boost",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Beef Production Boost changed",
+      "name": "Beef Production Boost",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: yes → no"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:beef-production-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Beef production build item changed",
+      "name": "Beef production build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitembeefproductionincrease",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: yes → no",
+        "Level 1, Is Premium: no → yes",
+        "Level 2, Is Premium: no → yes",
+        "Level 3, Is Premium: no → yes",
+        "Level 4, Is Premium: no → yes",
+        "Level 5, Is Premium: no → yes",
+        "Level 6, Is Premium: no → yes",
+        "Level 7, Is Premium: no → yes",
+        "Level 8, Is Premium: no → yes",
+        "Level 9, Is Premium: no → yes",
+        "Level 10, Is Premium: no → yes",
+        "Level 11, Is Premium: no → yes",
+        "Level 12, Is Premium: no → yes",
+        "Level 13, Is Premium: no → yes",
+        "Level 14, Is Premium: no → yes",
+        "Level 15, Is Premium: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:food-production-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Food production build item changed",
+      "name": "Food production build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemunboostedfoodproduction",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: yes → no",
+        "Level 2, Is Premium: yes → no",
+        "Level 3, Is Premium: yes → no",
+        "Level 4, Is Premium: yes → no",
+        "Level 5, Is Premium: yes → no",
+        "Level 6, Is Premium: yes → no",
+        "Level 7, Is Premium: yes → no",
+        "Level 8, Is Premium: yes → no",
+        "Level 9, Is Premium: yes → no",
+        "Level 10, Is Premium: yes → no"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:food-storage-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Food storage build item changed",
+      "name": "Food storage build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitembakerystorage",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: yes → no",
+        "Level 2, Is Premium: yes → no",
+        "Level 3, Is Premium: yes → no",
+        "Level 4, Is Premium: yes → no",
+        "Level 5, Is Premium: yes → no",
+        "Level 6, Is Premium: yes → no",
+        "Level 7, Is Premium: yes → no",
+        "Level 8, Is Premium: yes → no",
+        "Level 9, Is Premium: yes → no",
+        "Level 10, Is Premium: yes → no"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:honey-production-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Honey production build item changed",
+      "name": "Honey production build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemhoneyproduction",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: no → yes",
+        "Level 2, Is Premium: no → yes",
+        "Level 3, Is Premium: no → yes",
+        "Level 4, Is Premium: no → yes",
+        "Level 5, Is Premium: no → yes",
+        "Level 6, Is Premium: no → yes",
+        "Level 7, Is Premium: no → yes",
+        "Level 8, Is Premium: no → yes",
+        "Level 9, Is Premium: no → yes",
+        "Level 10, Is Premium: no → yes",
+        "Level 11, Is Premium: no → yes",
+        "Level 12, Is Premium: no → yes",
+        "Level 13, Is Premium: no → yes",
+        "Level 14, Is Premium: no → yes",
+        "Level 15, Is Premium: no → yes",
+        "Level 16, Is Premium: no → yes",
+        "Level 17, Is Premium: no → yes",
+        "Level 18, Is Premium: no → yes",
+        "Level 19, Is Premium: no → yes",
+        "Level 20, Is Premium: no → yes"
+      ],
+      "hiddenLines": 5
+    },
+    {
+      "id": "constructionItems:changed:honey-storage-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Honey storage build item changed",
+      "name": "Honey storage build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemhoneygarden",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: no → yes",
+        "Level 2, Is Premium: no → yes",
+        "Level 3, Is Premium: no → yes",
+        "Level 4, Is Premium: no → yes",
+        "Level 5, Is Premium: no → yes",
+        "Level 6, Is Premium: no → yes",
+        "Level 7, Is Premium: no → yes",
+        "Level 8, Is Premium: no → yes",
+        "Level 9, Is Premium: no → yes",
+        "Level 10, Is Premium: no → yes",
+        "Level 11, Is Premium: no → yes",
+        "Level 12, Is Premium: no → yes",
+        "Level 13, Is Premium: no → yes",
+        "Level 14, Is Premium: no → yes",
+        "Level 15, Is Premium: no → yes",
+        "Level 16, Is Premium: no → yes",
+        "Level 17, Is Premium: no → yes",
+        "Level 18, Is Premium: no → yes",
+        "Level 19, Is Premium: no → yes",
+        "Level 20, Is Premium: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:mead-production-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Mead production build item changed",
+      "name": "Mead production build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemmeadproduction",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: no → yes",
+        "Level 2, Is Premium: no → yes",
+        "Level 3, Is Premium: no → yes",
+        "Level 4, Is Premium: no → yes",
+        "Level 5, Is Premium: no → yes",
+        "Level 6, Is Premium: no → yes",
+        "Level 7, Is Premium: no → yes",
+        "Level 8, Is Premium: no → yes",
+        "Level 9, Is Premium: no → yes",
+        "Level 10, Is Premium: no → yes",
+        "Level 11, Is Premium: no → yes",
+        "Level 12, Is Premium: no → yes",
+        "Level 13, Is Premium: no → yes",
+        "Level 14, Is Premium: no → yes",
+        "Level 15, Is Premium: no → yes",
+        "Level 16, Is Premium: no → yes",
+        "Level 17, Is Premium: no → yes",
+        "Level 18, Is Premium: no → yes",
+        "Level 19, Is Premium: no → yes",
+        "Level 20, Is Premium: no → yes"
+      ],
+      "hiddenLines": 5
+    },
+    {
+      "id": "constructionItems:changed:mead-storage-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Mead storage build item changed",
+      "name": "Mead storage build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitembarrelworkshop",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: no → yes",
+        "Level 2, Is Premium: no → yes",
+        "Level 3, Is Premium: no → yes",
+        "Level 4, Is Premium: no → yes",
+        "Level 5, Is Premium: no → yes",
+        "Level 6, Is Premium: no → yes",
+        "Level 7, Is Premium: no → yes",
+        "Level 8, Is Premium: no → yes",
+        "Level 9, Is Premium: no → yes",
+        "Level 10, Is Premium: no → yes",
+        "Level 11, Is Premium: no → yes",
+        "Level 12, Is Premium: no → yes",
+        "Level 13, Is Premium: no → yes",
+        "Level 14, Is Premium: no → yes",
+        "Level 15, Is Premium: no → yes",
+        "Level 16, Is Premium: no → yes",
+        "Level 17, Is Premium: no → yes",
+        "Level 18, Is Premium: no → yes",
+        "Level 19, Is Premium: no → yes",
+        "Level 20, Is Premium: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItemsEffectGroups:changed:internal-entries-construction-items-effect-groups",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (construction items effect groups) changed",
+      "name": "Internal entries (construction items effect groups)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Area Limit: 1 → 4"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "researches:changed:researches",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Researches changed",
+      "name": "Researches",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 6, Required Legend Level: 20 → 5",
+        "Level 7, Required Legend Level: 40 → 10",
+        "Level 8, Required Legend Level: 65 → 15",
+        "Level 9, Required Legend Level: 90 → 20",
+        "Level 10, Required Legend Level: 120 → 25",
+        "Level 1, Required Legend Level: 150 → 1",
+        "Level 2, Required Legend Level: 200 → 5",
+        "Level 3, Required Legend Level: 250 → 10",
+        "Level 4, Required Legend Level: 300 → 15",
+        "Level 5, Required Legend Level: 350 → 20",
+        "Level 6, Required Legend Level: 400 → 25",
+        "Level 7, Required Legend Level: 450 → 30",
+        "Level 8, Required Legend Level: 500 → 35",
+        "Level 9, Required Legend Level: 550 → 40",
+        "Level 10, Required Legend Level: 600 → 45",
+        "Level 5, Required Legend Level: 5 → 1",
+        "Level 6, Required Legend Level: 25 → 5",
+        "Level 7, Required Legend Level: 45 → 10",
+        "Level 8, Required Legend Level: 70 → 15",
+        "Level 9, Required Legend Level: 95 → 20"
+      ],
+      "hiddenLines": 11
+    },
+    {
+      "id": "sceatSkills:changed:hall-of-legends-skills",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Hall of Legends skills changed",
+      "name": "Hall of Legends skills",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Required Legend Level: 650 → 30",
+        "Level 1, Sceat: 300 → 40",
+        "Level 1, Activation Time: 1,036,800 → 57,240",
+        "Level 1, Required Legend Level: 660 → 45",
+        "Level 1, Sceat: 250 → 35",
+        "Level 1, Required Legend Level: 660 → 40",
+        "Level 1, Required Legend Level: 655 → 35",
+        "Level 1, Required Legend Level: 665 → 50",
+        "Level 1, Sceat: 300 → 45",
+        "Level 1, Required Legend Level: 670 → 55",
+        "Level 1, Required Legend Level: 685 → 60",
+        "Level 1, Sceat: 350 → 50",
+        "Level 1, Required Legend Level: 695 → 65",
+        "Level 1, Required Legend Level: 675 → 70",
+        "Level 1, Required Legend Level: 705 → 75",
+        "Level 1, Required Legend Level: 710 → 80",
+        "Level 1, Sceat: 400 → 60",
+        "Level 1, Required Legend Level: 725 → 85",
+        "Level 1, Required Legend Level: 740 → 90",
+        "Level 1, Activation Time: 1,036,800 → 414,720"
+      ],
+      "hiddenLines": 112
+    },
+    {
+      "id": "sceatSkillTiers:changed:internal-entries-sceat-skill-tiers",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (sceat skill tiers) changed",
+      "name": "Internal entries (sceat skill tiers)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Required Buildings: 254 / 253 → 254",
+        "Required Buildings: 255 / 256 / 257 → none",
+        "Required Buildings: 255 / 256 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tempServerDailyTaskRewards:changed:internal-entries-temp-server-daily-task-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (temp server daily task rewards) changed",
+      "name": "Internal entries (temp server daily task rewards)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Reward ID: 2,643 → 10,928",
+        "Reward ID: 2,644 → 10,929",
+        "Reward ID: 2,645 → 10,930",
+        "Reward ID: 2,646 → 10,931",
+        "Reward ID: 2,647 → 10,932"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "eventunitunitbavarianbrewer"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

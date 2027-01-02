@@ -1,0 +1,739 @@
+{
+  "version": "424.03",
+  "previousVersion": "417.02",
+  "seenAt": "2020-08-28T11:34:33.000Z",
+  "builtAt": "2020-08-28",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 906,
+    "changed": 206,
+    "removed": 2
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Food production build item changed",
+    "points": [
+      {
+        "title": "Food production build item",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:food-production-build-item"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Relic barrel workshop",
+        "text": "",
+        "factIds": [
+          "building:new:relic-barrel-workshop"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New commander look",
+        "text": "",
+        "factIds": [
+          "look:new:commander"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "constructionItems:changed:food-production-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Food production build item changed",
+      "name": "Food production build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemunboostedfoodproduction",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Timber when disassembled",
+            "note": "Levels 1 to 20",
+            "art": "collectablecurrencycommontimber",
+            "before": "125 to 2,500",
+            "after": "250 to 5,000",
+            "trend": "better"
+          },
+          {
+            "label": "Straw when disassembled",
+            "note": "Levels 1 to 20",
+            "art": "collectablecurrencycommonstraw",
+            "before": "94 to 1,875",
+            "after": "188 to 3,750",
+            "trend": "better"
+          },
+          {
+            "label": "Nails when disassembled",
+            "note": "Levels 1 to 20",
+            "art": "collectablecurrencyrarenails",
+            "before": "63 to 1,250",
+            "after": "125 to 2,500",
+            "trend": "better"
+          },
+          {
+            "label": "Glue when disassembled",
+            "note": "Levels 1 to 20",
+            "art": "collectablecurrencyrareglue",
+            "before": "32 to 625",
+            "after": "63 to 1,250",
+            "trend": "better"
+          },
+          {
+            "label": "Cobblestone when disassembled",
+            "note": "Levels 1 to 20",
+            "art": "collectablecurrencyepiccobblestone",
+            "before": "0",
+            "after": "25 to 500",
+            "trend": "better"
+          },
+          {
+            "label": "Fabric when disassembled",
+            "note": "Levels 1 to 20",
+            "art": "collectablecurrencylegendaryfabric",
+            "before": "0",
+            "after": "1 to 20",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Timber when disassembled: 125 → 250",
+        "Level 1, Straw when disassembled: 94 → 188",
+        "Level 1, Nails when disassembled: 63 → 125",
+        "Level 1, Glue when disassembled: 32 → 63",
+        "Level 1, Cobblestone when disassembled: none → 25",
+        "Level 1, Fabric when disassembled: none → 1",
+        "Level 2, Timber when disassembled: 250 → 500",
+        "Level 2, Straw when disassembled: 188 → 375",
+        "Level 2, Nails when disassembled: 125 → 250",
+        "Level 2, Glue when disassembled: 63 → 125",
+        "Level 2, Cobblestone when disassembled: none → 50",
+        "Level 2, Fabric when disassembled: none → 2",
+        "Level 3, Timber when disassembled: 375 → 750",
+        "Level 3, Straw when disassembled: 282 → 563",
+        "Level 3, Nails when disassembled: 188 → 375",
+        "Level 3, Glue when disassembled: 94 → 188",
+        "Level 3, Cobblestone when disassembled: none → 75",
+        "Level 3, Fabric when disassembled: none → 3",
+        "Level 4, Timber when disassembled: 500 → 1,000",
+        "Level 4, Straw when disassembled: 375 → 750"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "4 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "constructionitemmeadproduction",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Mead production build item",
+            "lead": "+675 mead production bonus",
+            "effects": [
+              "+675 mead production bonus"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 25"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 25,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 1 to 25",
+            "art": "constructionitemmeadproduction"
+          },
+          {
+            "name": "Relic mead production build item",
+            "lead": "+7,000 mead production per hour",
+            "effects": [
+              "+7,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 20"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 20,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 1 to 20",
+            "art": "constructionitemunboostedmeadproduction"
+          },
+          {
+            "name": "Honey production build item",
+            "lead": "+3,000 honey production per hour",
+            "effects": [
+              "+3,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 20"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 20,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 1 to 25",
+            "art": "constructionitemunboostedhoneyproduction"
+          },
+          {
+            "name": "Pirates' market",
+            "lead": "+200 public order",
+            "effects": [
+              "+200 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Black market goods from all seventeen seas are sold here.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "marketbuildingpiratemarket",
+            "note": "Unique",
+            "art": "constructionitempiratemarket"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Mead production build item (levels 1 to 25)",
+        "Relic mead production build item (levels 1 to 20)",
+        "Honey production build item (levels 1 to 25)",
+        "Pirates' market (Unique)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "3 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingscorpiopark",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Scorpio's park",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "700"
+              },
+              {
+                "label": "Fusion level",
+                "value": "230"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingscorpiopark"
+          },
+          {
+            "name": "Scorpio's nature",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "700"
+              },
+              {
+                "label": "Fusion level",
+                "value": "280"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingscorpionature"
+          },
+          {
+            "name": "Goddess of nature",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "180"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinggoddessofnature"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Scorpio's park",
+        "Scorpio's nature",
+        "Goddess of nature"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-barrel-workshop",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic barrel workshop (levels 1 to 6)",
+      "name": "Relic barrel workshop",
+      "weight": 60,
+      "isMinor": false,
+      "art": "barrelworkshopbuildinglevel2",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic barrel workshop",
+            "note": "Levels 1 to 6",
+            "art": "barrelworkshopbuildinglevel2",
+            "lead": "+160 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "160"
+              },
+              {
+                "label": "Might",
+                "value": "75"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-honey-gardens",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic honey gardens (levels 1 to 6)",
+      "name": "Relic honey gardens",
+      "weight": 60,
+      "isMinor": false,
+      "art": "honeygardensbuildinglevel2",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic honey gardens",
+            "note": "Levels 1 to 6",
+            "art": "honeygardensbuildinglevel2",
+            "lead": "+160 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "160"
+              },
+              {
+                "label": "Might",
+                "value": "75"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-mead-distillery",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic mead distillery (levels 1 to 8)",
+      "name": "Relic mead distillery",
+      "weight": 60,
+      "isMinor": false,
+      "art": "meaddistillerybuildinglevel2",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic mead distillery",
+            "note": "Levels 1 to 8",
+            "art": "meaddistillerybuildinglevel2",
+            "lead": "+164 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "164"
+              },
+              {
+                "label": "Might",
+                "value": "75"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:shop-offer",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Shop offer changed",
+      "name": "Shop offer",
+      "weight": 60,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Silver pieces: 200 → 100",
+        "Silver pieces: 350 → 175",
+        "Stock: 5 → 35",
+        "Stock: 5 → 25"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "5 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Mead production in the castle where the equipped castellan is stationed",
+        "Mead production per hour",
+        "Honey production bonus",
+        "Honey production per hour",
+        "Honey production increase in all castles"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Star compass",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique839",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Star compass",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique839"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "6 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Horsetail standard (2 offers)",
+        "Shop offer (109 offers)",
+        "King's banner (1 offer)",
+        "The dignity of Berimond (1 offer)",
+        "Royal Khan chest (1 offer)",
+        "Chest of the Shogun (1 offer)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "achievements:changed:achievements",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Achievements changed",
+      "name": "Achievements",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Number Of Achievements In Series: 32 → 44",
+        "Achievement Points: 28,000 → 27,950"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "crestsymbols:changed:internal-entries-crestsymbols",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (crestsymbols) changed",
+      "name": "Internal entries (crestsymbols)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Effect Value: 4 → none",
+        "Effect Type: fameAttackBoost → none",
+        "Effect Value: 2 → none",
+        "Effect Type: woodBoost → none",
+        "Effect Type: stoneBoost → none",
+        "Effect Type: foodBoost → none",
+        "Effect Value: 10 → none",
+        "Effect Type: magicFindBoost → none",
+        "Effect Value: 7 → none",
+        "Effect Value: 5 → none",
+        "Effect Value: 20 → none",
+        "Effect Value: 8 → none",
+        "Effect Value: 30 → none",
+        "Effect Value: 13 → none",
+        "Effect Value: 15 → none",
+        "Effect Value: 11 → none",
+        "Effect Value: 50 → none",
+        "Effect Value: 17 → none",
+        "Effect Value: 75 → none",
+        "Effect Value: 25 → none"
+      ],
+      "hiddenLines": 2
+    },
+    {
+      "id": "packages:changed:case-of-samurai-tokens",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Case of samurai tokens changed",
+      "name": "Case of samurai tokens",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Stock: 11 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:khan-chest",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Khan chest changed",
+      "name": "Khan chest",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Stock: 11 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "sceatSkillTiers:changed:internal-entries-sceat-skill-tiers",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (sceat skill tiers) changed",
+      "name": "Internal entries (sceat skill tiers)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Required Buildings: 1,938 / 1,940 → 1,938"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItemsEffectGroups:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 internal entries (construction items effect groups) removed",
+      "name": "2 internal entries (construction items effect groups) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "constructionitemunboostedfoodproduction"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

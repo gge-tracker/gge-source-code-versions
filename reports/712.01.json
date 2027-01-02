@@ -1,0 +1,748 @@
+{
+  "version": "712.01",
+  "previousVersion": "711.02",
+  "seenAt": "2024-07-18T12:37:03.000Z",
+  "builtAt": "2024-07-16",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 89,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Flamebreath Berserker changed",
+    "points": [
+      {
+        "title": "Flamebreath Berserker",
+        "text": "",
+        "factIds": [
+          "units:changed:flamebreath-berserker"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Glasswing Archer",
+        "text": "",
+        "factIds": [
+          "units:changed:glasswing-archer"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "units:changed:flamebreath-berserker",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Flamebreath Berserker changed",
+      "name": "Flamebreath Berserker",
+      "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitflamebreathberserker",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Dragon scale armor",
+            "note": "Level 0",
+            "art": "collectablecurrencydragonscalearmor",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Dragon scale armor",
+            "note": "Level 1",
+            "art": "collectablecurrencydragonscalearmor",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Dragon scale armor",
+            "note": "Level 2",
+            "art": "collectablecurrencydragonscalearmor",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Dragon scale armor",
+            "note": "Level 3",
+            "art": "collectablecurrencydragonscalearmor",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Dragon scale armor",
+            "note": "Level 4",
+            "art": "collectablecurrencydragonscalearmor",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Dragon scale armor",
+            "note": "Level 5",
+            "art": "collectablecurrencydragonscalearmor",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Dragon scale armor",
+            "note": "Level 6",
+            "art": "collectablecurrencydragonscalearmor",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Dragon scale armor",
+            "note": "Level 7",
+            "art": "collectablecurrencydragonscalearmor",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Dragon scale armor",
+            "note": "Level 8",
+            "art": "collectablecurrencydragonscalearmor",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Dragon scale armor",
+            "note": "Level 9",
+            "art": "collectablecurrencydragonscalearmor",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Dragon scale armor",
+            "note": "Level 10",
+            "art": "collectablecurrencydragonscalearmor",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 0, Dragon scale armor: 2 → none",
+        "Level 0, Twin flame axes: none → 2",
+        "Level 1, Dragon scale armor: 2 → none",
+        "Level 1, Twin flame axes: none → 2",
+        "Level 2, Dragon scale armor: 2 → none",
+        "Level 2, Twin flame axes: none → 2",
+        "Level 3, Dragon scale armor: 2 → none",
+        "Level 3, Twin flame axes: none → 2",
+        "Level 4, Dragon scale armor: 2 → none",
+        "Level 4, Twin flame axes: none → 2",
+        "Level 5, Dragon scale armor: 2 → none",
+        "Level 5, Twin flame axes: none → 2",
+        "Level 6, Dragon scale armor: 2 → none",
+        "Level 6, Twin flame axes: none → 2",
+        "Level 7, Dragon scale armor: 2 → none",
+        "Level 7, Twin flame axes: none → 2",
+        "Level 8, Dragon scale armor: 2 → none",
+        "Level 8, Twin flame axes: none → 2",
+        "Level 9, Dragon scale armor: 2 → none",
+        "Level 9, Twin flame axes: none → 2"
+      ],
+      "hiddenLines": 2
+    },
+    {
+      "id": "units:changed:glasswing-archer",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Glasswing Archer changed",
+      "name": "Glasswing Archer",
+      "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitglasswingarcher",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Recruitment time",
+            "note": "Level 0",
+            "art": null,
+            "before": "19 min 44 s",
+            "after": "18 min 25 s",
+            "trend": "better"
+          },
+          {
+            "label": "Dragon scale arrows",
+            "note": "Level 0",
+            "art": "collectablecurrencydragonscalearrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 1",
+            "art": null,
+            "before": "20 min 50 s",
+            "after": "19 min 30 s",
+            "trend": "better"
+          },
+          {
+            "label": "Dragon scale arrows",
+            "note": "Level 1",
+            "art": "collectablecurrencydragonscalearrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 2",
+            "art": null,
+            "before": "21 min 57 s",
+            "after": "20 min 37 s",
+            "trend": "better"
+          },
+          {
+            "label": "Dragon scale arrows",
+            "note": "Level 2",
+            "art": "collectablecurrencydragonscalearrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 3",
+            "art": null,
+            "before": "23 min 6 s",
+            "after": "21 min 44 s",
+            "trend": "better"
+          },
+          {
+            "label": "Dragon scale arrows",
+            "note": "Level 3",
+            "art": "collectablecurrencydragonscalearrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 4",
+            "art": null,
+            "before": "24 min 16 s",
+            "after": "22 min 54 s",
+            "trend": "better"
+          },
+          {
+            "label": "Dragon scale arrows",
+            "note": "Level 4",
+            "art": "collectablecurrencydragonscalearrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 5",
+            "art": null,
+            "before": "25 min 28 s",
+            "after": "24 min 4 s",
+            "trend": "better"
+          },
+          {
+            "label": "Dragon scale arrows",
+            "note": "Level 5",
+            "art": "collectablecurrencydragonscalearrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 6",
+            "art": null,
+            "before": "26 min 41 s",
+            "after": "25 min 17 s",
+            "trend": "better"
+          },
+          {
+            "label": "Dragon scale arrows",
+            "note": "Level 6",
+            "art": "collectablecurrencydragonscalearrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 7",
+            "art": null,
+            "before": "27 min 56 s",
+            "after": "26 min 31 s",
+            "trend": "better"
+          },
+          {
+            "label": "Dragon scale arrows",
+            "note": "Level 7",
+            "art": "collectablecurrencydragonscalearrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 8",
+            "art": null,
+            "before": "29 min 13 s",
+            "after": "27 min 47 s",
+            "trend": "better"
+          },
+          {
+            "label": "Dragon scale arrows",
+            "note": "Level 8",
+            "art": "collectablecurrencydragonscalearrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 9",
+            "art": null,
+            "before": "30 min 31 s",
+            "after": "29 min 4 s",
+            "trend": "better"
+          },
+          {
+            "label": "Dragon scale arrows",
+            "note": "Level 9",
+            "art": "collectablecurrencydragonscalearrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 10",
+            "art": null,
+            "before": "31 min 52 s",
+            "after": "30 min 24 s",
+            "trend": "better"
+          },
+          {
+            "label": "Dragon scale arrows",
+            "note": "Level 10",
+            "art": "collectablecurrencydragonscalearrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 0, Recruitment time: 19 min 44 s → 18 min 25 s",
+        "Level 0, Dragon scale arrows: 2 → none",
+        "Level 0, Dragon glass arrows: none → 2",
+        "Level 1, Recruitment time: 20 min 50 s → 19 min 30 s",
+        "Level 1, Dragon scale arrows: 2 → none",
+        "Level 1, Dragon glass arrows: none → 2",
+        "Level 2, Recruitment time: 21 min 57 s → 20 min 37 s",
+        "Level 2, Dragon scale arrows: 2 → none",
+        "Level 2, Dragon glass arrows: none → 2",
+        "Level 3, Recruitment time: 23 min 6 s → 21 min 44 s",
+        "Level 3, Dragon scale arrows: 2 → none",
+        "Level 3, Dragon glass arrows: none → 2",
+        "Level 4, Recruitment time: 24 min 16 s → 22 min 54 s",
+        "Level 4, Dragon scale arrows: 2 → none",
+        "Level 4, Dragon glass arrows: none → 2",
+        "Level 5, Recruitment time: 25 min 28 s → 24 min 4 s",
+        "Level 5, Dragon scale arrows: 2 → none",
+        "Level 5, Dragon glass arrows: none → 2",
+        "Level 6, Recruitment time: 26 min 41 s → 25 min 17 s",
+        "Level 6, Dragon scale arrows: 2 → none"
+      ],
+      "hiddenLines": 13
+    },
+    {
+      "id": "units:changed:scalebound-guardian",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Scalebound Guardian changed",
+      "name": "Scalebound Guardian",
+      "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitscaleboundguardian",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Twin flame axes",
+            "note": "Level 0",
+            "art": "collectablecurrencytwinflameaxes",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Twin flame axes",
+            "note": "Level 1",
+            "art": "collectablecurrencytwinflameaxes",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Twin flame axes",
+            "note": "Level 2",
+            "art": "collectablecurrencytwinflameaxes",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Twin flame axes",
+            "note": "Level 3",
+            "art": "collectablecurrencytwinflameaxes",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Twin flame axes",
+            "note": "Level 4",
+            "art": "collectablecurrencytwinflameaxes",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Twin flame axes",
+            "note": "Level 5",
+            "art": "collectablecurrencytwinflameaxes",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Twin flame axes",
+            "note": "Level 6",
+            "art": "collectablecurrencytwinflameaxes",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Twin flame axes",
+            "note": "Level 7",
+            "art": "collectablecurrencytwinflameaxes",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Twin flame axes",
+            "note": "Level 8",
+            "art": "collectablecurrencytwinflameaxes",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Twin flame axes",
+            "note": "Level 9",
+            "art": "collectablecurrencytwinflameaxes",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Twin flame axes",
+            "note": "Level 10",
+            "art": "collectablecurrencytwinflameaxes",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 0, Twin flame axes: 2 → none",
+        "Level 0, Dragon scale armor: none → 2",
+        "Level 1, Twin flame axes: 2 → none",
+        "Level 1, Dragon scale armor: none → 2",
+        "Level 2, Twin flame axes: 2 → none",
+        "Level 2, Dragon scale armor: none → 2",
+        "Level 3, Twin flame axes: 2 → none",
+        "Level 3, Dragon scale armor: none → 2",
+        "Level 4, Twin flame axes: 2 → none",
+        "Level 4, Dragon scale armor: none → 2",
+        "Level 5, Twin flame axes: 2 → none",
+        "Level 5, Dragon scale armor: none → 2",
+        "Level 6, Twin flame axes: 2 → none",
+        "Level 6, Dragon scale armor: none → 2",
+        "Level 7, Twin flame axes: 2 → none",
+        "Level 7, Dragon scale armor: none → 2",
+        "Level 8, Twin flame axes: 2 → none",
+        "Level 8, Dragon scale armor: none → 2",
+        "Level 9, Twin flame axes: 2 → none",
+        "Level 9, Dragon scale armor: none → 2"
+      ],
+      "hiddenLines": 2
+    },
+    {
+      "id": "units:changed:scaleshard-marksman",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Scaleshard Marksman changed",
+      "name": "Scaleshard Marksman",
+      "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitscaleshardmarksman",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Recruitment time",
+            "note": "Level 0",
+            "art": null,
+            "before": "18 min 25 s",
+            "after": "19 min 44 s",
+            "trend": "worse"
+          },
+          {
+            "label": "Dragon glass arrows",
+            "note": "Level 0",
+            "art": "collectablecurrencydragonglassarrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 1",
+            "art": null,
+            "before": "19 min 30 s",
+            "after": "20 min 50 s",
+            "trend": "worse"
+          },
+          {
+            "label": "Dragon glass arrows",
+            "note": "Level 1",
+            "art": "collectablecurrencydragonglassarrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 2",
+            "art": null,
+            "before": "20 min 37 s",
+            "after": "21 min 57 s",
+            "trend": "worse"
+          },
+          {
+            "label": "Dragon glass arrows",
+            "note": "Level 2",
+            "art": "collectablecurrencydragonglassarrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 3",
+            "art": null,
+            "before": "21 min 44 s",
+            "after": "23 min 6 s",
+            "trend": "worse"
+          },
+          {
+            "label": "Dragon glass arrows",
+            "note": "Level 3",
+            "art": "collectablecurrencydragonglassarrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 4",
+            "art": null,
+            "before": "22 min 54 s",
+            "after": "24 min 16 s",
+            "trend": "worse"
+          },
+          {
+            "label": "Dragon glass arrows",
+            "note": "Level 4",
+            "art": "collectablecurrencydragonglassarrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 5",
+            "art": null,
+            "before": "24 min 4 s",
+            "after": "25 min 28 s",
+            "trend": "worse"
+          },
+          {
+            "label": "Dragon glass arrows",
+            "note": "Level 5",
+            "art": "collectablecurrencydragonglassarrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 6",
+            "art": null,
+            "before": "25 min 17 s",
+            "after": "26 min 41 s",
+            "trend": "worse"
+          },
+          {
+            "label": "Dragon glass arrows",
+            "note": "Level 6",
+            "art": "collectablecurrencydragonglassarrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 7",
+            "art": null,
+            "before": "26 min 31 s",
+            "after": "27 min 56 s",
+            "trend": "worse"
+          },
+          {
+            "label": "Dragon glass arrows",
+            "note": "Level 7",
+            "art": "collectablecurrencydragonglassarrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 8",
+            "art": null,
+            "before": "27 min 47 s",
+            "after": "29 min 13 s",
+            "trend": "worse"
+          },
+          {
+            "label": "Dragon glass arrows",
+            "note": "Level 8",
+            "art": "collectablecurrencydragonglassarrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 9",
+            "art": null,
+            "before": "29 min 4 s",
+            "after": "30 min 31 s",
+            "trend": "worse"
+          },
+          {
+            "label": "Dragon glass arrows",
+            "note": "Level 9",
+            "art": "collectablecurrencydragonglassarrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Recruitment time",
+            "note": "Level 10",
+            "art": null,
+            "before": "30 min 24 s",
+            "after": "31 min 52 s",
+            "trend": "worse"
+          },
+          {
+            "label": "Dragon glass arrows",
+            "note": "Level 10",
+            "art": "collectablecurrencydragonglassarrows",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 0, Recruitment time: 18 min 25 s → 19 min 44 s",
+        "Level 0, Dragon glass arrows: 2 → none",
+        "Level 0, Dragon scale arrows: none → 2",
+        "Level 1, Recruitment time: 19 min 30 s → 20 min 50 s",
+        "Level 1, Dragon glass arrows: 2 → none",
+        "Level 1, Dragon scale arrows: none → 2",
+        "Level 2, Recruitment time: 20 min 37 s → 21 min 57 s",
+        "Level 2, Dragon glass arrows: 2 → none",
+        "Level 2, Dragon scale arrows: none → 2",
+        "Level 3, Recruitment time: 21 min 44 s → 23 min 6 s",
+        "Level 3, Dragon glass arrows: 2 → none",
+        "Level 3, Dragon scale arrows: none → 2",
+        "Level 4, Recruitment time: 22 min 54 s → 24 min 16 s",
+        "Level 4, Dragon glass arrows: 2 → none",
+        "Level 4, Dragon scale arrows: none → 2",
+        "Level 5, Recruitment time: 24 min 4 s → 25 min 28 s",
+        "Level 5, Dragon glass arrows: 2 → none",
+        "Level 5, Dragon scale arrows: none → 2",
+        "Level 6, Recruitment time: 25 min 17 s → 26 min 41 s",
+        "Level 6, Dragon glass arrows: 2 → none"
+      ],
+      "hiddenLines": 13
+    },
+    {
+      "id": "buildings:changed:storehouse",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Storehouse changed",
+      "name": "Storehouse",
+      "weight": 20,
+      "isMinor": true,
+      "art": "storehousebuildinglevel9",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 9, Aquamarine Storage: 250,000 → 900,000"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "barracksunitflamebreathberserker"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

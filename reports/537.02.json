@@ -1,0 +1,99 @@
+{
+  "version": "537.02",
+  "previousVersion": "537.01",
+  "seenAt": "2022-02-17T14:37:50.000Z",
+  "builtAt": "2022-01-20",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 442,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 2 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "eventAutoScalingCamps:changed:internal-entries-event-auto-scaling-camps",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (event auto scaling camps) changed",
+      "name": "Internal entries (event auto scaling camps)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Troop Capacity: 424 → 420",
+        "Max Troop Capacity: 420 → 440",
+        "Max Troop Capacity: 440 → 460",
+        "Max Troop Capacity: 460 → 480",
+        "Max Troop Capacity: 480 → 500",
+        "Max Troop Capacity: 500 → 520",
+        "Max Troop Capacity: 520 → 540",
+        "Max Troop Capacity: 540 → 560",
+        "Max Troop Capacity: 560 → 580",
+        "Max Troop Capacity: 580 → 600",
+        "Max Troop Capacity: 600 → 620",
+        "Max Troop Capacity: 620 → 640",
+        "Max Troop Capacity: 640 → 660",
+        "Max Troop Capacity: 660 → 680",
+        "Max Troop Capacity: 680 → 700",
+        "Max Troop Capacity: 700 → 720",
+        "Max Troop Capacity: 720 → 740",
+        "Max Troop Capacity: 740 → 760",
+        "Max Troop Capacity: 760 → 780",
+        "Max Troop Capacity: 780 → 800"
+      ],
+      "hiddenLines": 284
+    },
+    {
+      "id": "eventAutoScalingLordEffects:changed:internal-entries-event-auto-scaling-lord-effects",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (event auto scaling lord effects) changed",
+      "name": "Internal entries (event auto scaling lord effects)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Value: 13 → 14",
+        "Max Value: 9 → 10",
+        "Min Value: 0 → 1",
+        "Max Value: 0 → 1",
+        "Max Value: 0 → 2",
+        "Min Value: 14 → 15",
+        "Max Value: 15 → 17",
+        "Min Value: 10 → 11",
+        "Max Value: 10 → 12",
+        "Min Value: 18 → 19",
+        "Max Value: 20 → 22",
+        "Min Value: 0 → 2",
+        "Min Value: 0 → 3",
+        "Max Value: 0 → 4",
+        "Min Value: 16 → 18",
+        "Max Value: 17 → 20",
+        "Min Value: 11 → 13",
+        "Max Value: 11 → 14",
+        "Min Value: 22 → 25",
+        "Max Value: 24 → 28"
+      ],
+      "hiddenLines": 157
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

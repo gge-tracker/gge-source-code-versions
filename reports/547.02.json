@@ -1,0 +1,497 @@
+{
+  "version": "547.02",
+  "previousVersion": "543.02",
+  "seenAt": "2022-03-08T10:16:16.000Z",
+  "builtAt": "2022-03-02",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 1940,
+    "changed": 12,
+    "removed": 33
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New version of a troop: Direwolf",
+    "points": [
+      {
+        "title": "Direwolf",
+        "text": "",
+        "factIds": [
+          "unit:new:direwolf"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Lancer",
+        "text": "",
+        "factIds": [
+          "unit:new:lancer"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "unit:new:direwolf",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Direwolf",
+      "name": "Direwolf",
+      "weight": 70,
+      "isMinor": false,
+      "art": "eventunitunitelitetinoswolves",
+      "view": {
+        "type": "unit",
+        "text": "Extremely fast attack unit",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "97",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "40",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "4",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "100"
+          },
+          {
+            "label": "Might",
+            "value": "2"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:lancer",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Lancer (levels 1 to 10)",
+      "name": "Lancer",
+      "weight": 70,
+      "isMinor": false,
+      "art": "eventunitunitpikeman",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in defense. Ideal against melee attackers.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "19",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "192",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "46",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "16",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "25"
+          },
+          {
+            "label": "Might",
+            "value": "6"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:spear-thrower",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Spear thrower (levels 1 to 10)",
+      "name": "Spear thrower",
+      "weight": 70,
+      "isMinor": false,
+      "art": "eventunitunitspearthrower",
+      "view": {
+        "type": "unit",
+        "text": "Powerful in defense. Ideal against ranged attackers.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "20",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "47",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "181",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "15",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "25"
+          },
+          {
+            "label": "Might",
+            "value": "6"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "6 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingholyturtle",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Holy nomad hero turtle",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingholyturtle"
+          },
+          {
+            "name": "Horsetail banner",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "105"
+              },
+              {
+                "label": "Size",
+                "value": "3 × 3"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinghorsetailflag"
+          },
+          {
+            "name": "Nomad totem",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "330"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingtortoisetotem"
+          },
+          {
+            "name": "Terracotta soldiers",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingterracottasoldiers"
+          },
+          {
+            "name": "Saga of the Terror Bird",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingsagaterrorbird"
+          },
+          {
+            "name": "The warrior eagle",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingkhanshrine"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Holy nomad hero turtle (level 1)",
+        "Horsetail banner (level 1)",
+        "Nomad totem (level 1)",
+        "Terracotta soldiers (level 1)",
+        "Saga of the Terror Bird (level 1)",
+        "The warrior eagle (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Nomad EDS Shop (2022) - Khan Tablets (72 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:bodkin-arrowheads",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Bodkin arrowheads (levels 1 to 10)",
+      "name": "Bodkin arrowheads",
+      "weight": 45,
+      "isMinor": false,
+      "art": "elitetoolunitbodkinhead",
+      "view": {
+        "type": "unit",
+        "text": "Increases the defense of ranged soldiers",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged defense bonus",
+            "value": "68%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:lime-powder-bomb",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Lime powder bomb (levels 1 to 10)",
+      "name": "Lime powder bomb",
+      "weight": 45,
+      "isMinor": false,
+      "art": "elitetoolunitchalkbomb",
+      "view": {
+        "type": "unit",
+        "text": "Increases the combat strength of melee defenders",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee defense bonus",
+            "value": "45%",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:totems-of-the-ancestors",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Totems of the ancestors changed",
+      "name": "Totems of the ancestors",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingvikingtotems",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Fusion level: 730 → 670"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "eventAutoScalingCamps:changed:internal-entries-event-auto-scaling-camps",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (event auto scaling camps) changed",
+      "name": "Internal entries (event auto scaling camps)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Save Setting: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "29 event point reward lists removed",
+      "name": "29 event point reward lists removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Nomad Invasion point rewards, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "4 event level brackets removed",
+      "name": "4 event level brackets removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "eventunitunitelitetinoswolves"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,43 @@
+{
+  "version": "347.06",
+  "previousVersion": "347.05",
+  "seenAt": "2019-07-12T08:13:52.000Z",
+  "builtAt": "2019-07-02",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 9,
+    "changed": 0,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 1 small technical change",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (9 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,349 @@
+{
+  "version": "650.01",
+  "previousVersion": "646.02",
+  "seenAt": "2023-10-19T08:38:50.000Z",
+  "builtAt": "2023-10-17",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 9,
+    "changed": 6,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "8 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "8 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "barracksbuildingelvenbarrack",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tree village barracks",
+            "lead": "+350 unit limit on the wall",
+            "effects": [
+              "+350 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Molded by the old tree, only the strongest warriors emerge from these barracks.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingelvenbarrack",
+            "note": "Legendary",
+            "art": "constructionitemelvenbarrack"
+          },
+          {
+            "name": "Old tree estate",
+            "lead": "+800 to troop capacity in courtyard defense",
+            "effects": [
+              "+800 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The old tree estate offers shelter for humans and animals alike.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingelvenestate",
+            "note": "Legendary",
+            "art": "constructionitemelvenestate"
+          },
+          {
+            "name": "The Broken Egg tavern",
+            "lead": "+800 to troop capacity in courtyard defense",
+            "effects": [
+              "+800 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Put a spring in your step and unwind in the Great Empire's most eggselent tavern.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildingeasterntavern",
+            "note": "Legendary",
+            "art": "constructionitemeasterntavern"
+          },
+          {
+            "name": "Old tree keep",
+            "lead": "+750 to troop capacity for final assault",
+            "effects": [
+              "+750 to troop capacity for final assault"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "This tree offers a strong foundation for the keep to stand for centuries to come.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingelvenkeep",
+            "note": "Legendary",
+            "art": "constructionitemelvenkeep"
+          },
+          {
+            "name": "Jungle hall of legends",
+            "lead": "+750 to troop capacity for final assault",
+            "effects": [
+              "+750 to troop capacity for final assault"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "What forgotten wisdoms may await in this hidden temple...",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendtemplebuildingtropicalsummerbananalegendtemple",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerbananalegendtemple"
+          },
+          {
+            "name": "Spider storage",
+            "lead": "+750 to troop capacity for final assault",
+            "effects": [
+              "+750 to troop capacity for final assault"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "For reasons unknown, people are using the storage less frequently since the spiders started to help out.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingspiderstorage",
+            "note": "Legendary",
+            "art": "constructionitemspiderstorage"
+          },
+          {
+            "name": "Wintertide siege workshop",
+            "lead": "+350 unit limit on the wall",
+            "effects": [
+              "+350 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "It's often said that the best ways to keep your hands warm during the a winter is to keep them busy building siege tools!",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingxmasworkshop",
+            "note": "Legendary",
+            "art": "constructionitemxmasworkshop"
+          },
+          {
+            "name": "Tree village marketplace",
+            "lead": "+350 unit limit on the wall",
+            "effects": [
+              "+350 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The people of the enchanted woods live and trade among the trees.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "marketbuildingtreevillagemarket",
+            "note": "Legendary",
+            "art": "constructionitemtreevillagemarket"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Tree village barracks (Legendary)",
+        "Old tree estate (Legendary)",
+        "The Broken Egg tavern (Legendary)",
+        "Old tree keep (Legendary)",
+        "Jungle hall of legends (Legendary)",
+        "Spider storage (Legendary)",
+        "Wintertide siege workshop (Legendary)",
+        "Tree village marketplace (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:barracks",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Barracks changed",
+      "name": "Barracks",
+      "weight": 20,
+      "isMinor": true,
+      "art": "barracksbuildinglevel4",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Units per queue slot: 20 → 80",
+        "Level 2, Units per queue slot: 28 → 80",
+        "Level 3, Units per queue slot: 40 → 80",
+        "Level 4, Units per queue slot: 60 → 80"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "quests:changed:quests",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Quests changed",
+      "name": "Quests",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Hidden Cross Play Server: none → 1"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "barracksbuildingelvenbarrack"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

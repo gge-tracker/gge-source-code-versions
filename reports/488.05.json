@@ -1,0 +1,62 @@
+{
+  "version": "488.05",
+  "previousVersion": "488.03",
+  "seenAt": "2021-07-01T11:07:19.000Z",
+  "builtAt": "2021-07-01",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 1395,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 2 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "primeDays:changed:internal-entries-prime-days",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (prime days) changed",
+      "name": "Internal entries (prime days)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Maximum level: 870 → 1,020",
+        "Minimum level: 870 → 1,020"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "sceatSkillTiers:changed:internal-entries-sceat-skill-tiers",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (sceat skill tiers) changed",
+      "name": "Internal entries (sceat skill tiers)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Required Buildings: 255 / 256 / 258 → 255 / 256"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

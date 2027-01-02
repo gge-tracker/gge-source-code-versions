@@ -1,0 +1,561 @@
+{
+  "version": "722.01",
+  "previousVersion": "721.03",
+  "seenAt": "2024-11-27T10:03:13.000Z",
+  "builtAt": "2024-11-25",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 14,
+    "changed": 74,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New troop: Christmas Archer",
+    "points": [
+      {
+        "title": "Christmas Archer",
+        "text": "",
+        "factIds": [
+          "unit:new:christmas-archer"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Christmas Guardian",
+        "text": "",
+        "factIds": [
+          "unit:new:christmas-guardian"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "unit:new:christmas-archer",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Christmas Archer",
+      "name": "Christmas Archer",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitchristmasarcher",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged attacker",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "372",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "34",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "58",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "60",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:christmas-guardian",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Christmas Guardian",
+      "name": "Christmas Guardian",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitchristmasguardian",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee defender",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "41",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "368",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "147",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:christmas-huntress",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Christmas Huntress",
+      "name": "Christmas Huntress",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitchristmashuntress",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged defender",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "55",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "138",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "357",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:christmas-warrior",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Christmas Warrior",
+      "name": "Christmas Warrior",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitchristmaswarrior",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee attacker",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "390",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "49",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "18",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "63",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "3 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "workshopbuildingxmasworkshop",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Wintertide siege workshop",
+            "lead": "+70% range unit strength when attacking",
+            "effects": [
+              "+70% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "It's often said that the best ways to keep your hands warm during the a winter is to keep them busy building siege tools!",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingxmasworkshop",
+            "note": "Legendary",
+            "art": "constructionitemxmasworkshop"
+          },
+          {
+            "name": "Wintertide defense workshop",
+            "lead": "+85% strength in courtyard when attacking",
+            "effects": [
+              "+85% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The need for a strong defense never hibernates, as not even the cold winter will cool the ambitions of your enemies.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingxmasdefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitemxmasdefensiveworkshop"
+          },
+          {
+            "name": "Wintertide Bakery",
+            "lead": "-20% research resource costs",
+            "effects": [
+              "-20% research resource costs"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "In the bakery, preparations for the holidays are in full swing. A scent of gingerbread and cinnamon lures hungry soldiers in from all over the castle.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingxmasbakery",
+            "note": "Legendary",
+            "art": "constructionitemxmasbakery"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Wintertide siege workshop (Legendary)",
+        "Wintertide defense workshop (Legendary)",
+        "Wintertide Bakery (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "3 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreenchristmasfountain",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Green Christmas Fountain",
+            "lead": "+7,500 honey production per hour",
+            "effects": [
+              "+7,500 honey production per hour",
+              "+7,500 food production per hour",
+              "+75,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenchristmasfountain"
+          },
+          {
+            "name": "Exalted Red Christmas Fountain",
+            "lead": "+14% to troop capacity on wall defense",
+            "effects": [
+              "+14% to troop capacity on wall defense",
+              "+12% combat strength when defending the courtyard",
+              "+40,000 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredchristmasfountain"
+          },
+          {
+            "name": "Exalted Purple Christmas Fountain",
+            "lead": "XP earned in battle: +50%",
+            "effects": [
+              "XP earned in battle: +50%",
+              "+50% xP earned by buildings construction",
+              "+20% market barrows capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "13,000"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplechristmasfountain"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Green Christmas Fountain",
+        "Exalted Red Christmas Fountain",
+        "Exalted Purple Christmas Fountain"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique751",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Nutcracker's snow globe",
+            "lead": "+6 additional wave(s)",
+            "effects": [
+              "+6 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique751"
+          },
+          {
+            "name": "Giftwrapped Garrison",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Nutcracker's snow globe",
+        "Giftwrapped Garrison"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "eventunitunitchristmasarcher"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

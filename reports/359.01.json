@@ -1,0 +1,62 @@
+{
+  "version": "359.01",
+  "previousVersion": "355.09",
+  "seenAt": "2019-09-05T11:14:54.000Z",
+  "builtAt": "2019-08-28",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1,
+    "changed": 0,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Web Shop",
+    "points": [
+      {
+        "title": "Web Shop",
+        "text": "",
+        "factIds": [
+          "event:new:114"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:114",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Web Shop",
+      "name": "Web Shop",
+      "weight": 100,
+      "isMinor": false,
+      "art": "btnwebshophub",
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "2"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "btnwebshophub"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

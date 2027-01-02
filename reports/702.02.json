@@ -1,0 +1,1064 @@
+{
+  "version": "702.02",
+  "previousVersion": "701.02",
+  "seenAt": "2024-03-20T08:54:31.000Z",
+  "builtAt": "2024-03-18",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 308,
+    "changed": 30,
+    "removed": 6
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Prime Time Skin Event",
+    "points": [
+      {
+        "title": "Prime Time Skin Event",
+        "text": "",
+        "factIds": [
+          "event:new:124"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Celestial Marksman",
+        "text": "",
+        "factIds": [
+          "unit:new:celestial-marksman"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Easter Championess",
+        "text": "",
+        "factIds": [
+          "unit:new:easter-championess"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Aquamarine hideout",
+        "text": "",
+        "factIds": [
+          "building:new:aquamarine-hideout"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:124",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Prime Time Skin Event",
+      "name": "Prime Time Skin Event",
+      "weight": 100,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "2"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:celestial-marksman",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Celestial Marksman",
+      "name": "Celestial Marksman",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunituniteastermeadbow",
+      "view": {
+        "type": "unit",
+        "text": "Powerful Easter ranged defender",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "55",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "138",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "357",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:easter-championess",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Easter Championess",
+      "name": "Easter Championess",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunituniteastermeadshieldmaiden",
+      "view": {
+        "type": "unit",
+        "text": "Powerful Easter melee attacker",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "390",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "49",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "18",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "63",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:guardian-of-spring",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Guardian of Spring",
+      "name": "Guardian of Spring",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunituniteastermeadmace",
+      "view": {
+        "type": "unit",
+        "text": "Powerful Easter melee defender",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "41",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "368",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "147",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:valkyrie-huntress",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Valkyrie Huntress",
+      "name": "Valkyrie Huntress",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunituniteastermeadranger",
+      "view": {
+        "type": "unit",
+        "text": "Powerful Easter ranged attacker",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "372",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "34",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "58",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "60",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "6 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "keepbuildingrosekeep",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rosewood keep",
+            "lead": "+10% flank unit limit when attacking",
+            "effects": [
+              "+10% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Nature's growth cannot be stopped by even the strongest stones.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingrosekeep",
+            "note": "Legendary",
+            "art": "constructionitemrosekeep"
+          },
+          {
+            "name": "The Broken Egg tavern",
+            "lead": "+25% strength in courtyard when attacking",
+            "effects": [
+              "+25% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Put a spring in your step and unwind in the Great Empire's most eggselent tavern.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildingeasterntavern",
+            "note": "Legendary",
+            "art": "constructionitemeasterntavern"
+          },
+          {
+            "name": "Clifftop farmhouse",
+            "lead": "+10% front unit limit when attacking",
+            "effects": [
+              "+10% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Goat cheese has recently become very popular. This style of farmhouse may attract more goats!",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "farmbuildingtowerfarmhouse",
+            "note": "Legendary",
+            "art": "constructionitemtowerfarmhouse"
+          },
+          {
+            "name": "Lotus Drillground",
+            "lead": "+25% strength in courtyard when attacking",
+            "effects": [
+              "+25% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "This Drillground is the remark of the Lotus King dynasty, truly magnificent by showing their royal colors.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "drillgroundbuildingindiadrillground",
+            "note": "Legendary",
+            "art": "constructionitemindiadrillground"
+          },
+          {
+            "name": "Wilderness Hunting Lodge",
+            "lead": "+10% strength in courtyard when attacking",
+            "effects": [
+              "+10% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Wildland Hunter Leo used this structure as a base camp when hunting prey in the Tangled Wilderness.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hunterbuildingmayahunter",
+            "note": "Legendary",
+            "art": "constructionitemmayahunter"
+          },
+          {
+            "name": "Jungle estate",
+            "lead": "+25% flank unit limit when attacking",
+            "effects": [
+              "+25% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Hidden from prying eyes, your castellans survey the battlefield.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingtropicalsummerkiwiestate",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerkiwiestate"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rosewood keep (Legendary)",
+        "The Broken Egg tavern (Legendary)",
+        "Clifftop farmhouse (Legendary)",
+        "Lotus Drillground (Legendary)",
+        "Wilderness Hunting Lodge (Legendary)",
+        "Jungle estate (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "6 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingeasterdecowitheffect",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Spring time tower",
+            "lead": "+150% recruitment speed",
+            "effects": [
+              "+150% recruitment speed",
+              "+4% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingeasterdecowitheffect"
+          },
+          {
+            "name": "Bunch of eggs",
+            "lead": "+150 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "150"
+              },
+              {
+                "label": "Might",
+                "value": "80"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 2"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingpedestal"
+          },
+          {
+            "name": "Exalted Easter park",
+            "lead": "+15,000 honey production per hour",
+            "effects": [
+              "+15,000 honey production per hour",
+              "+15,000 food production per hour",
+              "+150,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "33,600"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingeastergiantdeco"
+          },
+          {
+            "name": "Swamp predator's ruin",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingspringtower2"
+          },
+          {
+            "name": "Ivory Mahabodhi fountain",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingindianwatertemplewhite"
+          },
+          {
+            "name": "Shrine of Ometecuhtli",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingmayaruinsblue"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Spring time tower (level 1)",
+        "Bunch of eggs",
+        "Exalted Easter park",
+        "Swamp predator's ruin (level 1)",
+        "Ivory Mahabodhi fountain (level 1)",
+        "Shrine of Ometecuhtli (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:aquamarine-hideout",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Aquamarine hideout",
+      "name": "Aquamarine hideout",
+      "weight": 60,
+      "isMinor": false,
+      "art": "aquamarinerelicbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Aquamarine hideout",
+            "note": null,
+            "art": "aquamarinerelicbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "2"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-conservatory",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic conservatory (levels 21 to 40)",
+      "name": "Relic conservatory",
+      "weight": 60,
+      "isMinor": false,
+      "art": "relicfarmgreenbuildinglevel3",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic conservatory",
+            "note": "Levels 21 to 40",
+            "art": "relicfarmgreenbuildinglevel3",
+            "lead": "+3,750 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,750"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-greenhouse",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic greenhouse (levels 21 to 40)",
+      "name": "Relic greenhouse",
+      "weight": 60,
+      "isMinor": false,
+      "art": "relicfarmbuildinglevel3",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic greenhouse",
+            "note": "Levels 21 to 40",
+            "art": "relicfarmbuildinglevel3",
+            "lead": "+3,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:old-tree-estate",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Old tree estate changed",
+      "name": "Old tree estate",
+      "weight": 55,
+      "isMinor": false,
+      "art": "constructionitemelvenestate",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Duration",
+            "note": "Level 4",
+            "art": null,
+            "before": "2,419,200",
+            "after": "216,000",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 4",
+            "art": null,
+            "before": "+800",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 4, Duration: 2,419,200 → 216,000",
+        "Level 4, removed +800 to troop capacity in courtyard defense",
+        "Level 4, Hospital Capacity: none → 150"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:old-tree-keep",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Old tree keep changed",
+      "name": "Old tree keep",
+      "weight": 55,
+      "isMinor": false,
+      "art": "constructionitemelvenkeep",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Duration",
+            "note": "Level 4",
+            "art": null,
+            "before": "2,419,200",
+            "after": "604,800",
+            "trend": "better"
+          },
+          {
+            "label": "Strength in courtyard when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+60%",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity for final assault",
+            "note": "Level 4",
+            "art": null,
+            "before": "+750",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 4, Duration: 2,419,200 → 604,800",
+        "Level 4, added +60% strength in courtyard when attacking",
+        "Level 4, removed +750 to troop capacity for final assault"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:tree-village-barracks",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Tree village barracks changed",
+      "name": "Tree village barracks",
+      "weight": 55,
+      "isMinor": false,
+      "art": "constructionitemelvenbarrack",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Duration",
+            "note": "Level 4",
+            "art": null,
+            "before": "2,419,200",
+            "after": "216,000",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 4",
+            "art": null,
+            "before": "+800",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 4, Duration: 2,419,200 → 216,000",
+        "Level 4, removed +800 to troop capacity in courtyard defense",
+        "Level 4, Unit Wall Count: none → 250"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:removed",
+      "area": "Build items",
+      "kind": "removed",
+      "title": "6 build items removed",
+      "name": "6 build items removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "The Broken Egg tavern (level 4), others stay",
+        "Jungle hall of legends (level 4), others stay",
+        "Spider storage (level 4), others stay",
+        "Wintertide siege workshop (level 4), others stay",
+        "Tree village barracks (level 4), others stay",
+        "Tree village marketplace (level 4), others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "3 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Honey production per hour",
+        "Food production per hour",
+        "Mead production per hour"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Easter parade",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique990",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Easter parade",
+            "lead": "+6 additional wave(s)",
+            "effects": [
+              "+6 additional wave(s)",
+              "+30% flank unit limit when attacking",
+              "+30% unit limit on the front"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique990"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "3 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "April Long-Term Point Event Shop - 2024 (60 offers)",
+        "May Long-Term Point Event Shop - 2024 (60 offers)",
+        "June Long-Term Point Event Shop - 2024 (60 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:defense-workshop",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Defense workshop changed",
+      "name": "Defense workshop",
+      "weight": 20,
+      "isMinor": true,
+      "art": "dworkshopbuildinglevel4",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 4, Sell Legendary Token: none → 275",
+        "Level 4, Sell Legendary Material: none → 1,150"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:fortified-ram",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Fortified ram changed",
+      "name": "Fortified ram",
+      "weight": 20,
+      "isMinor": true,
+      "art": "workshopunitsceatattgatedefrange",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Slot Types: 1 / 2 / 9 → 1",
+        "Level 2, Slot Types: 1 / 2 / 9 → 1",
+        "Level 3, Slot Types: 1 / 2 / 9 → 1",
+        "Level 4, Slot Types: 1 / 2 / 9 → 1",
+        "Level 5, Slot Types: 1 / 2 / 9 → 1",
+        "Level 6, Slot Types: 1 / 2 / 9 → 1",
+        "Level 7, Slot Types: 1 / 2 / 9 → 1",
+        "Level 8, Slot Types: 1 / 2 / 9 → 1",
+        "Level 9, Slot Types: 1 / 2 / 9 → 1",
+        "Level 10, Slot Types: 1 / 2 / 9 → 1",
+        "Level 11, Slot Types: 1 / 2 / 9 → 1"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "eventunituniteastermeadbow"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

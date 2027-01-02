@@ -1,0 +1,47 @@
+{
+  "version": "532.03",
+  "previousVersion": "527.02",
+  "seenAt": "2021-12-07T10:10:51.000Z",
+  "builtAt": "2021-12-03",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 47,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 1 small technical change",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "saleDaysLuckyWheelRewardSets:changed:internal-entries-sale-days-lucky-wheel-reward-sets",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (sale days lucky wheel reward sets) changed",
+      "name": "Internal entries (sale days lucky wheel reward sets)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Rewards: Relic Commander Hero → 40 Construction token",
+        "Rewards: Relic Castellan Hero → 80 Upgrade token",
+        "Rewards: Relic Commander Hero, Relic Commander Hero → 40 Construction token, 40 Construction token"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

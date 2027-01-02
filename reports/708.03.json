@@ -1,0 +1,124 @@
+{
+  "version": "708.03",
+  "previousVersion": "708.02",
+  "seenAt": "2024-06-18T13:39:35.000Z",
+  "builtAt": "2024-06-18",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 26,
+    "removed": 2
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 5 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "packages:changed:x-play-bss-workaround-mb-gold-shop",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "X-Play - BSS Workaround - MB Gold Shop changed",
+      "name": "X-Play - BSS Workaround - MB Gold Shop",
+      "weight": 70,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Gold pieces: 8 → 10",
+        "Gold pieces: 180 → 250"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:x-play-bss-workaround-mb-silver-shop",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "X-Play - BSS Workaround - MB Silver Shop changed",
+      "name": "X-Play - BSS Workaround - MB Silver Shop",
+      "weight": 70,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Add5 Hour Skip: 5 → 4",
+        "Silver pieces: 4 → 5",
+        "Silver pieces: 2 → 5",
+        "Stock: 50 → none",
+        "Stock: 5 → none",
+        "Silver pieces: 12 → 20",
+        "Silver pieces: 18 → 20",
+        "Silver pieces: 36 → 50",
+        "Silver pieces: 24 → 20",
+        "Silver pieces: 36 → 20",
+        "Silver pieces: 72 → 50"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:castle-wall",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Castle wall changed",
+      "name": "Castle wall",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 7, Sceat Skill Locked: 49 → none",
+        "Level 7, Effect Locked: 1 → none",
+        "Level 8, Sceat Skill Locked: 49 → none",
+        "Level 8, Effect Locked: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:guard",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Guard changed",
+      "name": "Guard",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 8, Sceat Skill Locked: 47 → none",
+        "Level 8, Effect Locked: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 shop offers removed",
+      "name": "2 shop offers removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "X-Play - BSS Workaround - MB Silver Shop, others stay"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

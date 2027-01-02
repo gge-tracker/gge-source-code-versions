@@ -1,0 +1,77 @@
+{
+  "version": "746.03",
+  "previousVersion": "746.02",
+  "seenAt": "2025-07-17T09:38:58.000Z",
+  "builtAt": "2025-07-17",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 3,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 3 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "buildings:changed:anniversary-party-celebration",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Anniversary party celebration changed",
+      "name": "Anniversary party celebration",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildinganniversaryparty",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Temp Server Destructable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:oktoberfest-beer-garden",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Oktoberfest beer garden changed",
+      "name": "Oktoberfest beer garden",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingoctoberfestparty",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Temp Server Destructable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:shipwreck-cove",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shipwreck Cove changed",
+      "name": "Shipwreck Cove",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingshipwreckcove",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Temp Server Destructable: none → 1"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,45 @@
+{
+  "version": "445.04",
+  "previousVersion": "445.03",
+  "seenAt": "2020-12-15T10:23:15.000Z",
+  "builtAt": "2020-12-15",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 7,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 1 small technical change",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "titles:changed:glory-titles",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Glory titles changed",
+      "name": "Glory titles",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Is Positive: yes → no"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

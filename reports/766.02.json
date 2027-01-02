@@ -1,0 +1,1835 @@
+{
+  "version": "766.02",
+  "previousVersion": "765.01",
+  "seenAt": "2026-03-18T12:07:15.000Z",
+  "builtAt": "2026-03-18",
+  "official": {
+    "dates": [
+      "2026-03-17"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 731,
+    "changed": 755,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "4 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Equipment of the Bronze Victorious Commander",
+        "text": "",
+        "factIds": [
+          "set:new:1094"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Equipment of the Silver Victorious Commander",
+        "text": "",
+        "factIds": [
+          "set:new:1095"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Relic trade district",
+        "text": "",
+        "factIds": [
+          "building:new:relic-trade-district"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "4 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "relicfarmgreenbuildingthebrokenegggreenhouse",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Broken Egg Greenhouse",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Inside, soldiers move among the scent of fresh soil and budding flowers, carefully tending to new life as they prepare baskets brimming with vibrant blooms and painted eggs.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicfarmgreenbuildingthebrokenegggreenhouse",
+            "note": "Legendary",
+            "art": "constructionitemthebrokenegggreenhouse"
+          },
+          {
+            "name": "Broken Egg Storehouse",
+            "lead": "+5,000 honey production per hour",
+            "effects": [
+              "+5,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The storehouse brims with fresh harvests, sweet treats, and colorful eggs, ensuring no celebration goes without its festive bounty.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingthebrokeneggstorehouse",
+            "note": "Legendary",
+            "art": "constructionitemthebrokeneggstorehouse"
+          },
+          {
+            "name": "Broken Egg Dwelling",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The scent of fresh blossoms drifts through open windows as sunlight dances across painted eggs. Guards exchange good-natured jests, weaving garlands and preparing for the season’s joyful renewal",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "pdwellingbuildingthebrokeneggdwelling",
+            "note": "Legendary",
+            "art": "constructionitemthebrokeneggdwelling"
+          },
+          {
+            "name": "Food production build item",
+            "lead": "+12,500 mead production per hour",
+            "effects": [
+              "+12,500 mead production per hour",
+              "+2,300 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 5"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 5,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 5 to 10",
+            "art": "constructionitemmilitarydistrict"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Broken Egg Greenhouse (Legendary)",
+        "Broken Egg Storehouse (Legendary)",
+        "Broken Egg Dwelling (Legendary)",
+        "Food production build item (levels 5 to 10)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1094",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Equipment of the Bronze Victorious Commander",
+      "name": "Equipment of the Bronze Victorious Commander",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1461",
+      "view": {
+        "type": "set",
+        "family": "Equipment of the Victorious Commander",
+        "tier": "bronze",
+        "pieces": [
+          {
+            "name": "Bronze Victorious Helmet",
+            "art": "itemunique1461",
+            "lead": "-140% wall protection of Castle Lords",
+            "effects": [
+              "-140% wall protection of Castle Lords",
+              "-140% gate protection of Castle Lords",
+              "-90% moat protection of Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Victorious Armor",
+            "art": "itemunique1462",
+            "lead": "-140% wall protection of Castle Lords",
+            "effects": [
+              "-140% wall protection of Castle Lords",
+              "-140% gate protection of Castle Lords",
+              "-90% moat protection of Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Victorious Mace",
+            "art": "itemunique1463",
+            "lead": "+10% combat strength of units when attacking the front, Castle Lords only",
+            "effects": [
+              "+10% combat strength of units when attacking the front, Castle Lords only",
+              "+10% combat strength of units when attacking flanks, Castle Lords only",
+              "+50% resources plundered when looting against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Victorious Artifact",
+            "art": "itemunique1464",
+            "lead": "+10% combat strength of units when attacking the front, Castle Lords only",
+            "effects": [
+              "+10% combat strength of units when attacking the front, Castle Lords only",
+              "+10% combat strength of units when attacking flanks, Castle Lords only",
+              "+50% resources plundered when looting against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Victorious Maiden",
+            "art": null,
+            "lead": "+120% later army detection when attacking Castle Lords",
+            "effects": [
+              "+120% later army detection when attacking Castle Lords",
+              "+12% army return travel speed against Castle Lords",
+              "+50% army travel speed attacking Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Victorious Heartstone",
+            "art": "itemgemunique490",
+            "lead": "+120% melee unit strength when attacking Castle Lords",
+            "effects": [
+              "+120% melee unit strength when attacking Castle Lords",
+              "+120% range unit strength when attacking Castle Lords",
+              "+110% strength in courtyard when attacking Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Victorious Oathshard",
+            "art": "itemgemunique491",
+            "lead": "+120% melee unit strength when attacking Castle Lords",
+            "effects": [
+              "+120% melee unit strength when attacking Castle Lords",
+              "+120% range unit strength when attacking Castle Lords",
+              "+110% strength in courtyard when attacking Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Victorious Valorplate",
+            "art": "itemgemunique492",
+            "lead": "+65% flank unit limit when attacking Castle Lords",
+            "effects": [
+              "+65% flank unit limit when attacking Castle Lords",
+              "+65% unit limit on the front attacking Castle Lords",
+              "+10% combat strength when attacking Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Victorious Knightseal",
+            "art": "itemgemunique493",
+            "lead": "+65% flank unit limit when attacking Castle Lords",
+            "effects": [
+              "+65% flank unit limit when attacking Castle Lords",
+              "+65% unit limit on the front attacking Castle Lords",
+              "+10% combat strength when attacking Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+5 attack strength for beef units when attacking against Castle Lords"
+          },
+          {
+            "pieces": 3,
+            "text": "+5 attack strength for beef units when attacking against Castle Lords"
+          },
+          {
+            "pieces": 4,
+            "text": "+5 attack strength for mead units when attacking against Castle Lords"
+          },
+          {
+            "pieces": 5,
+            "text": "+5 attack strength for mead units when attacking against Castle Lords"
+          },
+          {
+            "pieces": 6,
+            "text": "+330 mead ranged units for final assault against Castle Lords"
+          },
+          {
+            "pieces": 7,
+            "text": "+330 mead ranged units for final assault against Castle Lords"
+          },
+          {
+            "pieces": 8,
+            "text": "+340 mead ranged units for final assault against Castle Lords"
+          },
+          {
+            "pieces": 9,
+            "text": "+1 additional wave(s) against Castle Lords"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: +5 attack strength for beef units when attacking against Castle Lords",
+        "3 pieces: +5 attack strength for beef units when attacking against Castle Lords",
+        "4 pieces: +5 attack strength for mead units when attacking against Castle Lords",
+        "5 pieces: +5 attack strength for mead units when attacking against Castle Lords",
+        "6 pieces: +330 mead ranged units for final assault against Castle Lords",
+        "7 pieces: +330 mead ranged units for final assault against Castle Lords",
+        "8 pieces: +340 mead ranged units for final assault against Castle Lords",
+        "9 pieces: +1 additional wave(s) against Castle Lords"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1095",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Equipment of the Silver Victorious Commander",
+      "name": "Equipment of the Silver Victorious Commander",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1466",
+      "view": {
+        "type": "set",
+        "family": "Equipment of the Victorious Commander",
+        "tier": "silver",
+        "pieces": [
+          {
+            "name": "Silver Victorious Helmet",
+            "art": "itemunique1466",
+            "lead": "-175% wall protection of Castle Lords",
+            "effects": [
+              "-175% wall protection of Castle Lords",
+              "-175% gate protection of Castle Lords",
+              "-115% moat protection of Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Victorious Armor",
+            "art": "itemunique1467",
+            "lead": "-175% wall protection of Castle Lords",
+            "effects": [
+              "-175% wall protection of Castle Lords",
+              "-175% gate protection of Castle Lords",
+              "-115% moat protection of Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Victorious Mace",
+            "art": "itemunique1468",
+            "lead": "+13% combat strength of units when attacking the front, Castle Lords only",
+            "effects": [
+              "+13% combat strength of units when attacking the front, Castle Lords only",
+              "+13% combat strength of units when attacking flanks, Castle Lords only",
+              "+60% resources plundered when looting against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Victorious Artifact",
+            "art": "itemunique1469",
+            "lead": "+13% combat strength of units when attacking the front, Castle Lords only",
+            "effects": [
+              "+13% combat strength of units when attacking the front, Castle Lords only",
+              "+13% combat strength of units when attacking flanks, Castle Lords only",
+              "+60% resources plundered when looting against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Victorious Vanguard",
+            "art": null,
+            "lead": "+150% later army detection when attacking Castle Lords",
+            "effects": [
+              "+150% later army detection when attacking Castle Lords",
+              "+25% army return travel speed against Castle Lords",
+              "+75% army travel speed attacking Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Victorious Heartstone",
+            "art": "itemgemunique494",
+            "lead": "+150% melee unit strength when attacking Castle Lords",
+            "effects": [
+              "+150% melee unit strength when attacking Castle Lords",
+              "+150% range unit strength when attacking Castle Lords",
+              "+140% strength in courtyard when attacking Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Victorious Oathshard",
+            "art": "itemgemunique495",
+            "lead": "+150% melee unit strength when attacking Castle Lords",
+            "effects": [
+              "+150% melee unit strength when attacking Castle Lords",
+              "+150% range unit strength when attacking Castle Lords",
+              "+140% strength in courtyard when attacking Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Victorious Valorplate",
+            "art": "itemgemunique496",
+            "lead": "+82% flank unit limit when attacking Castle Lords",
+            "effects": [
+              "+82% flank unit limit when attacking Castle Lords",
+              "+82% unit limit on the front attacking Castle Lords",
+              "+13% combat strength when attacking Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Victorious Knightseal",
+            "art": "itemgemunique497",
+            "lead": "+82% flank unit limit when attacking Castle Lords",
+            "effects": [
+              "+82% flank unit limit when attacking Castle Lords",
+              "+82% unit limit on the front attacking Castle Lords",
+              "+13% combat strength when attacking Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+7 attack strength for beef units when attacking against Castle Lords"
+          },
+          {
+            "pieces": 3,
+            "text": "+8 attack strength for beef units when attacking against Castle Lords"
+          },
+          {
+            "pieces": 4,
+            "text": "+7 attack strength for mead units when attacking against Castle Lords"
+          },
+          {
+            "pieces": 5,
+            "text": "+8 attack strength for mead units when attacking against Castle Lords"
+          },
+          {
+            "pieces": 6,
+            "text": "+415 mead ranged units for final assault against Castle Lords"
+          },
+          {
+            "pieces": 7,
+            "text": "+415 mead ranged units for final assault against Castle Lords"
+          },
+          {
+            "pieces": 8,
+            "text": "+420 mead ranged units for final assault against Castle Lords"
+          },
+          {
+            "pieces": 9,
+            "text": "+2 additional wave(s) against Castle Lords"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: +7 attack strength for beef units when attacking against Castle Lords",
+        "3 pieces: +8 attack strength for beef units when attacking against Castle Lords",
+        "4 pieces: +7 attack strength for mead units when attacking against Castle Lords",
+        "5 pieces: +8 attack strength for mead units when attacking against Castle Lords",
+        "6 pieces: +415 mead ranged units for final assault against Castle Lords",
+        "7 pieces: +415 mead ranged units for final assault against Castle Lords",
+        "8 pieces: +420 mead ranged units for final assault against Castle Lords",
+        "9 pieces: +2 additional wave(s) against Castle Lords"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1096",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Equipment of the Golden Victorious Commander",
+      "name": "Equipment of the Golden Victorious Commander",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1471",
+      "view": {
+        "type": "set",
+        "family": "Equipment of the Golden Victorious Commander",
+        "tier": null,
+        "pieces": [
+          {
+            "name": "Gold Victorious Helmet",
+            "art": "itemunique1471",
+            "lead": "-210% wall protection of Castle Lords",
+            "effects": [
+              "-210% wall protection of Castle Lords",
+              "-210% gate protection of Castle Lords",
+              "-135% moat protection of Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Victorious Armor",
+            "art": "itemunique1472",
+            "lead": "-210% wall protection of Castle Lords",
+            "effects": [
+              "-210% wall protection of Castle Lords",
+              "-210% gate protection of Castle Lords",
+              "-135% moat protection of Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Victorious Mace",
+            "art": "itemunique1473",
+            "lead": "+15% combat strength of units when attacking the front, Castle Lords only",
+            "effects": [
+              "+15% combat strength of units when attacking the front, Castle Lords only",
+              "+15% combat strength of units when attacking flanks, Castle Lords only",
+              "+75% resources plundered when looting against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Victorious Artifact",
+            "art": "itemunique1474",
+            "lead": "+15% combat strength of units when attacking the front, Castle Lords only",
+            "effects": [
+              "+15% combat strength of units when attacking the front, Castle Lords only",
+              "+15% combat strength of units when attacking flanks, Castle Lords only",
+              "+75% resources plundered when looting against Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Victorious Captain",
+            "art": null,
+            "lead": "+180% later army detection when attacking Castle Lords",
+            "effects": [
+              "+180% later army detection when attacking Castle Lords",
+              "+38% army return travel speed against Castle Lords",
+              "+100% army travel speed attacking Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Victorious Heartstone",
+            "art": "itemgemunique498",
+            "lead": "+180% melee unit strength when attacking Castle Lords",
+            "effects": [
+              "+180% melee unit strength when attacking Castle Lords",
+              "+180% range unit strength when attacking Castle Lords",
+              "+165% strength in courtyard when attacking Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Victorious Oathshard",
+            "art": "itemgemunique499",
+            "lead": "+180% melee unit strength when attacking Castle Lords",
+            "effects": [
+              "+180% melee unit strength when attacking Castle Lords",
+              "+180% range unit strength when attacking Castle Lords",
+              "+165% strength in courtyard when attacking Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Victorious Valorplate",
+            "art": "itemgemunique500",
+            "lead": "+98% flank unit limit when attacking Castle Lords",
+            "effects": [
+              "+98% flank unit limit when attacking Castle Lords",
+              "+98% unit limit on the front attacking Castle Lords",
+              "+15% combat strength when attacking Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Victorious Knightseal",
+            "art": "itemgemunique501",
+            "lead": "+98% flank unit limit when attacking Castle Lords",
+            "effects": [
+              "+98% flank unit limit when attacking Castle Lords",
+              "+98% unit limit on the front attacking Castle Lords",
+              "+15% combat strength when attacking Castle Lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "+15 attack strength for beef units when attacking against Castle Lords"
+          },
+          {
+            "pieces": 3,
+            "text": "+15 attack strength for beef units when attacking against Castle Lords"
+          },
+          {
+            "pieces": 4,
+            "text": "+15 attack strength for mead units when attacking against Castle Lords"
+          },
+          {
+            "pieces": 5,
+            "text": "+15 attack strength for mead units when attacking against Castle Lords"
+          },
+          {
+            "pieces": 6,
+            "text": "+500 mead ranged units for final assault against Castle Lords"
+          },
+          {
+            "pieces": 7,
+            "text": "+500 mead ranged units for final assault against Castle Lords"
+          },
+          {
+            "pieces": 8,
+            "text": "+500 mead ranged units for final assault against Castle Lords"
+          },
+          {
+            "pieces": 9,
+            "text": "+3 additional wave(s) against Castle Lords"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: +15 attack strength for beef units when attacking against Castle Lords",
+        "3 pieces: +15 attack strength for beef units when attacking against Castle Lords",
+        "4 pieces: +15 attack strength for mead units when attacking against Castle Lords",
+        "5 pieces: +15 attack strength for mead units when attacking against Castle Lords",
+        "6 pieces: +500 mead ranged units for final assault against Castle Lords",
+        "7 pieces: +500 mead ranged units for final assault against Castle Lords",
+        "8 pieces: +500 mead ranged units for final assault against Castle Lords",
+        "9 pieces: +3 additional wave(s) against Castle Lords"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "6 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "legendtemplebuildingthebrokenegglegendtemple",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Broken Egg Hall of Legends",
+            "lead": "+50% strength in courtyard when attacking",
+            "effects": [
+              "+50% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Cheers echo through cracked halls as banners sway above painted eggs. Warriors gather beneath broken arches, celebrating the season’s joyful renewal.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendtemplebuildingthebrokenegglegendtemple",
+            "note": "Legendary",
+            "art": "constructionitemthebrokenegglegendtemple"
+          },
+          {
+            "name": "Broken Egg Defense Workshop",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The ring of hammers carries through the yard as sturdy tools are shaped beside painted eggs. Guards work side by side, preparing fresh defences for the season.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingthebrokeneggdefworkshop",
+            "note": "Legendary",
+            "art": "constructionitemthebrokeneggdefworkshop"
+          },
+          {
+            "name": "Broken Egg Siege Workshop",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The creak of timber and iron fills the air as heavy frames rise beside painted eggs. Siege crews labour with quiet purpose, readying their engines for the season.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingthebrokeneggoffworkshop",
+            "note": "Legendary",
+            "art": "constructionitemthebrokeneggoffworkshop"
+          },
+          {
+            "name": "Broken Egg Granary",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The scent of fresh grain drifts from weathered stores as sunlight falls across painted eggs. Workers move between sacks and baskets, preparing for the season ahead.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingthebrokenegggranary",
+            "note": "Legendary",
+            "art": "constructionitemthebrokenegggranary"
+          },
+          {
+            "name": "Broken Egg Stone Quarry",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The sound of chisels echoes across broken stone as painted eggs brighten the dusty ground. Quarry hands press on with steady rhythm through the season.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "quarrybuildingthebrokeneggquarry",
+            "note": "Legendary",
+            "art": "constructionitemthebrokeneggquarry"
+          },
+          {
+            "name": "Broken Egg Woodcutter",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The smell of fresh-cut timber lingers as painted eggs hang between stacked logs. Woodcutters share lively chatter while preparing supplies for the season.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "woodcutterbuildingthebrokeneggwoodcutter",
+            "note": "Legendary",
+            "art": "constructionitemthebrokeneggwoodcutter"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Broken Egg Hall of Legends (Legendary)",
+        "Broken Egg Defense Workshop (Legendary)",
+        "Broken Egg Siege Workshop (Legendary)",
+        "Broken Egg Granary (Legendary)",
+        "Broken Egg Stone Quarry (Legendary)",
+        "Broken Egg Woodcutter (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "11 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreenguardianofnature",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Green Guardian of Nature",
+            "lead": "+412,500 mead production per hour",
+            "effects": [
+              "+412,500 mead production per hour",
+              "+41,250 food production per hour",
+              "+41,250 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenguardianofnature"
+          },
+          {
+            "name": "Exalted Red Guardian of Nature",
+            "lead": "+131,250 to troop capacity in courtyard defense",
+            "effects": [
+              "+131,250 to troop capacity in courtyard defense",
+              "+120% to troop capacity on wall defense",
+              "+99% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredguardianofnature"
+          },
+          {
+            "name": "Exalted Purple Guardian of Nature",
+            "lead": "+3,375% recruitment speed",
+            "effects": [
+              "+3,375% recruitment speed",
+              "+336% bonus production speed for all tools",
+              "+15% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleguardianofnature"
+          },
+          {
+            "name": "Exalted Green Guardian of Renewal",
+            "lead": "+206,250 mead production per hour",
+            "effects": [
+              "+206,250 mead production per hour",
+              "+20,625 food production per hour",
+              "+20,625 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "34,500"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenguardianofrenewal"
+          },
+          {
+            "name": "Exalted Red Guardian of Renewal",
+            "lead": "+65,625 to troop capacity in courtyard defense",
+            "effects": [
+              "+65,625 to troop capacity in courtyard defense",
+              "+60% to troop capacity on wall defense",
+              "+49% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "34,500"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredguardianofrenewal"
+          },
+          {
+            "name": "Exalted Purple Guardian of Renewal",
+            "lead": "+1,687% recruitment speed",
+            "effects": [
+              "+1,687% recruitment speed",
+              "+168% bonus production speed for all tools",
+              "+7% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "34,500"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleguardianofrenewal"
+          },
+          {
+            "name": "Exalted Red Guardian of Plenty",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredguardianofplenty"
+          },
+          {
+            "name": "Exalted Purple Guardian of Plenty",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleguardianofplenty"
+          },
+          {
+            "name": "Exalted Green Guardian of Plenty",
+            "lead": "+200 honey production per hour",
+            "effects": [
+              "+200 honey production per hour",
+              "+1,500 castle's honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedgreenguardianofplenty"
+          },
+          {
+            "name": "Exalted Green Guardian of Nurture",
+            "lead": "+1,875 food production per hour",
+            "effects": [
+              "+1,875 food production per hour",
+              "+1,875 honey production per hour",
+              "+18,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedguardianofnurturegreen"
+          },
+          {
+            "name": "Guardian of Plenty",
+            "lead": "+4,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,000"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingguardianofplenty"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Green Guardian of Nature",
+        "Exalted Red Guardian of Nature",
+        "Exalted Purple Guardian of Nature",
+        "Exalted Green Guardian of Renewal",
+        "Exalted Red Guardian of Renewal",
+        "Exalted Purple Guardian of Renewal",
+        "Exalted Red Guardian of Plenty",
+        "Exalted Purple Guardian of Plenty",
+        "Exalted Green Guardian of Plenty (level 1)",
+        "Exalted Green Guardian of Nurture",
+        "Guardian of Plenty"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-trade-district",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic trade district (levels 16 to 20)",
+      "name": "Relic trade district",
+      "weight": 60,
+      "isMinor": false,
+      "art": "tradedistrictbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic trade district",
+            "note": "Levels 16 to 20",
+            "art": "tradedistrictbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "455"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "New chest reward pool: Easter chest",
+      "name": "New chest reward pool",
+      "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidleeastergacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Easter chest",
+            "items": {
+              "title": "Rarest rewards, pull 50+",
+              "list": [
+                {
+                  "name": "Gold Victorious Helmet",
+                  "art": "itemunique1471",
+                  "detail": "0.10%"
+                },
+                {
+                  "name": "Gold Victorious Armor",
+                  "art": "itemunique1472",
+                  "detail": "0.10%"
+                },
+                {
+                  "name": "Gold Victorious Mace",
+                  "art": "itemunique1473",
+                  "detail": "0.10%"
+                },
+                {
+                  "name": "Gold Victorious Artifact",
+                  "art": "itemunique1474",
+                  "detail": "0.10%"
+                },
+                {
+                  "name": "15,000 generals XP",
+                  "art": "collectablecurrencygenxp15000",
+                  "detail": "0.20%"
+                },
+                {
+                  "name": "Gold Victorious Heartstone",
+                  "art": "itemgemunique498",
+                  "detail": "0.20%"
+                },
+                {
+                  "name": "Gold Victorious Oathshard",
+                  "art": "itemgemunique499",
+                  "detail": "0.20%"
+                },
+                {
+                  "name": "Gold Victorious Valorplate",
+                  "art": "itemgemunique500",
+                  "detail": "0.20%"
+                },
+                {
+                  "name": "Gold Victorious Knightseal",
+                  "art": "itemgemunique501",
+                  "detail": "0.20%"
+                },
+                {
+                  "name": "Broken Egg Greenhouse",
+                  "art": "relicfarmgreenbuildingthebrokenegggreenhouse",
+                  "detail": "0.28%"
+                },
+                {
+                  "name": "Broken Egg Storehouse",
+                  "art": "storehousebuildingthebrokeneggstorehouse",
+                  "detail": "0.53%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "0.57%"
+                },
+                {
+                  "name": "Sparrow prince's crest",
+                  "art": "itemunique1100",
+                  "detail": "0.66%"
+                },
+                {
+                  "name": "Evergreen Clover",
+                  "art": "itemunique910",
+                  "detail": "0.66%"
+                },
+                {
+                  "name": "Imperial tulip",
+                  "art": "itemunique1105",
+                  "detail": "0.72%"
+                },
+                {
+                  "name": "Birdhouse",
+                  "art": "itemunique835",
+                  "detail": "0.72%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidleeastergacha"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "20 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Melee unit strength when attacking Castle Lords",
+        "Range unit strength when attacking Castle Lords",
+        "Wall protection of Castle Lords",
+        "Gate protection of Castle Lords",
+        "Moat protection of Castle Lords",
+        "Army travel speed attacking Castle Lords",
+        "Resources plundered when looting against Castle Lords",
+        "Flank unit limit when attacking Castle Lords",
+        "Strength in courtyard when attacking Castle Lords",
+        "Unit limit on the front attacking Castle Lords",
+        "Combat strength when attacking Castle Lords",
+        "Combat strength of units when attacking the front, Castle Lords only",
+        "Combat strength of units when attacking flanks, Castle Lords only",
+        "Get supported by … … in courtyard attack against Castle Lords only",
+        "Later army detection when attacking Castle Lords",
+        "Army return travel speed against Castle Lords",
+        "Mead ranged units for final assault against Castle Lords",
+        "Additional wave(s) against Castle Lords",
+        "Attack strength for mead units when attacking against Castle Lords",
+        "Attack strength for beef units when attacking against Castle Lords"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Chocolate Egg Sprout",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialchocolateeggsprout",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Chocolate Egg Sprout",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialchocolateeggsprout"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Chocolate Bunny",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1421",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Chocolate Bunny",
+            "lead": "+8 additional wave(s)",
+            "effects": [
+              "+8 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1421"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment pieces and gem: Evergreen Clover",
+      "name": "New equipment pieces and gem",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique910",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Evergreen Clover",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique910"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "4 other rewards changed",
+      "name": "4 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "gachaeventmainanimationidleeastergacha"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

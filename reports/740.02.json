@@ -1,0 +1,371 @@
+{
+  "version": "740.02",
+  "previousVersion": "739.03",
+  "seenAt": "2025-05-15T11:12:16.000Z",
+  "builtAt": "2025-05-15",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 233,
+    "changed": 31,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New general: Garrik",
+    "points": [
+      {
+        "title": "Garrik",
+        "text": "",
+        "factIds": [
+          "general:new:123"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decoration",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "general:new:123",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New general: Garrik",
+      "name": "Garrik",
+      "weight": 95,
+      "isMinor": false,
+      "art": "generalportrait123",
+      "view": {
+        "type": "general",
+        "isEnemy": false,
+        "rarity": "common",
+        "summary": "Unbreakable defender and steadfast protector.",
+        "quote": "\"A wall is only as strong as the man who stands behind it.\"",
+        "story": "In the war-torn borderlands of the Northern Reach, there stands a lone fortress that has never fallen, its unyielding heart is Garrik, the Iron Bastion. A soldier forged in the crucible of endless war, Garrik does not chase glory or titles. He is not a knight draped in banners, but a bulwark of quiet strength, shaped by duty and tempered by loss. Born the son of a blacksmith, Garrik learned early the value of endurance, of metal that bends but does not break. He enlisted not for honor, but to protect those who could not raise a blade.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Common"
+          },
+          {
+            "label": "Highest level",
+            "value": "60"
+          },
+          {
+            "label": "Highest star rating",
+            "value": "5"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "keepbuildingrosekeep",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rosewood keep",
+            "lead": "+70% range unit strength when attacking",
+            "effects": [
+              "+70% range unit strength when attacking",
+              "+45% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Nature's growth cannot be stopped by even the strongest stones.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingrosekeep",
+            "note": "Legendary",
+            "art": "constructionitemrosekeep"
+          },
+          {
+            "name": "Mistwood barracks",
+            "lead": "+500% recruitment speed",
+            "effects": [
+              "+500% recruitment speed",
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Warriors trained in this building are as unyielding as oakwood.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingmistwoodbarracks",
+            "note": "Legendary",
+            "art": "constructionitemmistwoodbarracks"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rosewood keep (Legendary)",
+        "Mistwood barracks (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Diana's Offering to Ulrich",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencydianatoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Diana's Offering to Ulrich",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Exchange with Sir Ulrich in the Generals' Inn to get very valuable rewards. Reward draws always includes shards for Diana. Exchanging Diana's offering can only be done for a limited time!",
+            "note": null,
+            "art": "collectablecurrencydianatoken"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New decoration: Exalted chess garden (level 1)",
+      "name": "New decoration",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingchesshybrid",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted chess garden",
+            "lead": "+12% XP earned in battle",
+            "effects": [
+              "+12% XP earned in battle",
+              "+12% xP earned by buildings construction",
+              "+5% market barrows capacity"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingchesshybrid"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique910",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Evergreen clover",
+            "lead": "+4 additional wave(s)",
+            "effects": [
+              "+4 additional wave(s)",
+              "+15% unit limit on the front",
+              "+5% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique910"
+          },
+          {
+            "name": "Rosewood bud",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique921"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Evergreen clover",
+        "Rosewood bud"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "characters:changed:sir-ulrich",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Sir Ulrich changed",
+      "name": "Sir Ulrich",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Reward pools: 1 added"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:diana",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Diana changed",
+      "name": "Diana",
+      "weight": 20,
+      "isMinor": true,
+      "art": "generalportrait121",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Is Preview: yes → no"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": "generalsbackground123",
+    "figure": "general123animated"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

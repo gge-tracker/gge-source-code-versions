@@ -1,0 +1,87 @@
+{
+  "version": "748.02",
+  "previousVersion": "748.01",
+  "seenAt": "2025-08-20T11:37:17.000Z",
+  "builtAt": "2025-08-20",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 85,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 2 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "constructionItems:bulk:effects-surviveboost",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "4 build items changed: Effects, Survive Boost",
+      "name": "4 build items changed: Effects, Survive Boost",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Units lost build item, Level 1, removed +1% more surviving Soldiers after Defense",
+        "Units lost build item, Level 1, Survive Boost: none → 1",
+        "Units lost build item, Level 2, removed +2% more surviving Soldiers after Defense",
+        "Units lost build item, Level 2, Survive Boost: none → 2",
+        "Units lost build item, Level 3, removed +3% more surviving Soldiers after Defense",
+        "Units lost build item, Level 3, Survive Boost: none → 3",
+        "Units lost build item, Level 4, removed +5% more surviving Soldiers after Defense",
+        "Units lost build item, Level 4, Survive Boost: none → 5"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:bulk:effects-unitwallcount",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "81 build items changed: Effects, Unit Wall Count",
+      "name": "81 build items changed: Effects, Unit Wall Count",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Wall capacity build item, Level 1, removed +3 unit limit on the wall",
+        "Wall capacity build item, Level 1, Unit Wall Count: none → 3",
+        "Wall capacity build item, Level 2, removed +6 unit limit on the wall",
+        "Wall capacity build item, Level 2, Unit Wall Count: none → 6",
+        "Wall capacity build item, Level 3, removed +9 unit limit on the wall",
+        "Wall capacity build item, Level 3, Unit Wall Count: none → 9",
+        "Wall capacity build item, Level 4, removed +14 unit limit on the wall",
+        "Wall capacity build item, Level 4, Unit Wall Count: none → 14",
+        "Wall capacity build item, Level 5, removed +19 unit limit on the wall",
+        "Wall capacity build item, Level 5, Unit Wall Count: none → 19",
+        "Wall capacity build item, Level 6, removed +24 unit limit on the wall",
+        "Wall capacity build item, Level 6, Unit Wall Count: none → 24",
+        "Wall capacity build item, Level 7, removed +31 unit limit on the wall",
+        "Wall capacity build item, Level 7, Unit Wall Count: none → 31",
+        "Wall capacity build item, Level 8, removed +38 unit limit on the wall",
+        "Wall capacity build item, Level 8, Unit Wall Count: none → 38",
+        "Wall capacity build item, Level 9, removed +45 unit limit on the wall",
+        "Wall capacity build item, Level 9, Unit Wall Count: none → 45",
+        "Wall capacity build item, Level 10, removed +55 unit limit on the wall",
+        "Wall capacity build item, Level 10, Unit Wall Count: none → 55"
+      ],
+      "hiddenLines": 130
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

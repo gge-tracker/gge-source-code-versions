@@ -1,0 +1,1045 @@
+{
+  "version": "746.02",
+  "previousVersion": "745.01",
+  "seenAt": "2025-07-15T09:15:04.000Z",
+  "builtAt": "2025-07-14",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1914,
+    "changed": 30,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New general: Valenta",
+    "points": [
+      {
+        "title": "Valenta",
+        "text": "",
+        "factIds": [
+          "general:new:122"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Kaelrith",
+        "text": "",
+        "factIds": [
+          "general:new:125"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan looks",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "general:new:122",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New general: Valenta",
+      "name": "Valenta",
+      "weight": 95,
+      "isMinor": false,
+      "art": "generalportrait122",
+      "view": {
+        "type": "general",
+        "isEnemy": false,
+        "rarity": "rare",
+        "summary": "Radiant guardian and unwavering shield.",
+        "quote": "\"The light does not falter, and neither shall I.\"",
+        "story": "From the golden halls of the Sun Order comes Valenta, a stalwart paladin whose presence alone is enough to turn the tide of battle. The Sun Order, an ancient sisterhood of healers and warriors, teaches that true strength lies not in domination, but in protection. Valenta has taken this creed into her heart, and onto every battlefield she graces. Clad in chainmail beneath a flowing white habit trimmed with gold, she carries the Order’s sacred sigil of the sun upon her shield. Her mace strikes not with fury, but with purpose, deliberate, precise, and unyielding.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Rare"
+          },
+          {
+            "label": "Highest level",
+            "value": "100"
+          },
+          {
+            "label": "Highest star rating",
+            "value": "10"
+          }
+        ],
+        "tree": [
+          {
+            "tier": 1,
+            "needs": null,
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Towering Shield",
+                "art": "generalsabilitygroup1015",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 1,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "-10% combat strength for ranged defenders when calculating attacker casualties. Activates every 3 waves.",
+                    "defense": "-10% combat strength for ranged attackers when calculating defender casualties. Activates every 3 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "-12% combat strength for ranged defenders when calculating attacker casualties. Activates every 3 waves.",
+                    "defense": "-12% combat strength for ranged attackers when calculating defender casualties. Activates every 3 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "-14% combat strength for ranged defenders when calculating attacker casualties. Activates every 3 waves.",
+                    "defense": "-14% combat strength for ranged attackers when calculating defender casualties. Activates every 3 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Heroic Defense",
+                "art": "generalsabilitygroup1018",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 3,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": null,
+                    "defense": "Increase combat strength for defense units on the flanks. The fewer units on the flanks, the greater the bonus. Activates every 2 waves. Cap: 50%"
+                  },
+                  {
+                    "level": 2,
+                    "attack": null,
+                    "defense": "Increase combat strength for defense units on the flanks. The fewer units on the flanks, the greater the bonus. Activates every 2 waves. Cap: 50%"
+                  },
+                  {
+                    "level": 3,
+                    "attack": null,
+                    "defense": "Increase combat strength for defense units on the flanks. The fewer units on the flanks, the greater the bonus. Activates every 2 waves. Cap: 50%"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Shielded Ramparts",
+                "art": "effectgroupicondefensebonusgroup",
+                "maxLevel": 24,
+                "points": 24,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+0.5% combat strength on the flanks when defending"
+                  },
+                  {
+                    "level": 24,
+                    "defense": "+12% combat strength on the flanks when defending"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Final Rally Cry",
+                "art": "effectgroupiconboostyardgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+5,000 to troop capacity in courtyard defense"
+                  },
+                  {
+                    "level": 12,
+                    "defense": "+60,000 to troop capacity in courtyard defense"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 2,
+            "needs": "10 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Rise To The Task",
+                "art": "generalsabilitygroup1002",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 1,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Increase attack units' combat strength by 35% of the power difference between attackers and defenders in each wall section. Activates every 2 waves.",
+                    "defense": "Increase defense units' defense power by 35% of the power difference between attackers and defenders in each wall section. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Increase attack units' combat strength by 45% of the power difference between attackers and defenders in each wall section. Activates every 2 waves.",
+                    "defense": "Increase defense units' defense power by 45% of the power difference between attackers and defenders in each wall section. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Increase attack units' combat strength by 55% of the power difference between attackers and defenders in each wall section. Activates every 2 waves.",
+                    "defense": "Increase defense units' defense power by 55% of the power difference between attackers and defenders in each wall section. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Power Surge",
+                "art": "generalsabilitygroup1001",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 2,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+6% combat strength for attack units during a single attack wave. Activates every 2 waves.",
+                    "defense": "+6% combat strength for defense units during a single attack wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "+8% combat strength for attack units during a single attack wave. Activates every 2 waves.",
+                    "defense": "+8% combat strength for defense units during a single attack wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "+10% combat strength for attack units during a single attack wave. Activates every 2 waves.",
+                    "defense": "+10% combat strength for defense units during a single attack wave. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Manning The Barricades",
+                "art": "effectgroupiconboostyardgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+1% combat strength when defending the courtyard"
+                  },
+                  {
+                    "level": 12,
+                    "defense": "+12% combat strength when defending the courtyard"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Leading The Charge",
+                "art": "constructionitemattackunitamountfront",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+3.5% front unit limit when attacking"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+42% front unit limit when attacking"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 3,
+            "needs": "35 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Wall Amount",
+                "art": "generalsabilitygroup1016",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 2,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": null,
+                    "defense": "+15% wall capacity during a defense. The additonal units are taken from the castle's courtyard. Activates before the battle."
+                  },
+                  {
+                    "level": 2,
+                    "attack": null,
+                    "defense": "+18% wall capacity during a defense. The additonal units are taken from the castle's courtyard. Activates before the battle."
+                  },
+                  {
+                    "level": 3,
+                    "attack": null,
+                    "defense": "+21% wall capacity during a defense. The additonal units are taken from the castle's courtyard. Activates before the battle."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Unwavering Front",
+                "art": "effectgroupicondefensebonusgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+0.5% combat strength on the front when defending"
+                  },
+                  {
+                    "level": 12,
+                    "defense": "+6% combat strength on the front when defending"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Steadfast Sentry",
+                "art": "effectgroupiconunitamounwallgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+1.5% unit limit on the castle wall"
+                  },
+                  {
+                    "level": 12,
+                    "defense": "+18% unit limit on the castle wall"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 4,
+            "needs": "70 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Hordebreaker",
+                "art": "generalsabilitygroup1007",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 3,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+0.5% attack units combat strength for each 100 enemy units on the walls during the wave. Activates every 3 waves.",
+                    "defense": "+0.5% defense unit combat strength for each 100 attacking units in the wave. Activates every 3 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "+0.75% attack units combat strength for each 100 enemy units on the walls during the wave. Activates every 3 waves.",
+                    "defense": "+0.75% defense unit combat strength for each 100 attacking units in the wave. Activates every 3 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "+1% attack units combat strength for each 100 enemy units on the walls during the wave. Activates every 3 waves.",
+                    "defense": "+1% defense unit combat strength for each 100 attacking units in the wave. Activates every 3 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Head-On Charge",
+                "art": "effectgroupiconattackboostfrontgroup",
+                "maxLevel": 24,
+                "points": 24,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+0.5% combat strength on the front when attacking"
+                  },
+                  {
+                    "level": 24,
+                    "attack": "+12% combat strength on the front when attacking"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Unwavering Front",
+                "art": "effectgroupicondefensebonusgroup",
+                "maxLevel": 24,
+                "points": 24,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+1% combat strength on the front when defending"
+                  },
+                  {
+                    "level": 24,
+                    "defense": "+24% combat strength on the front when defending"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 5,
+            "needs": "90 skill points in the previous tiers and star rating 10",
+            "skills": [
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Steadfast Sentry",
+                "art": "effectgroupiconunitamounwallgroup",
+                "maxLevel": 10,
+                "points": 10,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+4.5% unit limit on the castle wall"
+                  },
+                  {
+                    "level": 10,
+                    "defense": "+45% unit limit on the castle wall"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:125",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New general: Kaelrith",
+      "name": "Kaelrith",
+      "weight": 95,
+      "isMinor": false,
+      "art": "generalportrait125",
+      "view": {
+        "type": "general",
+        "isEnemy": false,
+        "rarity": "legendary",
+        "summary": "Fierce warlord and blazing avatar of dragonfire",
+        "quote": null,
+        "story": "From the molten heart of a fallen kingdom, forged in fire and fury, strides Kaelrith, the Dragonborn Warlord. Cloaked in obsidian scaled armor and bearing the smoldering greatsword Emberfang, he is the living echo of a forgotten draconic age one where flame reigned, and the weak were turned to ash. Whispers claim Kaelrith was born amidst a pyre, his cries matched only by the roar of winged beasts circling above. Whether legend or truth, the battlefield knows only one reality: his presence is cataclysm. With each step, the ground trembles. With each strike, shields melt and courage falters.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          },
+          {
+            "label": "Highest level",
+            "value": "100"
+          },
+          {
+            "label": "Highest star rating",
+            "value": "10"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "3 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "keepbuildingpirateskeep",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirates' keep",
+            "lead": "+80,000 mead production per hour",
+            "effects": [
+              "+80,000 mead production per hour",
+              "+8,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The captain never leaves his ship even if it is grounded.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingpirateskeep",
+            "note": "Legendary",
+            "art": "constructionitempirateskeep"
+          },
+          {
+            "name": "Majestic anniversary keep",
+            "lead": "+80,000 mead production per hour",
+            "effects": [
+              "+80,000 mead production per hour",
+              "+8,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The Great Empire celebrates its anniversary. No costs were held back to make this a memorable occasion.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildinggenericanniversarykeep",
+            "note": "Legendary",
+            "art": "constructionitemgenericanniversarykeep"
+          },
+          {
+            "name": "Oktoberfest Market",
+            "lead": "+80,000 mead production per hour",
+            "effects": [
+              "+80,000 mead production per hour",
+              "+8,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Let's trade beers and compliments between traditional dresses!",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "marketbuildingoctoberfestmarket",
+            "note": "Legendary",
+            "art": "constructionitemoctoberfestmarket"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Pirates' keep (Legendary)",
+        "Majestic anniversary keep (Legendary)",
+        "Oktoberfest Market (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "4 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyvalentatoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Valenta's Offering to Ludwig",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Exchange with King Ludwig in the Generals' Inn to get very valuable rewards. Reward draws always includes shards for Valenta. Exchanging Valenta's offering can only be done for a limited time!",
+            "note": null,
+            "art": "collectablecurrencyvalentatoken"
+          },
+          {
+            "name": "Garrik's Offering to Ludwig",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Exchange with King Ludwig in the Generals' Inn to get very valuable rewards. Reward draws always includes shards for Garrik. Exchanging Garrik's offering can only be done for a limited time!",
+            "note": null,
+            "art": "collectablecurrencygarriktoken"
+          },
+          {
+            "name": "Valenta's general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of Valenta's devotion. Can be used to unlock or upgrade the star rating of General Valenta.",
+            "note": null,
+            "art": "collectablecurrencyshardvalenta"
+          },
+          {
+            "name": "Garrik's general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of Garrik's resilience. Can be used to unlock or upgrade the star rating of General Garrik.",
+            "note": null,
+            "art": "collectablecurrencyshardgarrik"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Valenta's Offering to Ludwig",
+        "Garrik's Offering to Ludwig",
+        "Valenta's general shard",
+        "Garrik's general shard"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "3 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingshipwreckcove",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Shipwreck Cove",
+            "lead": "+4,350 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,350"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingshipwreckcove"
+          },
+          {
+            "name": "Anniversary party celebration",
+            "lead": "+4,350 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,350"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversaryparty"
+          },
+          {
+            "name": "Oktoberfest beer garden",
+            "lead": "+4,350 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,350"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingoctoberfestparty"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Shipwreck Cove",
+        "Anniversary party celebration",
+        "Oktoberfest beer garden"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:garrik",
+      "area": "Generals",
+      "kind": "changed",
+      "title": "Garrik changed",
+      "name": "Garrik",
+      "weight": 55,
+      "isMinor": true,
+      "art": "generalportrait123",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Attack Slots: 101,231 / 101,232 / 101,233 → 101,231",
+        "Defense Slots: 101,236 / 101,237 / 101,238 → 101,236",
+        "Is Preview: yes → no"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "3 new castellan looks",
+      "name": "New castellan looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialpiratecove",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirate Steering Wheel",
+            "lead": "+25% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+25% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength when defending the courtyard",
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialpiratecove"
+          },
+          {
+            "name": "Baron Ballon",
+            "lead": "+25% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+25% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength when defending the courtyard",
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialbaronbaloon"
+          },
+          {
+            "name": "Baron Pretzel",
+            "lead": "+25% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+25% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength when defending the courtyard",
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialkegcastle"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Pirate Steering Wheel",
+        "Baron Ballon",
+        "Baron Pretzel"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "3 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "July Long-Term Point Event Shop - 2025 (77 offers)",
+        "August Long-Term Point Event Shop - 2025 (77 offers)",
+        "September Long-Term Point Event Shop - 2025 (77 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "characters:changed:king-ludwig",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "King Ludwig changed",
+      "name": "King Ludwig",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Reward pools: 2 added"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:elite-nomad-rope-ladder",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Elite nomad rope ladder changed",
+      "name": "Elite nomad rope ladder",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitelitenomadcomboladder",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Slot Types: 1 / 2 / 2,009 → 1 / 2 / 9"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:elite-nomad-shield",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Elite nomad shield changed",
+      "name": "Elite nomad shield",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitelitenomadcomboshield",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Slot Types: 1 / 2 / 2,009 → 1 / 2 / 9"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:elite-tonnelon",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Elite tonnelon changed",
+      "name": "Elite tonnelon",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitelitetonnelon",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Slot Types: 1 / 2 / 2,009 → 1 / 2 / 9",
+        "can be used in other places",
+        "can no longer travel to: The Great Empire"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:invader-mask",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Invader mask changed",
+      "name": "Invader mask",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitalieninvasionantishields",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Slot Types: 1 / 2 / 2,009 → 1 / 2 / 9"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:ladder-of-the-shogun",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Ladder of the Shogun changed",
+      "name": "Ladder of the Shogun",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitladderoftheshogun",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Slot Types: 1 / 2 / 2,009 → 1 / 2 / 9"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:rage-banner",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Rage banner changed",
+      "name": "Rage banner",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitrageboost",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Slot Types: 1 / 2 / 2,009 → 1 / 2 / 9"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:shield-of-the-shogun",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shield of the Shogun changed",
+      "name": "Shield of the Shogun",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitshieldoftheshogun",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Slot Types: 1 / 2 / 2,009 → 1 / 2 / 9"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": "generalsbackground122",
+    "figure": "general122animated"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

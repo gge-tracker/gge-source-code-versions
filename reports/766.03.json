@@ -1,0 +1,122 @@
+{
+  "version": "766.03",
+  "previousVersion": "766.02",
+  "seenAt": "2026-03-24T10:06:54.000Z",
+  "builtAt": "2026-03-19",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 3,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Exalted Red Guardian of Nature changed",
+    "points": [
+      {
+        "title": "Exalted Red Guardian of Nature",
+        "text": "",
+        "factIds": [
+          "buildings:changed:exalted-red-guardian-of-nature"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Exalted Red Guardian of Renewal",
+        "text": "",
+        "factIds": [
+          "buildings:changed:exalted-red-guardian-of-renewal"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "buildings:changed:exalted-red-guardian-of-nature",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Red Guardian of Nature changed",
+      "name": "Exalted Red Guardian of Nature",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedredguardianofnature",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+120%",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+120%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +120% to troop capacity on wall defense",
+        "Level 1, removed +120% to troop capacity on wall defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-red-guardian-of-renewal",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Red Guardian of Renewal changed",
+      "name": "Exalted Red Guardian of Renewal",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedredguardianofrenewal",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+60%",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+60%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +60% to troop capacity on wall defense",
+        "Level 1, removed +60% to troop capacity on wall defense"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingexaltedredguardianofnature"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

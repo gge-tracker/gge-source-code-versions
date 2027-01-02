@@ -1,0 +1,28 @@
+{
+  "version": "366.02",
+  "previousVersion": "366.01",
+  "seenAt": "2019-09-27T13:50:17.000Z",
+  "builtAt": "2019-09-27",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 5,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only internal changes in the game files",
+    "points": []
+  },
+  "facts": [],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

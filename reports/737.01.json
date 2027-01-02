@@ -1,0 +1,269 @@
+{
+  "version": "737.01",
+  "previousVersion": "734.02",
+  "seenAt": "2025-04-22T11:08:45.000Z",
+  "builtAt": "2025-04-22",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 89,
+    "changed": 16,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "2 new decorations",
+    "points": [
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Exalted Red Christmas Fountain",
+        "text": "",
+        "factIds": [
+          "buildings:changed:exalted-red-christmas-fountain"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "2 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingdawnhoplitemonument5",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Imperial Dawn Hoplite Monument",
+            "lead": "+5% combat strength on the flanks when attacking",
+            "effects": [
+              "+5% combat strength on the flanks when attacking",
+              "+5% combat strength on the front when attacking",
+              "+5% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,500"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingdawnhoplitemonument5"
+          },
+          {
+            "name": "Imperial Dusk Hoplite Monument",
+            "lead": "+15% combat strength on the flanks when attacking",
+            "effects": [
+              "+15% combat strength on the flanks when attacking",
+              "+15% combat strength on the front when attacking",
+              "+15% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "5,000"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingduskhoplitemonument5"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Imperial Dawn Hoplite Monument (level 1)",
+        "Imperial Dusk Hoplite Monument (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-red-christmas-fountain",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Red Christmas Fountain changed",
+      "name": "Exalted Red Christmas Fountain",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedredchristmasfountain",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+14%",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+14%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +14% to troop capacity on wall defense",
+        "Level 1, removed +14% to troop capacity on wall defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-red-frost-fountain",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Red Frost Fountain changed",
+      "name": "Exalted Red Frost Fountain",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedredfrostfountain",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+14%",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+14%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +14% to troop capacity on wall defense",
+        "Level 1, removed +14% to troop capacity on wall defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-red-lava-shrine-of-duality",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Red Lava Shrine of Duality changed",
+      "name": "Exalted Red Lava Shrine of Duality",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedredlavashrineofduality",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+14%",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+14%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +14% to troop capacity on wall defense",
+        "Level 1, removed +14% to troop capacity on wall defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-red-oktoberfest-garden",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Red Oktoberfest Garden changed",
+      "name": "Exalted Red Oktoberfest Garden",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedredoktoberfestgarden",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+10%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +10% to troop capacity on wall defense",
+        "Level 1, removed +10% to troop capacity on wall defense"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingdawnhoplitemonument5"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

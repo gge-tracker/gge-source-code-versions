@@ -1,0 +1,187 @@
+{
+  "version": "457.04",
+  "previousVersion": "457.03",
+  "seenAt": "2021-02-24T12:24:45.000Z",
+  "builtAt": "2021-02-24",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 7,
+    "changed": 52,
+    "removed": 9
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 8 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "buildings:changed:barracks",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Barracks changed",
+      "name": "Barracks",
+      "weight": 20,
+      "isMinor": true,
+      "art": "barracksbuildinglevel8",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 14, Is Relic Building: yes → no",
+        "Level 15, Is Relic Building: yes → no"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:military-hospital",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Military hospital changed",
+      "name": "Military hospital",
+      "weight": 20,
+      "isMinor": true,
+      "art": "hospitalbuildinglevel6",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 11, Is Relic Building: yes → no"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-apiary",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic apiary changed",
+      "name": "Relic apiary",
+      "weight": 20,
+      "isMinor": true,
+      "art": "relicbeekeeperbuildinglevel4",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Burnable: 1 → 0",
+        "Level 2, Burnable: 1 → 0",
+        "Level 3, Burnable: 1 → 0",
+        "Level 4, Burnable: 1 → 0",
+        "Level 5, Burnable: 1 → 0",
+        "Level 6, Burnable: 1 → 0",
+        "Level 7, Burnable: 1 → 0",
+        "Level 8, Burnable: 1 → 0",
+        "Level 9, Burnable: 1 → 0",
+        "Level 10, Burnable: 1 → 0",
+        "Level 11, Burnable: 1 → 0",
+        "Level 12, Burnable: 1 → 0",
+        "Level 13, Burnable: 1 → 0",
+        "Level 14, Burnable: 1 → 0",
+        "Level 15, Burnable: 1 → 0"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-brewery",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic brewery changed",
+      "name": "Relic brewery",
+      "weight": 20,
+      "isMinor": true,
+      "art": "relicbrewerybuildinglevel4",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Burnable: 1 → 0",
+        "Level 2, Burnable: 1 → 0",
+        "Level 3, Burnable: 1 → 0",
+        "Level 4, Burnable: 1 → 0",
+        "Level 5, Burnable: 1 → 0",
+        "Level 6, Burnable: 1 → 0",
+        "Level 7, Burnable: 1 → 0",
+        "Level 8, Burnable: 1 → 0",
+        "Level 9, Burnable: 1 → 0",
+        "Level 10, Burnable: 1 → 0",
+        "Level 11, Burnable: 1 → 0",
+        "Level 12, Burnable: 1 → 0",
+        "Level 13, Burnable: 1 → 0",
+        "Level 14, Burnable: 1 → 0",
+        "Level 15, Burnable: 1 → 0"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:storehouse",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Storehouse changed",
+      "name": "Storehouse",
+      "weight": 20,
+      "isMinor": true,
+      "art": "storehousebuildinglevel8",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 8, Is Relic Building: yes → no"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "isles:changed:internal-entries-isles",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (isles) changed",
+      "name": "Internal entries (isles)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 70, Loot Cargo Points: 200 → none",
+        "Level 70, Max Diff Loot Cargo Points: 150 → none",
+        "Level 70, Loot Cargo Points: 150 → none",
+        "Level 70, Max Diff Loot Cargo Points: 75 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 event point reward lists removed",
+      "name": "2 event point reward lists removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Nomad Invasion point rewards, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "7 event level brackets removed",
+      "name": "7 event level brackets removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

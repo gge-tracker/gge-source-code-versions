@@ -1,0 +1,115 @@
+{
+  "version": "764.03",
+  "previousVersion": "764.01",
+  "seenAt": "2026-03-04T13:31:28.000Z",
+  "builtAt": "2026-03-04",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 159,
+    "changed": 58,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 3 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "106 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Bestseller Shop, Food (2 offers)",
+        "Bestseller Shop, Coin (2 offers)",
+        "Bestseller Shop, Wood (C1) (1 offer)",
+        "Bestseller Shop, Stone (C1) (1 offer)",
+        "Bestseller Shop, Mead (1 offer)",
+        "Bestseller Shop, Legendary Construction Token (2 offers)",
+        "Bestseller Shop, Legendary Upgrade Token (2 offers)",
+        "Bestseller Shop, Fast Travel tickets (C1) (1 offer)",
+        "Bestseller Shop, Coal (1 offer)",
+        "Bestseller Shop, Olive Oil (1 offer)",
+        "Bestseller Shop, Glass (1 offer)",
+        "Bestseller Shop, time skip: 5 Min (C1) (1 offer)",
+        "Bestseller Shop, time skip: 5 Min (1 offer)",
+        "Bestseller Shop, time skip: 30min (1 offer)",
+        "Bestseller Shop, time skip: 5h (1 offer)",
+        "Bestseller Shop, time skip: 24h (1 offer)",
+        "Bestseller Shop, Sasaki Shards (1 offer)",
+        "Bestseller Shop, Alyssa Shards (1 offer)",
+        "Bestseller Shop, Horatio Shards (1 offer)",
+        "Bestseller Shop, Leo Shards (1 offer)"
+      ],
+      "hiddenLines": 86
+    },
+    {
+      "id": "events:changed:apprentice-token-vendor",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Apprentice Token Vendor changed",
+      "name": "Apprentice Token Vendor",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 20 → 6"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:minlevel",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "57 shop offers changed: Minimum level",
+      "name": "57 shop offers changed: Minimum level",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Khan chest, Minimum level: 30 → 6",
+        "Case of samurai tokens, Minimum level: 20 → 6",
+        "Deathly horror, Minimum level: 20 → 6",
+        "Demon horror, Minimum level: 20 → 6",
+        "Veteran composite bowman, Minimum level: 20 → 6",
+        "Veteran flame bearer, Minimum level: 20 → 6",
+        "Veteran deathly horror, Minimum level: 20 → 6",
+        "Veteran demon horror, Minimum level: 20 → 6",
+        "Flamethrower, Minimum level: 20 → 6",
+        "Trunkladder, Minimum level: 30 → 6",
+        "Rollingshields, Minimum level: 30 → 6",
+        "Rage banner, Minimum level: 60 → 6",
+        "Fireram, Minimum level: 30 → 6",
+        "Plunderer's chest, Minimum level: 60 → 6",
+        "Folding ladder, Minimum level: 20 → 6",
+        "Swiveling shield, Minimum level: 20 → 6",
+        "Gate stormer, Minimum level: 20 → 6",
+        "Reputation booster, Minimum level: 50 → 6",
+        "The claw, Minimum level: 40 → 6",
+        "Golden reputation booster, Minimum level: 50 → 6"
+      ],
+      "hiddenLines": 26
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

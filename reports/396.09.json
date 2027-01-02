@@ -1,0 +1,832 @@
+{
+  "version": "396.09",
+  "previousVersion": "394.02",
+  "seenAt": "2020-04-14T14:06:17.000Z",
+  "builtAt": "2020-04-14",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 397,
+    "changed": 179,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New equipment set: Island King's regalia",
+    "points": [
+      {
+        "title": "Island King's regalia",
+        "text": "",
+        "factIds": [
+          "set:new:105"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan looks",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "set:new:105",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Island King's regalia",
+      "name": "Island King's regalia",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique38",
+      "view": {
+        "type": "set",
+        "family": "Island King's regalia",
+        "tier": null,
+        "pieces": [
+          {
+            "name": "Aquatic armor",
+            "art": "itemunique38",
+            "lead": "+100% melee unit strength when attacking a treasure obelisk",
+            "effects": [
+              "+100% melee unit strength when attacking a treasure obelisk"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Shark sword",
+            "art": "itemunique39",
+            "lead": "+100% range unit strength when attacking a treasure obelisk",
+            "effects": [
+              "+100% range unit strength when attacking a treasure obelisk"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Face of insanity",
+            "art": "itemunique40",
+            "lead": "+25% resources plundered when looting a treasure obelisk",
+            "effects": [
+              "+25% resources plundered when looting a treasure obelisk"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Idol of solitude",
+            "art": "itemunique41",
+            "lead": "+10,000 army loot capacity when attacking a treasure obelisk",
+            "effects": [
+              "+10,000 army loot capacity when attacking a treasure obelisk"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "-50% army travel costs when attacking a treasure obelisk"
+          },
+          {
+            "pieces": 3,
+            "text": "+50% army travel speed when attacking a treasure obelisk"
+          },
+          {
+            "pieces": 4,
+            "text": "-50% attack cooldown after defeating a treasure obelisk"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: -50% army travel costs when attacking a treasure obelisk",
+        "3 pieces: +50% army travel speed when attacking a treasure obelisk",
+        "4 pieces: -50% attack cooldown after defeating a treasure obelisk"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "6 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencytea",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Teapots",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Tea is used to determine the rewards you will receive at the end of the Summer tea party. You can loot tea by attacking enemies during the event. Any tea you still have in your possession after the event has ended will be lost.",
+            "note": null,
+            "art": "collectablecurrencytea"
+          },
+          {
+            "name": "Tea time booster",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Tea times increase the amount of tea you will loot from successful attacks during the Summer tea party. You can buy tea times with rubies from the Summer tea party event shop.",
+            "note": null,
+            "art": "collectablecurrencyteatimeboosterkey"
+          },
+          {
+            "name": "Statuette",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Statuettes can be gained by defeating jungle shrines belonging to enemy alliances.",
+            "note": null,
+            "art": "collectablecurrencystatuette"
+          },
+          {
+            "name": "Statuette booster",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Increases the number of statuettes you earn from defeating enemy jungle shrines. Unused boosters will be lost at the end of the event.",
+            "note": null,
+            "art": "collectablecurrencystatuettebooster"
+          },
+          {
+            "name": "Alliance statuettes",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Alliances are ranked according to the number of statuettes collected by all the alliance's members during the event.",
+            "note": null,
+            "art": "collectablecurrencyalliancestatuette"
+          },
+          {
+            "name": "Statuette penalty",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Increases each time one of your jungle shrines is defeated. Once a day the number of statuettes collected by the alliance decreases according to the penalty value.",
+            "note": null,
+            "art": "collectablecurrencystatuettemalus"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Teapots",
+        "Tea time booster",
+        "Statuette",
+        "Statuette booster",
+        "Alliance statuettes",
+        "Statuette penalty"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effectCaps:changed:internal-entries-effect-caps",
+      "area": "Mechanics",
+      "kind": "changed",
+      "title": "Internal entries (effect caps) changed",
+      "name": "Internal entries (effect caps)",
+      "weight": 70,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Total Bonus: 40 → 42",
+        "Max Total Bonus: 100 → 114"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "7 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "constructionitemattackunitamountflank",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic unit limit flanks attack build item",
+            "lead": "+60% flank unit limit when attacking",
+            "effects": [
+              "+60% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 30"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 30,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 1 to 30",
+            "art": "constructionitemattackunitamountflank"
+          },
+          {
+            "name": "Relic unit limit front attack build item",
+            "lead": "+60% front unit limit when attacking",
+            "effects": [
+              "+60% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 30"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 30,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 1 to 30",
+            "art": "constructionitemattackunitamountfront"
+          },
+          {
+            "name": "Relic courtyard attack strength build item",
+            "lead": "+60% strength in courtyard when attacking",
+            "effects": [
+              "+60% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 30"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 30,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 1 to 30",
+            "art": "constructionitemattackboostyard"
+          },
+          {
+            "name": "Relic melee unit attack strength build item",
+            "lead": "+20% melee unit strength when attacking",
+            "effects": [
+              "+20% melee unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 20"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 20,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 1 to 20",
+            "art": "constructionitemoffensivemeleebonus"
+          },
+          {
+            "name": "Relic ranged unit attack strength build item",
+            "lead": "+20% range unit strength when attacking",
+            "effects": [
+              "+20% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 20"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 20,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 1 to 20",
+            "art": "constructionitemoffensiverangebonus"
+          },
+          {
+            "name": "Old tree storehouse",
+            "lead": "+100 public order",
+            "effects": [
+              "+100 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Resources kept in the old tree storage are protected by nature itself.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingelvenstorage",
+            "note": "Unique",
+            "art": "constructionitemelvenstorage"
+          },
+          {
+            "name": "Old tree estate",
+            "lead": "+100 public order",
+            "effects": [
+              "+100 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The old tree estate offers shelter for humans and animals alike.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingelvenestate",
+            "note": "Unique",
+            "art": "constructionitemelvenestate"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Relic unit limit flanks attack build item (levels 1 to 30)",
+        "Relic unit limit front attack build item (levels 1 to 30)",
+        "Relic courtyard attack strength build item (levels 1 to 30)",
+        "Relic melee unit attack strength build item (levels 1 to 20)",
+        "Relic ranged unit attack strength build item (levels 1 to 20)",
+        "Old tree storehouse (Unique)",
+        "Old tree estate (Unique)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "13 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Tea when attacking enemy castle lords during the Summer tea party event",
+        "Wall protection when defending the jungle shrine",
+        "Gate protection when defending the jungle shrine",
+        "Combat strength when defending the jungle shrine's courtyard",
+        "Combat strength for melee defenders when defending the jungle shrine",
+        "Combat strength for ranged defenders when defending the jungle shrine",
+        "Melee unit strength when attacking a treasure obelisk",
+        "Range unit strength when attacking a treasure obelisk",
+        "Resources plundered when looting a treasure obelisk",
+        "Army loot capacity when attacking a treasure obelisk",
+        "Army travel costs when attacking a treasure obelisk",
+        "Army travel speed when attacking a treasure obelisk",
+        "Attack cooldown after defeating a treasure obelisk"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new castellan looks",
+      "name": "New castellan looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialfreshtea",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fresh tea",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialfreshtea"
+          },
+          {
+            "name": "Birdhouse",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialbirdhouse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Fresh tea",
+        "Birdhouse"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new commander looks",
+      "name": "New commander looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique840",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tea leaf",
+            "lead": "+5% tea when attacking enemy castle lords during the Summer tea party event",
+            "effects": [
+              "+5% tea when attacking enemy castle lords during the Summer tea party event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "9 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique840"
+          },
+          {
+            "name": "Mosaic plate",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique842"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Tea leaf",
+        "Mosaic plate"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (16 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "allianceBattleGroundSettings:changed:beyond-the-horizon-settings",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Beyond the Horizon settings changed",
+      "name": "Beyond the Horizon settings",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Peace Duration: none → 21,600"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "allianceInvasionCamps:changed:internal-entries-alliance-invasion-camps",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (alliance invasion camps) changed",
+      "name": "Internal entries (alliance invasion camps)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 85, Base Level: none → 85",
+        "Level 86, Base Level: none → 85",
+        "Level 87, Base Level: none → 85",
+        "Level 88, Base Level: none → 85",
+        "Level 89, Base Level: none → 85",
+        "Level 90, Base Level: none → 85",
+        "Level 91, Base Level: none → 85",
+        "Level 92, Base Level: none → 85",
+        "Level 93, Base Level: none → 85",
+        "Level 94, Base Level: none → 85",
+        "Level 95, Base Level: none → 85",
+        "Level 96, Base Level: none → 85",
+        "Level 97, Base Level: none → 85",
+        "Level 98, Base Level: none → 85",
+        "Level 99, Base Level: none → 85",
+        "Level 100, Base Level: none → 85"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:apprentice-smith",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Apprentice Smith changed",
+      "name": "Apprentice Smith",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 60 → 50"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:apprentice-token-vendor",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Apprentice Token Vendor changed",
+      "name": "Apprentice Token Vendor",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 60 → 50"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "rerollCosts:changed:internal-entries-reroll-costs",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (reroll costs) changed",
+      "name": "Internal entries (reroll costs)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Gold pieces: none → 80",
+        "Silver pieces: none → 300",
+        "Gold pieces: none → 160",
+        "Silver pieces: none → 600",
+        "Gold pieces: none → 240",
+        "Silver pieces: none → 900",
+        "Gold pieces: none → 400",
+        "Silver pieces: none → 1,500",
+        "Gold pieces: none → 640",
+        "Silver pieces: none → 2,400",
+        "Gold pieces: none → 1,040",
+        "Silver pieces: none → 3,900",
+        "Gold pieces: none → 1,680",
+        "Silver pieces: none → 6,300",
+        "Gold pieces: none → 2,720",
+        "Silver pieces: none → 10,200",
+        "Gold pieces: none → 4,400",
+        "Silver pieces: none → 16,500",
+        "Gold pieces: none → 7,120",
+        "Silver pieces: none → 26,700"
+      ],
+      "hiddenLines": 20
+    },
+    {
+      "id": "tempServerSettings:changed:internal-entries-temp-server-settings",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (temp server settings) changed",
+      "name": "Internal entries (temp server settings)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Peace Mode: 1 → none",
+        "Peace Duration: none → 7,200"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "itemunique38"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

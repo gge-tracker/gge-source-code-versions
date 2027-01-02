@@ -1,0 +1,888 @@
+{
+  "version": "730.04",
+  "previousVersion": "729.01",
+  "seenAt": "2025-03-19T10:16:07.000Z",
+  "builtAt": "2025-03-18",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 2347,
+    "changed": 188,
+    "removed": 6
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New general: Diana",
+    "points": [
+      {
+        "title": "Diana",
+        "text": "",
+        "factIds": [
+          "general:new:121"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Spooky guardhouse",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:spooky-guardhouse"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "general:new:121",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New general: Diana",
+      "name": "Diana",
+      "weight": 95,
+      "isMinor": false,
+      "art": "generalportrait121",
+      "view": {
+        "type": "general",
+        "isEnemy": false,
+        "rarity": "epic",
+        "summary": "Cunning raider and relentless protector.",
+        "quote": "\"The crown means nothing to me. But the people? I’d burn down empires to keep them safe.\"",
+        "story": "In the wind-swept expanse of the Wildlands, where forests give way to jagged cliffs and open plains, the name Diana echoes like a war cry and a warning. Once an outsider to the continent's endless conflicts, Diana lived free among the untamed wilds, leading her band of rugged warriors known as the Wildland Raiders. Their creed was simple: live by your own law and never let the strong prey upon the weak. But when war came too close, when she saw entire villages razed and innocents caught in the crossfire, Diana made a choice. Though she despised crowns and courts, she allied with Emperor Eric, not out of loyalty, but out of justice.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Epic"
+          },
+          {
+            "label": "Highest level",
+            "value": "100"
+          },
+          {
+            "label": "Highest star rating",
+            "value": "10"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "4 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "researchtowerbuildingnatureresearchtower",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tree village research tower",
+            "lead": "+80,000 mead production per hour",
+            "effects": [
+              "+80,000 mead production per hour",
+              "+8,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The tree village research tower provides the ideal vantage point for the scientists of the Great Empire to explore their love of nature.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "researchtowerbuildingnatureresearchtower",
+            "note": "Legendary",
+            "art": "constructionitemnatureresearchtower"
+          },
+          {
+            "name": "The Broken Egg tavern",
+            "lead": "+80,000 mead production per hour",
+            "effects": [
+              "+80,000 mead production per hour",
+              "+8,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Put a spring in your step and unwind in the Great Empire's most eggselent tavern.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildingeasterntavern",
+            "note": "Legendary",
+            "art": "constructionitemeasterntavern"
+          },
+          {
+            "name": "Lotus Drillground",
+            "lead": "+80,000 mead production per hour",
+            "effects": [
+              "+80,000 mead production per hour",
+              "+8,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "This Drillground is the remark of the Lotus King dynasty, truly magnificent by showing their royal colors.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "drillgroundbuildingindiadrillground",
+            "note": "Legendary",
+            "art": "constructionitemindiadrillground"
+          },
+          {
+            "name": "Jungle estate",
+            "lead": "+80,000 mead production per hour",
+            "effects": [
+              "+80,000 mead production per hour",
+              "+8,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Hidden from prying eyes, your castellans survey the battlefield.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingtropicalsummerkiwiestate",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerkiwiestate"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Tree village research tower (Legendary)",
+        "The Broken Egg tavern (Legendary)",
+        "Lotus Drillground (Legendary)",
+        "Jungle estate (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "2 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyhasantoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Hasan's Offering to Ludwig",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Exchange with King Ludwig in the Generals' Inn to get very valuable rewards. Reward draws always includes shards for Hasan. Exchanging Hasan's offering can only be done for a limited time!",
+            "note": null,
+            "art": "collectablecurrencyhasantoken"
+          },
+          {
+            "name": "Hasan's general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of Hasan's tactical brilliance. Can be used to unlock or upgrade the star rating of General Hasan.",
+            "note": null,
+            "art": "collectablecurrencyshardhasan"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Hasan's Offering to Ludwig",
+        "Hasan's general shard"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "4 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingrainbowsend",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rainbow's end",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingrainbowsend"
+          },
+          {
+            "name": "Swamp predator's ruin",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingspringtower2"
+          },
+          {
+            "name": "Ivory Mahabodhi fountain",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingindianwatertemplewhite"
+          },
+          {
+            "name": "Shrine of Ometecuhtli",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingmayaruinsblue"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rainbow's end",
+        "Swamp predator's ruin",
+        "Ivory Mahabodhi fountain",
+        "Shrine of Ometecuhtli"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:spooky-guardhouse",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Spooky guardhouse changed",
+      "name": "Spooky guardhouse",
+      "weight": 60,
+      "isMinor": false,
+      "art": "constructionitemspookyguardhouse",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Unit limit on the wall",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+250",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the wall",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+200",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 4, Unit Wall Count: 250 → none",
+        "Level 4, added +250 unit limit on the wall",
+        "Level 3, Unit Wall Count: 200 → none",
+        "Level 3, added +200 unit limit on the wall"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "New effect: Unit limit on the wall",
+      "name": "New effect",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "8 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1211",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Grand Clover Emblem",
+            "lead": "+15% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+15% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength when defending the courtyard",
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "30 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1211"
+          },
+          {
+            "name": "Grand Sapphire Brooch",
+            "lead": "+15% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+15% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength when defending the courtyard",
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "30 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1213"
+          },
+          {
+            "name": "Grand Amethyst Lotus",
+            "lead": "+15% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+15% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength when defending the courtyard",
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "30 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1215"
+          },
+          {
+            "name": "Grand Feather Crest",
+            "lead": "+15% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+15% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength when defending the courtyard",
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "30 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1214"
+          },
+          {
+            "name": "Leprechaun mask",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique409"
+          },
+          {
+            "name": "Imperial tulip",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1105"
+          },
+          {
+            "name": "Sir Gilligan's refuge",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1117"
+          },
+          {
+            "name": "Wilderness Insignia",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique745"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Grand Clover Emblem",
+        "Grand Sapphire Brooch",
+        "Grand Amethyst Lotus",
+        "Grand Feather Crest",
+        "Leprechaun mask",
+        "Imperial tulip",
+        "Sir Gilligan's refuge",
+        "Wilderness Insignia"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "4 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "March Long-Term Point Event Shop - 2025 (77 offers)",
+        "April Long-Term Point Event Shop - 2025 (77 offers)",
+        "May Long-Term Point Event Shop - 2025 (77 offers)",
+        "June Long-Term Point Event Shop - 2025 (77 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:costshapeshiftercharm",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "48 shop offers changed: Shapeshifter charms",
+      "name": "48 shop offers changed: Shapeshifter charms",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Khan chest, Shapeshifter charms: 999,999 → none",
+        "Charms to Silver, Shapeshifter charms: 200 → none",
+        "Relic gem PVP Random, Shapeshifter charms: 1,000 → none",
+        "Shapeshifter activity set Armor, Shapeshifter charms: 2,250 → none",
+        "Shapeshifter activity set Weapon, Shapeshifter charms: 1,750 → none",
+        "Shapeshifter activity set Helmet, Shapeshifter charms: 1,500 → none",
+        "Shapeshifter activity set Artifact, Shapeshifter charms: 1,250 → none",
+        "Shapeshifter activity set Hero, Shapeshifter charms: 2,250 → none",
+        "Shapeshifter activity set Gem1, Shapeshifter charms: 1,500 → none",
+        "Shapeshifter activity set Gem2, Shapeshifter charms: 1,500 → none",
+        "Shapeshifter activity set Gem3, Shapeshifter charms: 1,500 → none",
+        "Shapeshifter activity set Gem4, Shapeshifter charms: 1,500 → none",
+        "Shapeshifter activity set Armor, Shapeshifter charms: 5,000 → none",
+        "Shapeshifter activity set Weapon, Shapeshifter charms: 4,300 → none",
+        "Shapeshifter activity set Helmet, Shapeshifter charms: 3,900 → none",
+        "Shapeshifter activity set Artifact, Shapeshifter charms: 3,200 → none",
+        "Shapeshifter activity set Hero, Shapeshifter charms: 5,000 → none",
+        "Shapeshifter activity set Gem1, Shapeshifter charms: 3,900 → none",
+        "Shapeshifter activity set Gem2, Shapeshifter charms: 3,900 → none",
+        "Shapeshifter activity set Gem3, Shapeshifter charms: 3,900 → none"
+      ],
+      "hiddenLines": 27
+    },
+    {
+      "id": "packages:bulk:costshapeshifterinsignia",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "34 shop offers changed: Shapeshifter insignias",
+      "name": "34 shop offers changed: Shapeshifter insignias",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shapeshifter ranking set Armor, Shapeshifter insignias: 4,500 → none",
+        "Shapeshifter ranking set Weapon, Shapeshifter insignias: 3,500 → none",
+        "Shapeshifter ranking set Helmet, Shapeshifter insignias: 3,000 → none",
+        "Shapeshifter ranking set Artifact, Shapeshifter insignias: 2,500 → none",
+        "Shapeshifter ranking set Hero, Shapeshifter insignias: 4,500 → none",
+        "Shapeshifter ranking set Gem1, Shapeshifter insignias: 3,000 → none",
+        "Shapeshifter ranking set Gem2, Shapeshifter insignias: 3,000 → none",
+        "Shapeshifter ranking set Gem3, Shapeshifter insignias: 3,000 → none",
+        "Shapeshifter ranking set Gem4, Shapeshifter insignias: 3,000 → none",
+        "Shapeshifter Ranking deco, Shapeshifter insignias: 4,500 → none",
+        "Shapeshifter build item Materials, Shapeshifter insignias: 1,750 → none",
+        "Shapeshifter build item Materials, Shapeshifter insignias: 2,000 → none",
+        "Shapeshifter build item Materials, Shapeshifter insignias: 2,250 → none",
+        "Shapeshifter build item Materials, Shapeshifter insignias: 2,500 → none",
+        "Sorcerer's sash, Shapeshifter insignias: 6,500 → none",
+        "Blood scimitar, Shapeshifter insignias: 5,000 → none",
+        "Mask of darkness, Shapeshifter insignias: 4,000 → none",
+        "Seeing orb, Shapeshifter insignias: 3,500 → none",
+        "Shadow sorcerer, Shapeshifter insignias: 6,500 → none",
+        "Sorcery stone, Shapeshifter insignias: 4,500 → none"
+      ],
+      "hiddenLines": 14
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "76 other rewards changed",
+      "name": "76 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "characters:changed:king-ludwig",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "King Ludwig changed",
+      "name": "King Ludwig",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Reward pools: 1 added"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:grand-nobility-prize",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Grand Nobility Prize changed",
+      "name": "Grand Nobility Prize",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 50 → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:hasan",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Hasan changed",
+      "name": "Hasan",
+      "weight": 20,
+      "isMinor": true,
+      "art": "generalportrait120",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Is Preview: yes → no"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "quests:changed:quests",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Quests changed",
+      "name": "Quests",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Required Level: 50 → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "3 event level brackets removed",
+      "name": "3 event level brackets removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 shop offers removed",
+      "name": "2 shop offers removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shop offer, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "rerollCosts:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 internal entry (reroll costs) removed",
+      "name": "1 internal entry (reroll costs) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": "generalsbackground121",
+    "figure": "general121animated"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

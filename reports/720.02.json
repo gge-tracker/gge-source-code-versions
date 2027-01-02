@@ -1,0 +1,964 @@
+{
+  "version": "720.02",
+  "previousVersion": "719.01",
+  "seenAt": "2024-10-28T10:12:35.000Z",
+  "builtAt": "2024-10-24",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 43,
+    "changed": 61,
+    "removed": 132
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Event taken out of the files: Attack of the shapeshifters",
+    "points": [
+      {
+        "title": "Attack of the shapeshifters",
+        "text": "",
+        "factIds": [
+          "event:removed:97"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Shapeshifter Activity Shop",
+        "text": "",
+        "factIds": [
+          "event:removed:98"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Forlorn ranger",
+        "text": "",
+        "factIds": [
+          "unit:new:forlorn-ranger"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Forsaken maiden",
+        "text": "",
+        "factIds": [
+          "unit:new:forsaken-maiden"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Wintertide defense workshop",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:wintertide-defense-workshop"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Spooky guardhouse",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:spooky-guardhouse"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:removed:97",
+      "area": "Events",
+      "kind": "removed",
+      "title": "Event taken out of the files: Attack of the shapeshifters",
+      "name": "Attack of the shapeshifters",
+      "weight": 72,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": "The attack of the shapeshifters is a time limited event in which you can anonymously fight and compete against other castle lords on the world map. At the start of the event, shapeshifter totems will appear in front of your castle in the Great Empire. Each totem represents a real player on the world map and will imitate that player's actions. New totems will appear outside your castle each day during the event, but you can only attack each totem once! Each attack on a shapeshifter totem will cost you one attack rune. Each castle lord is granted five free attack runes each day, while a maximum of five additional runes can be purchased daily.",
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "55"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "event:removed:98",
+      "area": "Events",
+      "kind": "removed",
+      "title": "Event taken out of the files: Shapeshifter Activity Shop",
+      "name": "Shapeshifter Activity Shop",
+      "weight": 72,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "55"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "event:removed:99",
+      "area": "Events",
+      "kind": "removed",
+      "title": "Event taken out of the files: Shapeshifter Ranking Shop",
+      "name": "Shapeshifter Ranking Shop",
+      "weight": 72,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "55"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:forlorn-ranger",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Forlorn ranger (level 10)",
+      "name": "Forlorn ranger",
+      "weight": 70,
+      "isMinor": false,
+      "art": "eventunitunitforlornranger",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged attacker",
+        "levels": "level 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "372",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "34",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "58",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "60",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:forsaken-maiden",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Forsaken maiden (level 10)",
+      "name": "Forsaken maiden",
+      "weight": 70,
+      "isMinor": false,
+      "art": "eventunitunitforsakenmaiden",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee attacker",
+        "levels": "level 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "390",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "49",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "18",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "63",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:wintertide-defense-workshop",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Wintertide defense workshop changed",
+      "name": "Wintertide defense workshop",
+      "weight": 60,
+      "isMinor": false,
+      "art": "constructionitemxmasdefensiveworkshop",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity for final assault",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+15,000",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 4",
+            "art": null,
+            "before": "+25",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity for final assault",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+15,000",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 3",
+            "art": null,
+            "before": "+30",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 4, added +15,000 to troop capacity for final assault",
+        "Level 4, removed +25 to troop capacity in courtyard defense",
+        "Level 3, added +15,000 to troop capacity for final assault",
+        "Level 3, removed +30 to troop capacity in courtyard defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:spooky-guardhouse",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Spooky guardhouse changed",
+      "name": "Spooky guardhouse",
+      "weight": 55,
+      "isMinor": false,
+      "art": "constructionitemspookyguardhouse",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Recruitment speed",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+500%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus production speed for all tools",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Travel cost for stationing troops",
+            "note": "Level 4",
+            "art": null,
+            "before": "-35%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Public Order",
+            "note": "Level 4",
+            "art": null,
+            "before": "+15,000",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 4, added +500% recruitment speed",
+        "Level 4, added +10% bonus production speed for all tools",
+        "Level 4, removed -35% travel cost for stationing troops",
+        "Level 4, removed +15,000 Public Order"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment pieces and gem: Tainted brain",
+      "name": "New equipment pieces and gem",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1078",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tainted brain",
+            "lead": "+6 additional wave(s)",
+            "effects": [
+              "+6 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+5% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1078"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:elite-nomad-ram",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Elite nomad ram",
+      "name": "Elite nomad ram",
+      "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitelitenomadcomboram",
+      "view": {
+        "type": "unit",
+        "text": "Powerful reduction to gate protection. Can only be used against nomad camps.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "25%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:elite-nomad-rope-ladder",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Elite nomad rope ladder",
+      "name": "Elite nomad rope ladder",
+      "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitelitenomadcomboladder",
+      "view": {
+        "type": "unit",
+        "text": "Powerful reduction to camp's wall protection. Can only be used against nomad camps.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "25%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:elite-nomad-shield",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Elite nomad shield",
+      "name": "Elite nomad shield",
+      "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitelitenomadcomboshield",
+      "view": {
+        "type": "unit",
+        "text": "Powerful reduction to strength of ranged defenders. Can only be used against nomad camps.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against ranged defenders",
+            "value": "20%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:elite-tonnelon",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Elite tonnelon",
+      "name": "Elite tonnelon",
+      "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitelitetonnelon",
+      "view": {
+        "type": "unit",
+        "text": "Reduces castle wall protection and increases glory points received.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "20%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:invader-mask",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Invader mask",
+      "name": "Invader mask",
+      "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitalieninvasionantishields",
+      "view": {
+        "type": "unit",
+        "text": "This iron mask will splinter every arrow. Can be used against or by foreign lords and Bloodcrows.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against ranged defenders",
+            "value": "20%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:ladder-of-the-shogun",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Ladder of the Shogun",
+      "name": "Ladder of the Shogun",
+      "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitladderoftheshogun",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces castle wall protection. Can only be used against samurai camps.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "25%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:rage-banner",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Rage banner",
+      "name": "Rage banner",
+      "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitrageboost",
+      "view": {
+        "type": "unit",
+        "text": "Increases the amount of rage generated when attacking Khan camps.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:ram-of-the-shogun",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Ram of the Shogun",
+      "name": "Ram of the Shogun",
+      "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitramoftheshogun",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces gate protection. Can only be used against samurai camps.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "25%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shield-of-the-shogun",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Shield of the Shogun",
+      "name": "Shield of the Shogun",
+      "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitshieldoftheshogun",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces the strength of ranged defenders. Can only be used against samurai camps.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against ranged defenders",
+            "value": "20%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:wolverine-ram",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Wolverine ram",
+      "name": "Wolverine ram",
+      "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitelitecomboram",
+      "view": {
+        "type": "unit",
+        "text": "Reduces the castle gate protection of defenders and increases glory points received.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "20%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "5 other rewards changed",
+      "name": "5 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-inner-district",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic inner district changed",
+      "name": "Relic inner district",
+      "weight": 20,
+      "isMinor": true,
+      "art": "innerdistrictbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Storeable: none → 1",
+        "Level 2, Storeable: none → 1",
+        "Level 3, Storeable: none → 1",
+        "Level 4, Storeable: none → 1",
+        "Level 5, Storeable: none → 1",
+        "Level 6, Storeable: none → 1",
+        "Level 7, Storeable: none → 1",
+        "Level 8, Storeable: none → 1",
+        "Level 9, Storeable: none → 1",
+        "Level 10, Storeable: none → 1",
+        "Level 11, Storeable: none → 1",
+        "Level 12, Storeable: none → 1",
+        "Level 13, Storeable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-military-district",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic military district changed",
+      "name": "Relic military district",
+      "weight": 20,
+      "isMinor": true,
+      "art": "militarydistrictbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Storeable: none → 1",
+        "Level 2, Storeable: none → 1",
+        "Level 3, Storeable: none → 1",
+        "Level 4, Storeable: none → 1",
+        "Level 5, Storeable: none → 1",
+        "Level 6, Storeable: none → 1",
+        "Level 7, Storeable: none → 1",
+        "Level 8, Storeable: none → 1",
+        "Level 9, Storeable: none → 1",
+        "Level 10, Storeable: none → 1",
+        "Level 11, Storeable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-trade-district",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic trade district changed",
+      "name": "Relic trade district",
+      "weight": 20,
+      "isMinor": true,
+      "art": "tradedistrictbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Storeable: none → 1",
+        "Level 2, Storeable: none → 1",
+        "Level 3, Storeable: none → 1",
+        "Level 4, Storeable: none → 1",
+        "Level 5, Storeable: none → 1",
+        "Level 6, Storeable: none → 1",
+        "Level 7, Storeable: none → 1",
+        "Level 8, Storeable: none → 1",
+        "Level 9, Storeable: none → 1",
+        "Level 10, Storeable: none → 1",
+        "Level 11, Storeable: none → 1",
+        "Level 12, Storeable: none → 1",
+        "Level 13, Storeable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:imperial-patronage",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Imperial Patronage changed",
+      "name": "Imperial Patronage",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 11 → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "externalServerSkins:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 internal entry (external server skins) removed",
+      "name": "1 internal entry (external server skins) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "highscoreboni:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "30 internal entries (highscoreboni) removed",
+      "name": "30 internal entries (highscoreboni) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 event level brackets removed",
+      "name": "2 event level brackets removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "properties:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "6 internal entries (properties) removed",
+      "name": "6 internal entries (properties) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shapeshifterActivityRewards:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "6 internal entries (shapeshifter activity rewards) removed",
+      "name": "6 internal entries (shapeshifter activity rewards) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shapeshifterHardcoreModeEffects:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "10 internal entries (shapeshifter hardcore mode effects) removed",
+      "name": "10 internal entries (shapeshifter hardcore mode effects) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shapeshifterPermittedEffects:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "36 internal entries (shapeshifter permitted effects) removed",
+      "name": "36 internal entries (shapeshifter permitted effects) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shapeshifterRankingRewards:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "32 internal entries (shapeshifter ranking rewards) removed",
+      "name": "32 internal entries (shapeshifter ranking rewards) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shapeshifterTickets:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "5 internal entries (shapeshifter tickets) removed",
+      "name": "5 internal entries (shapeshifter tickets) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tempServerSettings:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 internal entry (temp server settings) removed",
+      "name": "1 internal entry (temp server settings) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "eventunitunitforlornranger"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

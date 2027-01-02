@@ -1,0 +1,663 @@
+{
+  "version": "608.02",
+  "previousVersion": "606.02",
+  "seenAt": "2023-04-24T13:28:50.000Z",
+  "builtAt": "2023-04-21",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 754,
+    "changed": 604,
+    "removed": 40
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "2 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build item",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gem",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "legendtemplebuildingtropicalsummerbananalegendtemple",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Jungle hall of legends",
+            "lead": "+300% recruitment speed",
+            "effects": [
+              "+300% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "What forgotten wisdoms may await in this hidden temple...",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendtemplebuildingtropicalsummerbananalegendtemple",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerbananalegendtemple"
+          },
+          {
+            "name": "Kiwi king barracks",
+            "lead": "+200 unit limit on the wall",
+            "effects": [
+              "+200 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Sweet kiwis motivate your soldiers to train even harder.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingtropicalsummerkiwibarracks",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerkiwibarracks"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Jungle hall of legends (Legendary)",
+        "Kiwi king barracks (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Lotus Drillground (Legendary)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "drillgroundbuildingindiadrillground",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Lotus Drillground",
+            "lead": "+24% flank unit limit when attacking",
+            "effects": [
+              "+24% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "This Drillground is the remark of the Lotus King dynasty, truly magnificent by showing their royal colors.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "drillgroundbuildingindiadrillground",
+            "note": "Legendary",
+            "art": "constructionitemindiadrillground"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "4 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingindianwatertemplewhite",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Ivory Mahabodhi fountain",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "440"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingindianwatertemplewhite"
+          },
+          {
+            "name": "Sacred Mahabodhi fountain",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingindianwatertemplebrown"
+          },
+          {
+            "name": "Chords of Harmony",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingwaterfallharp1"
+          },
+          {
+            "name": "Spring of Harmony",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingwaterfallharp2"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Ivory Mahabodhi fountain (level 1)",
+        "Sacred Mahabodhi fountain (level 1)",
+        "Chords of Harmony (level 1)",
+        "Spring of Harmony (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generalSkills:changed:general-skills",
+      "area": "Generals",
+      "kind": "changed",
+      "title": "General skills changed",
+      "name": "General skills",
+      "weight": 60,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 7, +702 to troop capacity for final assault → +700 to troop capacity for final assault"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:removed",
+      "area": "Mechanics",
+      "kind": "removed",
+      "title": "2 effects removed",
+      "name": "2 effects removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Strenghtin Numbers",
+        "Outnumberednot Outmatched"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:alyssa",
+      "area": "Generals",
+      "kind": "changed",
+      "title": "Alyssa changed",
+      "name": "Alyssa",
+      "weight": 55,
+      "isMinor": true,
+      "art": "generalportrait103",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Attack Slots: 101,031 / 101,033 → 101,032 / 101,031 / 101,033",
+        "Defense Slots: 101,036 / 101,038 → 101,037 / 101,036 / 101,038",
+        "Maximum level: 60 → 100",
+        "Max Star Level: 5 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:lord-horatio",
+      "area": "Generals",
+      "kind": "changed",
+      "title": "Lord Horatio changed",
+      "name": "Lord Horatio",
+      "weight": 55,
+      "isMinor": true,
+      "art": "generalportrait104",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Attack Slots: 101,041 / 101,042 / 101,043 → 101,041 / 101,042 / 101,043 / 101,044",
+        "Defense Slots: 101,046 / 101,047 / 101,048 → 101,046 / 101,047 / 101,048 / 101,049",
+        "Maximum level: 60 → 100",
+        "Max Star Level: 5 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:sasaki",
+      "area": "Generals",
+      "kind": "changed",
+      "title": "Sasaki changed",
+      "name": "Sasaki",
+      "weight": 55,
+      "isMinor": true,
+      "art": "generalportrait105",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Attack Slots: 101,051 / 101,052 / 101,053 / 101,054 / 101,055 → 101,051 / 101,052 / 101,053 / 101,054",
+        "Defense Slots: 101,056 / 101,057 / 101,058 / 101,059 / 101,060 → 101,056 / 101,057 / 101,058 / 101,059",
+        "Maximum level: 60 → 100",
+        "Max Star Level: 5 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Enchanted tablature",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialharpbaron",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Enchanted tablature",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialharpbaron"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment pieces and gem: Sir Gilligan's refuge",
+      "name": "New equipment pieces and gem",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1117",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sir Gilligan's refuge",
+            "lead": "+7% unit limit on the castle wall",
+            "effects": [
+              "+7% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1117"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: India May Long-Term Point Event Shop - 2023 (37 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "4 other rewards changed",
+      "name": "4 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generalRarities:changed:internal-entries-general-rarities",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (general rarities) changed",
+      "name": "Internal entries (general rarities)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Star Level: 5 → 10",
+        "Upgrade Costs: 5 added",
+        "Xp Requirements: 40 added"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:leo-the-hunter",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Leo the Hunter changed",
+      "name": "Leo the Hunter",
+      "weight": 20,
+      "isMinor": true,
+      "art": "generalportrait102",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Attack Slots: 101,021 / 101,022 → 101,021 / 101,022 / 101,023",
+        "Maximum level: 60 → 100",
+        "Max Star Level: 5 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:toril",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Toril changed",
+      "name": "Toril",
+      "weight": 20,
+      "isMinor": true,
+      "art": "generalportrait101",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Maximum level: 60 → 100",
+        "Max Star Level: 5 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:wolfgard-the-flayer",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Wolfgard the Flayer changed",
+      "name": "Wolfgard the Flayer",
+      "weight": 20,
+      "isMinor": true,
+      "art": "generalportrait106",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Maximum level: 60 → 100",
+        "Max Star Level: 5 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generalSkillTiers:changed:internal-entries-general-skill-tiers",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (general skill tiers) changed",
+      "name": "Internal entries (general skill tiers)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Previous Tier Required Skill Points: 10 → 35",
+        "Hidden: 1 → none",
+        "Previous Tier Required Skill Points: 10 → 70",
+        "Previous Tier Required Skill Points: 6 → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:grand-nobility-prize-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Grand Nobility Prize point rewards changed",
+      "name": "Grand Nobility Prize point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Rewards: added 2 Offering to Beatrice",
+        "Rewards: Lvl 70-869 → Old tree farmhouse, 3 Offering to Beatrice",
+        "Rewards: Lvl 870 → Old tree farmhouse, 3 Offering to Beatrice"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generalAbilities:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "6 general abilities removed",
+      "name": "6 general abilities removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generalAbilityEffects:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "12 internal entries (general ability effects) removed",
+      "name": "12 internal entries (general ability effects) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generalSkills:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "18 general skills removed",
+      "name": "18 general skills removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "legendtemplebuildingtropicalsummerbananalegendtemple"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

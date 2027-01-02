@@ -1,0 +1,146 @@
+{
+  "version": "756.03",
+  "previousVersion": "756.01",
+  "seenAt": "2025-11-11T13:36:29.000Z",
+  "builtAt": "2025-11-11",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 5,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Luxury Dwelling changed",
+    "points": [
+      {
+        "title": "Luxury Dwelling",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:luxury-dwelling"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "constructionItems:changed:luxury-dwelling",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Luxury Dwelling changed",
+      "name": "Luxury Dwelling",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemblackfridaydwelling",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": "+25%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": "+25%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": "+25%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Front unit limit when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Front unit limit when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": "+25%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 4, added +25% melee unit strength when attacking",
+        "Level 4, removed +25% melee unit strength when attacking",
+        "Level 4, added +25% range unit strength when attacking",
+        "Level 4, removed +25% range unit strength when attacking",
+        "Level 4, added +25% flank unit limit when attacking",
+        "Level 4, removed +25% flank unit limit when attacking",
+        "Level 4, added +25% front unit limit when attacking",
+        "Level 4, removed +25% front unit limit when attacking"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-purple-cerulean-garden-of-abundance",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Exalted Purple Cerulean Garden of Abundance changed",
+      "name": "Exalted Purple Cerulean Garden of Abundance",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingexaltedpurpleceruleangardenofabundance",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Height: 5 → 20"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "constructionitemblackfridaydwelling"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

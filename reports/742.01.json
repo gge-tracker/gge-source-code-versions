@@ -1,0 +1,115 @@
+{
+  "version": "742.01",
+  "previousVersion": "741.01",
+  "seenAt": "2025-06-16T12:41:16.000Z",
+  "builtAt": "2025-06-12",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 64,
+    "changed": 4,
+    "removed": 2
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Castle moat changed",
+    "points": [
+      {
+        "title": "Castle moat",
+        "text": "",
+        "factIds": [
+          "buildings:changed:castle-moat"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "buildings:changed:castle-moat",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Castle moat changed",
+      "name": "Castle moat",
+      "weight": 65,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Moat Bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "30",
+            "after": "45",
+            "trend": "better"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 2",
+            "art": null,
+            "before": "50",
+            "after": "65",
+            "trend": "better"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 3",
+            "art": null,
+            "before": "70",
+            "after": "75",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Moat Bonus: 30 → 45",
+        "Level 2, Moat Bonus: 50 → 65",
+        "Level 3, Moat Bonus: 70 → 75"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliancerankrights:changed:internal-entries-alliancerankrights",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (alliancerankrights) changed",
+      "name": "Internal entries (alliancerankrights)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Needed Member Rank: 0 → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alliancebuffs:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 internal entries (alliancebuffs) removed",
+      "name": "2 internal entries (alliancebuffs) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,601 @@
+{
+  "version": "567.11",
+  "previousVersion": "566.02",
+  "seenAt": "2022-08-23T13:39:24.000Z",
+  "builtAt": "2022-08-16",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 171,
+    "changed": 20,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "3 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "3 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "keepbuildingautumnkeepchestnut",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Autumn keep",
+            "lead": "+300% recruitment speed",
+            "effects": [
+              "+300% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The leaves and foliage makes your castle shine in the golden autumn sun.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingautumnkeepchestnut",
+            "note": "Legendary",
+            "art": "constructionitemautumnkeepchestnut"
+          },
+          {
+            "name": "Autumn workshop",
+            "lead": "+24% strength in courtyard when attacking",
+            "effects": [
+              "+24% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Giant chestnuts turned out to be an inadequate substitute for catapult ammunition.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingautumnworkshopchestnut",
+            "note": "Legendary",
+            "art": "constructionitemautumnworkshopchestnut"
+          },
+          {
+            "name": "Autumn barracks",
+            "lead": "+200 unit limit on the wall",
+            "effects": [
+              "+200 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The drill master enjoys forcing the soldiers to train on cold and foggy autumn mornings.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingautumnbarracks",
+            "note": "Legendary",
+            "art": "constructionitemautumnbarracks"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Autumn keep (Legendary)",
+        "Autumn workshop (Legendary)",
+        "Autumn barracks (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Oktoberfest token",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyoctoberfestltpetoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Oktoberfest token",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A unique token for a festive occasion. Can be exchanged for rewards at the Master Blacksmith for a limited time.",
+            "note": null,
+            "art": "collectablecurrencyoctoberfestltpetoken"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "8 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingdarkroomhalloween",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Haunted atelier",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "740"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingdarkroomhalloween"
+          },
+          {
+            "name": "Royal pleasure nook",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "740"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingblackfriday22"
+          },
+          {
+            "name": "Lovers' Battlefield",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "740"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingsinglesday22"
+          },
+          {
+            "name": "Guardian of shadows",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "770"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingblackladystatue"
+          },
+          {
+            "name": "Guardian of light",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "770"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingwhiteladystatue"
+          },
+          {
+            "name": "Beer pond",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "440"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingbeerpool"
+          },
+          {
+            "name": "Barrel of joy",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "220"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingbarrelofjoy"
+          },
+          {
+            "name": "Beer wagon",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "360"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingbeerwagon"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Haunted atelier (level 1)",
+        "Royal pleasure nook (level 1)",
+        "Lovers' Battlefield (level 1)",
+        "Guardian of shadows (level 1)",
+        "Guardian of light (level 1)",
+        "Beer pond (level 1)",
+        "Barrel of joy (level 1)",
+        "Beer wagon (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:festive-defensive-workshop",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Festive defensive workshop changed",
+      "name": "Festive defensive workshop",
+      "weight": 60,
+      "isMinor": true,
+      "art": "constructionitemanniversarydefensiveworkshop",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 4, Removal cost (coins): none → 7,200"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Enchanted stone tablet",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialcyberbaron",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Enchanted stone tablet",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialcyberbaron"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "3 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique742",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Beer barrel",
+            "lead": "+5% unit limit on the castle wall",
+            "effects": [
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique742"
+          },
+          {
+            "name": "Autumn Gold",
+            "lead": "+4 additional wave(s)",
+            "effects": [
+              "+4 additional wave(s)",
+              "+15% unit limit on the front",
+              "+5% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1055"
+          },
+          {
+            "name": "Bounty of Seasons",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+15% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1056"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Beer barrel",
+        "Autumn Gold",
+        "Bounty of Seasons"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "2 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Octoberfest Long-Term Point Event Shop - Sep 2022 (34 offers)",
+        "India Long-Term Point Event Shop - July 2022 (4 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "14 other rewards changed",
+      "name": "14 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "keepbuildingautumnkeepchestnut"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,281 @@
+{
+  "version": "372.10",
+  "previousVersion": "372.08",
+  "seenAt": "2019-10-29T12:23:12.000Z",
+  "builtAt": "2019-10-25",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 80,
+    "removed": 2
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 12 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "buildings:changed:charcoal-burner",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Charcoal burner changed",
+      "name": "Charcoal burner",
+      "weight": 20,
+      "isMinor": true,
+      "art": "coalminebuildinglevel11",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 10, Construction Expert: 1 → none",
+        "Level 11, Construction Expert: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:forest-lodge",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Forest lodge changed",
+      "name": "Forest lodge",
+      "weight": 20,
+      "isMinor": true,
+      "art": "legendwoodcutterbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 21, Construction Expert: 1 → none",
+        "Level 22, Construction Expert: 1 → none",
+        "Level 23, Construction Expert: 1 → none",
+        "Level 24, Construction Expert: 1 → none",
+        "Level 25, Construction Expert: 1 → none",
+        "Level 26, Construction Expert: 1 → none",
+        "Level 27, Construction Expert: 1 → none",
+        "Level 28, Construction Expert: 1 → none",
+        "Level 29, Construction Expert: 1 → none",
+        "Level 30, Construction Expert: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:glass-furnace",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Glass furnace changed",
+      "name": "Glass furnace",
+      "weight": 20,
+      "isMinor": true,
+      "art": "glazierybuildinglevel11",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 10, Construction Expert: 1 → none",
+        "Level 11, Construction Expert: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:granary",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Granary changed",
+      "name": "Granary",
+      "weight": 20,
+      "isMinor": true,
+      "art": "legendfarmbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 21, Construction Expert: 1 → none",
+        "Level 22, Construction Expert: 1 → none",
+        "Level 23, Construction Expert: 1 → none",
+        "Level 24, Construction Expert: 1 → none",
+        "Level 25, Construction Expert: 1 → none",
+        "Level 26, Construction Expert: 1 → none",
+        "Level 27, Construction Expert: 1 → none",
+        "Level 28, Construction Expert: 1 → none",
+        "Level 29, Construction Expert: 1 → none",
+        "Level 30, Construction Expert: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:iron-mine",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Iron mine changed",
+      "name": "Iron mine",
+      "weight": 20,
+      "isMinor": true,
+      "art": "ironminebuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 21, Construction Expert: 1 → none",
+        "Level 22, Construction Expert: 1 → none",
+        "Level 23, Construction Expert: 1 → none",
+        "Level 24, Construction Expert: 1 → none",
+        "Level 25, Construction Expert: 1 → none",
+        "Level 26, Construction Expert: 1 → none",
+        "Level 27, Construction Expert: 1 → none",
+        "Level 28, Construction Expert: 1 → none",
+        "Level 29, Construction Expert: 1 → none",
+        "Level 30, Construction Expert: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:olive-grove",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Olive grove changed",
+      "name": "Olive grove",
+      "weight": 20,
+      "isMinor": true,
+      "art": "olivepressbuildinglevel11",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 10, Construction Expert: 1 → none",
+        "Level 11, Construction Expert: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:stone-quarry",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Stone quarry changed",
+      "name": "Stone quarry",
+      "weight": 20,
+      "isMinor": true,
+      "art": "quarrybuildinglevel11",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 10, Construction Expert: 1 → none",
+        "Level 11, Construction Expert: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:stone-works",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Stone works changed",
+      "name": "Stone works",
+      "weight": 20,
+      "isMinor": true,
+      "art": "legendquarrybuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 21, Construction Expert: 1 → none",
+        "Level 22, Construction Expert: 1 → none",
+        "Level 23, Construction Expert: 1 → none",
+        "Level 24, Construction Expert: 1 → none",
+        "Level 25, Construction Expert: 1 → none",
+        "Level 26, Construction Expert: 1 → none",
+        "Level 27, Construction Expert: 1 → none",
+        "Level 28, Construction Expert: 1 → none",
+        "Level 29, Construction Expert: 1 → none",
+        "Level 30, Construction Expert: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:woodcutter",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Woodcutter changed",
+      "name": "Woodcutter",
+      "weight": 20,
+      "isMinor": true,
+      "art": "woodcutterbuildinglevel11",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 10, Construction Expert: 1 → none",
+        "Level 11, Construction Expert: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:bulk:minlevel",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "29 events changed: Minimum level",
+      "name": "29 events changed: Minimum level",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Nomad Invasion, Minimum level: 40 → 10",
+        "Samurai Invasion, Minimum level: 40 → 10",
+        "War of the Realms, Minimum level: 50 → 10",
+        "Bloodcrow invasion, Minimum level: 50 → 10",
+        "Berimond Invasion, Minimum level: 50 → 10",
+        "Attack of the shapeshifters, Minimum level: 40 → 30",
+        "Shapeshifter Activity Shop, Minimum level: 40 → 30",
+        "Shapeshifter Ranking Shop, Minimum level: 40 → 30",
+        "Collector Event, Minimum level: 15 → 10",
+        "Collector Shop, Minimum level: 15 → 10",
+        "Traveling merchant: event, Minimum level: 30 → 6",
+        "Nomad Hunter, Minimum level: 40 → 10",
+        "Nomad invasion vendor, Minimum level: 40 → 10",
+        "Samurai armorer, Minimum level: 40 → 6",
+        "Berimond Armorer, Minimum level: 30 → 10",
+        "Armorer, Minimum level: 5 → 6",
+        "Gift Peddler, Minimum level: 15 → 8",
+        "Nobility Contest, Minimum level: 8 → 6",
+        "Shadow Mercenaries, Minimum level: 15 → 6",
+        "Shady Lady, Minimum level: 25 → 10"
+      ],
+      "hiddenLines": 8
+    },
+    {
+      "id": "packages:changed:shop-offer",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shop offer changed",
+      "name": "Shop offer",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Stock: 8 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 shop offers removed",
+      "name": "2 shop offers removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shop offer, others stay"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

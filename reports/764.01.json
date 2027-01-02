@@ -1,0 +1,70 @@
+{
+  "version": "764.01",
+  "previousVersion": "763.03",
+  "seenAt": "2026-03-03T12:12:18.000Z",
+  "builtAt": "2026-02-26",
+  "official": {
+    "dates": [
+      "2026-03-03"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 108,
+    "changed": 15,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 2 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "raidBossLevels:changed:rift-raid-boss-levels",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Rift Raid boss levels changed",
+      "name": "Rift Raid boss levels",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 6, Courtyard Size: 50,000 → 500,000",
+        "Level 11, Rewards: added 80 × 15,000 generals XP"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "raidBossStages:changed:rift-raid-boss-stages",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Rift Raid boss stages changed",
+      "name": "Rift Raid boss stages",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Highlight Effect Icon: 434 → 434 / 444",
+        "added All wall segments are instantly regenerated at the start of this health stage once: 1",
+        "Left Wall Units: changed",
+        "Right Wall Units: changed"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

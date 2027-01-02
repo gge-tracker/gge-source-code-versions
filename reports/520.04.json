@@ -1,0 +1,425 @@
+{
+  "version": "520.04",
+  "previousVersion": "518.03",
+  "seenAt": "2021-11-02T12:43:24.000Z",
+  "builtAt": "2021-10-27",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 3611,
+    "changed": 0,
+    "removed": 66
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "3 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "3 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "farmbuildingwinterfarm",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Winter farm",
+            "lead": "+10,000 food production per hour",
+            "effects": [
+              "+10,000 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Produces food for your people during the brutal cold of winter.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "farmbuildingwinterfarm",
+            "note": "Legendary",
+            "art": "constructionitemwinterfarm"
+          },
+          {
+            "name": "Winter market",
+            "lead": "+1,000 market barrows",
+            "effects": [
+              "+1,000 market barrows"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Guards are on the lookout for a band of green-clad elves and a jolly bearded man hiding gift boxes in the market stalls.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "marketbuildingwintermarket",
+            "note": "Unique",
+            "art": "constructionitemwintermarket"
+          },
+          {
+            "name": "Winter research tower",
+            "lead": "+32% range unit strength when attacking",
+            "effects": [
+              "+32% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Ordinary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The cold and clear winter skies offer perfect conditions for the masters' astronomical research.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "common",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "researchtowerbuildingwinterresearchtower",
+            "note": "Ordinary",
+            "art": "constructionitemwinterresearchtower"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Winter farm (Legendary)",
+        "Winter market (Unique)",
+        "Winter research tower (Ordinary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "3 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingthereapersthrone",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "The reaper's throne",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingthereapersthrone"
+          },
+          {
+            "name": "Crow's crypt",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingcrowscrypt"
+          },
+          {
+            "name": "The frozen emperor",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "660"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingwintericeyetigold"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "The reaper's throne (level 1)",
+        "Crow's crypt (level 1)",
+        "The frozen emperor (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "8 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Wall protection",
+        "Gate protection",
+        "Moat protection",
+        "Combat strength for melee units",
+        "Combat strength for ranged units",
+        "Unit limit on the wall",
+        "Combat strength when defending the courtyard",
+        "Combat strength for defense units"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "3 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique757",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sundial of the cunning",
+            "lead": "+5 additional wave(s)",
+            "effects": [
+              "+5 additional wave(s)",
+              "+40% flank unit limit when attacking",
+              "+40% unit limit on the front"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique757"
+          },
+          {
+            "name": "Sundial of the gallant",
+            "lead": "+7 additional wave(s)",
+            "effects": [
+              "+7 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique752"
+          },
+          {
+            "name": "Bell of Spring",
+            "lead": "+30% unit limit on the castle wall",
+            "effects": [
+              "+30% unit limit on the castle wall",
+              "+60% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique827"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Sundial of the cunning",
+        "Sundial of the gallant",
+        "Bell of Spring"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "36 event point reward lists removed",
+      "name": "36 event point reward lists removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "War of the Realms point rewards, others stay",
+        "Bloodcrow invasion point rewards, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "21 event level brackets removed",
+      "name": "21 event level brackets removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "researches:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "9 researches removed",
+      "name": "9 researches removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "farmbuildingwinterfarm"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

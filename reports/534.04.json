@@ -1,0 +1,227 @@
+{
+  "version": "534.04",
+  "previousVersion": "533.05",
+  "seenAt": "2021-12-21T09:41:52.000Z",
+  "builtAt": "2021-12-16",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 71,
+    "changed": 103,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Wooden hoarding changed",
+    "points": [
+      {
+        "title": "Wooden hoarding",
+        "text": "",
+        "factIds": [
+          "units:changed:wooden-hoarding"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "units:changed:wooden-hoarding",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Wooden hoarding changed",
+      "name": "Wooden hoarding",
+      "weight": 70,
+      "isMinor": false,
+      "art": "dworkshopunitsceatsuppdefwallamount",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 1",
+            "art": null,
+            "before": "+340%",
+            "after": "+22%",
+            "trend": "worse"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 2",
+            "art": null,
+            "before": "+360%",
+            "after": "+24%",
+            "trend": "worse"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 3",
+            "art": null,
+            "before": "+380%",
+            "after": "+26%",
+            "trend": "worse"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 4",
+            "art": null,
+            "before": "+400%",
+            "after": "+28%",
+            "trend": "worse"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 5",
+            "art": null,
+            "before": "+420%",
+            "after": "+30%",
+            "trend": "worse"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 6",
+            "art": null,
+            "before": "+440%",
+            "after": "+32%",
+            "trend": "worse"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 7",
+            "art": null,
+            "before": "+460%",
+            "after": "+34%",
+            "trend": "worse"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 8",
+            "art": null,
+            "before": "+480%",
+            "after": "+36%",
+            "trend": "worse"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 9",
+            "art": null,
+            "before": "+500%",
+            "after": "+40%",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, +340% unit limit on the castle wall → +22% unit limit on the castle wall",
+        "Level 2, +360% unit limit on the castle wall → +24% unit limit on the castle wall",
+        "Level 3, +380% unit limit on the castle wall → +26% unit limit on the castle wall",
+        "Level 4, +400% unit limit on the castle wall → +28% unit limit on the castle wall",
+        "Level 5, +420% unit limit on the castle wall → +30% unit limit on the castle wall",
+        "Level 6, +440% unit limit on the castle wall → +32% unit limit on the castle wall",
+        "Level 7, +460% unit limit on the castle wall → +34% unit limit on the castle wall",
+        "Level 8, +480% unit limit on the castle wall → +36% unit limit on the castle wall",
+        "Level 9, +500% unit limit on the castle wall → +40% unit limit on the castle wall"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "2 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingwintericeyetiblue",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Ice-sealed terror",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "660"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingwintericeyetiblue"
+          },
+          {
+            "name": "Mulled wine stall",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "580"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinggluhweinstand"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Ice-sealed terror (level 1)",
+        "Mulled wine stall (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "6 other rewards changed",
+      "name": "6 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "dworkshopunitsceatsuppdefwallamount"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

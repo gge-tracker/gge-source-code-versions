@@ -1,0 +1,729 @@
+{
+  "version": "593.07",
+  "previousVersion": "592.02",
+  "seenAt": "2023-03-03T13:24:35.000Z",
+  "builtAt": "2023-02-20",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 158,
+    "changed": 18,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Build item with new levels: Tree village defense workshop (Legendary)",
+    "points": [
+      {
+        "title": "Build item with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build item",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Sundial of the colossal",
+        "text": "",
+        "factIds": [
+          "equipments:changed:sundial-of-the-colossal"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "Build item with new levels: Tree village defense workshop (Legendary)",
+      "name": "Build item with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "dworkshopbuildingnaturedefensiveworkshop",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tree village defense workshop",
+            "lead": "+24% combat strength when defending the courtyard",
+            "effects": [
+              "+24% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The tree village defense workshop provides a tranquil setting for the empire's blacksmiths to craft their tools of war.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingnaturedefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitemnaturedefensiveworkshop"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Lucky gold pot",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencystpatrickltpetoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Lucky gold pot",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "This enchanted token returns unfathomed luck and wealth to its beholders. Can be exchanged for rewards at the Master Blacksmith for a limited time.",
+            "note": null,
+            "art": "collectablecurrencystpatrickltpetoken"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Emerald Stables (Legendary)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "stablebuildingstpatrickstables",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Emerald Stables",
+            "lead": "+800 to troop capacity for final assault",
+            "effects": [
+              "+800 to troop capacity for final assault"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Follow the rainbows to find those magical stables. The owners can consider themselves as lucky as they can wealthy.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildingstpatrickstables",
+            "note": "Legendary",
+            "art": "constructionitemstpatrickstables"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "12 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingbeehive",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Beehive meadow",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "700"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingbeehive"
+          },
+          {
+            "name": "Pool of Fortune",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "660"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingsamuraigoldfish"
+          },
+          {
+            "name": "Hunter's rest",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "640"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinghuntersrest"
+          },
+          {
+            "name": "Light from the deep",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "620"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingcrystalfountain"
+          },
+          {
+            "name": "Giant's agony",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "700"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingfallengiant"
+          },
+          {
+            "name": "Downfall of the giants",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "700"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingfallengiantred"
+          },
+          {
+            "name": "Demise of the sky despot",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "700"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingfalconrecolour"
+          },
+          {
+            "name": "Totems of the ancestors",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingvikingtotems"
+          },
+          {
+            "name": "Nutcracker's grotto",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "700"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingnutcrackersgrotto"
+          },
+          {
+            "name": "Magical rainbow cave",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "700"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingstpatrickmagiccave"
+          },
+          {
+            "name": "Leprechaun's gold stack",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "440"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingstpatrickgoldcave"
+          },
+          {
+            "name": "Rainbow's end",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "360"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingrainbowsend"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Beehive meadow",
+        "Pool of Fortune",
+        "Hunter's rest",
+        "Light from the deep",
+        "Giant's agony (level 1)",
+        "Downfall of the giants (level 1)",
+        "Demise of the sky despot",
+        "Totems of the ancestors",
+        "Nutcracker's grotto",
+        "Magical rainbow cave (level 1)",
+        "Leprechaun's gold stack (level 1)",
+        "Rainbow's end (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:sundial-of-the-colossal",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Sundial of the colossal changed",
+      "name": "Sundial of the colossal",
+      "weight": 55,
+      "isMinor": false,
+      "art": "itemunique762",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Duration",
+            "note": null,
+            "art": null,
+            "before": "24",
+            "after": "168",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Duration: 24 → 168"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:sundial-of-the-cunning",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Sundial of the cunning changed",
+      "name": "Sundial of the cunning",
+      "weight": 55,
+      "isMinor": false,
+      "art": "itemunique757",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Duration",
+            "note": null,
+            "art": null,
+            "before": "24",
+            "after": "168",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Duration: 24 → 168"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Sapphire butterfly",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialbutterflybaron",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sapphire butterfly",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialbutterflybaron"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "3 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique409",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Leprechaun mask",
+            "lead": "+5% unit limit on the castle wall",
+            "effects": [
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique409"
+          },
+          {
+            "name": "Autumn Gold",
+            "lead": "+4 additional wave(s)",
+            "effects": [
+              "+4 additional wave(s)",
+              "+15% unit limit on the front",
+              "+5% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1055"
+          },
+          {
+            "name": "Bounty of Seasons",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+15% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1056"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Leprechaun mask",
+        "Autumn Gold",
+        "Bounty of Seasons"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: St. Patrick Long-Term Point Event Shop - 2023 (37 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:grand-nobility-prize-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Grand Nobility Prize point rewards changed",
+      "name": "Grand Nobility Prize point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Hard Mode Start: 600 → 300",
+        "Needed Points For Rewards: 63 added, 45 removed",
+        "several rewards are different",
+        "Hard Mode Start: 600 → 750",
+        "Needed Points For Rewards: 59 added, 41 removed",
+        "Hard Mode Start: 1,300 → 2,000"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "dworkshopbuildingnaturedefensiveworkshop"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

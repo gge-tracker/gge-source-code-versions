@@ -1,0 +1,271 @@
+{
+  "version": "344.11",
+  "previousVersion": "344.09",
+  "seenAt": "2019-06-18T08:47:42.000Z",
+  "builtAt": "2019-06-18",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 6,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Golden royal coin case changed",
+    "points": [
+      {
+        "title": "Golden royal coin case",
+        "text": "",
+        "factIds": [
+          "units:changed:golden-royal-coin-case"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Golden royal token chest",
+        "text": "",
+        "factIds": [
+          "units:changed:golden-royal-token-chest"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "units:changed:golden-royal-coin-case",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Golden royal coin case changed",
+      "name": "Golden royal coin case",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitelitealliancecitycoinboost",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Glory bonus",
+            "note": null,
+            "art": null,
+            "before": "4",
+            "after": "5",
+            "trend": "better"
+          },
+          {
+            "label": "Khan tablet bonus",
+            "note": null,
+            "art": null,
+            "before": "1",
+            "after": "3",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Glory bonus: 4 → 5",
+        "Khan tablet bonus: 1 → 3"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:golden-royal-token-chest",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Golden royal token chest changed",
+      "name": "Golden royal token chest",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitelitealliancecitytokenboost",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Glory bonus",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "6",
+            "trend": "better"
+          },
+          {
+            "label": "Khan tablet bonus",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "3",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Glory bonus: none → 6",
+        "Khan tablet bonus: none → 3"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:premium-royal-coin-case",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Premium royal coin case changed",
+      "name": "Premium royal coin case",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitpremiumalliancecitycoinboost",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Glory bonus",
+            "note": null,
+            "art": null,
+            "before": "5",
+            "after": "3",
+            "trend": "worse"
+          },
+          {
+            "label": "Khan tablet bonus",
+            "note": null,
+            "art": null,
+            "before": "3",
+            "after": "2",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Glory bonus: 5 → 3",
+        "Khan tablet bonus: 3 → 2"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:premium-royal-token-chest",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Premium royal token chest changed",
+      "name": "Premium royal token chest",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitpremiumalliancecitytokenboost",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Glory bonus",
+            "note": null,
+            "art": null,
+            "before": "6",
+            "after": "5",
+            "trend": "worse"
+          },
+          {
+            "label": "Khan tablet bonus",
+            "note": null,
+            "art": null,
+            "before": "3",
+            "after": "2",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Glory bonus: 6 → 5",
+        "Khan tablet bonus: 3 → 2"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:royal-coin-case",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Royal coin case changed",
+      "name": "Royal coin case",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitalliancecitycoinboost",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Glory bonus",
+            "note": null,
+            "art": null,
+            "before": "3",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Khan tablet bonus",
+            "note": null,
+            "art": null,
+            "before": "2",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Glory bonus: 3 → none",
+        "Khan tablet bonus: 2 → none",
+        "can be used in other places"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:royal-token-chest",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Royal token chest changed",
+      "name": "Royal token chest",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitalliancecitytokenboost",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Glory bonus",
+            "note": null,
+            "art": null,
+            "before": "5",
+            "after": "4",
+            "trend": "worse"
+          },
+          {
+            "label": "Khan tablet bonus",
+            "note": null,
+            "art": null,
+            "before": "2",
+            "after": "1",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Glory bonus: 5 → 4",
+        "Khan tablet bonus: 2 → 1"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "eventtoolunitelitealliancecitycoinboost"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

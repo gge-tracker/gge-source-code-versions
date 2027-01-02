@@ -1,0 +1,824 @@
+{
+  "version": "473.08",
+  "previousVersion": "471.09",
+  "seenAt": "2021-04-27T14:53:23.000Z",
+  "builtAt": "2021-04-27",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 204,
+    "changed": 292,
+    "removed": 10
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "3 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New commander look",
+        "text": "",
+        "factIds": [
+          "look:new:commander"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "3 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "keepbuildingrosekeep",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rosewood keep",
+            "lead": "+2,500 mead production per hour",
+            "effects": [
+              "+2,500 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Nature's growth cannot be stopped by even the strongest stones.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingrosekeep",
+            "note": "Legendary",
+            "art": "constructionitemrosekeep"
+          },
+          {
+            "name": "Old tree keep",
+            "lead": "+2,500 mead production per hour",
+            "effects": [
+              "+2,500 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "15 days"
+              }
+            ],
+            "text": "This tree offers a strong foundation for the keep to stand for centuries to come.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingelvenkeep",
+            "note": "Legendary",
+            "art": "constructionitemelvenkeep"
+          },
+          {
+            "name": "Tree village bakery",
+            "lead": "+3,750 mead production per hour",
+            "effects": [
+              "+3,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "15 days"
+              }
+            ],
+            "text": "This bakery uses the old tradition of baking in a wooden oven to create exquisite food.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingelvenbakery",
+            "note": "Legendary",
+            "art": "constructionitemelvenbakery"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rosewood keep (Legendary)",
+        "Old tree keep (Legendary)",
+        "Tree village bakery (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "dworkshopbuildingtropicalsummerdefensiveworkshop",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Jungle defense workshop",
+            "lead": "+48% front unit limit when attacking",
+            "effects": [
+              "+48% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "Thick foilage hides the workshop from enemy spies.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingtropicalsummerdefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerdefensiveworkshop"
+          },
+          {
+            "name": "Jungle encampment",
+            "lead": "+48% strength in courtyard when attacking",
+            "effects": [
+              "+48% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "The many expeditions to the Storm Islands and Tangled Wilderness has left a mark on your commanders.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "militarycampbuildingtropicalsummermilitarycamp",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummermilitarycamp"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Jungle defense workshop (Legendary)",
+        "Jungle encampment (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "15 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingtropicalsummerwaterslide",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirate water slide",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "560"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingtropicalsummerwaterslide"
+          },
+          {
+            "name": "Pirate lava slide",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "570"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingtropicalsummerlavaslide"
+          },
+          {
+            "name": "Mighty crystal palace",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "490"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingcrystalpalace"
+          },
+          {
+            "name": "The Scales",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "450"
+              },
+              {
+                "label": "Fusion level",
+                "value": "240"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingzodiaclibra"
+          },
+          {
+            "name": "The Maiden",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "500"
+              },
+              {
+                "label": "Fusion level",
+                "value": "280"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingzodiacvirgo"
+          },
+          {
+            "name": "The Lion",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "600"
+              },
+              {
+                "label": "Fusion level",
+                "value": "340"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingzodiacleo"
+          },
+          {
+            "name": "The Crab",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "650"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingzodiaccancer"
+          },
+          {
+            "name": "The Great twins",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "700"
+              },
+              {
+                "label": "Fusion level",
+                "value": "400"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingzodiacgemini"
+          },
+          {
+            "name": "The Bull",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "750"
+              },
+              {
+                "label": "Fusion level",
+                "value": "440"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingzodiactaurus"
+          },
+          {
+            "name": "The Ram",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "850"
+              },
+              {
+                "label": "Fusion level",
+                "value": "480"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingzodiacaries"
+          },
+          {
+            "name": "The Fish",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "900"
+              },
+              {
+                "label": "Fusion level",
+                "value": "520"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingzodiacpisces"
+          },
+          {
+            "name": "The Scorpion",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "580"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingzodiacscorpion"
+          },
+          {
+            "name": "The Water-bearer",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,100"
+              },
+              {
+                "label": "Fusion level",
+                "value": "640"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingzodiacaquarius"
+          },
+          {
+            "name": "The Archer",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,200"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingzodiacsagittarius"
+          },
+          {
+            "name": "The Mountain Sea-goat",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,300"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingzodiaccarpricorn"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Pirate water slide (level 1)",
+        "Pirate lava slide (level 1)",
+        "Mighty crystal palace (level 1)",
+        "The Scales",
+        "The Maiden",
+        "The Lion",
+        "The Crab",
+        "The Great twins",
+        "The Bull",
+        "The Ram",
+        "The Fish",
+        "The Scorpion",
+        "The Water-bearer",
+        "The Archer",
+        "The Mountain Sea-goat"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Sir Ducky",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialbaronducky",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sir Ducky",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialbaronducky"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Summer elixir",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1016",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Summer elixir",
+            "lead": "+5% unit limit on the flanks",
+            "effects": [
+              "+5% unit limit on the flanks",
+              "+5% unit limit on the front",
+              "+4 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1016"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1022",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rosewood bud",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1022"
+          },
+          {
+            "name": "Ringtail hat",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1023"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rosewood bud",
+        "Ringtail hat"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Trade district (1 offer)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "9 other rewards changed",
+      "name": "9 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "longtermpointeventquests:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "10 internal entries (longtermpointeventquests) removed",
+      "name": "10 internal entries (longtermpointeventquests) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "keepbuildingrosekeep"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

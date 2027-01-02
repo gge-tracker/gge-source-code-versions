@@ -1,0 +1,782 @@
+{
+  "version": "727.01",
+  "previousVersion": "726.01",
+  "seenAt": "2025-02-14T16:09:29.000Z",
+  "builtAt": "2025-02-07",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 246,
+    "changed": 13,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New general: Tizi",
+    "points": [
+      {
+        "title": "Tizi",
+        "text": "",
+        "factIds": [
+          "general:new:119"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Fatal Flora Trap",
+        "text": "",
+        "factIds": [
+          "building:new:fatal-flora-trap"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Renegade Norseman bowman",
+        "text": "",
+        "factIds": [
+          "units:changed:renegade-norseman-bowman"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "general:new:119",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New general: Tizi",
+      "name": "Tizi",
+      "weight": 95,
+      "isMinor": false,
+      "art": "generalportrait119",
+      "view": {
+        "type": "general",
+        "isEnemy": false,
+        "rarity": "epic",
+        "summary": "Fierce attacker and fearless leader.",
+        "quote": "\"Strength defines a queen, and no one is stronger than I.\"",
+        "story": "Deep within the untamed wilderness lies the Tangled Wilderness, a realm shrouded in mystery and fiercely protected by its exalted queen, Tizi. Born into a tribe of fearless warriors, Tizi’s destiny as a leader was clear from an early age. Brave, cunning, and unyielding, she quickly rose above her peers, earning her place as the strongest of her people. Under the guidance of her father, the tribe’s ruler, she mastered the ways of combat, strategy, and leadership, preparing to defend her homeland against all threats. When her father passed, Tizi ascended to the throne, becoming the shield of her people.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Epic"
+          },
+          {
+            "label": "Highest level",
+            "value": "100"
+          },
+          {
+            "label": "Highest star rating",
+            "value": "10"
+          }
+        ],
+        "tree": [
+          {
+            "tier": 1,
+            "needs": null,
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Tool Foul Up",
+                "art": "generalsabilitygroup1013",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 1,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Reduces combat effects of defender's tools on the walls by 20%. Activates every 3 waves.",
+                    "defense": "Reduces combat effects of attacker's tools used against the walls by 20%. Activates every 3 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Reduces combat effects of defender's tools on the walls by 25%. Activates every 3 waves.",
+                    "defense": "Reduces combat effects of attacker's tools used against the walls by 25%. Activates every 3 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Reduces combat effects of defender's tools on the walls by 30%. Activates every 3 waves.",
+                    "defense": "Reduces combat effects of attacker's tools used against the walls by 30%. Activates every 3 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Power Surge",
+                "art": "generalsabilitygroup1001",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 2,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+6% combat strength for attack units during a single attack wave. Activates every 2 waves.",
+                    "defense": "+6% combat strength for defense units during a single attack wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "+8% combat strength for attack units during a single attack wave. Activates every 2 waves.",
+                    "defense": "+8% combat strength for defense units during a single attack wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "+10% combat strength for attack units during a single attack wave. Activates every 2 waves.",
+                    "defense": "+10% combat strength for defense units during a single attack wave. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Rise To The Task",
+                "art": "generalsabilitygroup1002",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 2,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Increase attack units' combat strength by 35% of the power difference between attackers and defenders in each wall section. Activates every 2 waves.",
+                    "defense": "Increase defense units' defense power by 35% of the power difference between attackers and defenders in each wall section. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Increase attack units' combat strength by 45% of the power difference between attackers and defenders in each wall section. Activates every 2 waves.",
+                    "defense": "Increase defense units' defense power by 45% of the power difference between attackers and defenders in each wall section. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Increase attack units' combat strength by 55% of the power difference between attackers and defenders in each wall section. Activates every 2 waves.",
+                    "defense": "Increase defense units' defense power by 55% of the power difference between attackers and defenders in each wall section. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Sending The Reserves",
+                "art": "effecticon20",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+150 to troop capacity for final assault"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+1,800 to troop capacity for final assault"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Breaking The Barricades",
+                "art": "effectgroupiconattackboostyardgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+1.5% combat strength when attacking enemy courtyards"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+18% combat strength when attacking enemy courtyards"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 2,
+            "needs": "10 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Exalted",
+                "art": "generalsabilitygroup1038",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 3,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Bonus combat strength for attack units in the courtyard, based on +0.1% of the amount of enemy units killed on the walls. Capped at 15%.",
+                    "defense": "Bonus combat strength for defense units in the courtyard, based on +0.15% of the amount of enemy units killed on the walls. Capped at 15%."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Bonus combat strength for attack units in the courtyard, based on +0.15% of the amount of enemy units killed on the walls. Capped at 15%.",
+                    "defense": "Bonus combat strength for defense units in the courtyard, based on +0.2% of the amount of enemy units killed on the walls. Capped at 15%."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Bonus combat strength for attack units in the courtyard, based on +0.2% of the amount of enemy units killed on the walls. Capped at 15%.",
+                    "defense": "Bonus combat strength for defense units in the courtyard, based on +0.25% of the amount of enemy units killed on the walls. Capped at 15%."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Hidden Treasures",
+                "art": "generalsabilitygroup1028",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 3,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Increase the loot of NPC-targets by 15%, and increase the loot capacity of your units by …%.",
+                    "defense": "Reduce amount of resources lost after being looted by 15%."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Increase the loot of NPC-targets by 20%, and increase the loot capacity of your units by …%.",
+                    "defense": "Reduce amount of resources lost after being looted by 20%."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Increase the loot of NPC-targets by 25%, and increase the loot capacity of your units by …%.",
+                    "defense": "Reduce amount of resources lost after being looted by 25%."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Sneaky Attack",
+                "art": "constructionitemattackunitamountflank",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+4% unit limit on the flanks when attacking"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+48% unit limit on the flanks when attacking"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Steadfast Sentry",
+                "art": "effectgroupiconunitamounwallgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+3% unit limit on the castle wall"
+                  },
+                  {
+                    "level": 12,
+                    "defense": "+36% unit limit on the castle wall"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 3,
+            "needs": "35 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Hordebreaker",
+                "art": "generalsabilitygroup1007",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 1,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+0.5% attack units combat strength for each 100 enemy units on the walls during the wave. Activates every 3 waves.",
+                    "defense": "+0.5% defense unit combat strength for each 100 attacking units in the wave. Activates every 3 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "+0.75% attack units combat strength for each 100 enemy units on the walls during the wave. Activates every 3 waves.",
+                    "defense": "+0.75% defense unit combat strength for each 100 attacking units in the wave. Activates every 3 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "+1% attack units combat strength for each 100 enemy units on the walls during the wave. Activates every 3 waves.",
+                    "defense": "+1% defense unit combat strength for each 100 attacking units in the wave. Activates every 3 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Heart Of A Warrior",
+                "art": "generalsabilitygroup1014",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 3,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Increase combat strength for attacking units, equal to 30% of base combat strength of attackers killed in previous wave. Activates every 2 waves.",
+                    "defense": "Increase combat strength for defending units, equal to 50% of base combat strength of defenders killed in previous wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Increase combat strength for attacking units, equal to 35% of base combat strength of attackers killed in previous wave. Activates every 2 waves.",
+                    "defense": "Increase combat strength for defending units, equal to 56% of base combat strength of defenders killed in previous wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Increase combat strength for attacking units, equal to 40% of base combat strength of attackers killed in previous wave. Activates every 2 waves.",
+                    "defense": "Increase combat strength for defending units, equal to 62% of base combat strength of defenders killed in previous wave. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Head-On Charge",
+                "art": "effectgroupiconattackboostfrontgroup",
+                "maxLevel": 24,
+                "points": 48,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+0.75% combat strength on the front when attacking"
+                  },
+                  {
+                    "level": 24,
+                    "attack": "+18% combat strength on the front when attacking"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Pincer Attack",
+                "art": "effectgroupiconattackboostflankgroup",
+                "maxLevel": 24,
+                "points": 48,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+0.75% combat strength on the flanks when attacking"
+                  },
+                  {
+                    "level": 24,
+                    "attack": "+18% combat strength on the flanks when attacking"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 4,
+            "needs": "70 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Giant Slayer",
+                "art": "generalsabilitygroup1003",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 4,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Gain a bonus to the attacker courtyard combat strength equal to 5% of the defending units' total courtyard combat strength. Cap: 3 times of attackers' strength.",
+                    "defense": "Gain a bonus to the defender courtyard combat strength equal to 5% of the attacking units' total courtyard combat strength. Cap: 3 times of defenders' strength."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Gain a bonus to the attacker courtyard combat strength equal to 7% of the defending units' total courtyard combat strength. Cap: 3 times of attackers' strength.",
+                    "defense": "Gain a bonus to the defender courtyard combat strength equal to 7% of the attacking units' total courtyard combat strength. Cap: 3 times of defenders' strength."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Gain a bonus to the attacker courtyard combat strength equal to 9% of the defending units' total courtyard combat strength. Cap: 3 times of attackers' strength.",
+                    "defense": "Gain a bonus to the defender courtyard combat strength equal to 9% of the attacking units' total courtyard combat strength. Cap: 3 times of defenders' strength."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Final Rally Cry",
+                "art": "effectgroupiconboostyardgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+6,500 to troop capacity in courtyard defense"
+                  },
+                  {
+                    "level": 12,
+                    "defense": "+78,000 to troop capacity in courtyard defense"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Leading The Charge",
+                "art": "constructionitemattackunitamountfront",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+5% front unit limit when attacking"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+60% front unit limit when attacking"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 5,
+            "needs": "90 skill points in the previous tiers and star rating 10",
+            "skills": [
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Relentless Attack",
+                "art": "effecticon20",
+                "maxLevel": 1,
+                "points": 10,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+1 wave when attacking"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "2 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencytizitoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tizi's Offering to Ulrich",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Exchange with Sir Ulrich in the Generals' Inn to get very valuable rewards. Reward draws always includes shards for Tizi. Exchanging Tizi's offering can only be done for a limited time!",
+            "note": null,
+            "art": "collectablecurrencytizitoken"
+          },
+          {
+            "name": "Tizi's general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of Tizi's strength. Can be used to unlock or upgrade the star rating of General Tizi.",
+            "note": null,
+            "art": "collectablecurrencyshardtizi"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Tizi's Offering to Ulrich",
+        "Tizi's general shard"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "3 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingfataldevouringbeautypurple",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Devouring Beauty",
+            "lead": "+1 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "1"
+              },
+              {
+                "label": "Might",
+                "value": "1"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 2"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingfataldevouringbeautypurple"
+          },
+          {
+            "name": "Exalted Pedestal of eternal love",
+            "lead": "+150% recruitment speed",
+            "effects": [
+              "+150% recruitment speed",
+              "+4% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpedestalofeternallove"
+          },
+          {
+            "name": "Exalted Pedestal of passionate love",
+            "lead": "+100% recruitment speed",
+            "effects": [
+              "+100% recruitment speed",
+              "+2% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpedestalofpassionatelove"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Fatal Devouring Beauty (level 1)",
+        "Exalted Pedestal of eternal love",
+        "Exalted Pedestal of passionate love"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:fatal-flora-trap",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Fatal Flora Trap (levels 201 to 226)",
+      "name": "Fatal Flora Trap",
+      "weight": 60,
+      "isMinor": false,
+      "art": "decodistrict2x2buildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Flora Trap",
+            "note": "Levels 201 to 226",
+            "art": "decodistrict2x2buildinglevel1",
+            "lead": "+3,450 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,237,500"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:renegade-norseman-bowman",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Renegade Norseman bowman changed",
+      "name": "Renegade Norseman bowman",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventunituniticeeventrange",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Speed",
+            "note": null,
+            "art": null,
+            "before": "25",
+            "after": "73",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Speed: 25 → 73"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:renegade-norseman-warrior",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Renegade Norseman warrior changed",
+      "name": "Renegade Norseman warrior",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventunituniticeeventmelee",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Speed",
+            "note": null,
+            "art": null,
+            "before": "25",
+            "after": "73",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Speed: 25 → 73"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "characters:changed:sir-ulrich",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Sir Ulrich changed",
+      "name": "Sir Ulrich",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Spin Rarities: 1 / 1 / 1 / 1 → 1 / 1 / 1 / 2",
+        "Reward pools: 1 added"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:pirates-woodcutter",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Pirates' woodcutter changed",
+      "name": "Pirates' woodcutter",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitempirateswoodcutter",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 4, Coalproduction: 150 → 250",
+        "Level 4, Ironproduction: 150 → 250",
+        "Level 4, Oilproduction: 150 → 250",
+        "Level 4, Glassproduction: 150 → 250"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": "generalsbackground119",
+    "figure": "general119animated"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

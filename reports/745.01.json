@@ -1,0 +1,281 @@
+{
+  "version": "745.01",
+  "previousVersion": "742.04",
+  "seenAt": "2025-07-01T09:06:33.000Z",
+  "builtAt": "2025-06-26",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 363,
+    "changed": 8,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "4 new decorations",
+    "points": [
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Fatal Flora Trap",
+        "text": "",
+        "factIds": [
+          "building:new:fatal-flora-trap"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New chest reward pool",
+        "text": "",
+        "factIds": [
+          "chest:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "4 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingfataltinybitebud",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Tiny Bite Bud",
+            "lead": "+175 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "175"
+              },
+              {
+                "label": "Might",
+                "value": "80"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 2"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingfataltinybitebud"
+          },
+          {
+            "name": "Fatal Biteweed",
+            "lead": "+193 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "193"
+              },
+              {
+                "label": "Might",
+                "value": "1,200"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 2"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingfatalbiteweed"
+          },
+          {
+            "name": "Fatal Blooming Fang",
+            "lead": "+212 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "212"
+              },
+              {
+                "label": "Might",
+                "value": "7,200"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 2"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingfatalbloomingfang"
+          },
+          {
+            "name": "Fatal Devouring Beauty",
+            "lead": "+1,000 beef production per hour",
+            "effects": [
+              "+1,000 beef production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "233"
+              },
+              {
+                "label": "Might",
+                "value": "21,600"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 2"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingfataldevouringbeautygreen"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Fatal Tiny Bite Bud",
+        "Fatal Biteweed",
+        "Fatal Blooming Fang",
+        "Fatal Devouring Beauty (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:fatal-flora-trap",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Fatal Flora Trap (levels 252 to 276)",
+      "name": "Fatal Flora Trap",
+      "weight": 60,
+      "isMinor": false,
+      "art": "decodistrict2x2buildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Flora Trap",
+            "note": "Levels 252 to 276",
+            "art": "decodistrict2x2buildinglevel1",
+            "lead": "+3,550 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,550"
+              },
+              {
+                "label": "Might",
+                "value": "1,412,500"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "New chest reward pool: Fatal Flora Trap",
+      "name": "New chest reward pool",
+      "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlegachadeco2x2",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Flora Trap",
+            "note": null,
+            "art": "gachaeventmainanimationidlegachadeco2x2"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effectCaps:changed:internal-entries-effect-caps",
+      "area": "Mechanics",
+      "kind": "changed",
+      "title": "Internal entries (effect caps) changed",
+      "name": "Internal entries (effect caps)",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Total Bonus: 60 → 160"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:private-prime-time-event",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Private Prime Time Event changed",
+      "name": "Private Prime Time Event",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Only Pay User: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:reactivation-private-prime-time-event",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Reactivation Private Prime Time Event changed",
+      "name": "Reactivation Private Prime Time Event",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Only Pay User: none → 1"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "gachaeventmainanimationidlegachadeco2x2"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

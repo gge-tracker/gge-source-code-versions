@@ -1,0 +1,64 @@
+{
+  "version": "534.05",
+  "previousVersion": "534.04",
+  "seenAt": "2021-12-21T12:39:33.000Z",
+  "builtAt": "2021-12-21",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 32,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 1 small technical change",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "seasonEndRewards:changed:internal-entries-season-end-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (season end rewards) changed",
+      "name": "Internal entries (season end rewards)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Rewards: 10,000 Veteran demon horror, 10,000 Veteran deathly horror → 1,500 Sceat",
+        "Rewards: 10,000 Veteran demon horror, 10,000 Veteran deathly horror → 1,400 Sceat",
+        "Rewards: 10,000 Veteran demon horror, 10,000 Veteran deathly horror → 1,350 Sceat",
+        "Rewards: 10,000 Veteran demon horror, 10,000 Veteran deathly horror → 1,300 Sceat",
+        "Rewards: 10,000 Veteran demon horror, 10,000 Veteran deathly horror → 1,200 Sceat",
+        "Rewards: 8,000 Veteran demon horror, 8,000 Veteran deathly horror → 1,000 Sceat",
+        "Rewards: 8,000 Veteran demon horror, 8,000 Veteran deathly horror → 800 Sceat",
+        "Rewards: 8,000 Veteran demon horror, 8,000 Veteran deathly horror → 600 Sceat",
+        "Rewards: 6,000 Veteran demon horror, 6,000 Veteran deathly horror → 500 Sceat",
+        "Rewards: 6,000 Veteran demon horror, 6,000 Veteran deathly horror → 250 Sceat",
+        "Rewards: 6,000 Veteran demon horror, 6,000 Veteran deathly horror → 100 Sceat",
+        "Rewards: 5,000 Veteran demon horror, 5,000 Veteran deathly horror → 50 Sceat",
+        "Rewards: 1,500 Sceat → 10,000 Veteran demon horror, 10,000 Veteran deathly horror",
+        "Rewards: 1,400 Sceat → 10,000 Veteran demon horror, 10,000 Veteran deathly horror",
+        "Rewards: 1,350 Sceat → 10,000 Veteran demon horror, 10,000 Veteran deathly horror",
+        "Rewards: 1,300 Sceat → 10,000 Veteran demon horror, 10,000 Veteran deathly horror",
+        "Rewards: 1,200 Sceat → 10,000 Veteran demon horror, 10,000 Veteran deathly horror",
+        "Rewards: 1,000 Sceat → 8,000 Veteran demon horror, 8,000 Veteran deathly horror",
+        "Rewards: 800 Sceat → 8,000 Veteran demon horror, 8,000 Veteran deathly horror",
+        "Rewards: 600 Sceat → 8,000 Veteran demon horror, 8,000 Veteran deathly horror"
+      ],
+      "hiddenLines": 4
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

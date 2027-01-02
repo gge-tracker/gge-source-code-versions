@@ -1,0 +1,214 @@
+{
+  "version": "721.03",
+  "previousVersion": "721.02",
+  "seenAt": "2024-11-22T11:06:01.000Z",
+  "builtAt": "2024-11-22",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 3,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Exalted Green Frost Fountain changed",
+    "points": [
+      {
+        "title": "Exalted Green Frost Fountain",
+        "text": "",
+        "factIds": [
+          "buildings:changed:exalted-green-frost-fountain"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Exalted Purple Frost Fountain",
+        "text": "",
+        "factIds": [
+          "buildings:changed:exalted-purple-frost-fountain"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "buildings:changed:exalted-green-frost-fountain",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Green Frost Fountain changed",
+      "name": "Exalted Green Frost Fountain",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreenfrostfountain",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Public order",
+            "note": "Level 1",
+            "art": null,
+            "before": "33,600",
+            "after": "16,800",
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 1",
+            "art": null,
+            "before": "+15,000",
+            "after": "+7,500",
+            "trend": "worse"
+          },
+          {
+            "label": "Food production per hour",
+            "note": "Level 1",
+            "art": null,
+            "before": "+15,000",
+            "after": "+7,500",
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 1",
+            "art": null,
+            "before": "+150,000",
+            "after": "+75,000",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Public order: 33,600 → 16,800",
+        "Level 1, +15,000 honey production per hour → +7,500 honey production per hour",
+        "Level 1, +15,000 food production per hour → +7,500 food production per hour",
+        "Level 1, +150,000 mead production per hour → +75,000 mead production per hour"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-purple-frost-fountain",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Purple Frost Fountain changed",
+      "name": "Exalted Purple Frost Fountain",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedpurplefrostfountain",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Public order",
+            "note": "Level 1",
+            "art": null,
+            "before": "26,000",
+            "after": "13,000",
+            "trend": "worse"
+          },
+          {
+            "label": "XP earned in battle",
+            "note": "Level 1",
+            "art": null,
+            "before": "+100%",
+            "after": "+50%",
+            "trend": "neutral"
+          },
+          {
+            "label": "XP earned by buildings construction",
+            "note": "Level 1",
+            "art": null,
+            "before": "+100%",
+            "after": "+50%",
+            "trend": "neutral"
+          },
+          {
+            "label": "Market barrows capacity",
+            "note": "Level 1",
+            "art": null,
+            "before": "+40%",
+            "after": "+20%",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Public order: 26,000 → 13,000",
+        "Level 1, XP earned in battle: +100% → XP earned in battle: +50%",
+        "Level 1, +100% xP earned by buildings construction → +50% xP earned by buildings construction",
+        "Level 1, +40% market barrows capacity → +20% market barrows capacity"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-red-frost-fountain",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Red Frost Fountain changed",
+      "name": "Exalted Red Frost Fountain",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedredfrostfountain",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Public order",
+            "note": "Level 1",
+            "art": null,
+            "before": "33,600",
+            "after": "16,800",
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+10%",
+            "after": "+14%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 1",
+            "art": null,
+            "before": "+40%",
+            "after": "+12%",
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+60,000",
+            "after": "+40,000",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Maximum Count: 1 → 3",
+        "Level 1, Public order: 33,600 → 16,800",
+        "Level 1, +10% to troop capacity on wall defense → +14% to troop capacity on wall defense",
+        "Level 1, +40% combat strength when defending the courtyard → +12% combat strength when defending the courtyard",
+        "Level 1, +60,000 to troop capacity in courtyard defense → +40,000 to troop capacity in courtyard defense"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingexaltedgreenfrostfountain"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

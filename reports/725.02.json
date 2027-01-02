@@ -1,0 +1,502 @@
+{
+  "version": "725.02",
+  "previousVersion": "724.02",
+  "seenAt": "2025-01-21T10:08:04.000Z",
+  "builtAt": "2025-01-16",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 19,
+    "changed": 233,
+    "removed": 22
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New building: Castle gate (level 9)",
+    "points": [
+      {
+        "title": "Castle gate",
+        "text": "",
+        "factIds": [
+          "building:new:castle-gate"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Castle wall",
+        "text": "",
+        "factIds": [
+          "building:new:castle-wall"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan looks",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "building:new:castle-gate",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Castle gate (level 9)",
+      "name": "Castle gate",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Castle gate",
+            "note": "Level 9",
+            "art": null,
+            "lead": "+215 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "215"
+              },
+              {
+                "label": "Might",
+                "value": "225"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 4"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:castle-wall",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Castle wall (level 9)",
+      "name": "Castle wall",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Castle wall",
+            "note": "Level 9",
+            "art": null,
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "0 × 0"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:guard",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Guard (level 9)",
+      "name": "Guard",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Guard",
+            "note": "Level 9",
+            "art": null,
+            "lead": "+65 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "65"
+              },
+              {
+                "label": "Might",
+                "value": "125"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 2"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:removed",
+      "area": "Troops and tools",
+      "kind": "removed",
+      "title": "16 troops and tools removed",
+      "name": "16 troops and tools removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shadow ram",
+        "Shadow battering ram",
+        "Shadow ladder",
+        "Shadow siege tower",
+        "Shadow bundles",
+        "Shadow assault bridge",
+        "Shadow shields",
+        "Shadow mantlet",
+        "Shadow maceman",
+        "Shadow crossbowman",
+        "Shadow rogue",
+        "Shadow felon",
+        "Shadow scoundrel",
+        "Shadow wretch",
+        "Demon shadow",
+        "Deathly shadow"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "6 new castellan looks",
+      "name": "New castellan looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialgrandnewkingcrown",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Grand New King Crown",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialgrandnewkingcrown"
+          },
+          {
+            "name": "Grand Clover Emblem",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialgrandcloveremblem"
+          },
+          {
+            "name": "Grand Ice Dagger",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialgrandicedagger"
+          },
+          {
+            "name": "Grand Sapphire Brooch",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialgrandsapphirebrooch"
+          },
+          {
+            "name": "Grand Feather Crest",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialgrandfeathercrest"
+          },
+          {
+            "name": "Grand Amethyst Lotus",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialgrandamethystlotus"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Grand New King Crown",
+        "Grand Clover Emblem",
+        "Grand Ice Dagger",
+        "Grand Sapphire Brooch",
+        "Grand Feather Crest",
+        "Grand Amethyst Lotus"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:castle-gate",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Castle gate changed",
+      "name": "Castle gate",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 8, Required Legend Level: 75 → 750"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:castle-wall",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Castle wall changed",
+      "name": "Castle wall",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 8, Required Legend Level: 90 → 750"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:fatal-flora-trap",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Fatal Flora Trap changed",
+      "name": "Fatal Flora Trap",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decodistrict2x2buildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Relic Building: no → yes",
+        "Level 2, Is Relic Building: no → yes",
+        "Level 3, Is Relic Building: no → yes",
+        "Level 4, Is Relic Building: no → yes",
+        "Level 5, Is Relic Building: no → yes",
+        "Level 6, Is Relic Building: no → yes",
+        "Level 7, Is Relic Building: no → yes",
+        "Level 8, Is Relic Building: no → yes",
+        "Level 9, Is Relic Building: no → yes",
+        "Level 10, Is Relic Building: no → yes",
+        "Level 11, Is Relic Building: no → yes",
+        "Level 12, Is Relic Building: no → yes",
+        "Level 13, Is Relic Building: no → yes",
+        "Level 14, Is Relic Building: no → yes",
+        "Level 15, Is Relic Building: no → yes",
+        "Level 16, Is Relic Building: no → yes",
+        "Level 17, Is Relic Building: no → yes",
+        "Level 18, Is Relic Building: no → yes",
+        "Level 19, Is Relic Building: no → yes",
+        "Level 20, Is Relic Building: no → yes"
+      ],
+      "hiddenLines": 180
+    },
+    {
+      "id": "buildings:changed:relic-food-district",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic food district changed",
+      "name": "Relic food district",
+      "weight": 20,
+      "isMinor": true,
+      "art": "fooddistrictbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Relic Building: no → yes",
+        "Level 2, Is Relic Building: no → yes",
+        "Level 3, Is Relic Building: no → yes",
+        "Level 4, Is Relic Building: no → yes",
+        "Level 5, Is Relic Building: no → yes",
+        "Level 6, Is Relic Building: no → yes",
+        "Level 7, Is Relic Building: no → yes",
+        "Level 8, Is Relic Building: no → yes",
+        "Level 9, Is Relic Building: no → yes",
+        "Level 10, Is Relic Building: no → yes",
+        "Level 11, Is Relic Building: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-mead-district",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic mead district changed",
+      "name": "Relic mead district",
+      "weight": 20,
+      "isMinor": true,
+      "art": "meaddistrictbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Relic Building: no → yes",
+        "Level 2, Is Relic Building: no → yes",
+        "Level 3, Is Relic Building: no → yes",
+        "Level 4, Is Relic Building: no → yes",
+        "Level 5, Is Relic Building: no → yes",
+        "Level 6, Is Relic Building: no → yes",
+        "Level 7, Is Relic Building: no → yes",
+        "Level 8, Is Relic Building: no → yes",
+        "Level 9, Is Relic Building: no → yes",
+        "Level 10, Is Relic Building: no → yes",
+        "Level 11, Is Relic Building: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gachaEvents:changed:chest-reward-pools",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Chest reward pools changed",
+      "name": "Chest reward pools",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Multi Pull Max: 10 → 20",
+        "Multi Pull Max: 10 → 100"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencies:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "4 currencies removed",
+      "name": "4 currencies removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shapeshifter charms",
+        "Shapeshifter insignias",
+        "Charm booster",
+        "Point booster"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencyBoosters:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 internal entries (currency boosters) removed",
+      "name": "2 internal entries (currency boosters) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "castlemapobjectspecialgrandnewkingcrown"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

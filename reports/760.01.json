@@ -1,0 +1,126 @@
+{
+  "version": "760.01",
+  "previousVersion": "759.01",
+  "seenAt": "2026-01-23T10:06:03.000Z",
+  "builtAt": "2026-01-16",
+  "official": {
+    "dates": [
+      "2026-01-20"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 8,
+    "removed": 53
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 4 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "effectCaps:changed:internal-entries-effect-caps",
+      "area": "Mechanics",
+      "kind": "changed",
+      "title": "Internal entries (effect caps) changed",
+      "name": "Internal entries (effect caps)",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Total Bonus: 100 → 95"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:removed",
+      "area": "Shops",
+      "kind": "removed",
+      "title": "16 shop offers removed",
+      "name": "16 shop offers removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shadow maceman",
+        "Shadow crossbowman",
+        "Shadow rogue",
+        "Shadow felon",
+        "Shadow scoundrel",
+        "Shadow wretch",
+        "Demon shadow",
+        "Deathly shadow",
+        "Shadow ram",
+        "Shadow battering ram",
+        "Shadow ladder",
+        "Shadow siege tower",
+        "Shadow bundles",
+        "Shadow assault bridge",
+        "Shadow shields",
+        "Shadow mantlet"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:removed",
+      "area": "Troops and tools",
+      "kind": "removed",
+      "title": "16 troops and tools removed",
+      "name": "16 troops and tools removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shadow maceman",
+        "Shadow crossbowman",
+        "Shadow rogue",
+        "Shadow felon",
+        "Shadow scoundrel",
+        "Shadow wretch",
+        "Demon shadow",
+        "Deathly shadow",
+        "Shadow ram",
+        "Shadow battering ram",
+        "Shadow ladder",
+        "Shadow siege tower",
+        "Shadow bundles",
+        "Shadow assault bridge",
+        "Shadow shields",
+        "Shadow mantlet"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "quests:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "21 quests removed",
+      "name": "21 quests removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,63 @@
+{
+  "version": "534.07",
+  "previousVersion": "534.05",
+  "seenAt": "2022-01-13T11:37:41.000Z",
+  "builtAt": "2021-12-23",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 122,
+    "changed": 4,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 2 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "buildings:changed:cherry-blossom-guardian",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Cherry blossom guardian changed",
+      "name": "Cherry blossom guardian",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingdragonball",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sale price (coins): 169,125 → 98,580",
+        "Level 1, Sale price (coins): 60,480 → 135,240",
+        "Level 1, Sale price (coins): 98,580 → 172,345"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:guardians-of-the-reaper",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Guardians of the reaper changed",
+      "name": "Guardians of the reaper",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingguardiansofdeath",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sale price (coins): 248,735 → 200,548"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

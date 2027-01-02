@@ -1,0 +1,494 @@
+{
+  "version": "518.02",
+  "previousVersion": "509.11",
+  "seenAt": "2021-10-20T15:29:54.000Z",
+  "builtAt": "2021-10-20",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 264,
+    "changed": 2469,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New build item: Encampment of brutality (Legendary)",
+    "points": [
+      {
+        "title": "New build item",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New commander look",
+        "text": "",
+        "factIds": [
+          "look:new:commander"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Encampment of brutality (Legendary)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "militarycampbuildingencampmentalien",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Encampment of brutality",
+            "lead": "+48% strength in courtyard when attacking",
+            "effects": [
+              "+48% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "It's said that it is better to die on the battlefield than report a defeat to the commanders who occupy this bastion of brutality.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "militarycampbuildingencampmentalien",
+            "note": "Legendary",
+            "art": "constructionitemencampmentalien"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "4 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingdragonball",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Cherry blossom guardian",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "710"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingdragonball"
+          },
+          {
+            "name": "Guardians of the reaper",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "670"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingguardiansofdeath"
+          },
+          {
+            "name": "Well of treachery",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "670"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingsingledayone"
+          },
+          {
+            "name": "Well of solitude",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "670"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingsingledaytwo"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Cherry blossom guardian (level 1)",
+        "Guardians of the reaper",
+        "Well of treachery",
+        "Well of solitude"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Tōrō of the Shogun",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialbaronsamurai",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tōrō of the Shogun",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialbaronsamurai"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Banner of the Ronin",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique941",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Banner of the Ronin",
+            "lead": "+5% unit limit on the flanks",
+            "effects": [
+              "+5% unit limit on the flanks",
+              "+5% unit limit on the front",
+              "+4 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique941"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-bakery",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic bakery changed",
+      "name": "Relic bakery",
+      "weight": 20,
+      "isMinor": true,
+      "art": "bgbakerybuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sell Legendary Material: none → 100",
+        "Level 2, Sell Legendary Material: none → 125",
+        "Level 3, Sell Legendary Material: none → 150",
+        "Level 4, Sell Legendary Material: none → 175",
+        "Level 5, Sell Legendary Material: none → 200"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-inner-district",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic inner district changed",
+      "name": "Relic inner district",
+      "weight": 20,
+      "isMinor": true,
+      "art": "innerdistrictbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sell Legendary Material: none → 100",
+        "Level 2, Sell Legendary Material: none → 125",
+        "Level 3, Sell Legendary Material: none → 150",
+        "Level 4, Sell Legendary Material: none → 175",
+        "Level 5, Sell Legendary Material: none → 200",
+        "Level 6, Sell Legendary Material: none → 225",
+        "Level 7, Sell Legendary Material: none → 250",
+        "Level 8, Sell Legendary Material: none → 275",
+        "Level 9, Sell Legendary Material: none → 300",
+        "Level 10, Sell Legendary Material: none → 325",
+        "Level 11, Sell Legendary Material: none → 350",
+        "Level 12, Sell Legendary Material: none → 375",
+        "Level 13, Sell Legendary Material: none → 400"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-military-district",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic military district changed",
+      "name": "Relic military district",
+      "weight": 20,
+      "isMinor": true,
+      "art": "militarydistrictbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sell Legendary Token: none → 100",
+        "Level 2, Sell Legendary Token: none → 125",
+        "Level 3, Sell Legendary Token: none → 150",
+        "Level 4, Sell Legendary Token: none → 175",
+        "Level 5, Sell Legendary Token: none → 200",
+        "Level 6, Sell Legendary Token: none → 225",
+        "Level 7, Sell Legendary Token: none → 250",
+        "Level 8, Sell Legendary Token: none → 275",
+        "Level 9, Sell Legendary Token: none → 300",
+        "Level 10, Sell Legendary Token: none → 325",
+        "Level 11, Sell Legendary Token: none → 350"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-storehouse",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic storehouse changed",
+      "name": "Relic storehouse",
+      "weight": 20,
+      "isMinor": true,
+      "art": "bgstorehousebuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sell Legendary Token: none → 100",
+        "Level 2, Sell Legendary Token: none → 125",
+        "Level 3, Sell Legendary Token: none → 150",
+        "Level 4, Sell Legendary Token: none → 175",
+        "Level 5, Sell Legendary Token: none → 200"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-trade-district",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic trade district changed",
+      "name": "Relic trade district",
+      "weight": 20,
+      "isMinor": true,
+      "art": "tradedistrictbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sell Legendary Material: none → 100",
+        "Level 2, Sell Legendary Material: none → 125",
+        "Level 3, Sell Legendary Material: none → 150",
+        "Level 4, Sell Legendary Material: none → 175",
+        "Level 5, Sell Legendary Material: none → 200",
+        "Level 6, Sell Legendary Material: none → 225",
+        "Level 7, Sell Legendary Material: none → 250",
+        "Level 8, Sell Legendary Material: none → 275",
+        "Level 9, Sell Legendary Material: none → 300",
+        "Level 10, Sell Legendary Material: none → 325",
+        "Level 11, Sell Legendary Material: none → 350",
+        "Level 12, Sell Legendary Material: none → 375",
+        "Level 13, Sell Legendary Material: none → 400"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "levelBoosters:changed:internal-entries-level-boosters",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (level boosters) changed",
+      "name": "Internal entries (level boosters)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 14, Boost Percentage: 100 → 98",
+        "Level 15, Boost Percentage: 107 → 105",
+        "Level 16, Boost Percentage: 114 → 112",
+        "Level 17, Boost Percentage: 121 → 119",
+        "Level 18, Boost Percentage: 128 → 126",
+        "Level 19, Boost Percentage: 135 → 133",
+        "Level 20, Boost Percentage: 142 → 140",
+        "Level 21, Boost Percentage: 150 → 147"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:bulk:healingorder",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "159 troops and tools changed: Healing Order",
+      "name": "159 troops and tools changed: Healing Order",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Spearman, Healing Order: 130 → 167",
+        "Maceman, Healing Order: 120 → 122",
+        "Swordsman, Healing Order: 110 → 145",
+        "Halberdier, Healing Order: 100 → 50",
+        "Two-handed swordsman, Healing Order: 100 → 76",
+        "Veteran spearman, Healing Order: 80 → 47",
+        "Veteran maceman, Healing Order: 80 → 70",
+        "Veteran swordsman, Healing Order: 80 → 32",
+        "Veteran halberdier, Healing Order: 60 → 46",
+        "Veteran two-handed swordsman, Healing Order: 60 → 67",
+        "Relic axeman, Healing Order: 60 → 51",
+        "Relic hammerman, Healing Order: 60 → 43",
+        "Bowman, Healing Order: 130 → 179",
+        "Crossbowman, Healing Order: 120 → 129",
+        "Archer, Healing Order: 110 → 85",
+        "Longbowman, Healing Order: 100 → 50",
+        "Heavy crossbowman, Healing Order: 100 → 77",
+        "Veteran bowman, Healing Order: 80 → 47",
+        "Veteran crossbowman, Healing Order: 80 → 72",
+        "Veteran longbowman, Healing Order: 60 → 46"
+      ],
+      "hiddenLines": 139
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "militarycampbuildingencampmentalien"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

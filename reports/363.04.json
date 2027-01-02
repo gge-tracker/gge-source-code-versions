@@ -1,0 +1,365 @@
+{
+  "version": "363.04",
+  "previousVersion": "359.02",
+  "seenAt": "2019-09-13T08:42:58.000Z",
+  "builtAt": "2019-09-13",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 1340,
+    "changed": 184,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "3 new currencies",
+    "points": [
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "3 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencygoldtoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Gold pieces",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A finely crafted coin of immense value. Can be exchanged for valuable rewards at the Master Blacksmith.",
+            "note": null,
+            "art": "collectablecurrencygoldtoken"
+          },
+          {
+            "name": "Silver pieces",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A finely crafted coin of significant value. Can be exchanged for valuable rewards at the Master Blacksmith.",
+            "note": null,
+            "art": "collectablecurrencysilvertoken"
+          },
+          {
+            "name": "Copper pieces",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A finely crafted coin of decent value. Can be exchanged for valuable rewards at the Master Blacksmith.",
+            "note": null,
+            "art": "collectablecurrencybronzetoken"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Gold pieces",
+        "Silver pieces",
+        "Copper pieces"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "keepbuildingwitchesmanor",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Witches' manor",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Many people enter the manor, never to be seen again.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingwitchesmanor",
+            "note": "Unique",
+            "art": "constructionitemwitchesmanor"
+          },
+          {
+            "name": "Spider storage",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "For reasons unknown, people are using the storage less frequently since the spiders started to help out.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingspiderstorage",
+            "note": "Unique",
+            "art": "constructionitemspiderstorage"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Witches' manor (Unique)",
+        "Spider storage (Unique)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "2 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingreapersfountain",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Death's fountain",
+            "lead": "+160 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "160"
+              },
+              {
+                "label": "Might",
+                "value": "3"
+              },
+              {
+                "label": "Size",
+                "value": "4 × 4"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingreapersfountain"
+          },
+          {
+            "name": "Tree of the summoning",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "80"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtreeofthesummoning"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Death's fountain",
+        "Tree of the summoning"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "37 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Deathly horror (2 offers)",
+        "Demon horror (2 offers)",
+        "Veteran composite bowman (1 offer)",
+        "Veteran flame bearer (1 offer)",
+        "Veteran deathly horror (1 offer)",
+        "Veteran demon horror (1 offer)",
+        "Tree trunk ladder (1 offer)",
+        "Khan chest (2 offers)",
+        "Rolling shield (1 offer)",
+        "Rage banner (1 offer)",
+        "Fire cart (1 offer)",
+        "Plunderer's chest (1 offer)",
+        "Folding ladder (1 offer)",
+        "Case of samurai tokens (2 offers)",
+        "Swiveling shield (1 offer)",
+        "Gate stormer (1 offer)",
+        "Reputation booster (1 offer)",
+        "The claw (1 offer)",
+        "Golden reputation booster (1 offer)",
+        "Invader ladder (1 offer)"
+      ],
+      "hiddenLines": 17
+    },
+    {
+      "id": "packages:changed:shop-offer",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shop offer changed",
+      "name": "Shop offer",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Price (rubies): 7,970 → 23,910",
+        "Relic Equipments: changed",
+        "Price (rubies): 8,970 → 26,910",
+        "Price (rubies): 9,970 → 29,910"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "quests:changed:quests",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Quests changed",
+      "name": "Quests",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Relic Equipments: changed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "relicCategories:changed:internal-entries-relic-categories",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (relic categories) changed",
+      "name": "Internal entries (relic categories)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Needed Minimum: none → 40",
+        "Needed Minimum: none → 60",
+        "Needed Ratings: 8 added",
+        "Needed Minimum: none → 70",
+        "Needed Ratings: 4 added",
+        "Needed Minimum: none → 80",
+        "Needed Ratings: 28 added",
+        "Needed Minimum: none → 90",
+        "Needed Ratings: 34 added",
+        "Needed Minimum: none → 100"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "relicEffectPowerRatings:changed:internal-entries-relic-effect-power-ratings",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (relic effect power ratings) changed",
+      "name": "Internal entries (relic effect power ratings)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Points needed: 65 → 60"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "collectablecurrencygoldtoken"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

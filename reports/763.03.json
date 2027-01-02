@@ -1,0 +1,133 @@
+{
+  "version": "763.03",
+  "previousVersion": "763.02",
+  "seenAt": "2026-02-24T12:07:56.000Z",
+  "builtAt": "2026-02-23",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 11,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Exalted Red Forging of Fury's Blade changed",
+    "points": [
+      {
+        "title": "Exalted Red Forging of Fury's Blade",
+        "text": "",
+        "factIds": [
+          "buildings:changed:exalted-red-forging-of-fury-s-blade"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "buildings:changed:exalted-red-forging-of-fury-s-blade",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Red Forging of Fury's Blade changed",
+      "name": "Exalted Red Forging of Fury's Blade",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedredfuryblade",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Strength in courtyard when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": "+5%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": "+5%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Strength in courtyard when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": "+5%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +5% melee unit strength when attacking",
+        "Level 1, added +5% range unit strength when attacking",
+        "Level 1, added +5% strength in courtyard when attacking",
+        "Level 1, removed +5% melee unit strength when attacking",
+        "Level 1, removed +5% range unit strength when attacking",
+        "Level 1, removed +5% strength in courtyard when attacking"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "raidBossStages:changed:rift-raid-boss-stages",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Rift Raid boss stages changed",
+      "name": "Rift Raid boss stages",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Left Wall Units: changed",
+        "Front Wall Units: changed",
+        "Right Wall Units: changed",
+        "Right Wall Units: 1 added, 1 removed",
+        "+11,000% combat strength on the front when defending → +10,100% combat strength on the front when defending",
+        "+11,000% combat strength on the flanks when defending → +10,100% combat strength on the flanks when defending"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingexaltedredfuryblade"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

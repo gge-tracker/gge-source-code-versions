@@ -1,0 +1,97 @@
+{
+  "version": "433.07",
+  "previousVersion": "433.04",
+  "seenAt": "2020-11-03T12:15:15.000Z",
+  "builtAt": "2020-11-03",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 2,
+    "changed": 16,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 4 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "gems:changed:shade-splinters",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shade splinters changed",
+      "name": "Shade splinters",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemgemunique393",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Star Rarity: 4 → none",
+        "Star Level: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:shadow-spikes",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shadow spikes changed",
+      "name": "Shadow spikes",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemgemunique392",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Star Rarity: 4 → none",
+        "Star Level: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:sorcery-stone",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Sorcery stone changed",
+      "name": "Sorcery stone",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemgemunique391",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Star Rarity: 4 → none",
+        "Star Level: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:sphere-of-darkness",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Sphere of darkness changed",
+      "name": "Sphere of darkness",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemgemunique394",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Star Rarity: 4 → none",
+        "Star Level: 1 → none"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

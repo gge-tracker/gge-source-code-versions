@@ -1,0 +1,303 @@
+{
+  "version": "669.01",
+  "previousVersion": "667.03",
+  "seenAt": "2024-01-03T12:24:20.000Z",
+  "builtAt": "2023-12-29",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 75,
+    "changed": 54,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "2 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Exalted beehive meadow",
+        "text": "",
+        "factIds": [
+          "buildings:changed:exalted-beehive-meadow"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decoration",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "barracksbuildingwinterbarracks",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Winter barracks",
+            "lead": "+10% front unit limit when attacking",
+            "effects": [
+              "+10% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Soldiers who train in the icy barracks are able to withstand the harshest conditions.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingwinterbarracks",
+            "note": "Legendary",
+            "art": "constructionitemwinterbarracks"
+          },
+          {
+            "name": "Winter market",
+            "lead": "+20% flank unit limit when attacking",
+            "effects": [
+              "+20% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Guards are on the lookout for a band of green-clad elves and a jolly bearded man hiding gift boxes in the market stalls.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "marketbuildingwintermarket",
+            "note": "Legendary",
+            "art": "constructionitemwintermarket"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Winter barracks (Legendary)",
+        "Winter market (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-beehive-meadow",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted beehive meadow changed",
+      "name": "Exalted beehive meadow",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingbeehivemeadowhoneymead",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Mead production bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "+60%",
+            "after": "+25%",
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "+60%",
+            "after": "+20%",
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "+60%",
+            "after": "+15%",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, +60% mead production bonus → +25% mead production bonus",
+        "Level 1, +60% mead production bonus → +20% mead production bonus",
+        "Level 1, +60% mead production bonus → +15% mead production bonus"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New decoration: Light from the deep (level 1)",
+      "name": "New decoration",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingcrystalfountain",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Light from the deep",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingcrystalfountain"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: January Long-Term Point Event Shop - 2024 (60 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "1 other reward changed",
+      "name": "1 other reward changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:olafsson",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Olafsson changed",
+      "name": "Olafsson",
+      "weight": 20,
+      "isMinor": true,
+      "art": "generalportrait117",
+      "view": null,
+      "about": null,
+      "lines": [
+        "General Name: SultanAlKillah → KingOlafson"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:sultan-al-killah",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Sultan al-Killah changed",
+      "name": "Sultan al-Killah",
+      "weight": 20,
+      "isMinor": true,
+      "art": "generalportrait116",
+      "view": null,
+      "about": null,
+      "lines": [
+        "General Name: KingOlafson → SultanAlKillah"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:grand-nobility-prize-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Grand Nobility Prize point rewards changed",
+      "name": "Grand Nobility Prize point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Rewards: 2 Offering to Beatrice, Food production build item → 1 Sasaki's Offering to Beatrice, 1 Sasaki's Offering to Beatrice, Winter barracks",
+        "Rewards: Mountain goat tavern → 1 Sasaki's Offering to Beatrice, Winter barracks"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "barracksbuildingwinterbarracks"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,73 @@
+{
+  "version": "441.01",
+  "previousVersion": "440.02",
+  "seenAt": "2020-11-24T14:57:22.000Z",
+  "builtAt": "2020-11-24",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 9,
+    "changed": 3,
+    "removed": 6
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 3 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "achievements:changed:achievements",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Achievements changed",
+      "name": "Achievements",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "the goal is different"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "islandPreBuiltCastles:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "3 internal entries (island pre built castles) removed",
+      "name": "3 internal entries (island pre built castles) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "startResources:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "3 internal entries (start resources) removed",
+      "name": "3 internal entries (start resources) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

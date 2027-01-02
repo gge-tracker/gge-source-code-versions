@@ -1,0 +1,1159 @@
+{
+  "version": "769.01",
+  "previousVersion": "768.01",
+  "seenAt": "2026-04-23T09:08:19.000Z",
+  "builtAt": "2026-04-16",
+  "official": {
+    "dates": [
+      "2026-04-21"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 476,
+    "changed": 83,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "30 new build items",
+    "points": [
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "30 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "militarydistrictbuildinghol8militarydistrictdaytier1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Smoking Dragon Scale Military District",
+            "lead": "+1,000 public order",
+            "effects": [
+              "+1,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Smoke drifts over the barracks of dragonsworn.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "militarydistrictbuildinghol8militarydistrictdaytier1",
+            "note": "Legendary",
+            "art": "constructionitemhol8militarydistrictdaytier1"
+          },
+          {
+            "name": "Burning Dragon Scale Military District",
+            "lead": "+3% combat strength on the flanks when defending",
+            "effects": [
+              "+3% combat strength on the flanks when defending",
+              "+3% combat strength on the front when defending",
+              "+2,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Burning banners mark the grounds of your legions.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "militarydistrictbuildinghol8militarydistrictdaytier2",
+            "note": "Legendary",
+            "art": "constructionitemhol8militarydistrictdaytier2"
+          },
+          {
+            "name": "Blazing Dragon Scale Military District",
+            "lead": "+5% combat strength on the flanks when defending",
+            "effects": [
+              "+5% combat strength on the flanks when defending",
+              "+5% combat strength on the front when defending",
+              "+2,500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Dragon fire rages across your war forges.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "militarydistrictbuildinghol8militarydistrictdaytier3",
+            "note": "Legendary",
+            "art": "constructionitemhol8militarydistrictdaytier3"
+          },
+          {
+            "name": "Moonlit Dragon Scale Military District",
+            "lead": "+4% combat strength on the flanks when defending",
+            "effects": [
+              "+4% combat strength on the flanks when defending",
+              "+4% combat strength on the front when defending",
+              "+2,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Moonlit sentries stand watch over sleeping armies.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "militarydistrictbuildinghol8militarydistrictnighttier1",
+            "note": "Legendary",
+            "art": "constructionitemhol8militarydistrictnighttier1"
+          },
+          {
+            "name": "Ember-lit Dragon Scale Military District",
+            "lead": "+8% combat strength on the flanks when defending",
+            "effects": [
+              "+8% combat strength on the flanks when defending",
+              "+8% combat strength on the front when defending",
+              "+4,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "War drums echo through ember-lit battlements.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "militarydistrictbuildinghol8militarydistrictnighttier2",
+            "note": "Legendary",
+            "art": "constructionitemhol8militarydistrictnighttier2"
+          },
+          {
+            "name": "Infernal Dragon Scale Military District",
+            "lead": "+10% combat strength on the flanks when defending",
+            "effects": [
+              "+10% combat strength on the flanks when defending",
+              "+10% combat strength on the front when defending",
+              "+5,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "An inferno lights the night, steel and scale unite.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "militarydistrictbuildinghol8militarydistrictnighttier3",
+            "note": "Legendary",
+            "art": "constructionitemhol8militarydistrictnighttier3"
+          },
+          {
+            "name": "Smoking Dragon Scale Trade District",
+            "lead": "+1,000 public order",
+            "effects": [
+              "+1,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Smoke signals guide merchants to your stalls.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tradedistrictbuildinghol8tradedistrictdaytier1",
+            "note": "Legendary",
+            "art": "constructionitemhol8tradedistrictdaytier1"
+          },
+          {
+            "name": "Burning Dragon Scale Trade District",
+            "lead": "+3% combat strength on the flanks when defending",
+            "effects": [
+              "+3% combat strength on the flanks when defending",
+              "+3% combat strength on the front when defending",
+              "+2,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Flames dance across bustling dragon-marked bazaars.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tradedistrictbuildinghol8tradedistrictdaytier2",
+            "note": "Legendary",
+            "art": "constructionitemhol8tradedistrictdaytier2"
+          },
+          {
+            "name": "Blazing Dragon Scale Trade District",
+            "lead": "+5% combat strength on the flanks when defending",
+            "effects": [
+              "+5% combat strength on the flanks when defending",
+              "+5% combat strength on the front when defending",
+              "+2,500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "A dragon's hoard of riches blazes through your markets.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tradedistrictbuildinghol8tradedistrictdaytier3",
+            "note": "Legendary",
+            "art": "constructionitemhol8tradedistrictdaytier3"
+          },
+          {
+            "name": "Moonlit Dragon Scale Trade District",
+            "lead": "+4% combat strength on the flanks when defending",
+            "effects": [
+              "+4% combat strength on the flanks when defending",
+              "+4% combat strength on the front when defending",
+              "+2,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Moonlit lanterns guide traders through the night.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tradedistrictbuildinghol8tradedistrictnighttier1",
+            "note": "Legendary",
+            "art": "constructionitemhol8tradedistrictnighttier1"
+          },
+          {
+            "name": "Ember-lit Dragon Scale Trade District",
+            "lead": "+8% combat strength on the flanks when defending",
+            "effects": [
+              "+8% combat strength on the flanks when defending",
+              "+8% combat strength on the front when defending",
+              "+4,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Ember-lit caravans arrive under a glowing horizon.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tradedistrictbuildinghol8tradedistrictnighttier2",
+            "note": "Legendary",
+            "art": "constructionitemhol8tradedistrictnighttier2"
+          },
+          {
+            "name": "Infernal Dragon Scale Trade District",
+            "lead": "+10% combat strength on the flanks when defending",
+            "effects": [
+              "+10% combat strength on the flanks when defending",
+              "+10% combat strength on the front when defending",
+              "+5,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Molten gold flows freely in the inferno of the night.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tradedistrictbuildinghol8tradedistrictnighttier3",
+            "note": "Legendary",
+            "art": "constructionitemhol8tradedistrictnighttier3"
+          },
+          {
+            "name": "Smoking Dragon Scale Inner District",
+            "lead": "+1,000 public order",
+            "effects": [
+              "+1,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Thin smoke rises from ancient dragon-marked halls.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "innerdistrictbuildinghol8innerdistrictdaytier1",
+            "note": "Legendary",
+            "art": "constructionitemhol8innerdistrictdaytier1"
+          },
+          {
+            "name": "Burning Dragon Scale Inner District",
+            "lead": "+3% combat strength on the flanks when defending",
+            "effects": [
+              "+3% combat strength on the flanks when defending",
+              "+3% combat strength on the front when defending",
+              "+2,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Burning runes line the corridors of your stronghold.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "innerdistrictbuildinghol8innerdistrictdaytier2",
+            "note": "Legendary",
+            "art": "constructionitemhol8innerdistrictdaytier2"
+          },
+          {
+            "name": "Blazing Dragon Scale Inner District",
+            "lead": "+5% combat strength on the flanks when defending",
+            "effects": [
+              "+5% combat strength on the flanks when defending",
+              "+5% combat strength on the front when defending",
+              "+2,500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Dragon flame consumes the heart of your empire.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "innerdistrictbuildinghol8innerdistrictdaytier3",
+            "note": "Legendary",
+            "art": "constructionitemhol8innerdistrictdaytier3"
+          },
+          {
+            "name": "Moonlit Dragon Scale Inner District",
+            "lead": "+4% combat strength on the flanks when defending",
+            "effects": [
+              "+4% combat strength on the flanks when defending",
+              "+4% combat strength on the front when defending",
+              "+2,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Moonbeams pierce the quiet halls of your keep.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "innerdistrictbuildinghol8innerdistrictnighttier1",
+            "note": "Legendary",
+            "art": "constructionitemhol8innerdistrictnighttier1"
+          },
+          {
+            "name": "Ember-lit Dragon Scale Inner District",
+            "lead": "+8% combat strength on the flanks when defending",
+            "effects": [
+              "+8% combat strength on the flanks when defending",
+              "+8% combat strength on the front when defending",
+              "+4,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Glowing embers pulse within your castle walls at night.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "innerdistrictbuildinghol8innerdistrictnighttier2",
+            "note": "Legendary",
+            "art": "constructionitemhol8innerdistrictnighttier2"
+          },
+          {
+            "name": "Infernal Dragon Scale Inner District",
+            "lead": "+10% combat strength on the flanks when defending",
+            "effects": [
+              "+10% combat strength on the flanks when defending",
+              "+10% combat strength on the front when defending",
+              "+5,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "A firestorm blazes at the core under darkened skies.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "innerdistrictbuildinghol8innerdistrictnighttier3",
+            "note": "Legendary",
+            "art": "constructionitemhol8innerdistrictnighttier3"
+          },
+          {
+            "name": "Smoking Dragon Scale Mead District",
+            "lead": "+1,000 public order",
+            "effects": [
+              "+1,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Smoke-kissed barrels age beneath dragon warmth.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "meaddistrictbuildinghol8meaddistrictdaytier1",
+            "note": "Legendary",
+            "art": "constructionitemhol8meaddistrictdaytier1"
+          },
+          {
+            "name": "Burning Dragon Scale Mead District",
+            "lead": "+3% combat strength on the flanks when defending",
+            "effects": [
+              "+3% combat strength on the flanks when defending",
+              "+3% combat strength on the front when defending",
+              "+2,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Fiery breath hastens the brew within scorched vats.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "meaddistrictbuildinghol8meaddistrictdaytier2",
+            "note": "Legendary",
+            "art": "constructionitemhol8meaddistrictdaytier2"
+          },
+          {
+            "name": "Blazing Dragon Scale Mead District",
+            "lead": "+5% combat strength on the flanks when defending",
+            "effects": [
+              "+5% combat strength on the flanks when defending",
+              "+5% combat strength on the front when defending",
+              "+2,500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Dragon-forged mead flows like liquid flame.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "meaddistrictbuildinghol8meaddistrictdaytier3",
+            "note": "Legendary",
+            "art": "constructionitemhol8meaddistrictdaytier3"
+          },
+          {
+            "name": "Moonlit Dragon Scale Mead District",
+            "lead": "+4% combat strength on the flanks when defending",
+            "effects": [
+              "+4% combat strength on the flanks when defending",
+              "+4% combat strength on the front when defending",
+              "+2,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Moonlight spills across the silent brewing halls.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "meaddistrictbuildinghol8meaddistrictnighttier1",
+            "note": "Legendary",
+            "art": "constructionitemhol8meaddistrictnighttier1"
+          },
+          {
+            "name": "Ember-lit Dragon Scale Mead District",
+            "lead": "+8% combat strength on the flanks when defending",
+            "effects": [
+              "+8% combat strength on the flanks when defending",
+              "+8% combat strength on the front when defending",
+              "+4,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Fiery casks glow amber beneath the night sky.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "meaddistrictbuildinghol8meaddistrictnighttier2",
+            "note": "Legendary",
+            "art": "constructionitemhol8meaddistrictnighttier2"
+          },
+          {
+            "name": "Infernal Dragon Scale Mead District",
+            "lead": "+10% combat strength on the flanks when defending",
+            "effects": [
+              "+10% combat strength on the flanks when defending",
+              "+10% combat strength on the front when defending",
+              "+5,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "An inferno of flavour erupts under starlit vaults.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "meaddistrictbuildinghol8meaddistrictnighttier3",
+            "note": "Legendary",
+            "art": "constructionitemhol8meaddistrictnighttier3"
+          },
+          {
+            "name": "Smoking Dragon Scale Food District",
+            "lead": "+1,000 public order",
+            "effects": [
+              "+1,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Wisps of smoke curl from dragon-touched ovens.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "fooddistrictbuildinghol8fooddistrictdaytier1",
+            "note": "Legendary",
+            "art": "constructionitemhol8fooddistrictdaytier1"
+          },
+          {
+            "name": "Burning Dragon Scale Food District",
+            "lead": "+3% combat strength on the flanks when defending",
+            "effects": [
+              "+3% combat strength on the flanks when defending",
+              "+3% combat strength on the front when defending",
+              "+2,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Flames lick the forges where harvests are refined.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "fooddistrictbuildinghol8fooddistrictdaytier2",
+            "note": "Legendary",
+            "art": "constructionitemhol8fooddistrictdaytier2"
+          },
+          {
+            "name": "Blazing Dragon Scale Food District",
+            "lead": "+5% combat strength on the flanks when defending",
+            "effects": [
+              "+5% combat strength on the flanks when defending",
+              "+5% combat strength on the front when defending",
+              "+2,500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "A blazing inferno fuels endless feasts for your realm.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "fooddistrictbuildinghol8fooddistrictdaytier3",
+            "note": "Legendary",
+            "art": "constructionitemhol8fooddistrictdaytier3"
+          },
+          {
+            "name": "Moonlit Dragon Scale Food District",
+            "lead": "+4% combat strength on the flanks when defending",
+            "effects": [
+              "+4% combat strength on the flanks when defending",
+              "+4% combat strength on the front when defending",
+              "+2,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Moonlight bathes the granaries in a pale silver glow.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "fooddistrictbuildinghol8fooddistrictnighttier1",
+            "note": "Legendary",
+            "art": "constructionitemhol8fooddistrictnighttier1"
+          },
+          {
+            "name": "Ember-lit Dragon Scale Food District",
+            "lead": "+8% combat strength on the flanks when defending",
+            "effects": [
+              "+8% combat strength on the flanks when defending",
+              "+8% combat strength on the front when defending",
+              "+4,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Embers smoulder in the storehouses under starlit skies.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "fooddistrictbuildinghol8fooddistrictnighttier2",
+            "note": "Legendary",
+            "art": "constructionitemhol8fooddistrictnighttier2"
+          },
+          {
+            "name": "Infernal Dragon Scale Food District",
+            "lead": "+10% combat strength on the flanks when defending",
+            "effects": [
+              "+10% combat strength on the flanks when defending",
+              "+10% combat strength on the front when defending",
+              "+5,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Dragon fire roars through the night, none shall starve.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "fooddistrictbuildinghol8fooddistrictnighttier3",
+            "note": "Legendary",
+            "art": "constructionitemhol8fooddistrictnighttier3"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Smoking Dragon Scale Military District (Legendary)",
+        "Burning Dragon Scale Military District (Legendary)",
+        "Blazing Dragon Scale Military District (Legendary)",
+        "Moonlit Dragon Scale Military District (Legendary)",
+        "Ember-lit Dragon Scale Military District (Legendary)",
+        "Infernal Dragon Scale Military District (Legendary)",
+        "Smoking Dragon Scale Trade District (Legendary)",
+        "Burning Dragon Scale Trade District (Legendary)",
+        "Blazing Dragon Scale Trade District (Legendary)",
+        "Moonlit Dragon Scale Trade District (Legendary)",
+        "Ember-lit Dragon Scale Trade District (Legendary)",
+        "Infernal Dragon Scale Trade District (Legendary)",
+        "Smoking Dragon Scale Inner District (Legendary)",
+        "Burning Dragon Scale Inner District (Legendary)",
+        "Blazing Dragon Scale Inner District (Legendary)",
+        "Moonlit Dragon Scale Inner District (Legendary)",
+        "Ember-lit Dragon Scale Inner District (Legendary)",
+        "Infernal Dragon Scale Inner District (Legendary)",
+        "Smoking Dragon Scale Mead District (Legendary)",
+        "Burning Dragon Scale Mead District (Legendary)"
+      ],
+      "hiddenLines": 10
+    },
+    {
+      "id": "effectCaps:changed:internal-entries-effect-caps",
+      "area": "Mechanics",
+      "kind": "changed",
+      "title": "Internal entries (effect caps) changed",
+      "name": "Internal entries (effect caps)",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Total Bonus: 75 → 150"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:bronze-amethyst-armor",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bronze Amethyst Armor changed",
+      "name": "Bronze Amethyst Armor",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemunique1365",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Sell Rift Dust: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:bronze-amethyst-book",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bronze Amethyst Book changed",
+      "name": "Bronze Amethyst Book",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemunique1368",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Sell Rift Dust: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:bronze-amethyst-halberd",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bronze Amethyst Halberd changed",
+      "name": "Bronze Amethyst Halberd",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemunique1366",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Sell Rift Dust: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:bronze-amethyst-helmet",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bronze Amethyst Helmet changed",
+      "name": "Bronze Amethyst Helmet",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemunique1367",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Sell Rift Dust: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:radiant-soldier",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Radiant Soldier changed",
+      "name": "Radiant Soldier",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemunique1369",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Sell Rift Dust: 1 → none"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "militarydistrictbuildinghol8militarydistrictdaytier1"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

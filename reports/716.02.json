@@ -1,0 +1,132 @@
+{
+  "version": "716.02",
+  "previousVersion": "714.01",
+  "seenAt": "2024-09-04T09:16:32.000Z",
+  "builtAt": "2024-08-30",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 162,
+    "changed": 0,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New currency: Flora Tokens",
+    "points": [
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Fatal Flora Trap",
+        "text": "",
+        "factIds": [
+          "building:new:fatal-flora-trap"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Flora Tokens",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyfloratoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Flora Tokens",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Valuable tokens used to upgrade The Fatal Flora Garden. They can be purchased at traders or obtained through special offers.",
+            "note": null,
+            "art": "collectablecurrencyfloratoken"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:fatal-flora-trap",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Fatal Flora Trap (levels 1 to 151)",
+      "name": "Fatal Flora Trap",
+      "weight": 60,
+      "isMinor": false,
+      "art": "decobuildingcarnivorousplantt1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Flora Trap",
+            "note": "Levels 1 to 151",
+            "art": "decobuildingcarnivorousplantt1",
+            "lead": "+150 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "150"
+              },
+              {
+                "label": "Might",
+                "value": "80"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 2"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "2 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shop offer (7 offers)",
+        "decos2x2 (1 offer)"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "collectablecurrencyfloratoken"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

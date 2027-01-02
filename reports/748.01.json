@@ -1,0 +1,137 @@
+{
+  "version": "748.01",
+  "previousVersion": "747.05",
+  "seenAt": "2025-08-19T09:06:18.000Z",
+  "builtAt": "2025-08-14",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 25,
+    "changed": 87,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New levels: Fatal Flora Trap (levels 277 to 301)",
+    "points": [
+      {
+        "title": "Fatal Flora Trap",
+        "text": "",
+        "factIds": [
+          "building:new:fatal-flora-trap"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "building:new:fatal-flora-trap",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Fatal Flora Trap (levels 277 to 301)",
+      "name": "Fatal Flora Trap",
+      "weight": 60,
+      "isMinor": false,
+      "art": "decodistrict2x2buildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Flora Trap",
+            "note": "Levels 277 to 301",
+            "art": "decodistrict2x2buildinglevel1",
+            "lead": "+3,600 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,600"
+              },
+              {
+                "label": "Might",
+                "value": "1,500,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:bulk:effects-surviveboost",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "4 build items changed: Effects, Survive Boost",
+      "name": "4 build items changed: Effects, Survive Boost",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Units lost build item, Level 1, added +1% more surviving Soldiers after Defense",
+        "Units lost build item, Level 1, Survive Boost: 1 → none",
+        "Units lost build item, Level 2, added +2% more surviving Soldiers after Defense",
+        "Units lost build item, Level 2, Survive Boost: 2 → none",
+        "Units lost build item, Level 3, added +3% more surviving Soldiers after Defense",
+        "Units lost build item, Level 3, Survive Boost: 3 → none",
+        "Units lost build item, Level 4, added +5% more surviving Soldiers after Defense",
+        "Units lost build item, Level 4, Survive Boost: 5 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:bulk:effects-unitwallcount",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "81 build items changed: Effects, Unit Wall Count",
+      "name": "81 build items changed: Effects, Unit Wall Count",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Wall capacity build item, Level 1, added +3 unit limit on the wall",
+        "Wall capacity build item, Level 1, Unit Wall Count: 3 → none",
+        "Wall capacity build item, Level 2, added +6 unit limit on the wall",
+        "Wall capacity build item, Level 2, Unit Wall Count: 6 → none",
+        "Wall capacity build item, Level 3, added +9 unit limit on the wall",
+        "Wall capacity build item, Level 3, Unit Wall Count: 9 → none",
+        "Wall capacity build item, Level 4, added +14 unit limit on the wall",
+        "Wall capacity build item, Level 4, Unit Wall Count: 14 → none",
+        "Wall capacity build item, Level 5, added +19 unit limit on the wall",
+        "Wall capacity build item, Level 5, Unit Wall Count: 19 → none",
+        "Wall capacity build item, Level 6, added +24 unit limit on the wall",
+        "Wall capacity build item, Level 6, Unit Wall Count: 24 → none",
+        "Wall capacity build item, Level 7, added +31 unit limit on the wall",
+        "Wall capacity build item, Level 7, Unit Wall Count: 31 → none",
+        "Wall capacity build item, Level 8, added +38 unit limit on the wall",
+        "Wall capacity build item, Level 8, Unit Wall Count: 38 → none",
+        "Wall capacity build item, Level 9, added +45 unit limit on the wall",
+        "Wall capacity build item, Level 9, Unit Wall Count: 45 → none",
+        "Wall capacity build item, Level 10, added +55 unit limit on the wall",
+        "Wall capacity build item, Level 10, Unit Wall Count: 55 → none"
+      ],
+      "hiddenLines": 130
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decodistrict2x2buildinglevel1"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

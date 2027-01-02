@@ -1,0 +1,76 @@
+{
+  "version": "480.01",
+  "previousVersion": "474.02",
+  "seenAt": "2021-05-12T10:24:44.000Z",
+  "builtAt": "2021-05-12",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1,
+    "changed": 6,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Loyalty",
+    "points": [
+      {
+        "title": "Loyalty",
+        "text": "",
+        "factIds": [
+          "event:new:118"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:118",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Loyalty",
+      "name": "Loyalty",
+      "weight": 100,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "2"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "2 other rewards changed",
+      "name": "2 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

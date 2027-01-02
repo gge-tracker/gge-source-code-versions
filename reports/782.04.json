@@ -1,0 +1,1437 @@
+{
+  "version": "782.04",
+  "previousVersion": "781.02",
+  "seenAt": "2026-08-11T08:26:05.000Z",
+  "builtAt": "2026-08-10",
+  "official": {
+    "dates": [
+      "2026-08-11"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1373,
+    "changed": 813,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "6 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New chest reward pools",
+        "text": "",
+        "factIds": [
+          "chest:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New commander look",
+        "text": "",
+        "factIds": [
+          "look:new:commander"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "6 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "legendtemplebuildinganniversaryhol2",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Anniversary Hall of Legends",
+            "lead": "+30% strength in courtyard when attacking",
+            "effects": [
+              "+30% strength in courtyard when attacking",
+              "+25% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "What cherished memories and long-kept secrets might be uncovered within this commemorative hall…",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendtemplebuildinganniversaryhol2",
+            "note": "Legendary",
+            "art": "constructionitemanniversaryhol2"
+          },
+          {
+            "name": "Food production build item",
+            "lead": "+1,250 food production per hour",
+            "effects": [
+              "+1,250 food production per hour",
+              "+2,300 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 4"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 4,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Level 4",
+            "art": "constructionitemanniversarytradedistrictprimary"
+          },
+          {
+            "name": "Relic mead production build item",
+            "lead": "+12,500 mead production per hour",
+            "effects": [
+              "+12,500 mead production per hour",
+              "+2,300 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 4"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 4,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Level 4",
+            "art": "constructionitemanniversarytradedistrictsecondary"
+          },
+          {
+            "name": "Wall capacity build item",
+            "lead": "+640 unit limit on the wall",
+            "effects": [
+              "+640 unit limit on the wall",
+              "+10% range unit strength when attacking",
+              "+10% melee unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 41"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 41,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Level 41",
+            "art": "constructionitemkeepunitwallcount"
+          },
+          {
+            "name": "Base food production build item",
+            "lead": "+501% food production increase",
+            "effects": [
+              "+501% food production increase",
+              "+501 mead production bonus",
+              "+3,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 46"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 46,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Level 46",
+            "art": "constructionitemfoodproduction"
+          },
+          {
+            "name": "Food storage build item",
+            "lead": "+80,000 food storage capacity in the castle where the equipped castellan is stationed",
+            "effects": [
+              "+80,000 food storage capacity in the castle where the equipped castellan is stationed",
+              "+250,000 mead storage capacity in the castle where the equipped castellan is stationed",
+              "+3,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 41"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 41,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Level 41",
+            "art": "constructionitembakerystorage"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Anniversary Hall of Legends (Legendary)",
+        "Food production build item (level 4)",
+        "Relic mead production build item (level 4)",
+        "Wall capacity build item (level 41)",
+        "Base food production build item (level 46)",
+        "Food storage build item (level 41)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "7 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "militarydistrictbuildinganniversarymilitarydistrict",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Anniversary Military District",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Banners and garlands drape the mustering yard as troops parade in their finest, turning the day's drills into a proud anniversary spectacle.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "militarydistrictbuildinganniversarymilitarydistrict",
+            "note": "Legendary",
+            "art": "constructionitemanniversarymilitarydistrict"
+          },
+          {
+            "name": "Anniversary Cattle Farm",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The herds wear ribboned garlands and the pastures hum with festivity, every stall decked out to honour the realm's proud anniversary.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "cattlefarmbuildinganniversarycattlefarm",
+            "note": "Legendary",
+            "art": "constructionitemanniversarycattlefarm"
+          },
+          {
+            "name": "Anniversary Granary",
+            "lead": "+5,000 honey production per hour",
+            "effects": [
+              "+5,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Sheaves are bound with golden ribbon and the stores overflow, a bountiful tribute to years of harvest and celebration.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildinganniversarygranary",
+            "note": "Legendary",
+            "art": "constructionitemanniversarygranary"
+          },
+          {
+            "name": "Anniversary Tavern",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Music, laughter and overflowing tankards fill the hall as the realm gathers to toast another year of glory.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildinganniversarytavern",
+            "note": "Legendary",
+            "art": "constructionitemanniversarytavern"
+          },
+          {
+            "name": "Anniversary Stables",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Steeds are groomed and bedecked in festive tack, prancing proudly through an anniversary worthy of champions.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildinganniversarystables",
+            "note": "Legendary",
+            "art": "constructionitemanniversarystables"
+          },
+          {
+            "name": "Anniversary Barracks",
+            "lead": "+350% recruitment speed",
+            "effects": [
+              "+350% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Polished arms gleam beneath celebratory banners as the garrison stands tall for the realm's grand anniversary.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildinganniversarybarracks",
+            "note": "Legendary",
+            "art": "constructionitemanniversarybarracks"
+          },
+          {
+            "name": "Anniversary Keep",
+            "lead": "+5% food production increase",
+            "effects": [
+              "+5% food production increase",
+              "+7,500 honey production per hour",
+              "+25,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "15 days"
+              }
+            ],
+            "text": "Fifteen years of the Great Empire deserve a keep worthy of the occasion: golden banners crown the towers and the courtyard glows with lanterns for the grand jubilee.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildinganniversarykeep15",
+            "note": "Legendary",
+            "art": "constructionitemanniversarykeep15"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Anniversary Military District (Legendary)",
+        "Anniversary Cattle Farm (Legendary)",
+        "Anniversary Granary (Legendary)",
+        "Anniversary Tavern (Legendary)",
+        "Anniversary Stables (Legendary)",
+        "Anniversary Barracks (Legendary)",
+        "Anniversary Keep (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "16 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreenfireworksspire",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Green Fireworks Spire",
+            "lead": "+412,500 mead production per hour",
+            "effects": [
+              "+412,500 mead production per hour",
+              "+41,250 food production per hour",
+              "+41,250 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenfireworksspire"
+          },
+          {
+            "name": "Exalted Red Fireworks Spire",
+            "lead": "+131,250 to troop capacity in courtyard defense",
+            "effects": [
+              "+131,250 to troop capacity in courtyard defense",
+              "+120% to troop capacity on wall defense",
+              "+99% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredfireworksspire"
+          },
+          {
+            "name": "Exalted Purple Fireworks Spire",
+            "lead": "+3,375% recruitment speed",
+            "effects": [
+              "+3,375% recruitment speed",
+              "+336% bonus production speed for all tools",
+              "+15% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "36,800"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplefireworksspire"
+          },
+          {
+            "name": "Exalted Green Garden Spire",
+            "lead": "+206,250 mead production per hour",
+            "effects": [
+              "+206,250 mead production per hour",
+              "+20,625 food production per hour",
+              "+20,625 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "34,500"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreengardenspire"
+          },
+          {
+            "name": "Exalted Red Garden Spire",
+            "lead": "+65,625 to troop capacity in courtyard defense",
+            "effects": [
+              "+65,625 to troop capacity in courtyard defense",
+              "+60% to troop capacity on wall defense",
+              "+49% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "34,500"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredgardenspire"
+          },
+          {
+            "name": "Exalted Purple Garden Spire",
+            "lead": "+1,687% recruitment speed",
+            "effects": [
+              "+1,687% recruitment speed",
+              "+168% bonus production speed for all tools",
+              "+7% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "34,500"
+              },
+              {
+                "label": "Might",
+                "value": "6,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplegardenspire"
+          },
+          {
+            "name": "Exalted Green Triumphal Arch",
+            "lead": "+100,000 beef production per hour",
+            "effects": [
+              "+100,000 beef production per hour",
+              "+250,000 beef storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "20,000"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreentriumphalarch"
+          },
+          {
+            "name": "Exalted Red Vintage Pavilion",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredvintagepavilion"
+          },
+          {
+            "name": "Exalted Purple Vintage Pavilion",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplevintagepavilion"
+          },
+          {
+            "name": "Exalted Green Vintage Pavilion",
+            "lead": "+200 honey production per hour",
+            "effects": [
+              "+200 honey production per hour",
+              "+1,500 castle's honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedgreenvintagepavilion"
+          },
+          {
+            "name": "Exalted Green Sweet Surprise Cake",
+            "lead": "+1,875 food production per hour",
+            "effects": [
+              "+1,875 food production per hour",
+              "+1,875 honey production per hour",
+              "+18,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreensweetsurprisecake"
+          },
+          {
+            "name": "The Once and Future Kings",
+            "lead": "+4,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,000"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingonceandfuturekings"
+          },
+          {
+            "name": "Anniversary Gateway",
+            "lead": "+4,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,000"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversarygateway"
+          },
+          {
+            "name": "Exalted Red Anniversary Gateway",
+            "lead": "+5% combat strength when defending the courtyard",
+            "effects": [
+              "+5% combat strength when defending the courtyard",
+              "+5,000 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredanniversarygateway"
+          },
+          {
+            "name": "Exalted Green Anniversary Gateway",
+            "lead": "+2,500 food production per hour",
+            "effects": [
+              "+2,500 food production per hour",
+              "+2,500 honey production per hour",
+              "+25,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenanniversarygateway"
+          },
+          {
+            "name": "Exalted Purple Anniversary Gateway",
+            "lead": "+15% bonus production speed for all tools",
+            "effects": [
+              "+15% bonus production speed for all tools",
+              "+150% recruitment speed",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,450"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "870"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleanniversarygateway"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Green Fireworks Spire",
+        "Exalted Red Fireworks Spire",
+        "Exalted Purple Fireworks Spire",
+        "Exalted Green Garden Spire",
+        "Exalted Red Garden Spire",
+        "Exalted Purple Garden Spire",
+        "Exalted Green Triumphal Arch",
+        "Exalted Red Vintage Pavilion",
+        "Exalted Purple Vintage Pavilion",
+        "Exalted Green Vintage Pavilion (level 1)",
+        "Exalted Green Sweet Surprise Cake",
+        "The Once and Future Kings",
+        "Anniversary Gateway",
+        "Exalted Red Anniversary Gateway",
+        "Exalted Green Anniversary Gateway",
+        "Exalted Purple Anniversary Gateway"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "2 new chest reward pools",
+      "name": "New chest reward pools",
+      "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidleanniversarygacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Anniversary chest: Commander",
+            "items": {
+              "title": "Rarest rewards, pull 77+",
+              "list": [
+                {
+                  "name": "Anniversary Barracks",
+                  "art": "barracksbuildinganniversarybarracks",
+                  "detail": "0.49%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "0.63%"
+                },
+                {
+                  "name": "Festive Cake",
+                  "art": "itemunique1313",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Anniversary Party Badge",
+                  "art": "itemunique925",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Festive Chest",
+                  "art": "itemunique1312",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Confetti cannon",
+                  "art": "itemunique1195",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Anniversary Tavern",
+                  "art": "tavernbuildinganniversarytavern",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Heartstone",
+                  "art": "itemgemunique498",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Oathshard",
+                  "art": "itemgemunique499",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Valorplate",
+                  "art": "itemgemunique500",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Knightseal",
+                  "art": "itemgemunique501",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Sasaki's Offering to Beatrice",
+                  "art": "collectablecurrencysasakitoken",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Helmet",
+                  "art": "itemunique1471",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Armor",
+                  "art": "itemunique1472",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Mace",
+                  "art": "itemunique1473",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Victorious Artifact",
+                  "art": "itemunique1474",
+                  "detail": "0.89%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidleanniversarygacha"
+          },
+          {
+            "name": "Anniversary chest: Castellan",
+            "items": {
+              "title": "Rarest rewards, pull 77+",
+              "list": [
+                {
+                  "name": "Stalwart Marshal",
+                  "art": "itemunique1542",
+                  "detail": "0.01%"
+                },
+                {
+                  "name": "Stalwart Champion",
+                  "art": "itemunique1537",
+                  "detail": "0.44%"
+                },
+                {
+                  "name": "Anniversary Barracks",
+                  "art": "barracksbuildinganniversarybarracks",
+                  "detail": "0.49%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "0.63%"
+                },
+                {
+                  "name": "Festive Cake",
+                  "art": "itemunique1313",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Anniversary Party Badge",
+                  "art": "itemunique925",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Festive Chest",
+                  "art": "itemunique1312",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Confetti cannon",
+                  "art": "itemunique1195",
+                  "detail": "0.81%"
+                },
+                {
+                  "name": "Anniversary Tavern",
+                  "art": "tavernbuildinganniversarytavern",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Stalwart Heartstone",
+                  "art": "itemgemunique522",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Stalwart Oathshard",
+                  "art": "itemgemunique523",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Stalwart Valorplate",
+                  "art": "itemgemunique524",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Stalwart Knightseal",
+                  "art": "itemgemunique525",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Sasaki's Offering to Beatrice",
+                  "art": "collectablecurrencysasakitoken",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Stalwart Helmet",
+                  "art": "itemunique1538",
+                  "detail": "0.89%"
+                },
+                {
+                  "name": "Gold Stalwart Armor",
+                  "art": "itemunique1539",
+                  "detail": "0.89%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidleanniversarygacha"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Anniversary chest: Commander",
+        "Anniversary chest: Castellan"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Anniversary Warden's Bulwark",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialanniversarywardenbulwark",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Anniversary Warden's Bulwark",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialanniversarywardenbulwark"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Anniversary War Aegis",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1587",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Anniversary War Aegis",
+            "lead": "+8 additional wave(s)",
+            "effects": [
+              "+8 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1587"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1312",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Festive Chest",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1312"
+          },
+          {
+            "name": "Festive Cake",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1313"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Festive Chest",
+        "Festive Cake"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Master Blacksmith, Offering Shard trades (1 offer)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:empire-s-defender-year-15",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Empire's defender - year 15 changed",
+      "name": "Empire's defender - year 15",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildinganniversary15year",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Fusion level: 980 → 1,080"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:chance-of-finding-more-powerful-equipment",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Chance of finding more powerful equipment changed",
+      "name": "Chance of finding more powerful equipment",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Works against NPC targets: no → yes"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "gachaeventmainanimationidleanniversarygacha"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

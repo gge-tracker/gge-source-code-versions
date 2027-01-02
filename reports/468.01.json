@@ -1,0 +1,1784 @@
+{
+  "version": "468.01",
+  "previousVersion": "462.05",
+  "seenAt": "2021-03-24T13:37:14.000Z",
+  "builtAt": "2021-03-24",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 132,
+    "changed": 392,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Relic melee unit attack strength build item changed",
+    "points": [
+      {
+        "title": "Relic melee unit attack strength build item",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:relic-melee-unit-attack-strength-build-item"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Relic ranged unit attack strength build item",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:relic-ranged-unit-attack-strength-build-item"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan looks",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New commander looks",
+        "text": "",
+        "factIds": [
+          "look:new:commander"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "constructionItems:changed:relic-melee-unit-attack-strength-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Relic melee unit attack strength build item changed",
+      "name": "Relic melee unit attack strength build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemoffensivemeleebonus",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+1%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": "+1%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+2%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": "+2%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+3%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 3",
+            "art": null,
+            "before": "+3%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+4%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": "+4%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 5",
+            "art": null,
+            "before": "+5%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "+6%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 6",
+            "art": null,
+            "before": "+6%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 7",
+            "art": null,
+            "before": null,
+            "after": "+7%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 7",
+            "art": null,
+            "before": "+7%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 8",
+            "art": null,
+            "before": null,
+            "after": "+8%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 8",
+            "art": null,
+            "before": "+8%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 9",
+            "art": null,
+            "before": null,
+            "after": "+9%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 9",
+            "art": null,
+            "before": "+9%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 10",
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 10",
+            "art": null,
+            "before": "+10%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 11",
+            "art": null,
+            "before": null,
+            "after": "+11%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 11",
+            "art": null,
+            "before": "+11%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 12",
+            "art": null,
+            "before": null,
+            "after": "+12%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 12",
+            "art": null,
+            "before": "+12%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 13",
+            "art": null,
+            "before": null,
+            "after": "+13%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 13",
+            "art": null,
+            "before": "+13%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 14",
+            "art": null,
+            "before": null,
+            "after": "+14%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 14",
+            "art": null,
+            "before": "+14%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 15",
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 15",
+            "art": null,
+            "before": "+15%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 16",
+            "art": null,
+            "before": null,
+            "after": "+16%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 16",
+            "art": null,
+            "before": "+16%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 17",
+            "art": null,
+            "before": null,
+            "after": "+17%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 17",
+            "art": null,
+            "before": "+17%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 18",
+            "art": null,
+            "before": null,
+            "after": "+18%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 18",
+            "art": null,
+            "before": "+18%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 19",
+            "art": null,
+            "before": null,
+            "after": "+19%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 19",
+            "art": null,
+            "before": "+19%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 20",
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 20",
+            "art": null,
+            "before": "+20%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +1% melee unit strength when attacking",
+        "Level 1, removed +1% melee unit strength when attacking",
+        "Level 2, added +2% melee unit strength when attacking",
+        "Level 2, removed +2% melee unit strength when attacking",
+        "Level 3, added +3% melee unit strength when attacking",
+        "Level 3, removed +3% melee unit strength when attacking",
+        "Level 4, added +4% melee unit strength when attacking",
+        "Level 4, removed +4% melee unit strength when attacking",
+        "Level 5, added +5% melee unit strength when attacking",
+        "Level 5, removed +5% melee unit strength when attacking",
+        "Level 6, added +6% melee unit strength when attacking",
+        "Level 6, removed +6% melee unit strength when attacking",
+        "Level 7, added +7% melee unit strength when attacking",
+        "Level 7, removed +7% melee unit strength when attacking",
+        "Level 8, added +8% melee unit strength when attacking",
+        "Level 8, removed +8% melee unit strength when attacking",
+        "Level 9, added +9% melee unit strength when attacking",
+        "Level 9, removed +9% melee unit strength when attacking",
+        "Level 10, added +10% melee unit strength when attacking",
+        "Level 10, removed +10% melee unit strength when attacking"
+      ],
+      "hiddenLines": 20
+    },
+    {
+      "id": "constructionItems:changed:relic-ranged-unit-attack-strength-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Relic ranged unit attack strength build item changed",
+      "name": "Relic ranged unit attack strength build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemoffensiverangebonus",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+1%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": "+1%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+2%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": "+2%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+3%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 3",
+            "art": null,
+            "before": "+3%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+4%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": "+4%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 5",
+            "art": null,
+            "before": "+5%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "+6%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 6",
+            "art": null,
+            "before": "+6%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 7",
+            "art": null,
+            "before": null,
+            "after": "+7%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 7",
+            "art": null,
+            "before": "+7%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 8",
+            "art": null,
+            "before": null,
+            "after": "+8%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 8",
+            "art": null,
+            "before": "+8%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 9",
+            "art": null,
+            "before": null,
+            "after": "+9%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 9",
+            "art": null,
+            "before": "+9%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 10",
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 10",
+            "art": null,
+            "before": "+10%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 11",
+            "art": null,
+            "before": null,
+            "after": "+11%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 11",
+            "art": null,
+            "before": "+11%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 12",
+            "art": null,
+            "before": null,
+            "after": "+12%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 12",
+            "art": null,
+            "before": "+12%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 13",
+            "art": null,
+            "before": null,
+            "after": "+13%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 13",
+            "art": null,
+            "before": "+13%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 14",
+            "art": null,
+            "before": null,
+            "after": "+14%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 14",
+            "art": null,
+            "before": "+14%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 15",
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 15",
+            "art": null,
+            "before": "+15%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 16",
+            "art": null,
+            "before": null,
+            "after": "+16%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 16",
+            "art": null,
+            "before": "+16%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 17",
+            "art": null,
+            "before": null,
+            "after": "+17%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 17",
+            "art": null,
+            "before": "+17%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 18",
+            "art": null,
+            "before": null,
+            "after": "+18%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 18",
+            "art": null,
+            "before": "+18%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 19",
+            "art": null,
+            "before": null,
+            "after": "+19%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 19",
+            "art": null,
+            "before": "+19%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 20",
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 20",
+            "art": null,
+            "before": "+20%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +1% range unit strength when attacking",
+        "Level 1, removed +1% range unit strength when attacking",
+        "Level 2, added +2% range unit strength when attacking",
+        "Level 2, removed +2% range unit strength when attacking",
+        "Level 3, added +3% range unit strength when attacking",
+        "Level 3, removed +3% range unit strength when attacking",
+        "Level 4, added +4% range unit strength when attacking",
+        "Level 4, removed +4% range unit strength when attacking",
+        "Level 5, added +5% range unit strength when attacking",
+        "Level 5, removed +5% range unit strength when attacking",
+        "Level 6, added +6% range unit strength when attacking",
+        "Level 6, removed +6% range unit strength when attacking",
+        "Level 7, added +7% range unit strength when attacking",
+        "Level 7, removed +7% range unit strength when attacking",
+        "Level 8, added +8% range unit strength when attacking",
+        "Level 8, removed +8% range unit strength when attacking",
+        "Level 9, added +9% range unit strength when attacking",
+        "Level 9, removed +9% range unit strength when attacking",
+        "Level 10, added +10% range unit strength when attacking",
+        "Level 10, removed +10% range unit strength when attacking"
+      ],
+      "hiddenLines": 20
+    },
+    {
+      "id": "constructionItems:changed:tree-village-bakery",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Tree village bakery changed",
+      "name": "Tree village bakery",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemelvenbakery",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": "+25%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": "+50%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 3",
+            "art": null,
+            "before": "+75%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+40%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": "+100%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +10% melee unit strength when attacking",
+        "Level 1, removed +25% melee unit strength when attacking",
+        "Level 2, added +20% melee unit strength when attacking",
+        "Level 2, removed +50% melee unit strength when attacking",
+        "Level 3, added +30% melee unit strength when attacking",
+        "Level 3, removed +75% melee unit strength when attacking",
+        "Level 4, added +40% melee unit strength when attacking",
+        "Level 4, removed +100% melee unit strength when attacking"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:tree-village-stonemason",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Tree village stonemason changed",
+      "name": "Tree village stonemason",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemelvenstonemason",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": "+25%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": "+50%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 3",
+            "art": null,
+            "before": "+75%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+40%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": "+100%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +10% range unit strength when attacking",
+        "Level 1, removed +25% range unit strength when attacking",
+        "Level 2, added +20% range unit strength when attacking",
+        "Level 2, removed +50% range unit strength when attacking",
+        "Level 3, added +30% range unit strength when attacking",
+        "Level 3, removed +75% range unit strength when attacking",
+        "Level 4, added +40% range unit strength when attacking",
+        "Level 4, removed +100% range unit strength when attacking"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "4 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "barracksbuildingrosewoodbarracks",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rosewood barracks",
+            "lead": "+8,000 food production per hour",
+            "effects": [
+              "+8,000 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "Roses may be pretty, but their thorns cut deep.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingrosewoodbarracks",
+            "note": "Legendary",
+            "art": "constructionitemrosewoodbarracks"
+          },
+          {
+            "name": "Rosewood keep",
+            "lead": "+32% range unit strength when attacking",
+            "effects": [
+              "+32% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "Nature's growth cannot be stopped by even the strongest stones.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingrosekeep",
+            "note": "Legendary",
+            "art": "constructionitemrosekeep"
+          },
+          {
+            "name": "Daffodil siege workshop",
+            "lead": "+48% flank unit limit when attacking",
+            "effects": [
+              "+48% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "This well hidden workshop produced siege tools for the green hills rebels.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingdaffodilworkshop",
+            "note": "Legendary",
+            "art": "constructionitemdaffodilworkshop"
+          },
+          {
+            "name": "Mistwood barracks",
+            "lead": "+2,000 mead production per hour",
+            "effects": [
+              "+2,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "Warriors trained in this building are as unyielding as oakwood.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingmistwoodbarracks",
+            "note": "Legendary",
+            "art": "constructionitemmistwoodbarracks"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rosewood barracks (Legendary)",
+        "Rosewood keep (Legendary)",
+        "Daffodil siege workshop (Legendary)",
+        "Mistwood barracks (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "11 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildinglionagainstbear",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Legend of Berimond",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "900"
+              },
+              {
+                "label": "Fusion level",
+                "value": "480"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinglionagainstbear"
+          },
+          {
+            "name": "The forefathers of Berimond",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "850"
+              },
+              {
+                "label": "Fusion level",
+                "value": "480"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingberimondancestors"
+          },
+          {
+            "name": "King's Crypt",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "775"
+              },
+              {
+                "label": "Fusion level",
+                "value": "480"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingkingscrypt"
+          },
+          {
+            "name": "Zen garden",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "750"
+              },
+              {
+                "label": "Fusion level",
+                "value": "480"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingzengarden"
+          },
+          {
+            "name": "Holy nomad hero turtle",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "650"
+              },
+              {
+                "label": "Fusion level",
+                "value": "480"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingholyturtle"
+          },
+          {
+            "name": "The reaper's throne",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "800"
+              },
+              {
+                "label": "Fusion level",
+                "value": "480"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingthereapersthrone"
+          },
+          {
+            "name": "Crow's crypt",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "800"
+              },
+              {
+                "label": "Fusion level",
+                "value": "480"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingcrowscrypt"
+          },
+          {
+            "name": "Spring bonfire",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "900"
+              },
+              {
+                "label": "Fusion level",
+                "value": "540"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingspringbonfire"
+          },
+          {
+            "name": "The Ram",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "470"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingzodiacaries"
+          },
+          {
+            "name": "The Bull",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "490"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingzodiactaurus"
+          },
+          {
+            "name": "Spring spirit's pond",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "540"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingspringspiritpond"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Legend of Berimond",
+        "The forefathers of Berimond",
+        "King's Crypt",
+        "Zen garden",
+        "Holy nomad hero turtle",
+        "The reaper's throne",
+        "Crow's crypt",
+        "Spring bonfire (level 1)",
+        "The Ram (level 1)",
+        "The Bull (level 1)",
+        "Spring spirit's pond (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "2 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Melee unit strength when attacking",
+        "Ranged unit strength when attacking"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new castellan looks",
+      "name": "New castellan looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialmistwoodbastion",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Mistwood bastion",
+            "lead": "+15% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+15% combat strength for all units stationed in main castles and townships",
+              "+15% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialmistwoodbastion"
+          },
+          {
+            "name": "Rosewood bud",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialrosewoodbud"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Mistwood bastion",
+        "Rosewood bud"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new commander looks",
+      "name": "New commander looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique915",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Mistwood fern",
+            "lead": "+20% unit limit on the flanks",
+            "effects": [
+              "+20% unit limit on the flanks",
+              "+10% unit limit on the front",
+              "+3 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique915"
+          },
+          {
+            "name": "Ringtail hat",
+            "lead": "+5% unit limit on the flanks",
+            "effects": [
+              "+5% unit limit on the flanks",
+              "+5% unit limit on the front",
+              "+4 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique919"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Mistwood fern",
+        "Ringtail hat"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "2 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "BGBakery (1 offer)",
+        "BGStorehouse (1 offer)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:forge",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Forge changed",
+      "name": "Forge",
+      "weight": 20,
+      "isMinor": true,
+      "art": "forgebuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Destructable: 0 → 1",
+        "Level 2, Destructable: 0 → 1",
+        "Level 3, Destructable: 0 → 1",
+        "Level 4, Destructable: 0 → 1",
+        "Level 5, Destructable: 0 → 1",
+        "Level 6, Destructable: 0 → 1",
+        "Level 7, Destructable: 0 → 1",
+        "Level 8, Destructable: 0 → 1",
+        "Level 9, Destructable: 0 → 1",
+        "Level 10, Destructable: 0 → 1",
+        "Level 11, Destructable: 0 → 1",
+        "Level 12, Destructable: 0 → 1",
+        "Level 13, Destructable: 0 → 1",
+        "Level 14, Destructable: 0 → 1",
+        "Level 15, Destructable: 0 → 1",
+        "Level 16, Destructable: 0 → 1",
+        "Level 17, Destructable: 0 → 1",
+        "Level 18, Destructable: 0 → 1",
+        "Level 19, Destructable: 0 → 1",
+        "Level 20, Destructable: 0 → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:glory-memorial",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Glory memorial changed",
+      "name": "Glory memorial",
+      "weight": 20,
+      "isMinor": true,
+      "art": "glorymemorialbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Destructable: 0 → 1",
+        "Level 2, Destructable: 0 → 1",
+        "Level 3, Destructable: 0 → 1",
+        "Level 4, Destructable: 0 → 1",
+        "Level 5, Destructable: 0 → 1",
+        "Level 6, Destructable: 0 → 1",
+        "Level 7, Destructable: 0 → 1",
+        "Level 8, Destructable: 0 → 1",
+        "Level 9, Destructable: 0 → 1",
+        "Level 10, Destructable: 0 → 1",
+        "Level 11, Destructable: 0 → 1",
+        "Level 12, Destructable: 0 → 1",
+        "Level 13, Destructable: 0 → 1",
+        "Level 14, Destructable: 0 → 1",
+        "Level 15, Destructable: 0 → 1",
+        "Level 16, Destructable: 0 → 1",
+        "Level 17, Destructable: 0 → 1",
+        "Level 18, Destructable: 0 → 1",
+        "Level 19, Destructable: 0 → 1",
+        "Level 20, Destructable: 0 → 1"
+      ],
+      "hiddenLines": 80
+    },
+    {
+      "id": "buildings:changed:master-builder",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Master builder changed",
+      "name": "Master builder",
+      "weight": 20,
+      "isMinor": true,
+      "art": "builderbuildinglevel5",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Destructable: none → 1",
+        "Level 2, Destructable: none → 1",
+        "Level 3, Destructable: none → 1",
+        "Level 4, Destructable: none → 1",
+        "Level 5, Destructable: none → 1",
+        "Level 6, Destructable: none → 1",
+        "Level 7, Destructable: none → 1",
+        "Level 8, Destructable: none → 1",
+        "Level 9, Destructable: none → 1",
+        "Level 10, Destructable: none → 1",
+        "Level 11, Destructable: none → 1",
+        "Level 12, Destructable: none → 1",
+        "Level 13, Destructable: none → 1",
+        "Level 14, Destructable: none → 1",
+        "Level 15, Destructable: none → 1",
+        "Level 16, Destructable: none → 1",
+        "Level 17, Destructable: none → 1",
+        "Level 18, Destructable: none → 1",
+        "Level 19, Destructable: none → 1",
+        "Level 20, Destructable: none → 1"
+      ],
+      "hiddenLines": 15
+    },
+    {
+      "id": "buildings:changed:oak-of-wisdom",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Oak Of Wisdom changed",
+      "name": "Oak Of Wisdom",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Destructable: none → 1",
+        "Level 2, Destructable: none → 1",
+        "Level 3, Destructable: none → 1",
+        "Level 4, Destructable: none → 1",
+        "Level 5, Destructable: none → 1",
+        "Level 6, Destructable: none → 1",
+        "Level 7, Destructable: none → 1",
+        "Level 8, Destructable: none → 1",
+        "Level 9, Destructable: none → 1",
+        "Level 10, Destructable: none → 1",
+        "Level 11, Destructable: none → 1",
+        "Level 12, Destructable: none → 1",
+        "Level 13, Destructable: none → 1",
+        "Level 14, Destructable: none → 1",
+        "Level 15, Destructable: none → 1",
+        "Level 16, Destructable: none → 1",
+        "Level 17, Destructable: none → 1",
+        "Level 18, Destructable: none → 1",
+        "Level 19, Destructable: none → 1",
+        "Level 20, Destructable: none → 1"
+      ],
+      "hiddenLines": 80
+    },
+    {
+      "id": "buildings:changed:university",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "University changed",
+      "name": "University",
+      "weight": 20,
+      "isMinor": true,
+      "art": "universitybuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Destructable: 0 → 1",
+        "Level 2, Destructable: 0 → 1",
+        "Level 3, Destructable: 0 → 1",
+        "Level 4, Destructable: 0 → 1",
+        "Level 5, Destructable: 0 → 1",
+        "Level 6, Destructable: 0 → 1",
+        "Level 7, Destructable: 0 → 1",
+        "Level 8, Destructable: 0 → 1",
+        "Level 9, Destructable: 0 → 1",
+        "Level 10, Destructable: 0 → 1",
+        "Level 11, Destructable: 0 → 1",
+        "Level 12, Destructable: 0 → 1",
+        "Level 13, Destructable: 0 → 1",
+        "Level 14, Destructable: 0 → 1",
+        "Level 15, Destructable: 0 → 1",
+        "Level 16, Destructable: 0 → 1",
+        "Level 17, Destructable: 0 → 1",
+        "Level 18, Destructable: 0 → 1",
+        "Level 19, Destructable: 0 → 1",
+        "Level 20, Destructable: 0 → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "sceatSkills:changed:hall-of-legends-skills",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Hall of Legends skills changed",
+      "name": "Hall of Legends skills",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 2, Disable Units: 196 → Disable Units: 195",
+        "Level 3, Disable Units: 197 → Disable Units: 195",
+        "Level 4, Disable Units: 198 → Disable Units: 195",
+        "Level 5, Disable Units: 199 → Disable Units: 195",
+        "Level 6, Disable Units: 200 → Disable Units: 195",
+        "Level 7, Disable Units: 201 → Disable Units: 195",
+        "Level 8, Disable Units: 202 → Disable Units: 195",
+        "Level 9, Disable Units: 203 → Disable Units: 195",
+        "Level 10, Disable Units: 204 → Disable Units: 195",
+        "Level 2, Disable Units: 206 → Disable Units: 205",
+        "Level 3, Disable Units: 207 → Disable Units: 205",
+        "Level 4, Disable Units: 208 → Disable Units: 205",
+        "Level 5, Disable Units: 209 → Disable Units: 205",
+        "Level 6, Disable Units: 210 → Disable Units: 205",
+        "Level 7, Disable Units: 211 → Disable Units: 205",
+        "Level 8, Disable Units: 212 → Disable Units: 205",
+        "Level 9, Disable Units: 213 → Disable Units: 205",
+        "Level 10, Disable Units: 214 → Disable Units: 205",
+        "Level 2, Disable Units: 218 → Disable Units: 217",
+        "Level 3, Disable Units: 219 → Disable Units: 217"
+      ],
+      "hiddenLines": 16
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "constructionitemoffensivemeleebonus"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

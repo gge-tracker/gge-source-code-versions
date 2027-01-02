@@ -1,0 +1,556 @@
+{
+  "version": "704.02",
+  "previousVersion": "703.03",
+  "seenAt": "2024-04-18T11:09:34.000Z",
+  "builtAt": "2024-04-17",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 14,
+    "changed": 28,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Old tree farmhouse changed",
+    "points": [
+      {
+        "title": "Old tree farmhouse",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:old-tree-farmhouse"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Pirates' farmhouse",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:pirates-farmhouse"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "constructionItems:changed:old-tree-farmhouse",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Old tree farmhouse changed",
+      "name": "Old tree farmhouse",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemelvenfarm",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 1",
+            "art": null,
+            "before": "+20%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 2",
+            "art": null,
+            "before": "+20%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 3",
+            "art": null,
+            "before": "+25%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 4",
+            "art": null,
+            "before": "+30%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+500%",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+500%",
+            "trend": "better"
+          },
+          {
+            "label": "Wall defense troop capacity",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+1,000",
+            "trend": "better"
+          },
+          {
+            "label": "Wall defense troop capacity",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+1,500",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+20,000",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+20,000",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+20,000",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 2",
+            "art": null,
+            "before": "+20,000",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+25,000",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 3",
+            "art": null,
+            "before": "+25,000",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+25,000",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 4",
+            "art": null,
+            "before": "+25,000",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +20% combat strength when defending the courtyard",
+        "Level 1, removed +20% combat strength when defending the courtyard",
+        "Level 2, added +20% combat strength when defending the courtyard",
+        "Level 2, removed +20% combat strength when defending the courtyard",
+        "Level 3, added +25% combat strength when defending the courtyard",
+        "Level 3, removed +25% combat strength when defending the courtyard",
+        "Level 4, added +30% combat strength when defending the courtyard",
+        "Level 4, removed +30% combat strength when defending the courtyard",
+        "Level 1, Unit Wall Count: 500 → none",
+        "Level 1, added +500% to troop capacity on wall defense",
+        "Level 2, Unit Wall Count: 500 → none",
+        "Level 2, added +500% to troop capacity on wall defense",
+        "Level 3, Unit Wall Count: 1,000 → none",
+        "Level 3, added +1,000 wall defense troop capacity",
+        "Level 4, Unit Wall Count: 1,500 → none",
+        "Level 4, added +1,500 wall defense troop capacity",
+        "Level 1, added +20,000 to troop capacity in courtyard defense",
+        "Level 1, removed +20,000 to troop capacity in courtyard defense",
+        "Level 2, added +20,000 to troop capacity in courtyard defense",
+        "Level 2, removed +20,000 to troop capacity in courtyard defense"
+      ],
+      "hiddenLines": 4
+    },
+    {
+      "id": "constructionItems:changed:pirates-farmhouse",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Pirates' farmhouse changed",
+      "name": "Pirates' farmhouse",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitempiratefarm",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": "+30%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": "+30%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+40%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 3",
+            "art": null,
+            "before": "+40%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+50%",
+            "trend": "better"
+          },
+          {
+            "label": "Range unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": "+50%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": "+30%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": "+30%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+40%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 3",
+            "art": null,
+            "before": "+40%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+50%",
+            "trend": "better"
+          },
+          {
+            "label": "Melee unit strength when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": "+50%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": "+15%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": "+15%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": "Level 3",
+            "art": null,
+            "before": "+20%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": "+30%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Front unit limit when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Front unit limit when attacking",
+            "note": "Level 1",
+            "art": null,
+            "before": "+15%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Front unit limit when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Front unit limit when attacking",
+            "note": "Level 2",
+            "art": null,
+            "before": "+15%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Front unit limit when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Front unit limit when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": "+20% to +30%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Front unit limit when attacking",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+30%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +30% range unit strength when attacking",
+        "Level 1, removed +30% range unit strength when attacking",
+        "Level 2, added +30% range unit strength when attacking",
+        "Level 2, removed +30% range unit strength when attacking",
+        "Level 3, added +40% range unit strength when attacking",
+        "Level 3, removed +40% range unit strength when attacking",
+        "Level 4, added +50% range unit strength when attacking",
+        "Level 4, removed +50% range unit strength when attacking",
+        "Level 1, added +30% melee unit strength when attacking",
+        "Level 1, removed +30% melee unit strength when attacking",
+        "Level 2, added +30% melee unit strength when attacking",
+        "Level 2, removed +30% melee unit strength when attacking",
+        "Level 3, added +40% melee unit strength when attacking",
+        "Level 3, removed +40% melee unit strength when attacking",
+        "Level 4, added +50% melee unit strength when attacking",
+        "Level 4, removed +50% melee unit strength when attacking",
+        "Level 1, added +15% flank unit limit when attacking",
+        "Level 1, removed +15% flank unit limit when attacking",
+        "Level 2, added +15% flank unit limit when attacking",
+        "Level 2, removed +15% flank unit limit when attacking"
+      ],
+      "hiddenLines": 12
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "7 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Melee units attack strength",
+        "Ranged units attack strength",
+        "Flank unit limit when attacking",
+        "Unit limit on the front",
+        "Combat strength when defending the courtyard",
+        "Troop capacity in courtyard defense",
+        "Troop capacity on wall defense"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "constructionitemelvenfarm"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

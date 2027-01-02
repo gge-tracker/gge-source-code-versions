@@ -1,0 +1,718 @@
+{
+  "version": "347.05",
+  "previousVersion": "344.11",
+  "seenAt": "2019-07-04T07:41:26.000Z",
+  "builtAt": "2019-07-02",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1377,
+    "changed": 82,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Daimyo shop",
+    "points": [
+      {
+        "title": "Daimyo shop",
+        "text": "",
+        "factIds": [
+          "event:new:111"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decoration",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Daimyo Defense Tool Chalk Bomb",
+        "text": "",
+        "factIds": [
+          "unit:new:daimyo-defense-tool-chalk-bomb"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Daimyo Defense Tool Gate",
+        "text": "",
+        "factIds": [
+          "unit:new:daimyo-defense-tool-gate"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:111",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Daimyo shop",
+      "name": "Daimyo shop",
+      "weight": 100,
+      "isMinor": false,
+      "art": "collectablecurrencysamuraimedal",
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "70"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "7 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencysamuraimedal",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Samurai medals",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Earned by attacking Daimyo castles or defending townships during the Legion of the Daimyos event. Can be traded for rewards in the Daimyo shop. You gain 1 Bushido point for every samurai token you collect.",
+            "note": null,
+            "art": "collectablecurrencysamuraimedal"
+          },
+          {
+            "name": "Shogun points",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Earned by attacking Daimyo castles or defending townships during the Legion of the Daimyos event. Required to level up Daimyo castles and townships, and fulfill alliance contracts.",
+            "note": null,
+            "art": "collectablecurrencyshogunpoint"
+          },
+          {
+            "name": "Samurai medal booster",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Increases the amount of samurai medals earned when attacking Daimyo castles or defending townships.",
+            "note": null,
+            "art": "collectablecurrencysamuraimedalboosterkey"
+          },
+          {
+            "name": "Shogun points booster",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Increases the amount of shogun points earned when attacking Daimyo castles or defending townships.",
+            "note": null,
+            "art": "collectablecurrencyshogunpointboosterkey"
+          },
+          {
+            "name": "Fury doubloon",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Can be used to activate temporary alliance boosts. Once gained, doubloons are directly credited to the alliance funds.",
+            "note": null,
+            "art": "collectablecurrencyfurydoubloon"
+          },
+          {
+            "name": "Time doubloon",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Can be used to activate temporary alliance boosts. Once gained, doubloons are directly credited to the alliance funds.",
+            "note": null,
+            "art": "collectablecurrencytimedoubloon"
+          },
+          {
+            "name": "Duty points:",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Collect duty points by completing daily duties in the Outer Realms to unlock additional rewards.",
+            "note": null,
+            "art": "collectablecurrencydailydutypoints"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Samurai medals",
+        "Shogun points",
+        "Samurai medal booster",
+        "Shogun points booster",
+        "Fury doubloon",
+        "Time doubloon",
+        "Duty points:"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "keepbuildingpirateskeep",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirates' keep",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The captain never leaves his ship even if it is grounded.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingpirateskeep",
+            "note": "Unique",
+            "art": "constructionitempirateskeep"
+          },
+          {
+            "name": "Pirates' drillground",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Without the waves rocking the ship, training has become much easier for the pirates.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "drillgroundbuildingpiratesdrillground",
+            "note": "Unique",
+            "art": "constructionitempiratesdrillground"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Pirates' keep (Unique)",
+        "Pirates' drillground (Unique)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New decoration: Garden of meditation",
+      "name": "New decoration",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildinggardenofmeditation",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Garden of meditation",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "60"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinggardenofmeditation"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:daimyo-defense-tool-chalk-bomb",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Daimyo Defense Tool Chalk Bomb",
+      "name": "Daimyo Defense Tool Chalk Bomb",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitdaimyodefensetoolchalkbomb",
+      "view": {
+        "type": "unit",
+        "text": null,
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee defense bonus",
+            "value": "999%",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:daimyo-defense-tool-gate",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Daimyo Defense Tool Gate",
+      "name": "Daimyo Defense Tool Gate",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitdaimyodefensetoolgate",
+      "view": {
+        "type": "unit",
+        "text": null,
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Gate protection",
+            "value": "999%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:daimyo-defense-tool-moat",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Daimyo Defense Tool Moat",
+      "name": "Daimyo Defense Tool Moat",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitdaimyodefensetoolmoat",
+      "view": {
+        "type": "unit",
+        "text": null,
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Moat protection",
+            "value": "999%",
+            "art": "effectgroupiconmoatgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:daimyo-defense-tool-ranged",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Daimyo Defense Tool Ranged",
+      "name": "Daimyo Defense Tool Ranged",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitdaimyodefensetoolranged",
+      "view": {
+        "type": "unit",
+        "text": null,
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged defense bonus",
+            "value": "999%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:daimyo-defense-tool-wall",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Daimyo Defense Tool Wall",
+      "name": "Daimyo Defense Tool Wall",
+      "weight": 60,
+      "isMinor": false,
+      "art": "elitetoolunitdaimyodefensetoolwall",
+      "view": {
+        "type": "unit",
+        "text": null,
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Wall protection",
+            "value": "999%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:the-dignity-of-berimond",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: The dignity of Berimond",
+      "name": "The dignity of Berimond",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitlowberimondpointboost",
+      "view": {
+        "type": "unit",
+        "text": "Carried by only the bravest warriors. Can only be used during the Battle for Berimond and the Berimond invasion.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "3 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Rage bonus for attacking Khan camps",
+        "Attack cooldown for for Khan camps",
+        "Attack cooldown for nomad camps"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Protector of tombs",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialanubis",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Protector of tombs",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialanubis"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "5 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shop offer (15 offers)",
+        "The splendor of Berimond (3 offers)",
+        "Banner of triumph (3 offers)",
+        "Flame bearer (3 offers)",
+        "Composite bowman (3 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:relic-defense-boost-yard-pve",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic Defense Boost Yard PvE changed",
+      "name": "Relic Defense Boost Yard PvE",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Works against NPC targets: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:relic-defense-unit-amount-wall-pve",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic Defense Unit Amount Wall PvE changed",
+      "name": "Relic Defense Unit Amount Wall PvE",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Works against NPC targets: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:relic-gate-bonus-cap-a-pve",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic Gate Bonus Cap A PvE changed",
+      "name": "Relic Gate Bonus Cap A PvE",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Works against NPC targets: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:relic-gate-bonus-cap-b-pve",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic Gate Bonus Cap B PvE changed",
+      "name": "Relic Gate Bonus Cap B PvE",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Works against NPC targets: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:relic-melee-bonus-pve",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic Melee Bonus PvE changed",
+      "name": "Relic Melee Bonus PvE",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Works against NPC targets: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:relic-moat-bonus-pve",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic Moat Bonus PvE changed",
+      "name": "Relic Moat Bonus PvE",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Works against NPC targets: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:relic-range-bonus-pve",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic Range Bonus PvE changed",
+      "name": "Relic Range Bonus PvE",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Works against NPC targets: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:relic-wall-bonus-cap-a-pve",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic Wall Bonus Cap A PvE changed",
+      "name": "Relic Wall Bonus Cap A PvE",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Works against NPC targets: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:changed:relic-wall-bonus-cap-b-pve",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic Wall Bonus Cap B PvE changed",
+      "name": "Relic Wall Bonus Cap B PvE",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Works against NPC targets: no → yes"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "collectablecurrencysamuraimedal"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,97 @@
+{
+  "version": "782.08",
+  "previousVersion": "782.06",
+  "seenAt": "2026-08-13T08:21:46.000Z",
+  "builtAt": "2026-08-12",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 2,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Anniversary Cattle Farm changed",
+    "points": [
+      {
+        "title": "Anniversary Cattle Farm",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:anniversary-cattle-farm"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "constructionItems:changed:anniversary-cattle-farm",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Anniversary Cattle Farm changed",
+      "name": "Anniversary Cattle Farm",
+      "weight": 55,
+      "isMinor": false,
+      "art": "constructionitemanniversarycattlefarm",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Removal cost (coins)",
+            "note": "Level 4",
+            "art": null,
+            "before": "7,200",
+            "after": null,
+            "trend": "neutral"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 4, Removal cost (coins): 7,200 → none",
+        "Level 4, Duration: none → 345,600"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:anniversary-hall-of-legends",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Anniversary Hall of Legends changed",
+      "name": "Anniversary Hall of Legends",
+      "weight": 55,
+      "isMinor": false,
+      "art": "constructionitemanniversaryhol2",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Removal cost (coins)",
+            "note": "Level 4",
+            "art": null,
+            "before": "7,200",
+            "after": null,
+            "trend": "neutral"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 4, Removal cost (coins): 7,200 → none",
+        "Level 4, Duration: none → 345,600"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "constructionitemanniversarycattlefarm"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

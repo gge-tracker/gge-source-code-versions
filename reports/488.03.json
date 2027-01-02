@@ -1,0 +1,2198 @@
+{
+  "version": "488.03",
+  "previousVersion": "483.06",
+  "seenAt": "2021-07-01T07:07:06.000Z",
+  "builtAt": "2021-06-30",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 734,
+    "changed": 1317,
+    "removed": 130
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "8 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Defense workshop",
+        "text": "",
+        "factIds": [
+          "building:new:defense-workshop"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Assault flame thrower",
+        "text": "",
+        "factIds": [
+          "unit:new:assault-flame-thrower"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "8 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "researchtowerbuildingelvenresearchtower",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Old tree research tower",
+            "lead": "+100% treatment speed",
+            "effects": [
+              "+100% treatment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "This old tree contains ancient wisdom waiting to be discovered.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "researchtowerbuildingelvenresearchtower",
+            "note": "Legendary",
+            "art": "constructionitemelvenresearchtower"
+          },
+          {
+            "name": "Old tree estate",
+            "lead": "+150 hospital space",
+            "effects": [
+              "+150 hospital space"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "The old tree estate offers shelter for humans and animals alike.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingelvenestate",
+            "note": "Legendary",
+            "art": "constructionitemelvenestate"
+          },
+          {
+            "name": "Tree village bakery",
+            "lead": "+40% melee unit strength when attacking",
+            "effects": [
+              "+40% melee unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "This bakery uses the old tradition of baking in a wooden oven to create exquisite food.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingelvenbakery",
+            "note": "Legendary",
+            "art": "constructionitemelvenbakery"
+          },
+          {
+            "name": "Old tree storehouse",
+            "lead": "+60% flank unit limit when attacking",
+            "effects": [
+              "+60% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Resources kept in the old tree storage are protected by nature itself.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingelvenstorage",
+            "note": "Legendary",
+            "art": "constructionitemelvenstorage"
+          },
+          {
+            "name": "Tree village hospital",
+            "lead": "+60% front unit limit when attacking",
+            "effects": [
+              "+60% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Even the most injured warriors can find a tranquil place inside the tree village hospital.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hospitalbuildingelvenhospital",
+            "note": "Legendary",
+            "art": "constructionitemelvenhospital"
+          },
+          {
+            "name": "Tree village stonemason",
+            "lead": "+40% range unit strength when attacking",
+            "effects": [
+              "+40% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Thanks to the wire rope in the old tree, the work got much more comfortable for everybody.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stonemasonbuildingelvenstonemason",
+            "note": "Legendary",
+            "art": "constructionitemelvenstonemason"
+          },
+          {
+            "name": "Tree village barracks",
+            "lead": "+250 unit limit on the wall",
+            "effects": [
+              "+250 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Molded by the old tree, only the strongest warriors emerge from these barracks.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingelvenbarrack",
+            "note": "Legendary",
+            "art": "constructionitemelvenbarrack"
+          },
+          {
+            "name": "Old tree keep",
+            "lead": "+60% strength in courtyard when attacking",
+            "effects": [
+              "+60% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "This tree offers a strong foundation for the keep to stand for centuries to come.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingelvenkeep",
+            "note": "Legendary",
+            "art": "constructionitemelvenkeep"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Old tree research tower (Legendary)",
+        "Old tree estate (Legendary)",
+        "Tree village bakery (Legendary)",
+        "Old tree storehouse (Legendary)",
+        "Tree village hospital (Legendary)",
+        "Tree village stonemason (Legendary)",
+        "Tree village barracks (Legendary)",
+        "Old tree keep (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "10 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyrefinedlumber",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Refined wood",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A refined material crafted in the refinery. Used to produce tool components.",
+            "note": null,
+            "art": "collectablecurrencyrefinedlumber"
+          },
+          {
+            "name": "Refined stone",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A refined material crafted in the refinery. Used to produce tool components.",
+            "note": null,
+            "art": "collectablecurrencyrefinedstone"
+          },
+          {
+            "name": "Screws",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A tool component crafted in the toolsmith. Used to produce advanced tools.",
+            "note": null,
+            "art": "collectablecurrencycomponent1"
+          },
+          {
+            "name": "Black powder",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A tool component crafted in the toolsmith. Used to produce advanced tools.",
+            "note": null,
+            "art": "collectablecurrencycomponent2"
+          },
+          {
+            "name": "Saw",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A tool component crafted in the toolsmith. Used to produce advanced tools.",
+            "note": null,
+            "art": "collectablecurrencycomponent3"
+          },
+          {
+            "name": "Drill",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A tool component crafted in the toolsmith. Used to produce advanced tools.",
+            "note": null,
+            "art": "collectablecurrencycomponent4"
+          },
+          {
+            "name": "Crowbar",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A tool component crafted in the toolsmith. Used to produce advanced tools.",
+            "note": null,
+            "art": "collectablecurrencycomponent5"
+          },
+          {
+            "name": "Leather strips",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A tool component crafted in the toolsmith. Used to produce advanced tools.",
+            "note": null,
+            "art": "collectablecurrencycomponent6"
+          },
+          {
+            "name": "Chains",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A tool component crafted in the toolsmith. Used to produce advanced tools.",
+            "note": null,
+            "art": "collectablecurrencycomponent7"
+          },
+          {
+            "name": "Metal plates",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A tool component crafted in the toolsmith. Used to produce advanced tools.",
+            "note": null,
+            "art": "collectablecurrencycomponent8"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Refined wood",
+        "Refined stone",
+        "Screws",
+        "Black powder",
+        "Saw",
+        "Drill",
+        "Crowbar",
+        "Leather strips",
+        "Chains",
+        "Metal plates"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "estatebuildingtropicalsummerkiwiestate",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Jungle estate",
+            "lead": "+48% flank unit limit when attacking",
+            "effects": [
+              "+48% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "Hidden from prying eyes, your castellans survey the battlefield.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingtropicalsummerkiwiestate",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerkiwiestate"
+          },
+          {
+            "name": "Jungle hall of legends",
+            "lead": "+48% strength in courtyard when attacking",
+            "effects": [
+              "+48% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "What forgotten wisdoms may await in this hidden temple...",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendtemplebuildingtropicalsummerbananalegendtemple",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerbananalegendtemple"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Jungle estate (Legendary)",
+        "Jungle hall of legends (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "6 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingtriumphalarchbrave",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Triumph of bravery",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "850"
+              },
+              {
+                "label": "Fusion level",
+                "value": "480"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtriumphalarchbrave"
+          },
+          {
+            "name": "Triumph of loyalty",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "900"
+              },
+              {
+                "label": "Fusion level",
+                "value": "520"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtriumphalarchloyal"
+          },
+          {
+            "name": "Timeless king",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "590"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingtimelessking"
+          },
+          {
+            "name": "Aged timeless king",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "610"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingagedtimelessking"
+          },
+          {
+            "name": "Vitalised timeless king",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "610"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingvitalisedtimelessking"
+          },
+          {
+            "name": "Knight of the red sun",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "630"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingknightoftheredsun"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Triumph of bravery",
+        "Triumph of loyalty",
+        "Timeless king (level 1)",
+        "Aged timeless king (level 1)",
+        "Vitalised timeless king (level 1)",
+        "Knight of the red sun (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:defense-workshop",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Defense workshop (level 4)",
+      "name": "Defense workshop",
+      "weight": 60,
+      "isMinor": false,
+      "art": "dworkshopbuildinglevel4",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Defense workshop",
+            "note": "Level 4",
+            "art": "dworkshopbuildinglevel4",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "100"
+              },
+              {
+                "label": "Size",
+                "value": "8 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:marketplace",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Marketplace (level 9)",
+      "name": "Marketplace",
+      "weight": 60,
+      "isMinor": false,
+      "art": "marketbuildinglevel8",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Marketplace",
+            "note": "Level 9",
+            "art": "marketbuildinglevel8",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "120"
+              },
+              {
+                "label": "Size",
+                "value": "6 × 9"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:refinery",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Refinery (levels 1 to 4)",
+      "name": "Refinery",
+      "weight": 60,
+      "isMinor": false,
+      "art": "refinerybuildinglevel4",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Refinery",
+            "note": "Levels 1 to 4",
+            "art": "refinerybuildinglevel4",
+            "lead": "+150 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "150"
+              },
+              {
+                "label": "Might",
+                "value": "150"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:siege-workshop",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Siege workshop (level 4)",
+      "name": "Siege workshop",
+      "weight": 60,
+      "isMinor": false,
+      "art": "workshopbuildinglevel4",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Siege workshop",
+            "note": "Level 4",
+            "art": "workshopbuildinglevel4",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "100"
+              },
+              {
+                "label": "Size",
+                "value": "8 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:the-keep",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: The Keep (level 7)",
+      "name": "The Keep",
+      "weight": 60,
+      "isMinor": false,
+      "art": "keepbuildinglevel7",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "The Keep",
+            "note": "Level 7",
+            "art": "keepbuildinglevel7",
+            "lead": "+200 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "200"
+              },
+              {
+                "label": "Might",
+                "value": "200"
+              },
+              {
+                "label": "Size",
+                "value": "12 × 12"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:toolsmith",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Toolsmith (levels 1 to 4)",
+      "name": "Toolsmith",
+      "weight": 60,
+      "isMinor": false,
+      "art": "toolsmithbuildinglevel4",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Toolsmith",
+            "note": "Levels 1 to 4",
+            "art": "toolsmithbuildinglevel4",
+            "lead": "+150 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "150"
+              },
+              {
+                "label": "Might",
+                "value": "150"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:assault-flame-thrower",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Assault flame thrower",
+      "name": "Assault flame thrower",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Support tool. Increases the combat strength of all attacking troops in the courtyard battle.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "68%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:field-cannon",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Field cannon",
+      "name": "Field cannon",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Increases castle wall protection and increases combat strength of ranged defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Wall protection",
+            "value": "80%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Melee defense bonus",
+            "value": "60%",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:fire-trap",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Fire trap",
+      "name": "Fire trap",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Support tool. Increases the combat strength of all defending troops in the courtyard battle.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Gate protection",
+            "value": "68%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:fortified-ram",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Fortified ram",
+      "name": "Fortified ram",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Reduces gate protection and reduces the strength of ranged defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "160%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Against ranged defenders",
+            "value": "100%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:glory-tower",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Glory tower",
+      "name": "Glory tower",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Reduces the strength of ranged defenders and increases received glory points.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against ranged defenders",
+            "value": "25%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "60"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:hand-cannon",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Hand cannon",
+      "name": "Hand cannon",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Support tool. Increases the combat strength of all attacking troops. Consumed after the attack, win or lose.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "70%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:hookshot-cannon",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Hookshot cannon",
+      "name": "Hookshot cannon",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Reduces castle wall protection and raises the attack power of melee attackers.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "160%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Melee attack bonus",
+            "value": "80%",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:hwacha",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Hwacha",
+      "name": "Hwacha",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Reduces moat protection and increases the combat strength of ranged attackers.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against moats",
+            "value": "100%",
+            "art": "effectgroupiconmoatgroup"
+          },
+          {
+            "label": "Ranged attack bonus",
+            "value": "60%",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:organ-cannon",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Organ cannon",
+      "name": "Organ cannon",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Support tool. Kills a number of ranged defenders in the courtyard battle",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against moats",
+            "value": "68%",
+            "art": "effectgroupiconmoatgroup"
+          },
+          {
+            "label": "Against ranged defenders",
+            "value": "68%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:sceat-def-gate-moat",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Sceat Def Gate Moat",
+      "name": "Sceat Def Gate Moat",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": null,
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Wall protection",
+            "value": "80%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Ranged defense bonus",
+            "value": "80%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:sceat-def-wall-gate",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Sceat Def Wall Gate",
+      "name": "Sceat Def Wall Gate",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": null,
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Wall protection",
+            "value": "80%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Moat protection",
+            "value": "110%",
+            "art": "effectgroupiconmoatgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:sceat-moat-range",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Sceat Moat Range",
+      "name": "Sceat Moat Range",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": null,
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Gate protection",
+            "value": "80%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Ranged defense bonus",
+            "value": "80%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:sceat-supp-kill-defenders",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Sceat Supp Kill Defenders",
+      "name": "Sceat Supp Kill Defenders",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": null,
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shrapnel-bomb",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Shrapnel bomb",
+      "name": "Shrapnel bomb",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Support tool. Kills a number of melee defenders in the courtyard battle.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "68%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Against ranged defenders",
+            "value": "68%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:siege-mortar",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Siege mortar",
+      "name": "Siege mortar",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Reduces castle wall protection and raises the attack power of ranged attackers.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "160%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Ranged attack bonus",
+            "value": "60%",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:spear-trap",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Spear trap",
+      "name": "Spear trap",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Support tool. Kills a number of melee and ranged attackers in the courtyard battle.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged defense bonus",
+            "value": "68%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:test-tool-se-trange-def-bonus",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Test Tool SE Trange Def Bonus",
+      "name": "Test Tool SE Trange Def Bonus",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": null,
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:trebuchet",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Trebuchet",
+      "name": "Trebuchet",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Increases castle wall protection and increases moat protection.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Moat protection",
+            "value": "110%",
+            "art": "effectgroupiconmoatgroup"
+          },
+          {
+            "label": "Melee defense bonus",
+            "value": "60%",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:wall-spikes-trap",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Wall spikes trap",
+      "name": "Wall spikes trap",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Support tool. Increases the combat strength of all defending troops.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Wall protection",
+            "value": "68%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:warwagon",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Warwagon",
+      "name": "Warwagon",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Support tool. Increases the number of attack waves.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against moats",
+            "value": "68%",
+            "art": "effectgroupiconmoatgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:wooden-hoarding",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Wooden hoarding",
+      "name": "Wooden hoarding",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "unit",
+        "text": "Support tool. Increases the unit limit on the wall.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Moat protection",
+            "value": "68%",
+            "art": "effectgroupiconmoatgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:siege-workshop",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Siege workshop changed",
+      "name": "Siege workshop",
+      "weight": 55,
+      "isMinor": false,
+      "art": "workshopbuildinglevel3",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Wood",
+            "note": "Level 3",
+            "art": null,
+            "before": "8,146",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Stone",
+            "note": "Level 3",
+            "art": null,
+            "before": "13,623",
+            "after": null,
+            "trend": "neutral"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 3, Wood: 8,146 → none",
+        "Level 3, Stone: 13,623 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "2 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Enable Expansion",
+        "Enable Crafting Recipes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique837",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Seashell",
+            "lead": "+5% unit limit on the flanks",
+            "effects": [
+              "+5% unit limit on the flanks",
+              "+5% unit limit on the front",
+              "+4 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "2 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique837"
+          },
+          {
+            "name": "Protector of tombs",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "2 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique740"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Seashell",
+        "Protector of tombs"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:spirit-elephants-fountain",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Spirit elephants fountain changed",
+      "name": "Spirit elephants fountain",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingspiritelephantsfountain",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Fusion level: 495 → 550",
+        "Level 1, Fusion level: 500 → 560"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:honey-production-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Honey production build item changed",
+      "name": "Honey production build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemunboostedhoneyproduction",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: no → yes",
+        "Level 2, Is Premium: no → yes",
+        "Level 3, Is Premium: no → yes",
+        "Level 4, Is Premium: no → yes",
+        "Level 5, Is Premium: no → yes",
+        "Level 6, Is Premium: no → yes",
+        "Level 7, Is Premium: no → yes",
+        "Level 8, Is Premium: no → yes",
+        "Level 9, Is Premium: no → yes",
+        "Level 10, Is Premium: no → yes",
+        "Level 11, Is Premium: no → yes",
+        "Level 12, Is Premium: no → yes",
+        "Level 13, Is Premium: no → yes",
+        "Level 14, Is Premium: no → yes",
+        "Level 15, Is Premium: no → yes",
+        "Level 16, Is Premium: no → yes",
+        "Level 17, Is Premium: no → yes",
+        "Level 18, Is Premium: no → yes",
+        "Level 19, Is Premium: no → yes",
+        "Level 20, Is Premium: no → yes"
+      ],
+      "hiddenLines": 5
+    },
+    {
+      "id": "constructionItems:changed:honey-storage-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Honey storage build item changed",
+      "name": "Honey storage build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemhoneygarden",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: no → yes",
+        "Level 2, Is Premium: no → yes",
+        "Level 3, Is Premium: no → yes",
+        "Level 4, Is Premium: no → yes",
+        "Level 5, Is Premium: no → yes",
+        "Level 6, Is Premium: no → yes",
+        "Level 7, Is Premium: no → yes",
+        "Level 8, Is Premium: no → yes",
+        "Level 9, Is Premium: no → yes",
+        "Level 10, Is Premium: no → yes",
+        "Level 11, Is Premium: no → yes",
+        "Level 12, Is Premium: no → yes",
+        "Level 13, Is Premium: no → yes",
+        "Level 14, Is Premium: no → yes",
+        "Level 15, Is Premium: no → yes",
+        "Level 16, Is Premium: no → yes",
+        "Level 17, Is Premium: no → yes",
+        "Level 18, Is Premium: no → yes",
+        "Level 19, Is Premium: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:mead-production-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Mead production build item changed",
+      "name": "Mead production build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemmeadproduction",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: no → yes",
+        "Level 2, Is Premium: no → yes",
+        "Level 3, Is Premium: no → yes",
+        "Level 4, Is Premium: no → yes",
+        "Level 5, Is Premium: no → yes",
+        "Level 6, Is Premium: no → yes",
+        "Level 7, Is Premium: no → yes",
+        "Level 8, Is Premium: no → yes",
+        "Level 9, Is Premium: no → yes",
+        "Level 10, Is Premium: no → yes",
+        "Level 11, Is Premium: no → yes",
+        "Level 12, Is Premium: no → yes",
+        "Level 13, Is Premium: no → yes",
+        "Level 14, Is Premium: no → yes",
+        "Level 15, Is Premium: no → yes",
+        "Level 16, Is Premium: no → yes",
+        "Level 17, Is Premium: no → yes",
+        "Level 18, Is Premium: no → yes",
+        "Level 19, Is Premium: no → yes",
+        "Level 20, Is Premium: no → yes"
+      ],
+      "hiddenLines": 5
+    },
+    {
+      "id": "constructionItems:changed:mead-storage-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Mead storage build item changed",
+      "name": "Mead storage build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitembarrelworkshop",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: no → yes",
+        "Level 2, Is Premium: no → yes",
+        "Level 3, Is Premium: no → yes",
+        "Level 4, Is Premium: no → yes",
+        "Level 5, Is Premium: no → yes",
+        "Level 6, Is Premium: no → yes",
+        "Level 7, Is Premium: no → yes",
+        "Level 8, Is Premium: no → yes",
+        "Level 9, Is Premium: no → yes",
+        "Level 10, Is Premium: no → yes",
+        "Level 11, Is Premium: no → yes",
+        "Level 12, Is Premium: no → yes",
+        "Level 13, Is Premium: no → yes",
+        "Level 14, Is Premium: no → yes",
+        "Level 15, Is Premium: no → yes",
+        "Level 16, Is Premium: no → yes",
+        "Level 17, Is Premium: no → yes",
+        "Level 18, Is Premium: no → yes",
+        "Level 19, Is Premium: no → yes",
+        "Level 20, Is Premium: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:relic-courtyard-attack-strength-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic courtyard attack strength build item changed",
+      "name": "Relic courtyard attack strength build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemattackboostyard",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: no → yes",
+        "Level 2, Is Premium: no → yes",
+        "Level 3, Is Premium: no → yes",
+        "Level 4, Is Premium: no → yes",
+        "Level 5, Is Premium: no → yes",
+        "Level 6, Is Premium: no → yes",
+        "Level 7, Is Premium: no → yes",
+        "Level 8, Is Premium: no → yes",
+        "Level 9, Is Premium: no → yes",
+        "Level 10, Is Premium: no → yes",
+        "Level 11, Is Premium: no → yes",
+        "Level 12, Is Premium: no → yes",
+        "Level 13, Is Premium: no → yes",
+        "Level 14, Is Premium: no → yes",
+        "Level 15, Is Premium: no → yes",
+        "Level 16, Is Premium: no → yes",
+        "Level 17, Is Premium: no → yes",
+        "Level 18, Is Premium: no → yes",
+        "Level 19, Is Premium: no → yes",
+        "Level 20, Is Premium: no → yes"
+      ],
+      "hiddenLines": 10
+    },
+    {
+      "id": "constructionItems:changed:relic-mead-production-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic mead production build item changed",
+      "name": "Relic mead production build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemunboostedmeadproduction",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: no → yes",
+        "Level 2, Is Premium: no → yes",
+        "Level 3, Is Premium: no → yes",
+        "Level 4, Is Premium: no → yes",
+        "Level 5, Is Premium: no → yes",
+        "Level 6, Is Premium: no → yes",
+        "Level 7, Is Premium: no → yes",
+        "Level 8, Is Premium: no → yes",
+        "Level 9, Is Premium: no → yes",
+        "Level 10, Is Premium: no → yes",
+        "Level 11, Is Premium: no → yes",
+        "Level 12, Is Premium: no → yes",
+        "Level 13, Is Premium: no → yes",
+        "Level 14, Is Premium: no → yes",
+        "Level 15, Is Premium: no → yes",
+        "Level 16, Is Premium: no → yes",
+        "Level 17, Is Premium: no → yes",
+        "Level 18, Is Premium: no → yes",
+        "Level 19, Is Premium: no → yes",
+        "Level 20, Is Premium: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:relic-melee-unit-attack-strength-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic melee unit attack strength build item changed",
+      "name": "Relic melee unit attack strength build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemoffensivemeleebonus",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: no → yes",
+        "Level 2, Is Premium: no → yes",
+        "Level 3, Is Premium: no → yes",
+        "Level 4, Is Premium: no → yes",
+        "Level 5, Is Premium: no → yes",
+        "Level 6, Is Premium: no → yes",
+        "Level 7, Is Premium: no → yes",
+        "Level 8, Is Premium: no → yes",
+        "Level 9, Is Premium: no → yes",
+        "Level 10, Is Premium: no → yes",
+        "Level 11, Is Premium: no → yes",
+        "Level 12, Is Premium: no → yes",
+        "Level 13, Is Premium: no → yes",
+        "Level 14, Is Premium: no → yes",
+        "Level 15, Is Premium: no → yes",
+        "Level 16, Is Premium: no → yes",
+        "Level 17, Is Premium: no → yes",
+        "Level 18, Is Premium: no → yes",
+        "Level 19, Is Premium: no → yes",
+        "Level 20, Is Premium: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:relic-ranged-unit-attack-strength-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic ranged unit attack strength build item changed",
+      "name": "Relic ranged unit attack strength build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemoffensiverangebonus",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: no → yes",
+        "Level 2, Is Premium: no → yes",
+        "Level 3, Is Premium: no → yes",
+        "Level 4, Is Premium: no → yes",
+        "Level 5, Is Premium: no → yes",
+        "Level 6, Is Premium: no → yes",
+        "Level 7, Is Premium: no → yes",
+        "Level 8, Is Premium: no → yes",
+        "Level 9, Is Premium: no → yes",
+        "Level 10, Is Premium: no → yes",
+        "Level 11, Is Premium: no → yes",
+        "Level 12, Is Premium: no → yes",
+        "Level 13, Is Premium: no → yes",
+        "Level 14, Is Premium: no → yes",
+        "Level 15, Is Premium: no → yes",
+        "Level 16, Is Premium: no → yes",
+        "Level 17, Is Premium: no → yes",
+        "Level 18, Is Premium: no → yes",
+        "Level 19, Is Premium: no → yes",
+        "Level 20, Is Premium: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:relic-unit-limit-flanks-attack-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic unit limit flanks attack build item changed",
+      "name": "Relic unit limit flanks attack build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemattackunitamountflank",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: no → yes",
+        "Level 2, Is Premium: no → yes",
+        "Level 3, Is Premium: no → yes",
+        "Level 4, Is Premium: no → yes",
+        "Level 5, Is Premium: no → yes",
+        "Level 6, Is Premium: no → yes",
+        "Level 7, Is Premium: no → yes",
+        "Level 8, Is Premium: no → yes",
+        "Level 9, Is Premium: no → yes",
+        "Level 10, Is Premium: no → yes",
+        "Level 11, Is Premium: no → yes",
+        "Level 12, Is Premium: no → yes",
+        "Level 13, Is Premium: no → yes",
+        "Level 14, Is Premium: no → yes",
+        "Level 15, Is Premium: no → yes",
+        "Level 16, Is Premium: no → yes",
+        "Level 17, Is Premium: no → yes",
+        "Level 18, Is Premium: no → yes",
+        "Level 19, Is Premium: no → yes",
+        "Level 20, Is Premium: no → yes"
+      ],
+      "hiddenLines": 10
+    },
+    {
+      "id": "constructionItems:changed:relic-unit-limit-front-attack-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic unit limit front attack build item changed",
+      "name": "Relic unit limit front attack build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemattackunitamountfront",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Premium: no → yes",
+        "Level 2, Is Premium: no → yes",
+        "Level 3, Is Premium: no → yes",
+        "Level 4, Is Premium: no → yes",
+        "Level 5, Is Premium: no → yes",
+        "Level 6, Is Premium: no → yes",
+        "Level 7, Is Premium: no → yes",
+        "Level 8, Is Premium: no → yes",
+        "Level 9, Is Premium: no → yes",
+        "Level 10, Is Premium: no → yes",
+        "Level 11, Is Premium: no → yes",
+        "Level 12, Is Premium: no → yes",
+        "Level 13, Is Premium: no → yes",
+        "Level 14, Is Premium: no → yes",
+        "Level 15, Is Premium: no → yes",
+        "Level 16, Is Premium: no → yes",
+        "Level 17, Is Premium: no → yes",
+        "Level 18, Is Premium: no → yes",
+        "Level 19, Is Premium: no → yes",
+        "Level 20, Is Premium: no → yes"
+      ],
+      "hiddenLines": 10
+    },
+    {
+      "id": "researches:changed:researches",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Researches changed",
+      "name": "Researches",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Required Buildings: 203 / 204 / 94 → 203 / 204 / 94 / 258",
+        "Level 2, Required Buildings: 203 / 204 / 94 → 203 / 204 / 94 / 258",
+        "Level 3, Required Buildings: 203 / 204 / 94 → 203 / 204 / 94 / 258",
+        "Level 4, Required Buildings: 203 / 204 / 94 → 203 / 204 / 94 / 258",
+        "Level 5, Required Buildings: 203 / 204 / 94 → 203 / 204 / 94 / 258",
+        "Level 6, Required Buildings: 203 / 204 / 94 → 203 / 204 / 94 / 258",
+        "Level 7, Required Buildings: 203 / 204 / 94 → 203 / 204 / 94 / 258",
+        "Level 8, Required Buildings: 203 / 204 / 94 → 203 / 204 / 94 / 258",
+        "Level 9, Required Buildings: 203 / 204 / 94 → 203 / 204 / 94 / 258",
+        "Level 10, Required Buildings: 203 / 204 / 94 → 203 / 204 / 94 / 258",
+        "Level 11, Required Buildings: 203 / 204 / 94 → 203 / 204 / 94 / 258",
+        "Level 12, Required Buildings: 203 / 204 / 94 → 203 / 204 / 94 / 258",
+        "Level 13, Required Buildings: 203 / 204 / 94 → 203 / 204 / 94 / 258",
+        "Level 14, Required Buildings: 203 / 204 / 94 → 203 / 204 / 94 / 258",
+        "Level 15, Required Buildings: 203 / 204 / 94 → 203 / 204 / 94 / 258",
+        "Level 1, Required Buildings: 204 / 94 → 204 / 94 / 258",
+        "Level 2, Required Buildings: 204 / 94 → 204 / 94 / 258",
+        "Level 3, Required Buildings: 204 / 94 → 204 / 94 / 258",
+        "Level 4, Required Buildings: 204 / 94 → 204 / 94 / 258",
+        "Level 5, Required Buildings: 204 / 94 → 204 / 94 / 258"
+      ],
+      "hiddenLines": 11
+    },
+    {
+      "id": "expansions:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "128 expansions removed",
+      "name": "128 expansions removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "levelups:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 internal entries (levelups) removed",
+      "name": "2 internal entries (levelups) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "researchtowerbuildingelvenresearchtower"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

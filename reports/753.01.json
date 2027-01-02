@@ -1,0 +1,247 @@
+{
+  "version": "753.01",
+  "previousVersion": "752.02",
+  "seenAt": "2025-10-10T09:18:47.000Z",
+  "builtAt": "2025-09-25",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 236,
+    "changed": 0,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Grand Tournament",
+    "points": [
+      {
+        "title": "Grand Tournament",
+        "text": "",
+        "factIds": [
+          "event:new:129"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Alliance Mobilization Event",
+        "text": "",
+        "factIds": [
+          "building:new:alliance-mobilization-event"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:129",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Grand Tournament",
+      "name": "Grand Tournament",
+      "weight": 100,
+      "isMinor": false,
+      "art": "collectablecurrencyquestticket",
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "30"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "2 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyquestticket",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Quest Ticket",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Quest Tickets are needed to accept Grand Tournament quests. You can buy 1 extra per event. Bought tickets don’t carry over to future Grand Tournaments!",
+            "note": null,
+            "art": "collectablecurrencyquestticket"
+          },
+          {
+            "name": "Alliance Coin",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of united strength. Donate them to the alliance funds to complete Grand Tournament quests. Their value will grow as new alliance challenges emerge.",
+            "note": null,
+            "art": "collectablecurrencyalliancecoin"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Quest Ticket",
+        "Alliance Coin"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "2 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingameexaltedredblade",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Red Grand Tournament Blade",
+            "lead": "Supported by 20 Flamebreath Berserker (level 10) in courtyard attacks",
+            "effects": [
+              "Supported by 20 Flamebreath Berserker (level 10) in courtyard attacks",
+              "Supported by 20 Glasswing Archer (level 10) in courtyard attacks",
+              "+2% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,100"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingameexaltedredblade"
+          },
+          {
+            "name": "Exalted Red Grand Tournament Training Ground",
+            "lead": "Supported by 10 Flamebreath Berserker in courtyard attacks",
+            "effects": [
+              "Supported by 10 Flamebreath Berserker in courtyard attacks",
+              "Supported by 10 Glasswing Archer in courtyard attacks",
+              "+1% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,900"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingameexaltedredtrainingground"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Red Grand Tournament Blade (level 1)",
+        "Exalted Red Grand Tournament Training Ground"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:alliance-mobilization-event",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Alliance Mobilization Event",
+      "name": "Alliance Mobilization Event",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventbuildingalliancemobilizationevent",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Alliance Mobilization Event",
+            "note": null,
+            "art": "eventbuildingalliancemobilizationevent",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "8 × 8"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Grand Tournament, quest attempts (1 offer)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "collectablecurrencyquestticket"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

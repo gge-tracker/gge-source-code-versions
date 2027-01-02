@@ -1,0 +1,1238 @@
+{
+  "version": "732.04",
+  "previousVersion": "730.05",
+  "seenAt": "2025-04-08T09:08:14.000Z",
+  "builtAt": "2025-04-07",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 330,
+    "changed": 428,
+    "removed": 2
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Summoning of the Hollow Moon",
+    "points": [
+      {
+        "title": "Summoning of the Hollow Moon",
+        "text": "",
+        "factIds": [
+          "event:new:128"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Relic food district",
+        "text": "",
+        "factIds": [
+          "building:new:relic-food-district"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New chest reward pool",
+        "text": "",
+        "factIds": [
+          "chest:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:128",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Summoning of the Hollow Moon",
+      "name": "Summoning of the Hollow Moon",
+      "weight": 100,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidleeastergacha",
+      "view": {
+        "type": "event",
+        "text": "As the Festival of Rebirth nears, a mysterious figure emerges from the mist-laden woods, the Summoner of the Hollow Moon. Cloaked in violet robes and masked with a relic of the First Spring, he leaves behind eerie golden eggs, pulsing with forgotten magic. These Hollow Moon Eggs hold treasures both wondrous and ominous. Crack them open to uncover valuable rewards, rare treasures, powerful equipment, and coveted resources. The Summoner watches, seeking those worthy of his gifts. A ranking system tracks your progress, rewarding you based on your position. Additionally, the event features multiple levels, advance through them to increase your chances of securing the most prized rewards!",
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "10"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Hollow Moon Egg",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyhollowmoonegg",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Hollow Moon Egg",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Hollow Moon Eggs, imbued with forgotten magic, are sought by the enigmatic Summoner. Offer them during the Summoning of the Hollow Moon event to unlock mystical rewards!",
+            "note": null,
+            "art": "collectablecurrencyhollowmoonegg"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effectCaps:changed:internal-entries-effect-caps",
+      "area": "Mechanics",
+      "kind": "changed",
+      "title": "Internal entries (effect caps) changed",
+      "name": "Internal entries (effect caps)",
+      "weight": 70,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Total Bonus: 900 → 4,000",
+        "Max Total Bonus: 40,000 → 50,000",
+        "Max Total Bonus: 400,000 → 500,000",
+        "Max Total Bonus: 70 → 400",
+        "Max Total Bonus: 100,000 → 150,000",
+        "Max Total Bonus: 60,000 → 75,000",
+        "Max Total Bonus: 40,000 → 150,000",
+        "Max Total Bonus: 14 → 150"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "4 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "tavernbuildingthebrokeneggtavern",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Broken Egg tavern",
+            "lead": "+70% range unit strength when attacking",
+            "effects": [
+              "+70% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Put a spring in your step and unwind in the Great Empire's most eggselent tavern.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildingthebrokeneggtavern",
+            "note": "Legendary",
+            "art": "constructionitemthebrokeneggtavern"
+          },
+          {
+            "name": "Broken Egg Storehouse",
+            "lead": "+85% strength in courtyard when attacking",
+            "effects": [
+              "+85% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The storehouse brims with fresh harvests, sweet treats, and colorful eggs, ensuring no celebration goes without its festive bounty.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingthebrokeneggstorehouse",
+            "note": "Legendary",
+            "art": "constructionitemthebrokeneggstorehouse"
+          },
+          {
+            "name": "Broken Egg Dwelling",
+            "lead": "+5,000 honey production per hour",
+            "effects": [
+              "+5,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The scent of fresh blossoms drifts through open windows as sunlight dances across painted eggs. Guards exchange good-natured jests, weaving garlands and preparing for the season’s joyful renewal",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "pdwellingbuildingthebrokeneggdwelling",
+            "note": "Legendary",
+            "art": "constructionitemthebrokeneggdwelling"
+          },
+          {
+            "name": "Broken Egg Greenhouse",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Inside, soldiers move among the scent of fresh soil and budding flowers, carefully tending to new life as they prepare baskets brimming with vibrant blooms and painted eggs.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicfarmgreenbuildingthebrokenegggreenhouse",
+            "note": "Legendary",
+            "art": "constructionitemthebrokenegggreenhouse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Broken Egg tavern (Legendary)",
+        "Broken Egg Storehouse (Legendary)",
+        "Broken Egg Dwelling (Legendary)",
+        "Broken Egg Greenhouse (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "9 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedguardianofnurturepurple",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Purple Guardian of Nurture",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedguardianofnurturepurple"
+          },
+          {
+            "name": "Exalted Red Guardian of Nurture",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedguardianofnurturered"
+          },
+          {
+            "name": "Exalted Green Guardian of Nurture",
+            "lead": "+200 honey production per hour",
+            "effects": [
+              "+200 honey production per hour",
+              "+1,500 castle's honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedguardianofnurturegreen"
+          },
+          {
+            "name": "Exalted Purple Easter Ruins",
+            "lead": "+1,000% recruitment speed",
+            "effects": [
+              "+1,000% recruitment speed",
+              "+100% bonus production speed for all tools",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "32,000"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleeasterruins"
+          },
+          {
+            "name": "Exalted Green Easter Ruins",
+            "lead": "+12,500 honey production per hour",
+            "effects": [
+              "+12,500 honey production per hour",
+              "+12,500 food production per hour",
+              "+125,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "32,000"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreeneasterruins"
+          },
+          {
+            "name": "Exalted Red Easter Ruins",
+            "lead": "+35% to troop capacity on wall defense",
+            "effects": [
+              "+35% to troop capacity on wall defense",
+              "+30% combat strength when defending the courtyard",
+              "+37,500 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "32,000"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredeasterruins"
+          },
+          {
+            "name": "Exalted Purple Easter Hotspring",
+            "lead": "+2,000% recruitment speed",
+            "effects": [
+              "+2,000% recruitment speed",
+              "+200% bonus production speed for all tools",
+              "+10% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "35,200"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpleeasterhotspring"
+          },
+          {
+            "name": "Exalted Green Easter Hotspring",
+            "lead": "+25,000 honey production per hour",
+            "effects": [
+              "+25,000 honey production per hour",
+              "+25,000 food production per hour",
+              "+250,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "35,200"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreeneasterhotspring"
+          },
+          {
+            "name": "Exalted Red Easter Hotspring",
+            "lead": "+75% to troop capacity on wall defense",
+            "effects": [
+              "+75% to troop capacity on wall defense",
+              "+60% combat strength when defending the courtyard",
+              "+75,000 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "35,200"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredeasterhotspring"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Purple Guardian of Nurture",
+        "Exalted Red Guardian of Nurture",
+        "Exalted Green Guardian of Nurture (level 1)",
+        "Exalted Purple Easter Ruins",
+        "Exalted Green Easter Ruins",
+        "Exalted Red Easter Ruins",
+        "Exalted Purple Easter Hotspring",
+        "Exalted Green Easter Hotspring",
+        "Exalted Red Easter Hotspring"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-food-district",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic food district (levels 12 to 15)",
+      "name": "Relic food district",
+      "weight": 60,
+      "isMinor": false,
+      "art": "fooddistrictbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic food district",
+            "note": "Levels 12 to 15",
+            "art": "fooddistrictbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "425"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-inner-district",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic inner district (levels 14 to 16)",
+      "name": "Relic inner district",
+      "weight": 60,
+      "isMinor": false,
+      "art": "innerdistrictbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic inner district",
+            "note": "Levels 14 to 16",
+            "art": "innerdistrictbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "455"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-military-district",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic military district (levels 12 to 14)",
+      "name": "Relic military district",
+      "weight": 60,
+      "isMinor": false,
+      "art": "militarydistrictbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic military district",
+            "note": "Levels 12 to 14",
+            "art": "militarydistrictbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "425"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-trade-district",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic trade district (levels 14 to 15)",
+      "name": "Relic trade district",
+      "weight": 60,
+      "isMinor": false,
+      "art": "tradedistrictbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic trade district",
+            "note": "Levels 14 to 15",
+            "art": "tradedistrictbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "455"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "New chest reward pool: Easter chest",
+      "name": "New chest reward pool",
+      "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidleeastergacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Easter chest",
+            "items": {
+              "title": "Rarest rewards, pull 50+",
+              "list": [
+                {
+                  "name": "Frozen blossom",
+                  "art": "itemunique719",
+                  "detail": "0.88%"
+                },
+                {
+                  "name": "Blooming blossom",
+                  "art": "itemunique717",
+                  "detail": "0.88%"
+                },
+                {
+                  "name": "Sasaki's Offering to Beatrice",
+                  "art": "collectablecurrencysasakitoken",
+                  "detail": "1.18%"
+                },
+                {
+                  "name": "Gift of Spring",
+                  "art": "itemunique983",
+                  "detail": "1.18%"
+                },
+                {
+                  "name": "Bell of Spring",
+                  "art": "itemunique827",
+                  "detail": "1.18%"
+                },
+                {
+                  "name": "Broken Egg Greenhouse",
+                  "art": "relicfarmgreenbuildingthebrokenegggreenhouse",
+                  "detail": "1.18%"
+                },
+                {
+                  "name": "Hasan's Offering to Ludwig",
+                  "art": "collectablecurrencyhasantoken",
+                  "detail": "1.77%"
+                },
+                {
+                  "name": "Tizi's Offering to Ulrich",
+                  "art": "collectablecurrencytizitoken",
+                  "detail": "2.35%"
+                },
+                {
+                  "name": "Broken Egg Dwelling",
+                  "art": "pdwellingbuildingthebrokeneggdwelling",
+                  "detail": "2.35%"
+                },
+                {
+                  "name": "Relic splinters",
+                  "art": "collectablecurrencyrelicfragment",
+                  "detail": "3.53%"
+                },
+                {
+                  "name": "15,000 generals XP",
+                  "art": "collectablecurrencygenxp15000",
+                  "detail": "4.71%"
+                },
+                {
+                  "name": "Offering to Beatrice",
+                  "art": "collectablecurrencyprincesstoken",
+                  "detail": "5.65%"
+                },
+                {
+                  "name": "Offering to Ulrich",
+                  "art": "collectablecurrencyknighttoken",
+                  "detail": "7.06%"
+                },
+                {
+                  "name": "Offering to Ludwig",
+                  "art": "collectablecurrencyfatkingtoken",
+                  "detail": "7.06%"
+                },
+                {
+                  "name": "Guardian of Spring",
+                  "art": "eventunituniteastermeadmace",
+                  "detail": "7.06%"
+                },
+                {
+                  "name": "Celestial Marksman",
+                  "art": "eventunituniteastermeadbow",
+                  "detail": "7.06%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidleeastergacha"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "4 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Combat strength on the front when defending",
+        "Combat strength on the flanks when defending",
+        "Combat strength on the front when attacking",
+        "Combat strength on the flanks when attacking"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:imperial-tulip",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Imperial tulip changed",
+      "name": "Imperial tulip",
+      "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1105",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Additional wave(s)",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+7",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "added +7 additional wave(s)",
+        "added +5% combat strength when attacking enemy courtyards"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:leprechaun-mask",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Leprechaun mask changed",
+      "name": "Leprechaun mask",
+      "weight": 55,
+      "isMinor": false,
+      "art": "itemunique409",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Additional wave(s)",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+6",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when attacking enemy courtyards",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "added +6 additional wave(s)",
+        "added +25% combat strength when attacking enemy courtyards"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:sir-gilligan-s-refuge",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Sir Gilligan's refuge changed",
+      "name": "Sir Gilligan's refuge",
+      "weight": 55,
+      "isMinor": false,
+      "art": "itemunique1117",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Additional wave(s)",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+4",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the flanks",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "added +4 additional wave(s)",
+        "added +15% unit limit on the front",
+        "added +5% unit limit on the flanks"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:wilderness-insignia",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Wilderness Insignia changed",
+      "name": "Wilderness Insignia",
+      "weight": 55,
+      "isMinor": false,
+      "art": "itemunique745",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+45%",
+            "trend": "better"
+          },
+          {
+            "label": "Food production in the castle where the equipped castellan is stationed",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+25,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "added +45% combat strength when defending the courtyard",
+        "added +25,000 food production in the castle where the equipped castellan is stationed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Easter Fern",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialeasterfern",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Easter Fern",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialeasterfern"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Easter Birdnest",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1268",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Easter Birdnest",
+            "lead": "+8 additional wave(s)",
+            "effects": [
+              "+8 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1268"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique715",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Frozen blossom",
+            "lead": "+4 additional wave(s)",
+            "effects": [
+              "+4 additional wave(s)",
+              "+15% unit limit on the front",
+              "+5% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique715"
+          },
+          {
+            "name": "Gift of Spring",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique983"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Frozen blossom",
+        "Gift of Spring"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "5 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shop offer (4 offers)",
+        "EDS Samurai 2023 - Token Vendor (13 offers)",
+        "Nomad EDS Shop (2023) - Khan Tablets (16 offers)",
+        "Nomad EDS Shop (2023) - Khan Medals (6 offers)",
+        "Daimyo Shop - Autoscaling (6 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:costkhanmedal",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "81 shop offers changed: Khan medals",
+      "name": "81 shop offers changed: Khan medals",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Charms to Silver, Khan medals: none → 69",
+        "Relic gem PVP Random, Khan medals: none → 69",
+        "Shapeshifter activity set Armor, Khan medals: none → 69",
+        "Shapeshifter activity set Weapon, Khan medals: none → 69",
+        "Shapeshifter activity set Helmet, Khan medals: none → 69",
+        "Shapeshifter activity set Artifact, Khan medals: none → 69",
+        "Shapeshifter activity set Hero, Khan medals: none → 69",
+        "Shapeshifter activity set Gem1, Khan medals: none → 69",
+        "Shapeshifter activity set Gem2, Khan medals: none → 69",
+        "Shapeshifter activity set Gem3, Khan medals: none → 69",
+        "Shapeshifter activity set Gem4, Khan medals: none → 69",
+        "Shapeshifter Activity deco, Khan medals: none → 69",
+        "Shapeshifter build item Materials, Khan medals: none → 69",
+        "Shapeshifter build item bakery, Khan medals: none → 69",
+        "Shapeshifter build item food production, Khan medals: none → 69",
+        "Shapeshifter build item food research production, Khan medals: none → 69",
+        "Shapeshifter Ranking deco, Khan medals: none → 69",
+        "Shapeshifter Shadow Sorcerer Set Armor, SR4 SL1, Khan medals: none → 69",
+        "Shapeshifter Shadow Sorcerer Set Weapon, SR4 SL1, Khan medals: none → 69",
+        "Shapeshifter Shadow Sorcerer Set Helmet, SR4 SL1, Khan medals: none → 69"
+      ],
+      "hiddenLines": 43
+    },
+    {
+      "id": "bossdungeons:changed:internal-entries-bossdungeons",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (bossdungeons) changed",
+      "name": "Internal entries (bossdungeons)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 21, Cooldown Delay: 61,200 → 28,800",
+        "Level 21, Player Cooldown Delay: none → 432,000",
+        "Level 45, Cooldown Delay: 61,200 → 28,800",
+        "Level 45, Player Cooldown Delay: none → 432,000",
+        "Level 55, Cooldown Delay: 61,200 → 28,800",
+        "Level 55, Player Cooldown Delay: none → 432,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 event level brackets removed",
+      "name": "2 event level brackets removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "gachaeventmainanimationidleeastergacha"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

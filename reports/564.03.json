@@ -1,0 +1,123 @@
+{
+  "version": "564.03",
+  "previousVersion": "564.01",
+  "seenAt": "2022-07-06T07:14:08.000Z",
+  "builtAt": "2022-07-05",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 27,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 5 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "packages:changed:india-long-term-point-event-shop-july-2022",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "India Long-Term Point Event Shop - July 2022 changed",
+      "name": "India Long-Term Point Event Shop - July 2022",
+      "weight": 70,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Building Amount: none → 1",
+        "Valid Kingdoms: none → 0 / 1 / 2 / 3 / 4",
+        "Construction Item Amount: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:giants-forest-woodcutter",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Giants' forest woodcutter changed",
+      "name": "Giants' forest woodcutter",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemgiantsforestwoodcutter",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Unboosted Mead Production: 6,750 → none",
+        "Level 2, Unboosted Mead Production: 8,250 → none",
+        "Level 3, Unboosted Mead Production: 9,750 → none",
+        "Level 4, Unboosted Mead Production: 11,250 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:pirates-farmhouse",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Pirates' farmhouse changed",
+      "name": "Pirates' farmhouse",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitempiratefarm",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Unboosted Mead Production: 1,500 → none",
+        "Level 2, Unboosted Mead Production: 2,000 → none",
+        "Level 3, Unboosted Mead Production: 2,500 → none",
+        "Level 4, Unboosted Mead Production: 3,000 → none",
+        "Level 1, Unboosted Mead Production: 750 → none",
+        "Level 2, Unboosted Mead Production: 1,250 → none",
+        "Level 3, Unboosted Mead Production: 1,750 → none",
+        "Level 4, Unboosted Mead Production: 2,250 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:bloodcrow-invasion-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bloodcrow invasion point rewards changed",
+      "name": "Bloodcrow invasion point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Difficulty Max Points: changed",
+        "Difficulty Scaling Needed Points For Rewards: changed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:war-of-the-realms-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "War of the Realms point rewards changed",
+      "name": "War of the Realms point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Difficulty Max Points: changed",
+        "Difficulty Scaling Needed Points For Rewards: changed"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

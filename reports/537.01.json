@@ -1,0 +1,2868 @@
+{
+  "version": "537.01",
+  "previousVersion": "534.07",
+  "seenAt": "2022-01-25T12:47:23.000Z",
+  "builtAt": "2022-01-19",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 3600,
+    "changed": 268,
+    "removed": 32
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New troop: Kunai thrower (levels 1 to 10)",
+    "points": [
+      {
+        "title": "Kunai thrower",
+        "text": "",
+        "factIds": [
+          "unit:new:kunai-thrower"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Sai warrior",
+        "text": "",
+        "factIds": [
+          "unit:new:sai-warrior"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "unit:new:kunai-thrower",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Kunai thrower (levels 1 to 10)",
+      "name": "Kunai thrower",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitsamuraiattackerrangenpc",
+      "view": {
+        "type": "unit",
+        "text": "Powerful in attack. Ideal against melee defenders.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "196",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "24",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "39",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "25",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "50"
+          },
+          {
+            "label": "Might",
+            "value": "6"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:sai-warrior",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Sai warrior (levels 1 to 10)",
+      "name": "Sai warrior",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitsamuraiattackermeleenpc",
+      "view": {
+        "type": "unit",
+        "text": "Powerful in attack. Ideal against ranged defenders.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "208",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "32",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "13",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "29",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "50"
+          },
+          {
+            "label": "Might",
+            "value": "6"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "60 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencydecocatalyst",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Deco Catalyst21",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst22",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst23",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst24",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst25",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst26",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst27",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst28",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst29",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst30",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst31",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst32",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst33",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst34",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst35",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst36",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst37",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst38",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst39",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst40",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst41",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst42",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst43",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst44",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst45",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst46",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst47",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst48",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst49",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst50",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst51",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst52",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst53",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst54",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst55",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst56",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst57",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst58",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst59",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst60",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst61",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst62",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst63",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst64",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst65",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst66",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst67",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst68",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst69",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst70",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst71",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst72",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst73",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst74",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst75",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst76",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst77",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst78",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst79",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst80",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Deco Catalyst21",
+        "Deco Catalyst22",
+        "Deco Catalyst23",
+        "Deco Catalyst24",
+        "Deco Catalyst25",
+        "Deco Catalyst26",
+        "Deco Catalyst27",
+        "Deco Catalyst28",
+        "Deco Catalyst29",
+        "Deco Catalyst30",
+        "Deco Catalyst31",
+        "Deco Catalyst32",
+        "Deco Catalyst33",
+        "Deco Catalyst34",
+        "Deco Catalyst35",
+        "Deco Catalyst36",
+        "Deco Catalyst37",
+        "Deco Catalyst38",
+        "Deco Catalyst39",
+        "Deco Catalyst40"
+      ],
+      "hiddenLines": 40
+    },
+    {
+      "id": "unit:new:bow-master",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Bow master (levels 1 to 10)",
+      "name": "Bow master",
+      "weight": 70,
+      "isMinor": false,
+      "art": "eventunitunitsamuraidefenderrangenpc",
+      "view": {
+        "type": "unit",
+        "text": "Powerful in defense. Ideal against ranged attackers.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "20",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "47",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "181",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "15",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "25"
+          },
+          {
+            "label": "Might",
+            "value": "6"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:katana-warrior",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Katana warrior (levels 1 to 10)",
+      "name": "Katana warrior",
+      "weight": 70,
+      "isMinor": false,
+      "art": "eventunitunitsamuraidefendermeleenpc",
+      "view": {
+        "type": "unit",
+        "text": "Powerful in defense. Ideal against melee attackers.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "19",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "192",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "46",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "16",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "25"
+          },
+          {
+            "label": "Might",
+            "value": "6"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:explosive-arrows",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Explosive arrows changed",
+      "name": "Explosive arrows",
+      "weight": 70,
+      "isMinor": false,
+      "art": "dworkshopunitsceatsuppdefkillrangedattackers",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Chains",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "140",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "140",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "140",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "140",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "140",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "140",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "140",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "140",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "140",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "140",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Chains: 48 → 140",
+        "Level 1, Saw: 2 → none",
+        "Level 1, Black powder: none → 230",
+        "Level 2, Chains: 48 → 140",
+        "Level 2, Saw: 2 → none",
+        "Level 2, Black powder: none → 230",
+        "Level 3, Chains: 48 → 140",
+        "Level 3, Saw: 2 → none",
+        "Level 3, Black powder: none → 230",
+        "Level 4, Chains: 48 → 140",
+        "Level 4, Saw: 2 → none",
+        "Level 4, Black powder: none → 230",
+        "Level 5, Chains: 48 → 140",
+        "Level 5, Saw: 2 → none",
+        "Level 5, Black powder: none → 230",
+        "Level 6, Chains: 48 → 140",
+        "Level 6, Saw: 2 → none",
+        "Level 6, Black powder: none → 230",
+        "Level 7, Chains: 48 → 140",
+        "Level 7, Saw: 2 → none"
+      ],
+      "hiddenLines": 10
+    },
+    {
+      "id": "units:changed:fire-trap",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Fire trap changed",
+      "name": "Fire trap",
+      "weight": 70,
+      "isMinor": false,
+      "art": "dworkshopunitsceatsuppdefdefensepoweryard",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Saw",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "120",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 1",
+            "art": null,
+            "before": "+23%",
+            "after": "+20%",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "120",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 2",
+            "art": null,
+            "before": "+24%",
+            "after": "+21%",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "120",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 3",
+            "art": null,
+            "before": "+25%",
+            "after": "+22%",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "120",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 4",
+            "art": null,
+            "before": "+26%",
+            "after": "+23%",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "120",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 5",
+            "art": null,
+            "before": "+27%",
+            "after": "+24%",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "120",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 6",
+            "art": null,
+            "before": "+28%",
+            "after": "+25%",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "120",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 7",
+            "art": null,
+            "before": "+30%",
+            "after": "+26%",
+            "trend": "worse"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "120",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 8",
+            "art": null,
+            "before": null,
+            "after": "+27%",
+            "trend": "better"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "120",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 9",
+            "art": null,
+            "before": null,
+            "after": "+28%",
+            "trend": "better"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": "120",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 10",
+            "art": null,
+            "before": null,
+            "after": "+30%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Saw: 2 → none",
+        "Level 1, Chains: 48 → 120",
+        "Level 1, +23% combat strength when defending the courtyard → +20% combat strength when defending the courtyard",
+        "Level 1, Metal plates: none → 180",
+        "Level 2, Saw: 2 → none",
+        "Level 2, Chains: 48 → 120",
+        "Level 2, +24% combat strength when defending the courtyard → +21% combat strength when defending the courtyard",
+        "Level 2, Metal plates: none → 180",
+        "Level 3, Saw: 2 → none",
+        "Level 3, Chains: 48 → 120",
+        "Level 3, +25% combat strength when defending the courtyard → +22% combat strength when defending the courtyard",
+        "Level 3, Metal plates: none → 180",
+        "Level 4, Saw: 2 → none",
+        "Level 4, Chains: 48 → 120",
+        "Level 4, +26% combat strength when defending the courtyard → +23% combat strength when defending the courtyard",
+        "Level 4, Metal plates: none → 180",
+        "Level 5, Saw: 2 → none",
+        "Level 5, Chains: 48 → 120",
+        "Level 5, +27% combat strength when defending the courtyard → +24% combat strength when defending the courtyard",
+        "Level 5, Metal plates: none → 180"
+      ],
+      "hiddenLines": 20
+    },
+    {
+      "id": "units:changed:mobile-cauldron",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Mobile cauldron changed",
+      "name": "Mobile cauldron",
+      "weight": 70,
+      "isMinor": false,
+      "art": "dworkshopunitsceatsuppdefkillmeleeattackers",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Saw",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Screws",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent1",
+            "before": "12",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Screws",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent1",
+            "before": "12",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Screws",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent1",
+            "before": "12",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Screws",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent1",
+            "before": "12",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Screws",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent1",
+            "before": "12",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Screws",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent1",
+            "before": "12",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Screws",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent1",
+            "before": "12",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Screws",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent1",
+            "before": "12",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Screws",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent1",
+            "before": "12",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Screws",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent1",
+            "before": "12",
+            "after": null,
+            "trend": "neutral"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Saw: 2 → none",
+        "Level 1, Screws: 12 → none",
+        "Level 1, Chains: none → 140",
+        "Level 1, Leather strips: none → 230",
+        "Level 2, Saw: 2 → none",
+        "Level 2, Screws: 12 → none",
+        "Level 2, Chains: none → 140",
+        "Level 2, Leather strips: none → 230",
+        "Level 3, Saw: 2 → none",
+        "Level 3, Screws: 12 → none",
+        "Level 3, Chains: none → 140",
+        "Level 3, Leather strips: none → 230",
+        "Level 4, Saw: 2 → none",
+        "Level 4, Screws: 12 → none",
+        "Level 4, Chains: none → 140",
+        "Level 4, Leather strips: none → 230",
+        "Level 5, Saw: 2 → none",
+        "Level 5, Screws: 12 → none",
+        "Level 5, Chains: none → 140",
+        "Level 5, Leather strips: none → 230"
+      ],
+      "hiddenLines": 20
+    },
+    {
+      "id": "units:changed:spear-trap",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Spear trap changed",
+      "name": "Spear trap",
+      "weight": 70,
+      "isMinor": false,
+      "art": "dworkshopunitsceatsuppdefkillattackers",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Chains",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 1",
+            "art": null,
+            "before": "130",
+            "after": "100",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 1",
+            "art": null,
+            "before": "+4%",
+            "after": "+1%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 2",
+            "art": null,
+            "before": "140",
+            "after": "110",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 2",
+            "art": null,
+            "before": "+5%",
+            "after": "+2%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 3",
+            "art": null,
+            "before": "150",
+            "after": "120",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 3",
+            "art": null,
+            "before": "+6%",
+            "after": "+3%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 4",
+            "art": null,
+            "before": "160",
+            "after": "130",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 4",
+            "art": null,
+            "before": "+7%",
+            "after": "+4%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 5",
+            "art": null,
+            "before": "170",
+            "after": "140",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 5",
+            "art": null,
+            "before": "+8%",
+            "after": "+5%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 6",
+            "art": null,
+            "before": "180",
+            "after": "150",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 6",
+            "art": null,
+            "before": "+9%",
+            "after": "+6%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 7",
+            "art": null,
+            "before": "200",
+            "after": "160",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 7",
+            "art": null,
+            "before": "+10%",
+            "after": "+7%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 8",
+            "art": null,
+            "before": null,
+            "after": "170",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 8",
+            "art": null,
+            "before": null,
+            "after": "+8%",
+            "trend": "better"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 9",
+            "art": null,
+            "before": null,
+            "after": "180",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 9",
+            "art": null,
+            "before": "+20%",
+            "after": "+9%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent3",
+            "before": "1",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Instantly kills a number of enemy attackers in the courtyard battle",
+            "note": "Level 10",
+            "art": null,
+            "before": null,
+            "after": "200",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 10",
+            "art": null,
+            "before": "+21%",
+            "after": "+10%",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Chains: 48 → none",
+        "Level 1, Saw: 1 → none",
+        "Level 1, Instantly kills a number of enemy attackers in the courtyard battle: 130 → Instantly kills a number of enemy attackers in the courtyard battle: 100",
+        "Level 1, +4% combat strength when defending the courtyard → +1% combat strength when defending the courtyard",
+        "Level 1, Black powder: none → 120",
+        "Level 1, Screws: none → 180",
+        "Level 2, Chains: 48 → none",
+        "Level 2, Saw: 1 → none",
+        "Level 2, Instantly kills a number of enemy attackers in the courtyard battle: 140 → Instantly kills a number of enemy attackers in the courtyard battle: 110",
+        "Level 2, +5% combat strength when defending the courtyard → +2% combat strength when defending the courtyard",
+        "Level 2, Black powder: none → 120",
+        "Level 2, Screws: none → 180",
+        "Level 3, Chains: 48 → none",
+        "Level 3, Saw: 1 → none",
+        "Level 3, Instantly kills a number of enemy attackers in the courtyard battle: 150 → Instantly kills a number of enemy attackers in the courtyard battle: 120",
+        "Level 3, +6% combat strength when defending the courtyard → +3% combat strength when defending the courtyard",
+        "Level 3, Black powder: none → 120",
+        "Level 3, Screws: none → 180",
+        "Level 4, Chains: 48 → none",
+        "Level 4, Saw: 1 → none"
+      ],
+      "hiddenLines": 40
+    },
+    {
+      "id": "units:changed:wooden-hoarding",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Wooden hoarding changed",
+      "name": "Wooden hoarding",
+      "weight": 70,
+      "isMinor": false,
+      "art": "dworkshopunitsceatsuppdefwallamount",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Chains",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 1",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 1",
+            "art": null,
+            "before": "+22%",
+            "after": "+20%",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 1",
+            "art": null,
+            "before": "+2%",
+            "after": "+1%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 2",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 2",
+            "art": null,
+            "before": "+24%",
+            "after": "+22%",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 2",
+            "art": null,
+            "before": "+3%",
+            "after": "+2%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 3",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 3",
+            "art": null,
+            "before": "+26%",
+            "after": "+24%",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 3",
+            "art": null,
+            "before": "+4%",
+            "after": "+3%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 4",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 4",
+            "art": null,
+            "before": "+28%",
+            "after": "+26%",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 4",
+            "art": null,
+            "before": "+5%",
+            "after": "+4%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 5",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 5",
+            "art": null,
+            "before": "+30%",
+            "after": "+28%",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 5",
+            "art": null,
+            "before": "+6%",
+            "after": "+5%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 6",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 6",
+            "art": null,
+            "before": "+32%",
+            "after": "+30%",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 6",
+            "art": null,
+            "before": "+7%",
+            "after": "+6%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 7",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 7",
+            "art": null,
+            "before": "+34%",
+            "after": "+32%",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 7",
+            "art": null,
+            "before": "+8%",
+            "after": "+7%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 8",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 8",
+            "art": null,
+            "before": "+36%",
+            "after": "+34%",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 8",
+            "art": null,
+            "before": "+9%",
+            "after": "+8%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 9",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 9",
+            "art": null,
+            "before": "+40%",
+            "after": "+36%",
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 9",
+            "art": null,
+            "before": "+10%",
+            "after": "+9%",
+            "trend": "worse"
+          },
+          {
+            "label": "Chains",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent7",
+            "before": "48",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Saw",
+            "note": "Level 10",
+            "art": "collectablecurrencycomponent3",
+            "before": "2",
+            "after": null,
+            "trend": "neutral"
+          },
+          {
+            "label": "Unit limit on the castle wall",
+            "note": "Level 10",
+            "art": null,
+            "before": null,
+            "after": "+40%",
+            "trend": "better"
+          },
+          {
+            "label": "Combat strength for defense units",
+            "note": "Level 10",
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Chains: 48 → none",
+        "Level 1, Saw: 2 → none",
+        "Level 1, +22% unit limit on the castle wall → +20% unit limit on the castle wall",
+        "Level 1, +2% combat strength for defense units → +1% combat strength for defense units",
+        "Level 1, Leather strips: none → 120",
+        "Level 1, Metal plates: none → 180",
+        "Level 2, Chains: 48 → none",
+        "Level 2, Saw: 2 → none",
+        "Level 2, +24% unit limit on the castle wall → +22% unit limit on the castle wall",
+        "Level 2, +3% combat strength for defense units → +2% combat strength for defense units",
+        "Level 2, Leather strips: none → 120",
+        "Level 2, Metal plates: none → 180",
+        "Level 3, Chains: 48 → none",
+        "Level 3, Saw: 2 → none",
+        "Level 3, +26% unit limit on the castle wall → +24% unit limit on the castle wall",
+        "Level 3, +4% combat strength for defense units → +3% combat strength for defense units",
+        "Level 3, Leather strips: none → 120",
+        "Level 3, Metal plates: none → 180",
+        "Level 4, Chains: 48 → none",
+        "Level 4, Saw: 2 → none"
+      ],
+      "hiddenLines": 40
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "millbuildingcarnivalmill",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Carnival mill",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Placed directly over the canal to receive gondolas carrying grain.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "millbuildingcarnivalmill",
+            "note": "Legendary",
+            "art": "constructionitemcarnivalmill"
+          },
+          {
+            "name": "Carnival barracks",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Houses the royal guardsmen of the Carnival Prince.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingcarnivalbarracks",
+            "note": "Legendary",
+            "art": "constructionitemcarnivalbarracks"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Carnival mill (Legendary)",
+        "Carnival barracks (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "7 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingzengarden",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Zen garden",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingzengarden"
+          },
+          {
+            "name": "Hanami teahouse",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinghanamiteahouse"
+          },
+          {
+            "name": "Temple of harmony",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingsamuraitemple"
+          },
+          {
+            "name": "Pagoda garden",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingpagodagarden"
+          },
+          {
+            "name": "Cherry blossom guardian",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingdragonball"
+          },
+          {
+            "name": "Carnival canal",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingrialtogondola"
+          },
+          {
+            "name": "Demise of the sky despot",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingfalconrecolour"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Zen garden (level 1)",
+        "Hanami teahouse (level 1)",
+        "Temple of harmony (level 1)",
+        "Pagoda garden (level 1)",
+        "Cherry blossom guardian (level 1)",
+        "Carnival canal (level 1)",
+        "Demise of the sky despot (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "8 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Enemy wall protection",
+        "Enemy gate protection",
+        "Enemy moat protection",
+        "Melee unit strength when attacking",
+        "Ranged unit strength when attacking",
+        "Combat strength when attacking enemy courtyards",
+        "Combat strength of units when attacking the front",
+        "Combat strength of units when attacking flanks"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Smuggler's gondola",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialbaroncarnival",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Smuggler's gondola",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialbaroncarnival"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Carnival mask",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique967",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Carnival mask",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique967"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "29 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shop offer (8 offers)",
+        "Construction Item Food Production L15 (3 offers)",
+        "Construction Item Food Production L20 (3 offers)",
+        "Construction Item Food Production L25 (3 offers)",
+        "Construction Item Unit Amount Wall L15 (3 offers)",
+        "Construction Item Unit Amount Wall L20 (3 offers)",
+        "Construction Item Unit Amount Wall L25 (3 offers)",
+        "Construction Item Foodstorage L10 (3 offers)",
+        "Construction Item Foodstorage L15 (3 offers)",
+        "Construction Item Foodstorage L20 (3 offers)",
+        "Gallantry Booster, 2%, Low Price (1 offer)",
+        "Glory Booster, 4%, Low Price (1 offer)",
+        "Unit Melee Defender (Flamethrower) (1 offer)",
+        "Unit Melee Defender (Arrowthrower) (1 offer)",
+        "Pegasus Tickets (1 offer)",
+        "Fusion Coins (1 offer)",
+        "Dust (1 offer)",
+        "Legendary Tokens (1 offer)",
+        "Legendary Materials (1 offer)",
+        "Catalyst 21 (1 offer)"
+      ],
+      "hiddenLines": 9
+    },
+    {
+      "id": "unit:new:arrow-rain-ballista",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Arrow rain ballista (levels 1 to 10)",
+      "name": "Arrow rain ballista",
+      "weight": 45,
+      "isMinor": false,
+      "art": "elitetoolunitsamuraiballista",
+      "view": {
+        "type": "unit",
+        "text": "Increases the combat strength of ranged attackers. Can only be used against samurai camps.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack bonus",
+            "value": "42%",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:karimata-arrowheads",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Karimata arrowheads (levels 1 to 10)",
+      "name": "Karimata arrowheads",
+      "weight": 45,
+      "isMinor": false,
+      "art": "elitetoolunitsamuraibulwark",
+      "view": {
+        "type": "unit",
+        "text": "Increases the combat strength of ranged defenders.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged defense bonus",
+            "value": "68%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:smoke-bomb",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Smoke bomb (levels 1 to 10)",
+      "name": "Smoke bomb",
+      "weight": 45,
+      "isMinor": false,
+      "art": "elitetoolunitsamuraibanner",
+      "view": {
+        "type": "unit",
+        "text": "Increases the combat strength of melee attackers. Can only be used against samurai camps.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack bonus",
+            "value": "42%",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:throwing-nails",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Throwing nails (levels 1 to 10)",
+      "name": "Throwing nails",
+      "weight": 45,
+      "isMinor": false,
+      "art": "elitetoolunitsamuraichalkbomb",
+      "view": {
+        "type": "unit",
+        "text": "Increases the combat strength of melee defenders.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee defense bonus",
+            "value": "45%",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "catalysts:changed:internal-entries-catalysts",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (catalysts) changed",
+      "name": "Internal entries (catalysts)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Deprecated: 0 → 1",
+        "Decoration dust: 0 → 18",
+        "Decoration dust: 0 → 20",
+        "Decoration dust: 0 → 22",
+        "Decoration dust: 0 → 24",
+        "Decoration dust: none → 26",
+        "Decoration dust: none → 28",
+        "Decoration dust: none → 30",
+        "Decoration dust: none → 32",
+        "Decoration dust: none → 34",
+        "Decoration dust: none → 36",
+        "Decoration dust: none → 38",
+        "Decoration dust: none → 40"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "eventAutoScalings:changed:internal-entries-event-auto-scalings",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (event auto scalings) changed",
+      "name": "Internal entries (event auto scalings)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Troop Capacity: 1,000 → none",
+        "Random Factor: 2 → none",
+        "Normal Diff Def Strength Boost Min: -10 → none",
+        "Premium Diff Def Strength Boost Min: 20 → none",
+        "Premium Diff Def Strength Boost Max: 40 → none",
+        "Food to loot: 274 → none",
+        "Wood to loot: 350 → none",
+        "Stone to loot: 350 → none",
+        "Mead to loot: 200 → none",
+        "Loot Honey: 200 → none",
+        "Default Wall Defense Tools: none → 637",
+        "Default Gate Defense Tools: none → 626",
+        "Default Moat Defense Tools: none → 634",
+        "Default Range Defense Tools: none → 629",
+        "Default Melee Defense Tools: none → 730",
+        "Max Troop Capacity: 2,000 → none",
+        "Random Factor: 4 → none",
+        "Food to loot: 688 → none",
+        "Wood to loot: 1,200 → none",
+        "Stone to loot: 1,200 → none"
+      ],
+      "hiddenLines": 58
+    },
+    {
+      "id": "leaguetypeevents:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "24 event point reward lists removed",
+      "name": "24 event point reward lists removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Samurai Invasion point rewards, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "8 event level brackets removed",
+      "name": "8 event level brackets removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "eventunitunitsamuraiattackerrangenpc"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

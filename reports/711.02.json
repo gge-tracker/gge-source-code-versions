@@ -1,0 +1,863 @@
+{
+  "version": "711.02",
+  "previousVersion": "710.06",
+  "seenAt": "2024-07-15T09:09:06.000Z",
+  "builtAt": "2024-07-11",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1764,
+    "changed": 107,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New troop: Flamebreath Berserker (levels 0 to 10)",
+    "points": [
+      {
+        "title": "Flamebreath Berserker",
+        "text": "",
+        "factIds": [
+          "unit:new:flamebreath-berserker"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Glasswing Archer",
+        "text": "",
+        "factIds": [
+          "unit:new:glasswing-archer"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Barracks",
+        "text": "",
+        "factIds": [
+          "building:new:barracks"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Dragon Breath Forge",
+        "text": "",
+        "factIds": [
+          "building:new:dragon-breath-forge"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "unit:new:flamebreath-berserker",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Flamebreath Berserker (levels 0 to 10)",
+      "name": "Flamebreath Berserker",
+      "weight": 85,
+      "isMinor": false,
+      "art": "barracksunitflamebreathberserker",
+      "view": {
+        "type": "unit",
+        "text": "Dragonbound melee attacker",
+        "levels": "levels 0 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "440",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "60",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "29",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "75",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "40"
+          },
+          {
+            "label": "Might",
+            "value": "20"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:glasswing-archer",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Glasswing Archer (levels 0 to 10)",
+      "name": "Glasswing Archer",
+      "weight": 85,
+      "isMinor": false,
+      "art": "barracksunitglasswingarcher",
+      "view": {
+        "type": "unit",
+        "text": "Dragonbound ranged attacker",
+        "levels": "levels 0 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "420",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "45",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "69",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "75",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "40"
+          },
+          {
+            "label": "Might",
+            "value": "20"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:scalebound-guardian",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Scalebound Guardian (levels 0 to 10)",
+      "name": "Scalebound Guardian",
+      "weight": 85,
+      "isMinor": false,
+      "art": "barracksunitscaleboundguardian",
+      "view": {
+        "type": "unit",
+        "text": "Dragonbound melee attacker",
+        "levels": "levels 0 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "500",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "41",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "15",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "90",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "54"
+          },
+          {
+            "label": "Might",
+            "value": "20"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:scaleshard-marksman",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Scaleshard Marksman (levels 0 to 10)",
+      "name": "Scaleshard Marksman",
+      "weight": 85,
+      "isMinor": false,
+      "art": "barracksunitscaleshardmarksman",
+      "view": {
+        "type": "unit",
+        "text": "Dragonbound ranged attacker",
+        "levels": "levels 0 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "480",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "41",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "15",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "90",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "54"
+          },
+          {
+            "label": "Might",
+            "value": "20"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:dragon-hoard",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Dragon hoard changed",
+      "name": "Dragon hoard",
+      "weight": 70,
+      "isMinor": true,
+      "art": "dragonhoardbuildinglevel5",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, now unlocks crafting recipes",
+        "Level 1, no longer unlocks crafting recipes",
+        "Level 2, now unlocks crafting recipes",
+        "Level 2, no longer unlocks crafting recipes",
+        "Level 3, now unlocks crafting recipes",
+        "Level 3, no longer unlocks crafting recipes",
+        "Level 4, now unlocks crafting recipes",
+        "Level 4, no longer unlocks crafting recipes",
+        "Level 5, now unlocks crafting recipes",
+        "Level 5, no longer unlocks crafting recipes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:refinery",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Refinery changed",
+      "name": "Refinery",
+      "weight": 70,
+      "isMinor": true,
+      "art": "refinerybuildinglevel4",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, now unlocks crafting recipes",
+        "Level 1, no longer unlocks crafting recipes",
+        "Level 2, now unlocks crafting recipes",
+        "Level 2, no longer unlocks crafting recipes",
+        "Level 3, now unlocks crafting recipes",
+        "Level 3, no longer unlocks crafting recipes",
+        "Level 4, now unlocks crafting recipes",
+        "Level 4, no longer unlocks crafting recipes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:toolsmith",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Toolsmith changed",
+      "name": "Toolsmith",
+      "weight": 70,
+      "isMinor": true,
+      "art": "toolsmithbuildinglevel4",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, now unlocks crafting recipes",
+        "Level 1, no longer unlocks crafting recipes",
+        "Level 2, now unlocks crafting recipes",
+        "Level 2, no longer unlocks crafting recipes",
+        "Level 3, now unlocks crafting recipes",
+        "Level 3, no longer unlocks crafting recipes",
+        "Level 4, now unlocks crafting recipes",
+        "Level 4, no longer unlocks crafting recipes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "8 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencysteel",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Steel",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Needed for Twin flame axes",
+            "note": null,
+            "art": "collectablecurrencysteel"
+          },
+          {
+            "name": "Dragon glass",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Needed for Dragon glass arrows",
+            "note": null,
+            "art": "collectablecurrencydragonglass"
+          },
+          {
+            "name": "Dragon charms",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Needed for Tier 2 dragon materials",
+            "note": null,
+            "art": "collectablecurrencydragoncharm"
+          },
+          {
+            "name": "Twin flame axes",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Sharp and heavy weapons for Dragon units",
+            "note": null,
+            "art": "collectablecurrencytwinflameaxes"
+          },
+          {
+            "name": "Dragon glass arrows",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Cutting edge dragon glass arrows for Dragon units",
+            "note": null,
+            "art": "collectablecurrencydragonglassarrows"
+          },
+          {
+            "name": "Dragon scale splinters",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Needed for Dragon scale armors and arrows",
+            "note": null,
+            "art": "collectablecurrencydragonscalesplinters"
+          },
+          {
+            "name": "Dragon scale armor",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Impenetrable armor for Dragon units",
+            "note": null,
+            "art": "collectablecurrencydragonscalearmor"
+          },
+          {
+            "name": "Dragon scale arrows",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Unbreakable dragon scale arrows for Dragon units",
+            "note": null,
+            "art": "collectablecurrencydragonscalearrows"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Steel",
+        "Dragon glass",
+        "Dragon charms",
+        "Twin flame axes",
+        "Dragon glass arrows",
+        "Dragon scale splinters",
+        "Dragon scale armor",
+        "Dragon scale arrows"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "3 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "constructionitemunboostedbeefproduction",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Beef production build item",
+            "lead": "+69,420 beef production per hour",
+            "effects": [
+              "+69,420 beef production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Ordinary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "common",
+              "level": 1,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Level 1",
+            "art": "constructionitemunboostedbeefproduction"
+          },
+          {
+            "name": "Beef Production Boost",
+            "lead": "+42,069% beef Production Boost",
+            "effects": [
+              "+42,069% beef Production Boost"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Ordinary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "common",
+              "level": 1,
+              "isPremium": true
+            },
+            "look": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Beef Capacity Bonus",
+            "lead": "+4,206 beef storage capacity",
+            "effects": [
+              "+4,206 beef storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Ordinary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "appearance",
+              "rarity": "common",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Ordinary",
+            "art": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Beef production build item (level 1)",
+        "Beef Production Boost",
+        "Beef Capacity Bonus (Ordinary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:barracks",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Barracks (levels 16 to 20)",
+      "name": "Barracks",
+      "weight": 60,
+      "isMinor": false,
+      "art": "barracksbuildinglevel9",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Barracks",
+            "note": "Levels 16 to 20",
+            "art": "barracksbuildinglevel9",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "200"
+              },
+              {
+                "label": "Size",
+                "value": "6 × 6"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:dragon-breath-forge",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Dragon Breath Forge (levels 1 to 5)",
+      "name": "Dragon Breath Forge",
+      "weight": 60,
+      "isMinor": false,
+      "art": "dragonbreathforgebuildinglevel5",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Dragon Breath Forge",
+            "note": "Levels 1 to 5",
+            "art": "dragonbreathforgebuildinglevel5",
+            "lead": "Unlocks crafting recipes",
+            "effects": [
+              "Unlocks crafting recipes",
+              "+50% crafting Queue Production Boost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,750"
+              },
+              {
+                "label": "Might",
+                "value": "300"
+              },
+              {
+                "label": "Size",
+                "value": "8 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:refinery",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Refinery (level 5)",
+      "name": "Refinery",
+      "weight": 60,
+      "isMinor": false,
+      "art": "refinerybuildinglevel5",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Refinery",
+            "note": "Level 5",
+            "art": "refinerybuildinglevel5",
+            "lead": "Unlocks crafting recipes",
+            "effects": [
+              "Unlocks crafting recipes"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,750"
+              },
+              {
+                "label": "Might",
+                "value": "300"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-cattle-farm",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic cattle farm (levels 1 to 20)",
+      "name": "Relic cattle farm",
+      "weight": 60,
+      "isMinor": false,
+      "art": "cattlefarmbuildinglevel5",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic cattle farm",
+            "note": "Levels 1 to 20",
+            "art": "cattlefarmbuildinglevel5",
+            "lead": "+2,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "2,000"
+              },
+              {
+                "label": "Might",
+                "value": "2,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:storehouse",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Storehouse (level 9)",
+      "name": "Storehouse",
+      "weight": 60,
+      "isMinor": false,
+      "art": "storehousebuildinglevel9",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Storehouse",
+            "note": "Level 9",
+            "art": "storehousebuildinglevel9",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "100"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "5 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Beef production bonus",
+        "Beef production per hour",
+        "Beef production increase in all castles",
+        "Beef storage capacity",
+        "Enable Crafting Recipe Groups"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment pieces and gem: Appearance item - HoL8",
+      "name": "New equipment pieces and gem",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique757",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Appearance item - HoL8",
+            "lead": "+44 beef storage capacity",
+            "effects": [
+              "+44 beef storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "2 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique757"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "sceatSkills:changed:hall-of-legends-skills",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Hall of Legends skills changed",
+      "name": "Hall of Legends skills",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Preview: yes → no",
+        "Level 1, Required Buildings: 2,987 → 1,943",
+        "Level 1, unlocks The Keep (level 8) → unlocks Storehouse (level 9)",
+        "Level 1, Required Buildings: 2,987 → 2,174",
+        "Level 1, unlocks The Keep (level 8) → unlocks Refinery (level 5)",
+        "Level 1, unlocks The Keep (level 8) → unlocks Dragon Breath Forge",
+        "Level 2, Is Preview: yes → no",
+        "Level 2, Required Buildings: 2,987 → 3,094",
+        "Level 2, unlocks The Keep (level 8) → unlocks Dragon Breath Forge (level 3)",
+        "Level 3, Is Preview: yes → no",
+        "Level 3, Required Buildings: 2,987 → 3,096",
+        "Level 3, unlocks The Keep (level 8) → unlocks Dragon Breath Forge (level 5)",
+        "Level 1, Required Buildings: 2,987 → 3,111",
+        "Level 1, unlocks The Keep (level 8) → unlocks Relic cattle farm",
+        "Level 2, Required Buildings: 2,987 → 3,120",
+        "Level 2, unlocks The Keep (level 8) → unlocks Relic cattle farm (level 5)",
+        "Level 2, now unlocks Relic cattle farm",
+        "Level 3, Required Buildings: 2,987 → 3,125",
+        "Level 3, unlocks The Keep (level 8) → unlocks Relic cattle farm (level 10)",
+        "Level 3, now unlocks Relic cattle farm"
+      ],
+      "hiddenLines": 37
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "barracksunitflamebreathberserker"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

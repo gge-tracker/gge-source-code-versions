@@ -1,0 +1,371 @@
+{
+  "version": "445.03",
+  "previousVersion": "441.01",
+  "seenAt": "2020-12-11T13:04:03.000Z",
+  "builtAt": "2020-12-11",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 36,
+    "changed": 49,
+    "removed": 5
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "4 new decorations",
+    "points": [
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Aquamarine hideout",
+        "text": "",
+        "factIds": [
+          "building:new:aquamarine-hideout"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "4 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingstormislandmask",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sacrificial pond",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "450"
+              },
+              {
+                "label": "Fusion level",
+                "value": "340"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingstormislandmask"
+          },
+          {
+            "name": "Crab rock",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "450"
+              },
+              {
+                "label": "Fusion level",
+                "value": "310"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingstormislandcrab"
+          },
+          {
+            "name": "Whale lagoon",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "450"
+              },
+              {
+                "label": "Fusion level",
+                "value": "280"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingstormislandwhale"
+          },
+          {
+            "name": "Tide garden",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "450"
+              },
+              {
+                "label": "Fusion level",
+                "value": "230"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingstormislanddoor"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Sacrificial pond",
+        "Crab rock",
+        "Whale lagoon",
+        "Tide garden"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:aquamarine-hideout",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Aquamarine hideout (levels 1 to 4)",
+      "name": "Aquamarine hideout",
+      "weight": 60,
+      "isMinor": false,
+      "art": "aquamarinerelicbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Aquamarine hideout",
+            "note": "Levels 1 to 4",
+            "art": "aquamarinerelicbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "12"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (19 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "3 other rewards changed",
+      "name": "3 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItemsEffectGroups:changed:internal-entries-construction-items-effect-groups",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (construction items effect groups) changed",
+      "name": "Internal entries (construction items effect groups)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Area Limit: 1 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:the-outer-realms",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "The Outer Realms changed",
+      "name": "The Outer Realms",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Area Types: none → 1 / 12"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "isles:changed:internal-entries-isles",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (isles) changed",
+      "name": "Internal entries (isles)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 60, Target level: 10 → 60",
+        "Level 60, Guards: 5 → 60",
+        "Level 60, Wall Bonus: 20 → 110",
+        "Level 60, Gate Bonus: 20 → 90",
+        "Level 60, Moat Bonus: 10 → 30",
+        "Level 60, Wood to loot: 170 → 1,000",
+        "Level 60, Stone to loot: 170 → 1,000",
+        "Level 60, Food to loot: 340 → 1,950",
+        "Level 60, Max Diff Loot Resources: 25 → 100",
+        "Level 60, Loot Aquamarine: 34 → 3,000",
+        "Level 60, Max Diff Loot Aquamarine: 12 → 500",
+        "Level 60, Wall Level: none → 5",
+        "Level 60, Gate Level: none → 5",
+        "Level 60, Moat Level: none → 1",
+        "Level 60, Tower Level: none → 5",
+        "Level 70, Target level: 20 → 70",
+        "Level 70, Guards: 15 → 65",
+        "Level 70, Wall Bonus: 40 → 115",
+        "Level 70, Gate Bonus: 40 → 100",
+        "Level 70, Moat Bonus: 20 → 30"
+      ],
+      "hiddenLines": 25
+    },
+    {
+      "id": "prebuiltcastles:changed:internal-entries-prebuiltcastles",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (prebuiltcastles) changed",
+      "name": "Internal entries (prebuiltcastles)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Rubies: 30,000 → none",
+        "Rubies: 45,000 → none",
+        "Shown Discount: 20 → 0",
+        "Shown Discount: 50 → 0"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "titles:changed:glory-titles",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Glory titles changed",
+      "name": "Glory titles",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Might Value: 100,000 → 250,000",
+        "added +20% combat strength when attacking",
+        "removed Island King: 1",
+        "Top X: none → 1",
+        "Is Positive: no → yes",
+        "added +25% mead production in the castle where the equipped castellan is stationed",
+        "+30% food production increase → +25% food production increase",
+        "Top X: none → 2",
+        "Might Value: none → 200,000",
+        "added +25% honey production increase in all castles",
+        "removed +20% combat strength when attacking",
+        "Top X: none → 3",
+        "Might Value: none → 150,000",
+        "Top X: none → 4",
+        "Might Value: none → 120,000",
+        "Top X: none → 10",
+        "Might Value: none → 100,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "slums:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 internal entry (slums) removed",
+      "name": "1 internal entry (slums) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "titles:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "4 titles removed",
+      "name": "4 titles removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Glory titles, others stay"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingstormislandmask"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

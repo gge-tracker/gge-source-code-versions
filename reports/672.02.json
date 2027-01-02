@@ -1,0 +1,120 @@
+{
+  "version": "672.02",
+  "previousVersion": "669.01",
+  "seenAt": "2024-01-16T09:12:08.000Z",
+  "builtAt": "2024-01-11",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 16,
+    "changed": 2,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New building: Horse Colossus Constructor",
+    "points": [
+      {
+        "title": "Horse Colossus Constructor",
+        "text": "",
+        "factIds": [
+          "building:new:horse-colossus-constructor"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Relic brewery",
+        "text": "",
+        "factIds": [
+          "building:new:relic-brewery"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "building:new:horse-colossus-constructor",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Horse Colossus Constructor",
+      "name": "Horse Colossus Constructor",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventbuildinghorsecolossusconstructor",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Horse Colossus Constructor",
+            "note": null,
+            "art": "eventbuildinghorsecolossusconstructor",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "8 × 8"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-brewery",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic brewery (levels 16 to 30)",
+      "name": "Relic brewery",
+      "weight": 60,
+      "isMinor": false,
+      "art": "relicbrewerybuildinglevel4",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic brewery",
+            "note": "Levels 16 to 30",
+            "art": "relicbrewerybuildinglevel4",
+            "lead": "+208 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "208"
+              },
+              {
+                "label": "Might",
+                "value": "82"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "eventbuildinghorsecolossusconstructor"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,2073 @@
+{
+  "version": "763.02",
+  "previousVersion": "762.02",
+  "seenAt": "2026-02-24T10:09:32.000Z",
+  "builtAt": "2026-02-20",
+  "official": {
+    "dates": [
+      "2026-02-24"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 290,
+    "changed": 93,
+    "removed": 98
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New troop: Cyst-born Sporecaster",
+    "points": [
+      {
+        "title": "Cyst-born Sporecaster",
+        "text": "",
+        "factIds": [
+          "unit:new:cyst-born-sporecaster"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Dormant Spore Cyst",
+        "text": "",
+        "factIds": [
+          "unit:new:dormant-spore-cyst"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Equipment of the Bronze Sporeguard Commander",
+        "text": "",
+        "factIds": [
+          "set:new:1091"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Equipment of the Silver Sporeguard Commander",
+        "text": "",
+        "factIds": [
+          "set:new:1092"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Fungal Swarm (full health)",
+        "text": "",
+        "factIds": [
+          "general:new:131"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Fungal Swarm (half health)",
+        "text": "",
+        "factIds": [
+          "general:new:132"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "unit:new:cyst-born-sporecaster",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Cyst-born Sporecaster",
+      "name": "Cyst-born Sporecaster",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitfungalstrongranged",
+      "view": {
+        "type": "unit",
+        "text": "Grown from a Dormant Spore Cyst. Bombards enemies from range.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "475",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "150",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "210",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:dormant-spore-cyst",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Dormant Spore Cyst",
+      "name": "Dormant Spore Cyst",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitfungalsporeranged",
+      "view": {
+        "type": "unit",
+        "text": "Dormant spore cyst. Grows into a Cyst-born Sporecaster over time.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Loot",
+            "value": "1",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:dormant-spore-maw",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Dormant Spore Maw",
+      "name": "Dormant Spore Maw",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitfungalsporemelee",
+      "view": {
+        "type": "unit",
+        "text": "Dormant spore mass. Grows into a Spore Gnasher over time.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Loot",
+            "value": "1",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:fungus-guard",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Fungus Guard",
+      "name": "Fungus Guard",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitfungalnormalmelee",
+      "view": {
+        "type": "unit",
+        "text": "Sturdy fungus defender. Holds the line with close-range strikes.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "100",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "72",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "10",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:spore-gnasher",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Spore Gnasher",
+      "name": "Spore Gnasher",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitfungalstrongmelee",
+      "view": {
+        "type": "unit",
+        "text": "Grown from a Dormant Spore Maw. Savage close-range defender.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "450",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "190",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "105",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:spore-slinger",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Spore Slinger",
+      "name": "Spore Slinger",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitfungalnormalranged",
+      "view": {
+        "type": "unit",
+        "text": "Ranged defender. Harasses enemies while guarding its position.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "70",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "40",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "95",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1091",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Equipment of the Bronze Sporeguard Commander",
+      "name": "Equipment of the Bronze Sporeguard Commander",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1445",
+      "view": {
+        "type": "set",
+        "family": "Equipment of the Sporeguard Commander",
+        "tier": "bronze",
+        "pieces": [
+          {
+            "name": "Bronze Sporeguard Armor",
+            "art": "itemunique1445",
+            "lead": "+50% army return travel speed in the RIft Raid Event",
+            "effects": [
+              "+50% army return travel speed in the RIft Raid Event",
+              "+55% ranged units attack strength in the Rift Raid Event",
+              "+50% melee units attack strength in the Rift Raid Event",
+              "Instantly kills 500 Dormant Spore Cyst units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Sporeguard Weapon",
+            "art": "itemunique1446",
+            "lead": "+40% melee units attack strength in the Rift Raid Event",
+            "effects": [
+              "+40% melee units attack strength in the Rift Raid Event",
+              "+80% flank attack combat strength in the Rift Raid Event",
+              "+50% army return travel speed in the RIft Raid Event",
+              "Instantly kills 500 Dormant Spore Maw units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Sporeguard Helmet",
+            "art": "itemunique1447",
+            "lead": "+120% front attack combat strength in the Rift Raid Event",
+            "effects": [
+              "+120% front attack combat strength in the Rift Raid Event",
+              "+50% army travel speed in the Rift Raid Event",
+              "+80% flank attack combat strength in the Rift Raid Event",
+              "Instantly kills 500 Dormant Spore Cyst units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Sporeguard Artifact",
+            "art": "itemunique1448",
+            "lead": "+50% army travel speed in the Rift Raid Event",
+            "effects": [
+              "+50% army travel speed in the Rift Raid Event",
+              "+40% melee units attack strength in the Rift Raid Event",
+              "+55% ranged units attack strength in the Rift Raid Event",
+              "Instantly kills 500 Dormant Spore Maw units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Sporeguard Commander",
+            "art": "itemunique1449",
+            "lead": "+1 additional wave(s) in the Rift Raid Event",
+            "effects": [
+              "+1 additional wave(s) in the Rift Raid Event",
+              "+15 seconds to all flanks regeneration cooldown",
+              "+30% courtyard attack combat strength in the Rift Raid Event",
+              "+85% flank unit limit in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "Instantly kills 500 Dormant Spore Maw units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Sporeguard Gemplate",
+            "art": "itemgemunique478",
+            "lead": "+5 seconds to left wall regeneration cooldown",
+            "effects": [
+              "+5 seconds to left wall regeneration cooldown",
+              "+10% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Sporeguard Shardblade",
+            "art": "itemgemunique479",
+            "lead": "+5 seconds to gate regeneration cooldown",
+            "effects": [
+              "+5 seconds to gate regeneration cooldown",
+              "+10% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Sporeguard Crownstone",
+            "art": "itemgemunique480",
+            "lead": "+5 seconds to right wall regeneration cooldown",
+            "effects": [
+              "+5 seconds to right wall regeneration cooldown",
+              "+10% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Sporeguard Relicstone",
+            "art": "itemgemunique481",
+            "lead": "+2 seconds to all flanks regeneration cooldown",
+            "effects": [
+              "+2 seconds to all flanks regeneration cooldown",
+              "+10% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "Instantly kills 500 Dormant Spore Cyst units from the enemy reserve."
+          },
+          {
+            "pieces": 3,
+            "text": "+145% unit limit on the front in the RIft Raid Event"
+          },
+          {
+            "pieces": 4,
+            "text": "Instantly kills 500 Dormant Spore Maw units from the enemy reserve."
+          },
+          {
+            "pieces": 5,
+            "text": "+35% melee units attack strength in the Rift Raid Event"
+          },
+          {
+            "pieces": 6,
+            "text": "+5 seconds to all flanks regeneration cooldown"
+          },
+          {
+            "pieces": 7,
+            "text": "+55% ranged units attack strength in the Rift Raid Event"
+          },
+          {
+            "pieces": 8,
+            "text": "+5 seconds to all flanks regeneration cooldown"
+          },
+          {
+            "pieces": 9,
+            "text": "+60% flank unit limit in the Rift Raid Event"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: Instantly kills 500 Dormant Spore Cyst units from the enemy reserve.",
+        "3 pieces: +145% unit limit on the front in the RIft Raid Event",
+        "4 pieces: Instantly kills 500 Dormant Spore Maw units from the enemy reserve.",
+        "5 pieces: +35% melee units attack strength in the Rift Raid Event",
+        "6 pieces: +5 seconds to all flanks regeneration cooldown",
+        "7 pieces: +55% ranged units attack strength in the Rift Raid Event",
+        "8 pieces: +5 seconds to all flanks regeneration cooldown",
+        "9 pieces: +60% flank unit limit in the Rift Raid Event"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1092",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Equipment of the Silver Sporeguard Commander",
+      "name": "Equipment of the Silver Sporeguard Commander",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1450",
+      "view": {
+        "type": "set",
+        "family": "Equipment of the Sporeguard Commander",
+        "tier": "silver",
+        "pieces": [
+          {
+            "name": "Silver Sporeguard Armor",
+            "art": "itemunique1450",
+            "lead": "+75% army return travel speed in the RIft Raid Event",
+            "effects": [
+              "+75% army return travel speed in the RIft Raid Event",
+              "+140% ranged units attack strength in the Rift Raid Event",
+              "+135% melee units attack strength in the Rift Raid Event",
+              "Instantly kills 1,000 Dormant Spore Cyst units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Sporeguard Weapon",
+            "art": "itemunique1451",
+            "lead": "+130% melee units attack strength in the Rift Raid Event",
+            "effects": [
+              "+130% melee units attack strength in the Rift Raid Event",
+              "+115% flank attack combat strength in the Rift Raid Event",
+              "+75% army return travel speed in the RIft Raid Event",
+              "Instantly kills 1,000 Dormant Spore Maw units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Sporeguard Helmet",
+            "art": "itemunique1452",
+            "lead": "+170% front attack combat strength in the Rift Raid Event",
+            "effects": [
+              "+170% front attack combat strength in the Rift Raid Event",
+              "+75% army travel speed in the Rift Raid Event",
+              "+115% flank attack combat strength in the Rift Raid Event",
+              "Instantly kills 1,000 Dormant Spore Cyst units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Sporeguard Artifact",
+            "art": "itemunique1453",
+            "lead": "+75% army travel speed in the Rift Raid Event",
+            "effects": [
+              "+75% army travel speed in the Rift Raid Event",
+              "+130% melee units attack strength in the Rift Raid Event",
+              "+140% ranged units attack strength in the Rift Raid Event",
+              "Instantly kills 1,000 Dormant Spore Maw units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Sporeguard Commander",
+            "art": "itemunique1454",
+            "lead": "+2 additional wave(s) in the Rift Raid Event",
+            "effects": [
+              "+2 additional wave(s) in the Rift Raid Event",
+              "+20 seconds to all flanks regeneration cooldown",
+              "+45% courtyard attack combat strength in the Rift Raid Event",
+              "+150% flank unit limit in the Rift Raid Event",
+              "+125% army travel speed in the Rift Raid Event",
+              "Instantly kills 1,000 Dormant Spore Maw units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Sporeguard Gemplate",
+            "art": "itemgemunique482",
+            "lead": "+10 seconds to left wall regeneration cooldown",
+            "effects": [
+              "+10 seconds to left wall regeneration cooldown",
+              "+20% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Sporeguard Shardblade",
+            "art": "itemgemunique483",
+            "lead": "+10 seconds to gate regeneration cooldown",
+            "effects": [
+              "+10 seconds to gate regeneration cooldown",
+              "+20% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Sporeguard Crownstone",
+            "art": "itemgemunique484",
+            "lead": "+10 seconds to right wall regeneration cooldown",
+            "effects": [
+              "+10 seconds to right wall regeneration cooldown",
+              "+20% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Sporeguard Relicstone",
+            "art": "itemgemunique485",
+            "lead": "+4 seconds to all flanks regeneration cooldown",
+            "effects": [
+              "+4 seconds to all flanks regeneration cooldown",
+              "+20% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "Instantly kills 1,000 Dormant Spore Cyst units from the enemy reserve."
+          },
+          {
+            "pieces": 3,
+            "text": "+185% unit limit on the front in the RIft Raid Event"
+          },
+          {
+            "pieces": 4,
+            "text": "Instantly kills 1,000 Dormant Spore Maw units from the enemy reserve."
+          },
+          {
+            "pieces": 5,
+            "text": "+130% melee units attack strength in the Rift Raid Event"
+          },
+          {
+            "pieces": 6,
+            "text": "+10 seconds to all flanks regeneration cooldown"
+          },
+          {
+            "pieces": 7,
+            "text": "+140% ranged units attack strength in the Rift Raid Event"
+          },
+          {
+            "pieces": 8,
+            "text": "+10 seconds to all flanks regeneration cooldown"
+          },
+          {
+            "pieces": 9,
+            "text": "+90% flank unit limit in the Rift Raid Event"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: Instantly kills 1,000 Dormant Spore Cyst units from the enemy reserve.",
+        "3 pieces: +185% unit limit on the front in the RIft Raid Event",
+        "4 pieces: Instantly kills 1,000 Dormant Spore Maw units from the enemy reserve.",
+        "5 pieces: +130% melee units attack strength in the Rift Raid Event",
+        "6 pieces: +10 seconds to all flanks regeneration cooldown",
+        "7 pieces: +140% ranged units attack strength in the Rift Raid Event",
+        "8 pieces: +10 seconds to all flanks regeneration cooldown",
+        "9 pieces: +90% flank unit limit in the Rift Raid Event"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1093",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Equipment of the Gold Sporeguard Commander",
+      "name": "Equipment of the Gold Sporeguard Commander",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1455",
+      "view": {
+        "type": "set",
+        "family": "Equipment of the Sporeguard Commander",
+        "tier": "gold",
+        "pieces": [
+          {
+            "name": "Gold Sporeguard Armor",
+            "art": "itemunique1455",
+            "lead": "+100% army return travel speed in the RIft Raid Event",
+            "effects": [
+              "+100% army return travel speed in the RIft Raid Event",
+              "+220% ranged units attack strength in the Rift Raid Event",
+              "+220% melee units attack strength in the Rift Raid Event",
+              "Instantly kills 1,500 Dormant Spore Cyst units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Sporeguard Weapon",
+            "art": "itemunique1456",
+            "lead": "+220% melee units attack strength in the Rift Raid Event",
+            "effects": [
+              "+220% melee units attack strength in the Rift Raid Event",
+              "+145% flank attack combat strength in the Rift Raid Event",
+              "+100% army return travel speed in the RIft Raid Event",
+              "Instantly kills 1,500 Dormant Spore Maw units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Sporeguard Helmet",
+            "art": "itemunique1457",
+            "lead": "+220% front attack combat strength in the Rift Raid Event",
+            "effects": [
+              "+220% front attack combat strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+145% flank attack combat strength in the Rift Raid Event",
+              "Instantly kills 1,500 Dormant Spore Cyst units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Sporeguard Artifact",
+            "art": "itemunique1458",
+            "lead": "+100% army travel speed in the Rift Raid Event",
+            "effects": [
+              "+100% army travel speed in the Rift Raid Event",
+              "+220% melee units attack strength in the Rift Raid Event",
+              "+220% ranged units attack strength in the Rift Raid Event",
+              "Instantly kills 1,500 Dormant Spore Maw units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Sporeguard Commander",
+            "art": "itemunique1459",
+            "lead": "+3 additional wave(s) in the Rift Raid Event",
+            "effects": [
+              "+3 additional wave(s) in the Rift Raid Event",
+              "+25 seconds to all flanks regeneration cooldown",
+              "+65% courtyard attack combat strength in the Rift Raid Event",
+              "+210% flank unit limit in the Rift Raid Event",
+              "+150% army travel speed in the Rift Raid Event",
+              "Instantly kills 1,500 Dormant Spore Maw units from the enemy reserve."
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Sporeguard Gemplate",
+            "art": "itemgemunique486",
+            "lead": "+15 seconds to left wall regeneration cooldown",
+            "effects": [
+              "+15 seconds to left wall regeneration cooldown",
+              "+30% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Sporeguard Shardblade",
+            "art": "itemgemunique487",
+            "lead": "+15 seconds to gate regeneration cooldown",
+            "effects": [
+              "+15 seconds to gate regeneration cooldown",
+              "+30% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Sporeguard Crownstone",
+            "art": "itemgemunique488",
+            "lead": "+15 seconds to right wall regeneration cooldown",
+            "effects": [
+              "+15 seconds to right wall regeneration cooldown",
+              "+30% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Sporeguard Relicstone",
+            "art": "itemgemunique489",
+            "lead": "+6 seconds to all flanks regeneration cooldown",
+            "effects": [
+              "+6 seconds to all flanks regeneration cooldown",
+              "+30% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "Instantly kills 1,500 Dormant Spore Cyst units from the enemy reserve."
+          },
+          {
+            "pieces": 3,
+            "text": "+220% unit limit on the front in the RIft Raid Event"
+          },
+          {
+            "pieces": 4,
+            "text": "Instantly kills 1,500 Dormant Spore Maw units from the enemy reserve."
+          },
+          {
+            "pieces": 5,
+            "text": "+220% melee units attack strength in the Rift Raid Event"
+          },
+          {
+            "pieces": 6,
+            "text": "+15 seconds to all flanks regeneration cooldown"
+          },
+          {
+            "pieces": 7,
+            "text": "+220% ranged units attack strength in the Rift Raid Event"
+          },
+          {
+            "pieces": 8,
+            "text": "+15 seconds to all flanks regeneration cooldown"
+          },
+          {
+            "pieces": 9,
+            "text": "+120% flank unit limit in the Rift Raid Event"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: Instantly kills 1,500 Dormant Spore Cyst units from the enemy reserve.",
+        "3 pieces: +220% unit limit on the front in the RIft Raid Event",
+        "4 pieces: Instantly kills 1,500 Dormant Spore Maw units from the enemy reserve.",
+        "5 pieces: +220% melee units attack strength in the Rift Raid Event",
+        "6 pieces: +15 seconds to all flanks regeneration cooldown",
+        "7 pieces: +220% ranged units attack strength in the Rift Raid Event",
+        "8 pieces: +15 seconds to all flanks regeneration cooldown",
+        "9 pieces: +120% flank unit limit in the Rift Raid Event"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:131",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Fungal Swarm (full health)",
+      "name": "Fungal Swarm (full health)",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait131",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "common",
+        "summary": null,
+        "quote": null,
+        "story": null,
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Common"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:132",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Fungal Swarm (half health)",
+      "name": "Fungal Swarm (half health)",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait132",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "common",
+        "summary": null,
+        "quote": null,
+        "story": null,
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Common"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:133",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Fungal Swarm (low health)",
+      "name": "Fungal Swarm (low health)",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait133",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "common",
+        "summary": null,
+        "quote": null,
+        "story": null,
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Common"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:master-blacksmith-rift-coin-offers",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Master Blacksmith, Rift Coin offers changed",
+      "name": "Master Blacksmith, Rift Coin offers",
+      "weight": 70,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Rift Coin: 8,000 → 9,600",
+        "Rift Coin: 950 → 475",
+        "Gives Ashira's Offering to Ulrich: 5 → 1",
+        "Stock: 1 → 5",
+        "Rift Coin: 10 → 12",
+        "Rift Coin: 20 → 16",
+        "Rift Coin: 30 → 24",
+        "Rift Coin: 40 → 48"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "2 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedredfuryblade",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Red Forging of Fury's Blade",
+            "lead": "+5% melee unit strength when attacking",
+            "effects": [
+              "+5% melee unit strength when attacking",
+              "+5% range unit strength when attacking",
+              "+5% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "900"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedredfuryblade"
+          },
+          {
+            "name": "The Sovereign Stone",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "440"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingsovereignstone"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Red Forging of Fury's Blade (level 1)",
+        "The Sovereign Stone"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:bronze-sporebane-flintlock-gun",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Bronze Sporebane Flintlock Gun",
+      "name": "Bronze Sporebane Flintlock Gun",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmsporekillingtoolrangedweak",
+      "view": {
+        "type": "unit",
+        "text": "Destroys a portion of the reserve Dormant Spore Cyst in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "Instantly kills 100,000 Dormant Spore Cyst units from the enemy reserve."
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Instantly kills 100,000 Dormant Spore Cyst units from the enemy reserve."
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:bronze-sporebane-grenade-flask",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Bronze Sporebane Grenade Flask",
+      "name": "Bronze Sporebane Grenade Flask",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmsporekillingtoolmeleeweak",
+      "view": {
+        "type": "unit",
+        "text": "Destroys a portion of the reserve Dormant Spore Maw in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "Instantly kills 100,000 Dormant Spore Maw units from the enemy reserve."
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Instantly kills 100,000 Dormant Spore Maw units from the enemy reserve."
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:bronze-sporeguard-chrono-vial-all-sides",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Bronze Sporeguard Chrono-Vial (All Sides)",
+      "name": "Bronze Sporeguard Chrono-Vial (All Sides)",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmwalldelayincreaseallweak",
+      "view": {
+        "type": "unit",
+        "text": "Delays wall regeneration on all sides after breach against the Mycelial Sovereign Raid Boss. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+30 seconds to all flanks regeneration cooldown"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+30 seconds to all flanks regeneration cooldown"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:bronze-sporeguard-chrono-vial-gate",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Bronze Sporeguard Chrono-Vial (Gate)",
+      "name": "Bronze Sporeguard Chrono-Vial (Gate)",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmwalldelayincreasefrontweak",
+      "view": {
+        "type": "unit",
+        "text": "Delays gate wall regeneration after breach against the Mycelial Sovereign Raid Boss. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+30 seconds to gate regeneration cooldown"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+30 seconds to gate regeneration cooldown"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:bronze-sporeguard-chrono-vial-left",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Bronze Sporeguard Chrono-Vial (Left)",
+      "name": "Bronze Sporeguard Chrono-Vial (Left)",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmwalldelayincreaseleftweak",
+      "view": {
+        "type": "unit",
+        "text": "Delays left wall regeneration after breach against the Mycelial Sovereign Raid Boss. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+30 seconds to left wall regeneration cooldown"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+30 seconds to left wall regeneration cooldown"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:bronze-sporeguard-chrono-vial-right",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Bronze Sporeguard Chrono-Vial (Right)",
+      "name": "Bronze Sporeguard Chrono-Vial (Right)",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmwalldelayincreaserightweak",
+      "view": {
+        "type": "unit",
+        "text": "Delays right wall regeneration after breach against the Mycelial Sovereign Raid Boss. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+30 seconds to right wall regeneration cooldown"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+30 seconds to right wall regeneration cooldown"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:gold-sporebane-flintlock-gun",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Gold Sporebane Flintlock Gun",
+      "name": "Gold Sporebane Flintlock Gun",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmsporekillingtoolrangedstrong",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful tool that destroys a large portion of the reserve Dormant Spore Cyst in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "Instantly kills 600,000 Dormant Spore Cyst units from the enemy reserve."
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Instantly kills 600,000 Dormant Spore Cyst units from the enemy reserve."
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:gold-sporebane-grenade-flask",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Gold Sporebane Grenade Flask",
+      "name": "Gold Sporebane Grenade Flask",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmsporekillingtoolmeleestrong",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful tool that destroys a large portion of the reserve Dormant Spore Maw in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "Instantly kills 600,000 Dormant Spore Maw units from the enemy reserve."
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Instantly kills 600,000 Dormant Spore Maw units from the enemy reserve."
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:gold-sporeguard-chrono-vial-all-sides",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Gold Sporeguard Chrono-Vial (All Sides)",
+      "name": "Gold Sporeguard Chrono-Vial (All Sides)",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmwalldelayincreaseallstrong",
+      "view": {
+        "type": "unit",
+        "text": "Most powerful tool that delays wall regeneration on all sides after breach against the Mycelial Sovereign Raid Boss. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+270 seconds to all flanks regeneration cooldown"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+270 seconds to all flanks regeneration cooldown"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:gold-sporeguard-chrono-vial-gate",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Gold Sporeguard Chrono-Vial (Gate)",
+      "name": "Gold Sporeguard Chrono-Vial (Gate)",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmwalldelayincreasefrontstrong",
+      "view": {
+        "type": "unit",
+        "text": "Most powerful tool that delays gate wall regeneration after breach against the Mycelial Sovereign Raid Boss. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+270 seconds to gate regeneration cooldown"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+270 seconds to gate regeneration cooldown"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:gold-sporeguard-chrono-vial-left",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Gold Sporeguard Chrono-Vial (Left)",
+      "name": "Gold Sporeguard Chrono-Vial (Left)",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmwalldelayincreaseleftstrong",
+      "view": {
+        "type": "unit",
+        "text": "Most powerful tool that delays left wall regeneration after breach against the Mycelial Sovereign Raid Boss. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+270 seconds to left wall regeneration cooldown"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+270 seconds to left wall regeneration cooldown"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:gold-sporeguard-chrono-vial-right",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Gold Sporeguard Chrono-Vial (Right)",
+      "name": "Gold Sporeguard Chrono-Vial (Right)",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmwalldelayincreaserightstrong",
+      "view": {
+        "type": "unit",
+        "text": "Most powerful tool that delays right wall regeneration after breach against the Mycelial Sovereign Raid Boss. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+270 seconds to right wall regeneration cooldown"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+270 seconds to right wall regeneration cooldown"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:silver-sporebane-flintlock-gun",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Silver Sporebane Flintlock Gun",
+      "name": "Silver Sporebane Flintlock Gun",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmsporekillingtoolrangedmedium",
+      "view": {
+        "type": "unit",
+        "text": "Powerful tool that destroys a larger portion of the reserve Dormant Spore Cyst in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "Instantly kills 250,000 Dormant Spore Cyst units from the enemy reserve."
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Instantly kills 250,000 Dormant Spore Cyst units from the enemy reserve."
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:silver-sporebane-grenade-flask",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Silver Sporebane Grenade Flask",
+      "name": "Silver Sporebane Grenade Flask",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmsporekillingtoolmeleemedium",
+      "view": {
+        "type": "unit",
+        "text": "Powerful tool that destroys a larger portion of the reserve Dormant Spore Maw in the Rift Raid Event. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "Instantly kills 250,000 Dormant Spore Maw units from the enemy reserve."
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Instantly kills 250,000 Dormant Spore Maw units from the enemy reserve."
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:silver-sporeguard-chrono-vial-all-sides",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Silver Sporeguard Chrono-Vial (All Sides)",
+      "name": "Silver Sporeguard Chrono-Vial (All Sides)",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmwalldelayincreaseallnormal",
+      "view": {
+        "type": "unit",
+        "text": "Powerful tool that delays wall regeneration on all sides after breach against the Mycelial Sovereign Raid Boss. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+90 seconds to all flanks regeneration cooldown"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+90 seconds to all flanks regeneration cooldown"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:silver-sporeguard-chrono-vial-gate",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Silver Sporeguard Chrono-Vial (Gate)",
+      "name": "Silver Sporeguard Chrono-Vial (Gate)",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmwalldelayincreasefrontnormal",
+      "view": {
+        "type": "unit",
+        "text": "Powerful tool that delays gate wall regeneration after breach against the Mycelial Sovereign Raid Boss. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+90 seconds to gate regeneration cooldown"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+90 seconds to gate regeneration cooldown"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:silver-sporeguard-chrono-vial-left",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Silver Sporeguard Chrono-Vial (Left)",
+      "name": "Silver Sporeguard Chrono-Vial (Left)",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmwalldelayincreaseleftnormal",
+      "view": {
+        "type": "unit",
+        "text": "Powerful tool that delays left wall regeneration after breach against the Mycelial Sovereign Raid Boss. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+90 seconds to left wall regeneration cooldown"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+90 seconds to left wall regeneration cooldown"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:silver-sporeguard-chrono-vial-right",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Silver Sporeguard Chrono-Vial (Right)",
+      "name": "Silver Sporeguard Chrono-Vial (Right)",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarefungalswarmwalldelayincreaserightnormal",
+      "view": {
+        "type": "unit",
+        "text": "Powerful tool that delays right wall regeneration after breach against the Mycelial Sovereign Raid Boss. Refunded if unused.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+90 seconds to right wall regeneration cooldown"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+90 seconds to right wall regeneration cooldown"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "7 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Seconds to left wall regeneration cooldown",
+        "Seconds to gate regeneration cooldown",
+        "Seconds to right wall regeneration cooldown",
+        "Seconds to all flanks regeneration cooldown",
+        "Instantly kills … … units from the enemy reserve.",
+        "… are added to reserve at each wall regeneration.",
+        "Transforms …% of … units present in the reseve into … units"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:removed",
+      "area": "Equipment",
+      "kind": "removed",
+      "title": "20 equipment pieces removed",
+      "name": "20 equipment pieces removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Lamellar armor of the Eastern Raiders, others stay",
+        "Blade of the Eastern Raiders, others stay",
+        "Toortsog of the Eastern Raiders, others stay",
+        "Tablet of the Warlord, others stay",
+        "9 piece Rift Raid set Nomad",
+        "Muramasa dou, others stay",
+        "Sai of Yoshiro, others stay",
+        "Ornamental Kabuto of the Muramasa, others stay",
+        "Face of Okami, others stay",
+        "9 piece Rift Raid set Samurai",
+        "Breastplate of the Golden Lion, others stay",
+        "Blade of Gerbrandt",
+        "Helmet of the Golden Lion",
+        "Crown of the wilderness, others stay",
+        "9 piece Rift Raid set Berimond",
+        "Blood gilded breastplate, others stay",
+        "Crow mace, others stay",
+        "Blood winged galea, others stay",
+        "Talon of fate, others stay",
+        "9 piece Rift Raid set Glory"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:corrupted-subject",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Corrupted Subject changed",
+      "name": "Corrupted Subject",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventunitunitzombiedefender",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Melee Defence",
+            "note": null,
+            "art": null,
+            "before": "100",
+            "after": "300",
+            "trend": "better"
+          },
+          {
+            "label": "Range Defence",
+            "note": null,
+            "art": null,
+            "before": "80",
+            "after": "240",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Melee Defence: 100 → 300",
+        "Range Defence: 80 → 240",
+        "Extra Boss Health Unit: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "2 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Master Blacksmith, Rift Coin offers (6 offers)",
+        "Master Blacksmith, Rift Raid ruby offers (12 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "4 other rewards changed",
+      "name": "4 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:rift-raid-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Rift Raid point rewards changed",
+      "name": "Rift Raid point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Needed Points For Rewards: 5 added",
+        "several rewards are different"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "raidBossLevels:changed:rift-raid-boss-levels",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Rift Raid boss levels changed",
+      "name": "Rift Raid boss levels",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 5, Courtyard Size: 350,000 → 400,000",
+        "Level 6, Courtyard Size: 400,000 → 50,000",
+        "Level 7, Courtyard Size: 450,000 → 600,000",
+        "Level 8, Courtyard Size: 500,000 → 800,000",
+        "Level 9, Courtyard Size: 600,000 → 900,000",
+        "Level 10, Courtyard Size: 700,000 → 1,000,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "raidBossStages:changed:rift-raid-boss-stages",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Rift Raid boss stages changed",
+      "name": "Rift Raid boss stages",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "+300% wall protection → +500% wall protection",
+        "+300% gate protection → +500% gate protection",
+        "+1,000% combat strength on the front when defending → +600% combat strength on the front when defending",
+        "+1,000% combat strength on the flanks when defending → +600% combat strength on the flanks when defending",
+        "+5% of zombie infection rate for ranged units → +2.5% of zombie infection rate for ranged units",
+        "+5% of zombie infection rate on wall area → +2.5% of zombie infection rate on wall area",
+        "Front Wall Units: changed",
+        "+300% wall protection → +600% wall protection",
+        "+300% gate protection → +600% gate protection",
+        "+1,000% combat strength on the front when defending → +700% combat strength on the front when defending",
+        "+1,000% combat strength on the flanks when defending → +700% combat strength on the flanks when defending",
+        "+300% wall protection → +700% wall protection",
+        "+300% gate protection → +700% gate protection",
+        "+1,000% combat strength on the front when defending → +800% combat strength on the front when defending",
+        "+1,000% combat strength on the flanks when defending → +800% combat strength on the flanks when defending",
+        "+1,500% wall protection → +800% wall protection",
+        "+1,500% gate protection → +800% gate protection",
+        "+1,000% combat strength on the front when defending → +900% combat strength on the front when defending",
+        "+1,000% combat strength on the flanks when defending → +900% combat strength on the flanks when defending",
+        "+1,500% wall protection → +900% wall protection"
+      ],
+      "hiddenLines": 44
+    },
+    {
+      "id": "inviterewardsteps:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "34 internal entries (inviterewardsteps) removed",
+      "name": "34 internal entries (inviterewardsteps) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "quests:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "10 quests removed",
+      "name": "10 quests removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "rewards:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "34 rewards removed",
+      "name": "34 rewards removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "generalportrait131"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

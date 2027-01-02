@@ -1,0 +1,61 @@
+{
+  "version": "758.09",
+  "previousVersion": "758.08",
+  "seenAt": "2025-12-15T15:47:36.000Z",
+  "builtAt": "2025-12-15",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 7,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 2 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "units:changed:exalted-raid-ram",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Exalted raid ram changed",
+      "name": "Exalted raid ram",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitaregatedebuffpremium",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Slot Types: 1 / 2 / 9 → 1 / 9"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:raid-ram",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Raid ram changed",
+      "name": "Raid ram",
+      "weight": 20,
+      "isMinor": true,
+      "art": "eventtoolunitaregatedebuffnormal",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Slot Types: 1 / 2 / 9 → 1 / 9"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,673 @@
+{
+  "version": "483.04",
+  "previousVersion": "480.01",
+  "seenAt": "2021-06-01T07:08:05.000Z",
+  "builtAt": "2021-05-27",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 68,
+    "changed": 69,
+    "removed": 55
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "3 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Octopus carousel",
+        "text": "",
+        "factIds": [
+          "buildings:changed:octopus-carousel"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Pirate merry-go-round",
+        "text": "",
+        "factIds": [
+          "buildings:changed:pirate-merry-go-round"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New commander look",
+        "text": "",
+        "factIds": [
+          "look:new:commander"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "3 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "constructionitembakerystorage",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Food storage build item",
+            "lead": "+625,000 food storage capacity",
+            "effects": [
+              "+625,000 food storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 40"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 40,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 36 to 40",
+            "art": "constructionitembakerystorage"
+          },
+          {
+            "name": "Wall capacity build item",
+            "lead": "+635 unit limit on the wall",
+            "effects": [
+              "+635 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 40"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 40,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 36 to 40",
+            "art": "constructionitemkeepunitwallcount"
+          },
+          {
+            "name": "Base food production build item",
+            "lead": "+439 food production bonus",
+            "effects": [
+              "+439 food production bonus"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 45"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 45,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 41 to 45",
+            "art": "constructionitemfoodproduction"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Food storage build item (levels 36 to 40)",
+        "Wall capacity build item (levels 36 to 40)",
+        "Base food production build item (levels 41 to 45)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:octopus-carousel",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Octopus carousel changed",
+      "name": "Octopus carousel",
+      "weight": 70,
+      "isMinor": false,
+      "art": "decobuildingoctopuscarouselcyan",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Build time",
+            "note": "Level 1",
+            "art": null,
+            "before": "600 to 600",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "700",
+            "after": "1,000",
+            "trend": "better"
+          },
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "750",
+            "after": "1,000",
+            "trend": "better"
+          },
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "850",
+            "after": "1,000",
+            "trend": "better"
+          },
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "900",
+            "after": "1,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Build time: 10 min → none",
+        "Level 1, Might Value: 700 → 1,000",
+        "Level 1, Fusion level: 400 → 550",
+        "Level 1, Might Value: 750 → 1,000",
+        "Level 1, Fusion level: 440 → 560",
+        "Level 1, Might Value: 850 → 1,000",
+        "Level 1, Fusion level: 480 → 570",
+        "Level 1, Might Value: 900 → 1,000",
+        "Level 1, Fusion level: 520 → 590"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:pirate-merry-go-round",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Pirate merry-go-round changed",
+      "name": "Pirate merry-go-round",
+      "weight": 70,
+      "isMinor": false,
+      "art": "decobuildingoctopuscarouselred",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Build time",
+            "note": "Level 1",
+            "art": null,
+            "before": "600 to 600",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "450",
+            "after": "1,000",
+            "trend": "better"
+          },
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "500",
+            "after": "1,000",
+            "trend": "better"
+          },
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "600",
+            "after": "1,000",
+            "trend": "better"
+          },
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "650",
+            "after": "1,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Build time: 10 min → none",
+        "Level 1, Might Value: 450 → 1,000",
+        "Level 1, Fusion level: 240 → 560",
+        "Level 1, Sale price (coins): 205,440 → 135,240",
+        "Level 1, Might Value: 500 → 1,000",
+        "Level 1, Fusion level: 280 → 570",
+        "Level 1, Might Value: 600 → 1,000",
+        "Level 1, Fusion level: 340 → 580",
+        "Level 1, Might Value: 650 → 1,000",
+        "Level 1, Fusion level: 380 → 600"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "barracksbuildingtropicalsummermelonbarracks",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Melon lord barracks",
+            "lead": "+48% flank unit limit when attacking",
+            "effects": [
+              "+48% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "Juicy watermelons keep your warriors well hydrated during long training sessions.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingtropicalsummermelonbarracks",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummermelonbarracks"
+          },
+          {
+            "name": "Kiwi king barracks",
+            "lead": "+48% strength in courtyard when attacking",
+            "effects": [
+              "+48% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "Sweet kiwis motivate your soldiers to train even harder.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingtropicalsummerkiwibarracks",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerkiwibarracks"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Melon lord barracks (Legendary)",
+        "Kiwi king barracks (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:spirit-elephants-fountain",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Spirit elephants fountain changed",
+      "name": "Spirit elephants fountain",
+      "weight": 60,
+      "isMinor": false,
+      "art": "decobuildingspiritelephantsfountain",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Build time",
+            "note": "Level 1",
+            "art": null,
+            "before": "600 to 600",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,100",
+            "after": "1,000",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Build time: 10 min → none",
+        "Level 1, Fusion level: 580 → 495",
+        "Level 1, Might Value: 1,100 → 1,000",
+        "Level 1, Fusion level: 640 → 500"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Melon seed",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialbaronwatermelon",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Melon seed",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialbaronwatermelon"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Tropical gold",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1024",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tropical gold",
+            "lead": "+5% unit limit on the flanks",
+            "effects": [
+              "+5% unit limit on the flanks",
+              "+5% unit limit on the front",
+              "+4 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1024"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "9 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Khan chest (3 offers)",
+        "Case of samurai tokens (3 offers)",
+        "Horsetailbanner (3 offers)",
+        "King's banner (2 offers)",
+        "The dignity of Berimond (3 offers)",
+        "Royal Khan chest (2 offers)",
+        "Chest of the Shogun (2 offers)",
+        "Lucky Wheel Tickets (3 offers)",
+        "Gold to Silver (1 offer)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "3 other rewards changed",
+      "name": "3 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:bloodcrow-invasion",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bloodcrow invasion changed",
+      "name": "Bloodcrow invasion",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 10 → 40"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:grand-nobility-prize",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Grand Nobility Prize changed",
+      "name": "Grand Nobility Prize",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 10 → 50"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "21 event point reward lists removed",
+      "name": "21 event point reward lists removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Bloodcrow invasion point rewards, others stay",
+        "Grand Nobility Prize point rewards, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "14 event level brackets removed",
+      "name": "14 event level brackets removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "longtermpointeventquests:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "20 internal entries (longtermpointeventquests) removed",
+      "name": "20 internal entries (longtermpointeventquests) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "constructionitembakerystorage"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,81 @@
+{
+  "version": "730.05",
+  "previousVersion": "730.04",
+  "seenAt": "2025-03-20T10:21:22.000Z",
+  "builtAt": "2025-03-18",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 11,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Fatal Devouring Beauty changed",
+    "points": [
+      {
+        "title": "Fatal Devouring Beauty",
+        "text": "",
+        "factIds": [
+          "buildings:changed:fatal-devouring-beauty"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "buildings:changed:fatal-devouring-beauty",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Fatal Devouring Beauty changed",
+      "name": "Fatal Devouring Beauty",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingfataldevouringbeautypurple",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Beef production per hour",
+            "note": "Level 1",
+            "art": null,
+            "before": "+1 to +1",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, removed +1 beef production per hour"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "5 other rewards changed",
+      "name": "5 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingfataldevouringbeautypurple"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,1464 @@
+{
+  "version": "428.06",
+  "previousVersion": "424.03",
+  "seenAt": "2020-09-29T12:47:32.000Z",
+  "builtAt": "2020-09-29",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 431,
+    "changed": 1281,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New troop: Protector of the north (levels 0 to 10)",
+    "points": [
+      {
+        "title": "Protector of the north",
+        "text": "",
+        "factIds": [
+          "unit:new:protector-of-the-north"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Valkyrie sniper",
+        "text": "",
+        "factIds": [
+          "unit:new:valkyrie-sniper"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "unit:new:protector-of-the-north",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Protector of the north (levels 0 to 10)",
+      "name": "Protector of the north",
+      "weight": 85,
+      "isMinor": false,
+      "art": "barracksunitmeadmace",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee defender",
+        "levels": "levels 0 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "36",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "320",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "139",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:valkyrie-sniper",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Valkyrie sniper (levels 0 to 10)",
+      "name": "Valkyrie sniper",
+      "weight": 85,
+      "isMinor": false,
+      "art": "barracksunitmeadbow",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged defender",
+        "levels": "levels 0 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "48",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "28",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "310",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "keepbuildingwitchesmanor",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Witches' manor",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Many people enter the manor, never to be seen again.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingwitchesmanor",
+            "note": "Unique",
+            "art": "constructionitemwitchesmanor"
+          },
+          {
+            "name": "Spider storage",
+            "lead": "+500 public order",
+            "effects": [
+              "+500 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "For reasons unknown, people are using the storage less frequently since the spiders started to help out.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingspiderstorage",
+            "note": "Unique",
+            "art": "constructionitemspiderstorage"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Witches' manor (Unique)",
+        "Spider storage (Unique)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Castle passage token",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencycastlepassagetoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Castle passage token",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Can be used to transfer a misty copy of your main castle to the Outer Realms.",
+            "note": null,
+            "art": "collectablecurrencycastlepassagetoken"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "constructionitembarrelworkshop",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Mead storage build item",
+            "lead": "+175,000 mead storage capacity",
+            "effects": [
+              "+175,000 mead storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 20"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 20,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 1 to 20",
+            "art": "constructionitembarrelworkshop"
+          },
+          {
+            "name": "Honey storage build item",
+            "lead": "+175,000 honey storage capacity",
+            "effects": [
+              "+175,000 honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 20"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 20,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 1 to 20",
+            "art": "constructionitemhoneygarden"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Mead storage build item (levels 1 to 20)",
+        "Honey storage build item (levels 1 to 20)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "10 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingbeerwagonday",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sunshine beer wagon",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "330"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingbeerwagonday"
+          },
+          {
+            "name": "Starlight beer wagon",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingbeerwagonnight"
+          },
+          {
+            "name": "Beer pond",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "2"
+              },
+              {
+                "label": "Fusion level",
+                "value": "180"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingbeerpool"
+          },
+          {
+            "name": "Sunshine beer pond",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "2"
+              },
+              {
+                "label": "Fusion level",
+                "value": "230"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingbeerpoolday"
+          },
+          {
+            "name": "Starlight beer pond",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "2"
+              },
+              {
+                "label": "Fusion level",
+                "value": "280"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingbeerpoolnight"
+          },
+          {
+            "name": "Headsman's lair",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "180"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingheadsmanslair"
+          },
+          {
+            "name": "Tree of decay",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "230"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtreeofthesummoningred"
+          },
+          {
+            "name": "Tree of the black widows",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "280"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtreeofthesummoningorange"
+          },
+          {
+            "name": "Necromancer's lair",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1"
+              },
+              {
+                "label": "Fusion level",
+                "value": "330"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingnecromancerscabingreen"
+          },
+          {
+            "name": "Necromancer's despair",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingnecromancerscabinred"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Sunshine beer wagon",
+        "Starlight beer wagon",
+        "Beer pond",
+        "Sunshine beer pond",
+        "Starlight beer pond",
+        "Headsman's lair",
+        "Tree of decay",
+        "Tree of the black widows",
+        "Necromancer's lair",
+        "Necromancer's despair"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new castellan looks",
+      "name": "New castellan looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialmistyshroud",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Misty shroud",
+            "lead": "+20% unit limit on the castle wall",
+            "effects": [
+              "+20% unit limit on the castle wall",
+              "+40% combat strength when defending the courtyard",
+              "+10% combat strength for all units stationed in main castles and townships"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "42 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialmistyshroud"
+          },
+          {
+            "name": "Soul candle",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialsoulcandle"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Misty shroud",
+        "Soul candle"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "21 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique703",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Soul trap",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique703"
+          },
+          {
+            "name": "Master robe",
+            "lead": "+32% combat strength for melee units",
+            "effects": [
+              "+32% combat strength for melee units",
+              "+24% glory points earned when attacking",
+              "+9% resources plundered when looting"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique546"
+          },
+          {
+            "name": "Master blade",
+            "lead": "+32% combat strength for ranged units",
+            "effects": [
+              "+32% combat strength for ranged units",
+              "+25% army travel speed",
+              "-17% enemy wall protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique547"
+          },
+          {
+            "name": "Master hood",
+            "lead": "+30% combat strength for melee units",
+            "effects": [
+              "+30% combat strength for melee units",
+              "+17% later army detection",
+              "-17% enemy gate protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique548"
+          },
+          {
+            "name": "Book of the master runes",
+            "lead": "+30% combat strength for ranged units",
+            "effects": [
+              "+30% combat strength for ranged units",
+              "+19% army travel speed",
+              "+17% later army detection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique549"
+          },
+          {
+            "name": "Equipment 859",
+            "lead": "+20% combat strength when attacking the courtyard of enemy castle lords",
+            "effects": [
+              "+20% combat strength when attacking the courtyard of enemy castle lords",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Robe of dark rituals",
+            "lead": "+32% combat strength for melee units",
+            "effects": [
+              "+32% combat strength for melee units",
+              "+24% glory points earned when attacking",
+              "+9% resources plundered when looting"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique541"
+          },
+          {
+            "name": "Sacrificial blade",
+            "lead": "+32% combat strength for ranged units",
+            "effects": [
+              "+32% combat strength for ranged units",
+              "+25% army travel speed",
+              "-12% enemy wall protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique542"
+          },
+          {
+            "name": "Summoner's mask",
+            "lead": "+30% combat strength for melee units",
+            "effects": [
+              "+30% combat strength for melee units",
+              "+17% later army detection",
+              "-12% enemy gate protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique543"
+          },
+          {
+            "name": "Book of the summoning",
+            "lead": "+30% combat strength for ranged units",
+            "effects": [
+              "+30% combat strength for ranged units",
+              "+19% army travel speed",
+              "+17% later army detection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique544"
+          },
+          {
+            "name": "Equipment 864",
+            "lead": "+20% combat strength when attacking the courtyard of enemy castle lords",
+            "effects": [
+              "+20% combat strength when attacking the courtyard of enemy castle lords",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Sorcerer's sash",
+            "lead": "+34% combat strength for melee units when defending",
+            "effects": [
+              "+34% combat strength for melee units when defending",
+              "+24% wall protection",
+              "+21% moat protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique642"
+          },
+          {
+            "name": "Blood scimitar",
+            "lead": "+34% combat strength for ranged units when defending",
+            "effects": [
+              "+34% combat strength for ranged units when defending",
+              "+24% gate protection",
+              "+24% glory points earned when defending"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique643"
+          },
+          {
+            "name": "Mask of darkness",
+            "lead": "+28% combat strength for melee units when defending",
+            "effects": [
+              "+28% combat strength for melee units when defending",
+              "+22% earlier attack warning",
+              "+20% wall protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique644"
+          },
+          {
+            "name": "Seeing orb",
+            "lead": "+28% combat strength for ranged units when defending",
+            "effects": [
+              "+28% combat strength for ranged units when defending",
+              "+32% moat protection",
+              "+15% gate protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique645"
+          },
+          {
+            "name": "Equipment 869",
+            "lead": "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+            "effects": [
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+10% combat strength for all units stationed in main castles and townships"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Nechra's breastplate",
+            "lead": "+33% wall protection",
+            "effects": [
+              "+33% wall protection",
+              "+19% glory points earned when defending",
+              "+16% earlier attack warning"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique361"
+          },
+          {
+            "name": "Nechra's greataxe",
+            "lead": "+31% moat protection",
+            "effects": [
+              "+31% moat protection",
+              "+22% gate protection",
+              "+17% combat strength for ranged units when defending"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique362"
+          },
+          {
+            "name": "Nechra's helmet",
+            "lead": "-16% resources lost after being looted",
+            "effects": [
+              "-16% resources lost after being looted",
+              "+23% earlier attack warning",
+              "+12% gate protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique363"
+          },
+          {
+            "name": "Nechra's bracelet",
+            "lead": "+19% gate protection",
+            "effects": [
+              "+19% gate protection",
+              "+23% wall protection",
+              "+15% combat strength for melee units when defending"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique364"
+          },
+          {
+            "name": "Equipment 874",
+            "lead": "+15% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+15% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Soul trap",
+        "Master robe",
+        "Master blade",
+        "Master hood",
+        "Book of the master runes",
+        "Equipment 859",
+        "Robe of dark rituals",
+        "Sacrificial blade",
+        "Summoner's mask",
+        "Book of the summoning",
+        "Equipment 864",
+        "Sorcerer's sash",
+        "Blood scimitar",
+        "Mask of darkness",
+        "Seeing orb",
+        "Equipment 869",
+        "Nechra's breastplate",
+        "Nechra's greataxe",
+        "Nechra's helmet",
+        "Nechra's bracelet"
+      ],
+      "hiddenLines": 1
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "24 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shop offer (70 offers)",
+        "Halberdier (1 offer)",
+        "Veteran halberdier (1 offer)",
+        "Relic hammerman (1 offer)",
+        "Longbowman (1 offer)",
+        "Veteran longbowman (1 offer)",
+        "Relic longbowman (1 offer)",
+        "Demon horror (1 offer)",
+        "Veteran demon horror (1 offer)",
+        "Shield-maiden (1 offer)",
+        "Deathly horror (1 offer)",
+        "Veteran deathly horror (1 offer)",
+        "Valkyrie ranger (1 offer)",
+        "Mantlet (1 offer)",
+        "King's shield (1 offer)",
+        "Scaling ladder (1 offer)",
+        "Grappling hooks (1 offer)",
+        "King's ladder (1 offer)",
+        "Battering ram (1 offer)",
+        "Turtle ram (1 offer)"
+      ],
+      "hiddenLines": 4
+    },
+    {
+      "id": "achievements:changed:achievements",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Achievements changed",
+      "name": "Achievements",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Hide Icon Text: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:berimond-invasion-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Berimond Invasion point rewards changed",
+      "name": "Berimond Invasion point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Alliance Reward Threshold Points: none → 350"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:bloodcrow-invasion-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bloodcrow invasion point rewards changed",
+      "name": "Bloodcrow invasion point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Alliance Reward Threshold Points: none → 2",
+        "Alliance Reward Threshold Points: none → 8",
+        "Alliance Reward Threshold Points: none → 20",
+        "Alliance Reward Threshold Points: none → 60",
+        "Alliance Reward Threshold Points: none → 160",
+        "Alliance Reward Threshold Points: none → 200",
+        "Alliance Reward Threshold Points: none → 2,600",
+        "Alliance Reward Threshold Points: none → 500",
+        "Alliance Reward Threshold Points: none → 5,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:nomad-invasion-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Nomad Invasion point rewards changed",
+      "name": "Nomad Invasion point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Alliance Reward Threshold Points: none → 5",
+        "Alliance Reward Threshold Points: none → 10",
+        "Alliance Reward Threshold Points: none → 50",
+        "Alliance Reward Threshold Points: none → 2",
+        "Alliance Reward Threshold Points: none → 8",
+        "Alliance Reward Threshold Points: none → 20",
+        "Alliance Reward Threshold Points: none → 60",
+        "Alliance Reward Threshold Points: none → 160",
+        "Alliance Reward Threshold Points: none → 200"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:samurai-invasion-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Samurai Invasion point rewards changed",
+      "name": "Samurai Invasion point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Alliance Reward Threshold Points: none → 5",
+        "Alliance Reward Threshold Points: none → 10",
+        "Alliance Reward Threshold Points: none → 30",
+        "Alliance Reward Threshold Points: none → 200",
+        "Alliance Reward Threshold Points: none → 150"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:war-of-the-realms-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "War of the Realms point rewards changed",
+      "name": "War of the Realms point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Alliance Reward Threshold Points: none → 2",
+        "Alliance Reward Threshold Points: none → 8",
+        "Alliance Reward Threshold Points: none → 20",
+        "Alliance Reward Threshold Points: none → 60",
+        "Alliance Reward Threshold Points: none → 160",
+        "Alliance Reward Threshold Points: none → 200",
+        "Alliance Reward Threshold Points: none → 2,600",
+        "Alliance Reward Threshold Points: none → 4",
+        "Sub Type: 1 → none",
+        "Alliance Reward Threshold Points: none → 500",
+        "Alliance Reward Threshold Points: none → 5,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "startResources:changed:internal-entries-start-resources",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (start resources) changed",
+      "name": "Internal entries (start resources)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "C1: 2,000 → none",
+        "Currency1: none → 2,000",
+        "C1: 8,000 → none",
+        "Currency1: none → 8,000",
+        "C1: 3,000 → none",
+        "Currency1: none → 3,000",
+        "C1: 100,000 → none",
+        "Currency1: none → 100,000"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "barracksunitmeadmace"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

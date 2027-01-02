@@ -1,0 +1,94 @@
+{
+  "version": "526.07",
+  "previousVersion": "526.06",
+  "seenAt": "2021-11-25T12:55:43.000Z",
+  "builtAt": "2021-11-25",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 35,
+    "removed": 1
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 3 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "constructionItems:changed:winter-farm",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Winter farm changed",
+      "name": "Winter farm",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemwinterfarm",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Public order: none → 250"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "saleDaysLuckyWheelRewardSets:changed:internal-entries-sale-days-lucky-wheel-reward-sets",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (sale days lucky wheel reward sets) changed",
+      "name": "Internal entries (sale days lucky wheel reward sets)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Rewards: Relic Commander Hero → 2 Construction token",
+        "Rewards: Relic Castellan Hero → 4 Upgrade token",
+        "Rewards: Relic Commander Hero → 4 Construction token",
+        "Rewards: Relic Castellan Hero → 8 Upgrade token",
+        "Rewards: Relic Commander Hero → 8 Construction token",
+        "Rewards: Relic Castellan Hero → 16 Upgrade token",
+        "Rewards: Relic Commander Hero → 12 Construction token",
+        "Rewards: Relic Castellan Hero → 24 Upgrade token",
+        "Rewards: Relic Commander Hero → 16 Construction token",
+        "Rewards: Relic Castellan Hero → 32 Upgrade token",
+        "Rewards: Relic Commander Hero → 20 Construction token",
+        "Rewards: Relic Castellan Hero → 40 Upgrade token",
+        "Rewards: Relic Commander Hero → 24 Construction token",
+        "Rewards: Relic Castellan Hero → 48 Upgrade token",
+        "Rewards: Relic Commander Hero → 32 Construction token",
+        "Rewards: Relic Castellan Hero → 64 Upgrade token",
+        "Rewards: Relic Commander Hero → 40 Construction token",
+        "Rewards: Relic Castellan Hero → 80 Upgrade token"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 building removed",
+      "name": "1 building removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Nutcracker's grotto, others stay"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

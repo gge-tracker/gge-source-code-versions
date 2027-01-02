@@ -1,0 +1,2115 @@
+{
+  "version": "553.04",
+  "previousVersion": "549.09",
+  "seenAt": "2022-04-26T08:45:17.000Z",
+  "builtAt": "2022-04-22",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 485,
+    "changed": 680,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "14 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Relic axeman",
+        "text": "",
+        "factIds": [
+          "unit:new:relic-axeman"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Relic hammerman",
+        "text": "",
+        "factIds": [
+          "unit:new:relic-hammerman"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build item",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Barracks",
+        "text": "",
+        "factIds": [
+          "buildings:changed:barracks"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "14 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "bakerybuildingtransylvanianbakery",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Transylvanian bakery",
+            "lead": "+75% combat strength for ranged units when defending",
+            "effects": [
+              "+75% combat strength for ranged units when defending"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Fearful whispers say that the bread baked here contains the ashes of the dead.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingtransylvanianbakery",
+            "note": "Legendary",
+            "art": "constructionitemtransylvanianbakery"
+          },
+          {
+            "name": "Transylvanian stables",
+            "lead": "+75% combat strength for melee units when defending",
+            "effects": [
+              "+75% combat strength for melee units when defending"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "The blood red eyes of the Count's stable horses pierce the dark of the Halloween night.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildingtransylvanianstables",
+            "note": "Legendary",
+            "art": "constructionitemtransylvanianstables"
+          },
+          {
+            "name": "Transylvanian farmhouse",
+            "lead": "+61,500 food storage capacity",
+            "effects": [
+              "+61,500 food storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "There is no hope beneath the pale sun; only a sinister harvest.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingtransylvanianfarmhouse",
+            "note": "Legendary",
+            "art": "constructionitemtransylvanianfarmhouse"
+          },
+          {
+            "name": "Giants' forest sawmill",
+            "lead": "+230,000 mead storage capacity",
+            "effects": [
+              "+230,000 mead storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "The trunks of the western shore's giant trees are large enough to house entire workshops.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "lumbermillbuildinggiantsforestlumbermill",
+            "note": "Legendary",
+            "art": "constructionitemgiantsforestlumbermill"
+          },
+          {
+            "name": "Giants' forest woodcutter",
+            "lead": "+11,250 mead production per hour",
+            "effects": [
+              "+11,250 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Woodmen of the western shores carved their homes directly into the giant tree trunks.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendwoodcutterbuildinggiantsforestwoodcutter",
+            "note": "Legendary",
+            "art": "constructionitemgiantsforestwoodcutter"
+          },
+          {
+            "name": "Granite rock stonemason",
+            "lead": "+400 unit limit on the wall",
+            "effects": [
+              "+400 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "This is no mere cave. It is both a workshop, a home and the unyielding proof of a master mason's skills.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stonemasonbuildinggraniterockstonemason",
+            "note": "Legendary",
+            "art": "constructionitemgraniterockstonemason"
+          },
+          {
+            "name": "Granite rock quarry",
+            "lead": "+32,500 food production per hour",
+            "effects": [
+              "+32,500 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "Some masons prefer to be forever close to the living rock of the mountains.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendquarrybuildinggraniterockquarry",
+            "note": "Legendary",
+            "art": "constructionitemgraniterockquarry"
+          },
+          {
+            "name": "Sword Brothers' barracks",
+            "lead": "+75% range unit strength when attacking",
+            "effects": [
+              "+75% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "The ancient order of the Sword Brothers trained both brutal warriors and skilled assassins.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingblackleaguebarracks",
+            "note": "Legendary",
+            "art": "constructionitemblackleaguebarracks"
+          },
+          {
+            "name": "Sword Brothers' keep",
+            "lead": "+75% melee unit strength when attacking",
+            "effects": [
+              "+75% melee unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "In ancient time the sword bothers' mighty bastion kept all invaders from entering the great Empire.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingblackleaguekeep",
+            "note": "Legendary",
+            "art": "constructionitemblackleaguekeep"
+          },
+          {
+            "name": "Spider storage",
+            "lead": "+90% strength in courtyard when attacking",
+            "effects": [
+              "+90% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "For reasons unknown, people are using the storage less frequently since the spiders started to help out.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingspiderstorage",
+            "note": "Legendary",
+            "art": "constructionitemspiderstorage"
+          },
+          {
+            "name": "Tree village marketplace",
+            "lead": "+90% combat strength when defending the courtyard",
+            "effects": [
+              "+90% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "The people of the enchanted woods live and trade among the trees.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "marketbuildingtreevillagemarket",
+            "note": "Legendary",
+            "art": "constructionitemtreevillagemarket"
+          },
+          {
+            "name": "Wintertide defense workshop",
+            "lead": "+95% flank unit limit when attacking",
+            "effects": [
+              "+95% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "The need for a strong defense never hibernates, as not even the cold winter will cool the ambitions of your enemies.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingxmasdefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitemxmasdefensiveworkshop"
+          },
+          {
+            "name": "Wintertide siege workshop",
+            "lead": "+95% front unit limit when attacking",
+            "effects": [
+              "+95% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "It's often said that the best ways to keep your hands warm during the a winter is to keep them busy building siege tools!",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingxmasworkshop",
+            "note": "Legendary",
+            "art": "constructionitemxmasworkshop"
+          },
+          {
+            "name": "Old tree farmhouse",
+            "lead": "+15,000 food production per hour",
+            "effects": [
+              "+15,000 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The flavour of the food produced in this farmhouse is enriched by ancient spirits inside the tree.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingelvenfarm",
+            "note": "Legendary",
+            "art": "constructionitemelvenfarm"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Transylvanian bakery (Legendary)",
+        "Transylvanian stables (Legendary)",
+        "Transylvanian farmhouse (Legendary)",
+        "Giants' forest sawmill (Legendary)",
+        "Giants' forest woodcutter (Legendary)",
+        "Granite rock stonemason (Legendary)",
+        "Granite rock quarry (Legendary)",
+        "Sword Brothers' barracks (Legendary)",
+        "Sword Brothers' keep (Legendary)",
+        "Spider storage (Legendary)",
+        "Tree village marketplace (Legendary)",
+        "Wintertide defense workshop (Legendary)",
+        "Wintertide siege workshop (Legendary)",
+        "Old tree farmhouse (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:relic-axeman",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Relic axeman (levels 1 to 10)",
+      "name": "Relic axeman",
+      "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitrelicaxe",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against ranged defenders.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "214",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "26",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "10",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "46",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          },
+          {
+            "label": "Might",
+            "value": "5"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:relic-hammerman",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Relic hammerman (levels 1 to 10)",
+      "name": "Relic hammerman",
+      "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitrelichammer",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in defense. Ideal against melee attackers.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "20",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "209",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "78",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "20",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "31"
+          },
+          {
+            "label": "Might",
+            "value": "6"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:relic-longbowman",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Relic longbowman (levels 1 to 10)",
+      "name": "Relic longbowman",
+      "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitreliclongbow",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in defense. Ideal against ranged attackers.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "30",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "78",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "200",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "19",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "31"
+          },
+          {
+            "label": "Might",
+            "value": "6"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:relic-shortbowman",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Relic shortbowman (levels 1 to 10)",
+      "name": "Relic shortbowman",
+      "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitrelicshortbow",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against melee defenders.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "200",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "19",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "30",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "45",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          },
+          {
+            "label": "Might",
+            "value": "5"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:veteran-halberdier",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Veteran halberdier (levels 1 to 10)",
+      "name": "Veteran halberdier",
+      "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitelitehalberd",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in defense. Ideal against melee attackers.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "16",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "163",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "70",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "17",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "32"
+          },
+          {
+            "label": "Might",
+            "value": "5"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:veteran-heavy-crossbowman",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Veteran heavy crossbowman (levels 1 to 10)",
+      "name": "Veteran heavy crossbowman",
+      "weight": 70,
+      "isMinor": false,
+      "art": "barracksuniteliteheavycrossbowman",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against melee defenders.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "152",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "17",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "27",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "35",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          },
+          {
+            "label": "Might",
+            "value": "5"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:veteran-longbowman",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Veteran longbowman (levels 1 to 10)",
+      "name": "Veteran longbowman",
+      "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitelitelongbowman",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in defense. Ideal against ranged attackers.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "18",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "70",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "146",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "16",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "32"
+          },
+          {
+            "label": "Might",
+            "value": "5"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:veteran-two-handed-swordsman",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Veteran two-handed swordsman (levels 1 to 10)",
+      "name": "Veteran two-handed swordsman",
+      "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitelitetwohandedsword",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against ranged defenders.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "161",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "21",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "7",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "42",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          },
+          {
+            "label": "Might",
+            "value": "5"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Spring farmhouse (Unique)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "farmbuildingspringgranary",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Spring farmhouse",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Life blooms after the slumber of winter. The time for this year's spring planting has arrived.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "farmbuildingspringgranary",
+            "note": "Unique",
+            "art": "constructionitemspringgranary"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:the-broken-egg-tavern",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "The Broken Egg tavern changed",
+      "name": "The Broken Egg tavern",
+      "weight": 65,
+      "isMinor": true,
+      "art": "constructionitemeasterntavern",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 4, Removal cost (coins): none → 7,200"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "5 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingpurplespringtree",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Spring tree shrine",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "740"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingpurplespringtree"
+          },
+          {
+            "name": "Eternity garden",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingeternitygarden"
+          },
+          {
+            "name": "Beehive meadow",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "740"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingbeehive"
+          },
+          {
+            "name": "Elephant's fountain",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingelephantsfountain"
+          },
+          {
+            "name": "Lotus pond",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "540"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinglotuspond"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Spring tree shrine (level 1)",
+        "Eternity garden",
+        "Beehive meadow (level 1)",
+        "Elephant's fountain (level 1)",
+        "Lotus pond (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:wintertide-siege-workshop",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Wintertide siege workshop changed",
+      "name": "Wintertide siege workshop",
+      "weight": 60,
+      "isMinor": true,
+      "art": "constructionitemxmasworkshop",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 4, Removal cost (coins): none → 7,200"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:barracks",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Barracks changed",
+      "name": "Barracks",
+      "weight": 55,
+      "isMinor": false,
+      "art": "barracksbuildinglevel6",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "+…% disable Units",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "yes",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 6, added +…% disable Units"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:relic-hammerman",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Relic hammerman changed",
+      "name": "Relic hammerman",
+      "weight": 55,
+      "isMinor": false,
+      "art": "barracksunitrelichammer",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Recruitment time",
+            "note": "Level 0",
+            "art": null,
+            "before": "22 min 28 s",
+            "after": "14 min 43 s",
+            "trend": "better"
+          },
+          {
+            "label": "Healing Time",
+            "note": "Level 0",
+            "art": null,
+            "before": "2,200",
+            "after": "1,127",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Travelling Cost",
+            "note": "Level 0",
+            "art": null,
+            "before": "189",
+            "after": "204",
+            "trend": "worse"
+          },
+          {
+            "label": "Melee Defence",
+            "note": "Level 0",
+            "art": null,
+            "before": "162",
+            "after": "159",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 0, Recruitment time: 22 min 28 s → 14 min 43 s",
+        "Level 0, Healing Time: 2,200 → 1,127",
+        "Level 0, Skip Cost: 666 → 602",
+        "Level 0, Kingdom Travelling Cost: 189 → 204",
+        "Level 0, Melee Defence: 162 → 159"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:relic-longbowman",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Relic longbowman changed",
+      "name": "Relic longbowman",
+      "weight": 55,
+      "isMinor": false,
+      "art": "barracksunitreliclongbow",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Recruitment time",
+            "note": "Level 0",
+            "art": null,
+            "before": "22 min",
+            "after": "13 min 31 s",
+            "trend": "better"
+          },
+          {
+            "label": "Healing Cost C1",
+            "note": "Level 0",
+            "art": null,
+            "before": "154",
+            "after": "155",
+            "trend": "worse"
+          },
+          {
+            "label": "Healing Time",
+            "note": "Level 0",
+            "art": null,
+            "before": "2,187",
+            "after": "1,021",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Travelling Cost",
+            "note": "Level 0",
+            "art": null,
+            "before": "164",
+            "after": "204",
+            "trend": "worse"
+          },
+          {
+            "label": "Range Defence",
+            "note": "Level 0",
+            "art": null,
+            "before": "148",
+            "after": "146",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 0, Recruitment time: 22 min → 13 min 31 s",
+        "Level 0, Healing Cost C1: 154 → 155",
+        "Level 0, Healing Time: 2,187 → 1,021",
+        "Level 0, Skip Cost: 631 → 602",
+        "Level 0, Kingdom Travelling Cost: 164 → 204",
+        "Level 0, Range Defence: 148 → 146"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:relic-shortbowman",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Relic shortbowman changed",
+      "name": "Relic shortbowman",
+      "weight": 55,
+      "isMinor": false,
+      "art": "barracksunitrelicshortbow",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Recruitment time",
+            "note": "Level 0",
+            "art": null,
+            "before": "14 min 43 s",
+            "after": "13 min 59 s",
+            "trend": "better"
+          },
+          {
+            "label": "Healing Cost C1",
+            "note": "Level 0",
+            "art": null,
+            "before": "189",
+            "after": "190",
+            "trend": "worse"
+          },
+          {
+            "label": "Healing Time",
+            "note": "Level 0",
+            "art": null,
+            "before": "2,315",
+            "after": "901",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Travelling Cost",
+            "note": "Level 0",
+            "art": null,
+            "before": "201",
+            "after": "208",
+            "trend": "worse"
+          },
+          {
+            "label": "Range Attack",
+            "note": "Level 0",
+            "art": null,
+            "before": "154",
+            "after": "151",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 0, Recruitment time: 14 min 43 s → 13 min 59 s",
+        "Level 0, Healing Cost C1: 189 → 190",
+        "Level 0, Healing Time: 2,315 → 901",
+        "Level 0, Skip Cost: 597 → 602",
+        "Level 0, Kingdom Travelling Cost: 201 → 208",
+        "Level 0, Range Attack: 154 → 151"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:veteran-halberdier",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Veteran halberdier changed",
+      "name": "Veteran halberdier",
+      "weight": 55,
+      "isMinor": false,
+      "art": "barracksunitelitehalberd",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Recruitment time",
+            "note": "Level 0",
+            "art": null,
+            "before": "15 min 46 s",
+            "after": "13 min 38 s",
+            "trend": "better"
+          },
+          {
+            "label": "Healing Time",
+            "note": "Level 0",
+            "art": null,
+            "before": "1,625",
+            "after": "818",
+            "trend": "better"
+          },
+          {
+            "label": "Melee Defence",
+            "note": "Level 0",
+            "art": null,
+            "before": "145",
+            "after": "139",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 0, Recruitment time: 15 min 46 s → 13 min 38 s",
+        "Level 0, Healing Time: 1,625 → 818",
+        "Level 0, Melee Defence: 145 → 139"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:veteran-heavy-crossbowman",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Veteran heavy crossbowman changed",
+      "name": "Veteran heavy crossbowman",
+      "weight": 55,
+      "isMinor": false,
+      "art": "barracksuniteliteheavycrossbowman",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Recruitment time",
+            "note": "Level 0",
+            "art": null,
+            "before": "11 min 10 s",
+            "after": "10 min 47 s",
+            "trend": "better"
+          },
+          {
+            "label": "Healing Cost C1",
+            "note": "Level 0",
+            "art": null,
+            "before": "176",
+            "after": "175",
+            "trend": "better"
+          },
+          {
+            "label": "Healing Time",
+            "note": "Level 0",
+            "art": null,
+            "before": "1,690",
+            "after": "444",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Travelling Cost",
+            "note": "Level 0",
+            "art": null,
+            "before": "220",
+            "after": "180",
+            "trend": "better"
+          },
+          {
+            "label": "Range Attack",
+            "note": "Level 0",
+            "art": null,
+            "before": "114",
+            "after": "110",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 0, Recruitment time: 11 min 10 s → 10 min 47 s",
+        "Level 0, Healing Cost C1: 176 → 175",
+        "Level 0, Healing Time: 1,690 → 444",
+        "Level 0, Skip Cost: 341 → 342",
+        "Level 0, Kingdom Travelling Cost: 220 → 180",
+        "Level 0, Range Attack: 114 → 110"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:veteran-longbowman",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Veteran longbowman changed",
+      "name": "Veteran longbowman",
+      "weight": 55,
+      "isMinor": false,
+      "art": "barracksunitelitelongbowman",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Recruitment time",
+            "note": "Level 0",
+            "art": null,
+            "before": "15 min 25 s",
+            "after": "13 min 8 s",
+            "trend": "better"
+          },
+          {
+            "label": "Coins",
+            "note": "Level 0",
+            "art": null,
+            "before": "155",
+            "after": "158",
+            "trend": "worse"
+          },
+          {
+            "label": "Healing Cost C1",
+            "note": "Level 0",
+            "art": null,
+            "before": "124",
+            "after": "125",
+            "trend": "worse"
+          },
+          {
+            "label": "Healing Time",
+            "note": "Level 0",
+            "art": null,
+            "before": "1,515",
+            "after": "797",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Travelling Cost",
+            "note": "Level 0",
+            "art": null,
+            "before": "155",
+            "after": "172",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 0, Recruitment time: 15 min 25 s → 13 min 8 s",
+        "Level 0, Coins: 155 → 158",
+        "Level 0, Healing Cost C1: 124 → 125",
+        "Level 0, Healing Time: 1,515 → 797",
+        "Level 0, Kingdom Travelling Cost: 155 → 172"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:veteran-two-handed-swordsman",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Veteran two-handed swordsman changed",
+      "name": "Veteran two-handed swordsman",
+      "weight": 55,
+      "isMinor": false,
+      "art": "barracksunitelitetwohandedsword",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Recruitment time",
+            "note": "Level 0",
+            "art": null,
+            "before": "13 min",
+            "after": "11 min 52 s",
+            "trend": "better"
+          },
+          {
+            "label": "Healing Time",
+            "note": "Level 0",
+            "art": null,
+            "before": "1,760",
+            "after": "470",
+            "trend": "better"
+          },
+          {
+            "label": "Revive All Cost C2",
+            "note": "Level 0",
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "70",
+            "after": "72",
+            "trend": "worse"
+          },
+          {
+            "label": "Kingdom Travelling Cost",
+            "note": "Level 0",
+            "art": null,
+            "before": "250",
+            "after": "182",
+            "trend": "better"
+          },
+          {
+            "label": "Melee Attack",
+            "note": "Level 0",
+            "art": null,
+            "before": "125",
+            "after": "121",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 0, Recruitment time: 13 min → 11 min 52 s",
+        "Level 0, Healing Time: 1,760 → 470",
+        "Level 0, Revive All Cost C2: 70 → 72",
+        "Level 0, Kingdom Travelling Cost: 250 → 182",
+        "Level 0, Melee Attack: 125 → 121"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Harvest feast gobbler",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialbaronspring",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Harvest feast gobbler",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialbaronspring"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Sparrow prince's crest",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1100",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sparrow prince's crest",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1100"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment pieces and gem: Kiss of death",
+      "name": "New equipment pieces and gem",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique964",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Kiss of death",
+            "lead": "+40% combat strength when defending the courtyard",
+            "effects": [
+              "+40% combat strength when defending the courtyard",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique964"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "2 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Nomad EDS Shop (2022) - Khan Tablets (1 offer)",
+        "Nomad EDS Shop (2022) - Khan Medals (6 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:leprechaun-s-hideout",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Leprechaun's Hideout changed",
+      "name": "Leprechaun's Hideout",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingleprechaunshideout",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Fusion level: 180 → none",
+        "Level 1, Public order: none → 1,000",
+        "Level 1, Fusion level: 140 → none",
+        "Level 1, Public order: none → 800",
+        "Level 1, Fusion level: 100 → none",
+        "Level 1, Public order: none → 600"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:research-tower",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Research tower changed",
+      "name": "Research tower",
+      "weight": 20,
+      "isMinor": true,
+      "art": "researchtowerbuildinglevel2",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 2, Required Level: 39 → 30",
+        "Level 2, Early Unlock Required Level: 39 → 30"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:honey-production-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Honey production build item changed",
+      "name": "Honey production build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemunboostedhoneyproduction",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Honeyproduction: none → 30",
+        "Level 2, Honeyproduction: none → 40",
+        "Level 3, Honeyproduction: none → 50",
+        "Level 4, Honeyproduction: none → 60",
+        "Level 5, Honeyproduction: none → 70",
+        "Level 6, Honeyproduction: none → 80",
+        "Level 7, Honeyproduction: none → 90",
+        "Level 8, Honeyproduction: none → 100",
+        "Level 9, Honeyproduction: none → 114",
+        "Level 10, Honeyproduction: none → 130",
+        "Level 11, Honeyproduction: none → 146",
+        "Level 12, Honeyproduction: none → 162",
+        "Level 13, Honeyproduction: none → 180",
+        "Level 14, Honeyproduction: none → 198",
+        "Level 15, Honeyproduction: none → 216",
+        "Level 16, Honeyproduction: none → 236",
+        "Level 17, Honeyproduction: none → 256",
+        "Level 18, Honeyproduction: none → 276",
+        "Level 19, Honeyproduction: none → 296",
+        "Level 20, Honeyproduction: none → 316"
+      ],
+      "hiddenLines": 25
+    },
+    {
+      "id": "constructionItems:changed:mead-production-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Mead production build item changed",
+      "name": "Mead production build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemmeadproduction",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Meadproduction: none → 70",
+        "Level 2, Meadproduction: none → 90",
+        "Level 3, Meadproduction: none → 110",
+        "Level 4, Meadproduction: none → 130",
+        "Level 5, Meadproduction: none → 150",
+        "Level 6, Meadproduction: none → 170",
+        "Level 7, Meadproduction: none → 190",
+        "Level 8, Meadproduction: none → 250",
+        "Level 9, Meadproduction: none → 300",
+        "Level 10, Meadproduction: none → 350",
+        "Level 11, Meadproduction: none → 400",
+        "Level 12, Meadproduction: none → 450",
+        "Level 13, Meadproduction: none → 500",
+        "Level 14, Meadproduction: none → 550",
+        "Level 15, Meadproduction: none → 600",
+        "Level 16, Meadproduction: none → 650",
+        "Level 17, Meadproduction: none → 700",
+        "Level 18, Meadproduction: none → 750",
+        "Level 19, Meadproduction: none → 800",
+        "Level 20, Meadproduction: none → 850"
+      ],
+      "hiddenLines": 5
+    },
+    {
+      "id": "constructionItems:changed:relic-mead-production-build-item",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic mead production build item changed",
+      "name": "Relic mead production build item",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemunboostedmeadproduction",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Unboosted Mead Production: none → 10,200",
+        "Level 2, Unboosted Mead Production: none → 10,400",
+        "Level 3, Unboosted Mead Production: none → 10,600",
+        "Level 4, Unboosted Mead Production: none → 10,800",
+        "Level 5, Unboosted Mead Production: none → 11,000",
+        "Level 6, Unboosted Mead Production: none → 11,200",
+        "Level 7, Unboosted Mead Production: none → 11,400",
+        "Level 8, Unboosted Mead Production: none → 11,600",
+        "Level 9, Unboosted Mead Production: none → 11,800",
+        "Level 10, Unboosted Mead Production: none → 12,000",
+        "Level 11, Unboosted Mead Production: none → 12,200",
+        "Level 12, Unboosted Mead Production: none → 12,400",
+        "Level 13, Unboosted Mead Production: none → 12,600",
+        "Level 14, Unboosted Mead Production: none → 12,800",
+        "Level 15, Unboosted Mead Production: none → 13,000",
+        "Level 16, Unboosted Mead Production: none → 13,200",
+        "Level 17, Unboosted Mead Production: none → 13,400",
+        "Level 18, Unboosted Mead Production: none → 13,600",
+        "Level 19, Unboosted Mead Production: none → 13,800",
+        "Level 20, Unboosted Mead Production: none → 14,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:tea-leaf",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Tea leaf changed",
+      "name": "Tea leaf",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemunique840",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Has a gem slot: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "eventAutoScalingCamps:changed:internal-entries-event-auto-scaling-camps",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (event auto scaling camps) changed",
+      "name": "Internal entries (event auto scaling camps)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Unit Capacity: 1,400 → 1,500",
+        "Unit Capacity: 1,420 → 1,500",
+        "Unit Capacity: 1,440 → 1,500",
+        "Unit Capacity: 1,460 → 1,500",
+        "Attack Wave Amount: 2 → 3",
+        "Unit Capacity: 2,400 → 2,500",
+        "Attack Wave Amount Max: 1 → 0",
+        "Unit Capacity: 2,420 → 2,500",
+        "Unit Capacity: 2,440 → 2,500",
+        "Unit Capacity: 2,460 → 2,500",
+        "Attack Wave Amount: 3 → 4",
+        "Unit Capacity: 3,000 → 4,000",
+        "Attack Wave Amount: 4 → 3",
+        "Unit Capacity: 3,200 → 4,000",
+        "Unit Capacity: 3,600 → 4,000",
+        "Attack Wave Amount: 4 → 5",
+        "Attack Wave Amount: 4 → 6",
+        "Unit Capacity: 3,000 → 5,000",
+        "Attack Wave Amount: 5 → 4",
+        "Attack Wave Amount Min: -1 → 0"
+      ],
+      "hiddenLines": 6
+    },
+    {
+      "id": "feasts:changed:feasts",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Feasts changed",
+      "name": "Feasts",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Maximum level: none → 69"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "researches:changed:researches",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Researches changed",
+      "name": "Researches",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Research Duration: 702,000 → 21,600",
+        "Level 1, Wood: 66,480 → none",
+        "Level 1, Global Server Cost Wood: 1,000 → none",
+        "Level 1, Stone: 72,850 → none",
+        "Level 1, Global Server Cost Stone: 1,000 → none",
+        "Level 1, Min Research Tower Level: 4 → 2",
+        "Level 1, Required Buildings: 94 / 258 → 203 / 204 / 94 / 258",
+        "Level 1, added Disable Units: …",
+        "Level 1, removed Disable Units: 604",
+        "Level 1, Coal: none → 5,000",
+        "Level 1, Required Level: none → 30",
+        "Level 1, Research Duration: 877,500 → 21,600",
+        "Level 1, Stone: 80,740 → none",
+        "Level 1, removed Disable Units: 605",
+        "Level 1, removed Disable Units: 610",
+        "Level 1, Required Level: none → 35",
+        "Level 1, removed Disable Units: 609"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:protector-of-the-north",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Protector of the north changed",
+      "name": "Protector of the north",
+      "weight": 20,
+      "isMinor": true,
+      "art": "barracksunitmeadmace",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 0, Recruitment time: 22 min 59 s → 19 min 18 s",
+        "Level 1, Recruitment time: 24 min 4 s → 20 min 23 s",
+        "Level 2, Recruitment time: 25 min 5 s → 21 min 30 s",
+        "Level 3, Recruitment time: 26 min 9 s → 22 min 39 s",
+        "Level 4, Recruitment time: 27 min 10 s → 23 min 49 s",
+        "Level 5, Recruitment time: 28 min 15 s → 25 min",
+        "Level 6, Recruitment time: 29 min 16 s → 26 min 13 s",
+        "Level 7, Recruitment time: 30 min 20 s → 27 min 28 s",
+        "Level 8, Recruitment time: 31 min 21 s → 28 min 44 s",
+        "Level 9, Recruitment time: 32 min 26 s → 30 min 2 s",
+        "Level 10, Recruitment time: 33 min 26 s → 31 min 22 s"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:relic-axeman",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic axeman changed",
+      "name": "Relic axeman",
+      "weight": 20,
+      "isMinor": true,
+      "art": "barracksunitrelicaxe",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 0, Recruitment time: 14 min 30 s → 15 min 22 s",
+        "Level 0, Healing Time: 2,355 → 1,055",
+        "Level 0, Melee Attack: 169 → 166"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:shield-maiden",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shield-maiden changed",
+      "name": "Shield-maiden",
+      "weight": 20,
+      "isMinor": true,
+      "art": "barracksunitmeadshieldmaiden",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 0, Recruitment time: 23 min 34 s → 19 min 44 s",
+        "Level 1, Recruitment time: 24 min 34 s → 20 min 50 s",
+        "Level 2, Recruitment time: 25 min 39 s → 21 min 57 s",
+        "Level 3, Recruitment time: 26 min 40 s → 23 min 6 s",
+        "Level 4, Recruitment time: 27 min 44 s → 24 min 16 s",
+        "Level 5, Recruitment time: 28 min 45 s → 25 min 28 s",
+        "Level 6, Recruitment time: 29 min 50 s → 26 min 41 s",
+        "Level 7, Recruitment time: 30 min 51 s → 27 min 56 s",
+        "Level 8, Recruitment time: 31 min 55 s → 29 min 13 s",
+        "Level 9, Recruitment time: 32 min 56 s → 30 min 31 s",
+        "Level 10, Recruitment time: 34 min 1 s → 31 min 52 s"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:valkyrie-ranger",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Valkyrie ranger changed",
+      "name": "Valkyrie ranger",
+      "weight": 20,
+      "isMinor": true,
+      "art": "barracksunitmeadranger",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 0, Recruitment time: 21 min 59 s → 18 min 25 s",
+        "Level 1, Recruitment time: 22 min 59 s → 19 min 30 s",
+        "Level 2, Recruitment time: 24 min 4 s → 20 min 37 s",
+        "Level 3, Recruitment time: 25 min 5 s → 21 min 44 s",
+        "Level 4, Recruitment time: 26 min 9 s → 22 min 54 s",
+        "Level 5, Recruitment time: 27 min 10 s → 24 min 4 s",
+        "Level 6, Recruitment time: 28 min 15 s → 25 min 17 s",
+        "Level 7, Recruitment time: 29 min 16 s → 26 min 31 s",
+        "Level 8, Recruitment time: 30 min 20 s → 27 min 47 s",
+        "Level 9, Recruitment time: 31 min 21 s → 29 min 4 s",
+        "Level 10, Recruitment time: 32 min 26 s → 30 min 24 s"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:valkyrie-sniper",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Valkyrie sniper changed",
+      "name": "Valkyrie sniper",
+      "weight": 20,
+      "isMinor": true,
+      "art": "barracksunitmeadbow",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 0, Recruitment time: 20 min 54 s → 18 min 25 s",
+        "Level 1, Recruitment time: 21 min 59 s → 19 min 30 s",
+        "Level 2, Recruitment time: 22 min 59 s → 20 min 37 s",
+        "Level 3, Recruitment time: 24 min 4 s → 21 min 44 s",
+        "Level 4, Recruitment time: 25 min 5 s → 22 min 54 s",
+        "Level 5, Recruitment time: 26 min 9 s → 24 min 4 s",
+        "Level 6, Recruitment time: 27 min 10 s → 25 min 17 s",
+        "Level 7, Recruitment time: 28 min 15 s → 26 min 31 s",
+        "Level 8, Recruitment time: 29 min 16 s → 27 min 47 s",
+        "Level 9, Recruitment time: 30 min 20 s → 29 min 4 s",
+        "Level 10, Recruitment time: 31 min 21 s → 30 min 24 s"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "bakerybuildingtransylvanianbakery"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

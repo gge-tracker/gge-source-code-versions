@@ -1,0 +1,192 @@
+{
+  "version": "739.03",
+  "previousVersion": "737.02",
+  "seenAt": "2025-05-08T11:13:07.000Z",
+  "builtAt": "2025-05-07",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 4,
+    "changed": 117,
+    "removed": 168
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "4 new currencies",
+    "points": [
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "4 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyadvisorfreetoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Advisor Contract",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A special contract that lets you hire and activate any advisor. Use it to harness their expertise and launch multiple consecutive attacks.",
+            "note": null,
+            "art": "collectablecurrencyadvisorfreetoken"
+          },
+          {
+            "name": "Pathfinder's Seal",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A token of Temujin Mergen’s command, granting access to his strategic mastery. Use it to activate the Nomad Advisor and unleash relentless consecutive attacks on Nomad Camps.",
+            "note": null,
+            "art": "collectablecurrencynomadadvisortoken"
+          },
+          {
+            "name": "Daichi's Seal",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A token of Senzan-sama Daichi command, granting access to his strategic mastery. Use it to activate the Samurai Advisor and unleash relentless consecutive attacks on Samurai Camps.",
+            "note": null,
+            "art": "collectablecurrencysamuraiadvisortoken"
+          },
+          {
+            "name": "Baron Advisor Token",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Enlist the Silver Marshal for a 7-day campaign. While active, the Advisor auto-attacks Robber Baron towers across all kingdoms.",
+            "note": null,
+            "art": "collectablecurrencybaronadvisortoken"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Advisor Contract",
+        "Pathfinder's Seal",
+        "Daichi's Seal",
+        "Baron Advisor Token"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "9 other rewards changed",
+      "name": "9 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "bossdungeons:changed:internal-entries-bossdungeons",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (bossdungeons) changed",
+      "name": "Internal entries (bossdungeons)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 21, Cooldown Delay: 28,800 → 86,400",
+        "Level 45, Cooldown Delay: 28,800 → 86,400",
+        "Level 55, Cooldown Delay: 28,800 → 86,400"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:june-long-term-point-event-shop-2025",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "June Long-Term Point Event Shop - 2025 changed",
+      "name": "June Long-Term Point Event Shop - 2025",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Legend Level: none → 949"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:march-long-term-point-event-shop-2025",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "March Long-Term Point Event Shop - 2025 changed",
+      "name": "March Long-Term Point Event Shop - 2025",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Legend Level: none → 949"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:may-long-term-point-event-shop-2025",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "May Long-Term Point Event Shop - 2025 changed",
+      "name": "May Long-Term Point Event Shop - 2025",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Legend Level: none → 949"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeTopXSizes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "168 internal entries (leaguetype top x sizes) removed",
+      "name": "168 internal entries (leaguetype top x sizes) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "collectablecurrencyadvisorfreetoken"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

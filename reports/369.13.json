@@ -1,0 +1,1279 @@
+{
+  "version": "369.13",
+  "previousVersion": "366.03",
+  "seenAt": "2019-10-21T12:36:57.000Z",
+  "builtAt": "2019-10-18",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 560,
+    "changed": 1489,
+    "removed": 26
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Beyond the Horizon",
+    "points": [
+      {
+        "title": "Beyond the Horizon",
+        "text": "",
+        "factIds": [
+          "event:new:113"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Cultist brawler",
+        "text": "",
+        "factIds": [
+          "unit:new:cultist-brawler"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Cultist hunter",
+        "text": "",
+        "factIds": [
+          "unit:new:cultist-hunter"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decoration",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:113",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Beyond the Horizon",
+      "name": "Beyond the Horizon",
+      "weight": 100,
+      "isMinor": false,
+      "art": "btnalliancebattlegroundeventhub",
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "6"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:cultist-brawler",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Cultist brawler",
+      "name": "Cultist brawler",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitmayamelee",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in defense. Ideal against melee attackers.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "13",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "151",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "31",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "16",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "50"
+          },
+          {
+            "label": "Might",
+            "value": "6"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:cultist-hunter",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Cultist hunter",
+      "name": "Cultist hunter",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitmayaeliterange",
+      "view": {
+        "type": "unit",
+        "text": "Powerful in defense. Ideal against ranged attackers.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "85",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "85",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "162",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "28",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "50"
+          },
+          {
+            "label": "Might",
+            "value": "8"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:cultist-slingshot",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Cultist slingshot",
+      "name": "Cultist slingshot",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitmayarange",
+      "view": {
+        "type": "unit",
+        "text": "Powerful in defense. Ideal against ranged attackers.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "14",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "32",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "140",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "15",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "50"
+          },
+          {
+            "label": "Might",
+            "value": "5"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:cultist-warrior",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Cultist warrior",
+      "name": "Cultist warrior",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitmayaelitemelee",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against ranged defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "80",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "170",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "80",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "30",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "50"
+          },
+          {
+            "label": "Might",
+            "value": "9"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:wilderness-brawler",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Wilderness brawler",
+      "name": "Wilderness brawler",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitrenegademayamelee",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in defense. Ideal against melee attackers.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "13",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "151",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "31",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "16",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "50"
+          },
+          {
+            "label": "Might",
+            "value": "6"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:wilderness-hunter",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Wilderness hunter",
+      "name": "Wilderness hunter",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitrenegademayaeliterange",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in defense. Ideal against ranged attackers.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "85",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "85",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "162",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "28",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "50"
+          },
+          {
+            "label": "Might",
+            "value": "8"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:wilderness-slingshot",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Wilderness slingshot",
+      "name": "Wilderness slingshot",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitrenegademayarange",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in defense. Ideal against ranged attackers.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "14",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "32",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "140",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "15",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "50"
+          },
+          {
+            "label": "Might",
+            "value": "5"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:wilderness-warrior",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Wilderness warrior",
+      "name": "Wilderness warrior",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitrenegademayaelitemelee",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against ranged defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "80",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "170",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "80",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "30",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "50"
+          },
+          {
+            "label": "Might",
+            "value": "9"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "constructionitembakerystorage",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Food storage build item",
+            "lead": "+60,000 food storage capacity",
+            "effects": [
+              "+60,000 food storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 10"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 10,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 1 to 10",
+            "art": "constructionitembakerystorage"
+          },
+          {
+            "name": "Food production build item",
+            "lead": "+3,000 food production per hour",
+            "effects": [
+              "+3,000 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 20"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 20,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 1 to 20",
+            "art": "constructionitemunboostedfoodproduction"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Food storage build item (levels 1 to 10)",
+        "Food production build item (levels 1 to 20)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "3 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyinfluence",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Influence",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Influence can be gained by controlling certain areas or by successfully attacking enemies.",
+            "note": null,
+            "art": "collectablecurrencyinfluence"
+          },
+          {
+            "name": "Alliance influence",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Alliances are ranked by alliance influence. The influence of all alliance members is stored in the capital.",
+            "note": null,
+            "art": "collectablecurrencyallianceinfluence"
+          },
+          {
+            "name": "Influence booster",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Increases the amount of influence you gain from successfully attacking enemy castle lords. Unused boosters will be lost at the end of the event.",
+            "note": null,
+            "art": "collectablecurrencyinfluencebooster"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Influence",
+        "Alliance influence",
+        "Influence booster"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New decoration: Rocky horror",
+      "name": "New decoration",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildinghalloweentree",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rocky horror",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "900"
+              },
+              {
+                "label": "Fusion level",
+                "value": "60"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinghalloweentree"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:altar",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Altar (levels 1 to 3)",
+      "name": "Altar",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Altar",
+            "note": "Levels 1 to 3",
+            "art": null,
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "10"
+              },
+              {
+                "label": "Size",
+                "value": "4 × 4"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:palace",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Palace",
+      "name": "Palace",
+      "weight": 60,
+      "isMinor": false,
+      "art": "mayapalacebuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Palace",
+            "note": null,
+            "art": "mayapalacebuildinglevel1",
+            "lead": "+200 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "200"
+              },
+              {
+                "label": "Might",
+                "value": "500"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 32"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-bakery",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic bakery (levels 1 to 5)",
+      "name": "Relic bakery",
+      "weight": 60,
+      "isMinor": false,
+      "art": "bgbakerybuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic bakery",
+            "note": "Levels 1 to 5",
+            "art": "bgbakerybuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "4,500"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-storehouse",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic storehouse (levels 1 to 5)",
+      "name": "Relic storehouse",
+      "weight": 60,
+      "isMinor": false,
+      "art": "bgstorehousebuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic storehouse",
+            "note": "Levels 1 to 5",
+            "art": "bgstorehousebuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "5,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:storehouse",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Storehouse (level 8)",
+      "name": "Storehouse",
+      "weight": 60,
+      "isMinor": false,
+      "art": "storehousebuildinglevel7",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Storehouse",
+            "note": "Level 8",
+            "art": "storehousebuildinglevel7",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "49"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:temple",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Temple",
+      "name": "Temple",
+      "weight": 60,
+      "isMinor": false,
+      "art": "mayaemporiumbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Temple",
+            "note": null,
+            "art": "mayaemporiumbuildinglevel1",
+            "lead": "+200 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "200"
+              },
+              {
+                "label": "Might",
+                "value": "108"
+              },
+              {
+                "label": "Size",
+                "value": "20 × 22"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "New effect: BG Collector Boost",
+      "name": "New effect",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Wilderness Insignia",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialmayainsignia",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Wilderness Insignia",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialmayainsignia"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (5 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:flaming-arrows",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Flaming arrows",
+      "name": "Flaming arrows",
+      "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitmayaarrow",
+      "view": {
+        "type": "unit",
+        "text": "Increases the defense of ranged soldiers",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged defense bonus",
+            "value": "100%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "20"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:hurling-rocks",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Hurling rocks",
+      "name": "Hurling rocks",
+      "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitmayarocks",
+      "view": {
+        "type": "unit",
+        "text": "Increases castle wall protection",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Wall protection",
+            "value": "100%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "20"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:insulating-mat",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Insulating mat",
+      "name": "Insulating mat",
+      "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitmayamat",
+      "view": {
+        "type": "unit",
+        "text": "Significantly increases castle gate protection",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Gate protection",
+            "value": "100%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "20"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:sharpened-stakes",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Sharpened stakes",
+      "name": "Sharpened stakes",
+      "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitmayastakes",
+      "view": {
+        "type": "unit",
+        "text": "Increases moat protection",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Moat protection",
+            "value": "100%",
+            "art": "effectgroupiconmoatgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "20"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:emporium",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Emporium changed",
+      "name": "Emporium",
+      "weight": 20,
+      "isMinor": true,
+      "art": "emporiumbuildinglevel5",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Not Battle Ground: no → yes",
+        "Level 2, Is Not Battle Ground: no → yes",
+        "Level 3, Is Not Battle Ground: no → yes",
+        "Level 4, Is Not Battle Ground: no → yes",
+        "Level 5, Is Not Battle Ground: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:merchants-storehouse",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Merchants' storehouse changed",
+      "name": "Merchants' storehouse",
+      "weight": 20,
+      "isMinor": true,
+      "art": "metropolstoragebuildinglevel3",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Not Battle Ground: no → yes",
+        "Level 2, Is Not Battle Ground: no → yes",
+        "Level 3, Is Not Battle Ground: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:palace",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Palace changed",
+      "name": "Palace",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Not Battle Ground: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:royal-storehouse",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Royal storehouse changed",
+      "name": "Royal storehouse",
+      "weight": 20,
+      "isMinor": true,
+      "art": "kingsstoragebuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Not Battle Ground: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "collectorEventRewards:changed:internal-entries-collector-event-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (collector event rewards) changed",
+      "name": "Internal entries (collector event rewards)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Min Currency Amount: 7,500 → 10,000",
+        "Min Currency Amount: 60,000 → 80,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tempServerRankPoints:changed:internal-entries-temp-server-rank-points",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (temp server rank points) changed",
+      "name": "Internal entries (temp server rank points)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Min Rank: 124,000 → 50,000",
+        "Max Rank: 50,001 → 40,001",
+        "Rank Points: 80 → 90",
+        "Min Rank: 50,000 → 40,000",
+        "Max Rank: 40,001 → 30,001",
+        "Rank Points: 90 → 100",
+        "Min Rank: 40,000 → 30,000",
+        "Max Rank: 30,001 → 25,001",
+        "Rank Points: 100 → 110",
+        "Min Rank: 30,000 → 25,000",
+        "Max Rank: 25,001 → 20,001",
+        "Rank Points: 110 → 120",
+        "Min Rank: 25,000 → 20,000",
+        "Max Rank: 20,001 → 17,501",
+        "Rank Points: 120 → 130",
+        "Min Rank: 20,000 → 17,500",
+        "Max Rank: 17,501 → 15,001",
+        "Rank Points: 130 → 140",
+        "Min Rank: 17,500 → 15,000",
+        "Max Rank: 15,001 → 12,501"
+      ],
+      "hiddenLines": 118
+    },
+    {
+      "id": "emptyAreas:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "12 internal entries (empty areas) removed",
+      "name": "12 internal entries (empty areas) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "12 event point reward lists removed",
+      "name": "12 event point reward lists removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Berimond Invasion point rewards, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "rewards:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 reward removed",
+      "name": "1 reward removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tempServerRankPoints:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 internal entry (temp server rank points) removed",
+      "name": "1 internal entry (temp server rank points) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "btnalliancebattlegroundeventhub"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

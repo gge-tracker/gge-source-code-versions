@@ -1,0 +1,62 @@
+{
+  "version": "363.06",
+  "previousVersion": "363.04",
+  "seenAt": "2019-09-18T15:37:28.000Z",
+  "builtAt": "2019-09-18",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1,
+    "changed": 0,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Apprentice Token Vendor",
+    "points": [
+      {
+        "title": "Apprentice Token Vendor",
+        "text": "",
+        "factIds": [
+          "event:new:116"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:116",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Apprentice Token Vendor",
+      "name": "Apprentice Token Vendor",
+      "weight": 100,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "60"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

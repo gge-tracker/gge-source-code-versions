@@ -1,0 +1,122 @@
+{
+  "version": "747.05",
+  "previousVersion": "747.03",
+  "seenAt": "2025-08-11T13:10:04.000Z",
+  "builtAt": "2025-08-11",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 5,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Exalted Red Anniversary Balloon changed",
+    "points": [
+      {
+        "title": "Exalted Red Anniversary Balloon",
+        "text": "",
+        "factIds": [
+          "buildings:changed:exalted-red-anniversary-balloon"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Exalted Red Anniversary Cake",
+        "text": "",
+        "factIds": [
+          "buildings:changed:exalted-red-anniversary-cake"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "buildings:changed:exalted-red-anniversary-balloon",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Red Anniversary Balloon changed",
+      "name": "Exalted Red Anniversary Balloon",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedredanniversaryballoon",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+35%",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+35%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +35% to troop capacity on wall defense",
+        "Level 1, removed +35% to troop capacity on wall defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-red-anniversary-cake",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Red Anniversary Cake changed",
+      "name": "Exalted Red Anniversary Cake",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedredanniversarycake",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+75%",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+75%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +75% to troop capacity on wall defense",
+        "Level 1, removed +75% to troop capacity on wall defense"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingexaltedredanniversaryballoon"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

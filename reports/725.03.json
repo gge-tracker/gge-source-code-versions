@@ -1,0 +1,696 @@
+{
+  "version": "725.03",
+  "previousVersion": "725.02",
+  "seenAt": "2025-01-21T12:53:10.000Z",
+  "builtAt": "2025-01-21",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 16,
+    "changed": 0,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New troop: Deathly shadow",
+    "points": [
+      {
+        "title": "Deathly shadow",
+        "text": "",
+        "factIds": [
+          "unit:new:deathly-shadow"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Demon shadow",
+        "text": "",
+        "factIds": [
+          "unit:new:demon-shadow"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "unit:new:deathly-shadow",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Deathly shadow",
+      "name": "Deathly shadow",
+      "weight": 85,
+      "isMinor": false,
+      "art": "shadowunitunitshadowrankrewardrange",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against melee defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "143",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "18",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "26",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "39",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "26"
+          },
+          {
+            "label": "Might",
+            "value": "6"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:demon-shadow",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Demon shadow",
+      "name": "Demon shadow",
+      "weight": 85,
+      "isMinor": false,
+      "art": "shadowunitunitshadowrankrewardmelee",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against ranged defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "159",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "21",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "8",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "40",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "25"
+          },
+          {
+            "label": "Might",
+            "value": "7"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shadow-crossbowman",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Shadow crossbowman",
+      "name": "Shadow crossbowman",
+      "weight": 85,
+      "isMinor": false,
+      "art": "shadowunitunitshadowcrossbowman",
+      "view": {
+        "type": "unit",
+        "text": "Ranged attacker. Ideal against melee defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "39",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "20",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "7",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "22",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "23"
+          },
+          {
+            "label": "Might",
+            "value": "1"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shadow-felon",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Shadow felon",
+      "name": "Shadow felon",
+      "weight": 85,
+      "isMinor": false,
+      "art": "shadowunitunitshadowheavycrossbowman",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against melee defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "92",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "15",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "24",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "32",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "20"
+          },
+          {
+            "label": "Might",
+            "value": "3"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shadow-maceman",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Shadow maceman",
+      "name": "Shadow maceman",
+      "weight": 85,
+      "isMinor": false,
+      "art": "shadowunitunitshadowmace",
+      "view": {
+        "type": "unit",
+        "text": "Melee attacker. Ideal against ranged defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "38",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "4",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "23",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "32",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "22"
+          },
+          {
+            "label": "Might",
+            "value": "1"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shadow-rogue",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Shadow rogue",
+      "name": "Shadow rogue",
+      "weight": 85,
+      "isMinor": false,
+      "art": "shadowunitunitshadowtwohandedsword",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against ranged defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "109",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "19",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "5",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "28",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "18"
+          },
+          {
+            "label": "Might",
+            "value": "4"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shadow-scoundrel",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Shadow scoundrel",
+      "name": "Shadow scoundrel",
+      "weight": 85,
+      "isMinor": false,
+      "art": "shadowunitunitshadowelitemace",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against ranged defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "118",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "20",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "6",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "32",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "22"
+          },
+          {
+            "label": "Might",
+            "value": "4"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shadow-wretch",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Shadow wretch",
+      "name": "Shadow wretch",
+      "weight": 85,
+      "isMinor": false,
+      "art": "shadowunitunitshadowelitecrossbowman",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against melee defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "98",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "16",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "26",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "22",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "23"
+          },
+          {
+            "label": "Might",
+            "value": "3"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shadow-assault-bridge",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Shadow assault bridge",
+      "name": "Shadow assault bridge",
+      "weight": 60,
+      "isMinor": false,
+      "art": "shadowtoolunitshadowpremiumbundles",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces moat protection of defenders. Can only be used with shadow mercenaries.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against moats",
+            "value": "10%",
+            "art": "effectgroupiconmoatgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "22"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shadow-battering-ram",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Shadow battering ram",
+      "name": "Shadow battering ram",
+      "weight": 60,
+      "isMinor": false,
+      "art": "shadowtoolunitshadowpremiumram",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces the castle gate protection of defenders. Can only be used with shadow mercenaries.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "15%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "22"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shadow-bundles",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Shadow bundles",
+      "name": "Shadow bundles",
+      "weight": 60,
+      "isMinor": false,
+      "art": "shadowtoolunitshadowbundles",
+      "view": {
+        "type": "unit",
+        "text": "Reduces the moat protection of defenders. Can only be used with shadow mercenaries.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against moats",
+            "value": "5%",
+            "art": "effectgroupiconmoatgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "15"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shadow-ladder",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Shadow ladder",
+      "name": "Shadow ladder",
+      "weight": 60,
+      "isMinor": false,
+      "art": "shadowtoolunitshadowladder",
+      "view": {
+        "type": "unit",
+        "text": "Reduces the castle wall protection of defenders. Can only be used with shadow mercenaries.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "10%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "15"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shadow-mantlet",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Shadow mantlet",
+      "name": "Shadow mantlet",
+      "weight": 60,
+      "isMinor": false,
+      "art": "shadowtoolunitshadowpremiumshields",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces the strength of ranged defenders. Can only be used with shadow mercenaries.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against ranged defenders",
+            "value": "10%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "22"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shadow-ram",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Shadow ram",
+      "name": "Shadow ram",
+      "weight": 60,
+      "isMinor": false,
+      "art": "shadowtoolunitshadowram",
+      "view": {
+        "type": "unit",
+        "text": "Reduces the castle gate protection of defenders. Can only be used with shadow mercenaries.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "10%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "15"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shadow-shields",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Shadow shields",
+      "name": "Shadow shields",
+      "weight": 60,
+      "isMinor": false,
+      "art": "shadowtoolunitshadowshields",
+      "view": {
+        "type": "unit",
+        "text": "Reduces the strength of ranged defenders. Can only be used with shadow mercenaries.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against ranged defenders",
+            "value": "5%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "15"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shadow-siege-tower",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Shadow siege tower",
+      "name": "Shadow siege tower",
+      "weight": 60,
+      "isMinor": false,
+      "art": "shadowtoolunitshadowsiegetower",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces the castle wall protection of defenders. Can only be used with shadow mercenaries.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "15%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "22"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "shadowunitunitshadowrankrewardrange"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,45 @@
+{
+  "version": "388.06",
+  "previousVersion": "388.05",
+  "seenAt": "2020-02-21T11:50:48.000Z",
+  "builtAt": "2020-01-28",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 1,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 1 small technical change",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "buildings:changed:treasure-chest",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Treasure chest changed",
+      "name": "Treasure chest",
+      "weight": 20,
+      "isMinor": true,
+      "art": "treasurechestbuildinglevel1",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Expansion Reward Position: 1 added, 1 removed"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

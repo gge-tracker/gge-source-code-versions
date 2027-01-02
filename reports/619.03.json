@@ -1,0 +1,46 @@
+{
+  "version": "619.03",
+  "previousVersion": "619.02",
+  "seenAt": "2023-06-14T08:35:11.000Z",
+  "builtAt": "2023-06-13",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 2,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 1 small technical change",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "currencyCaps:changed:internal-entries-currency-caps",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (currency caps) changed",
+      "name": "Internal entries (currency caps)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Soft Cap: 10,000 → 99,999",
+        "Hard Cap: 100,000 → 125,000"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

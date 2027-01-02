@@ -1,0 +1,45 @@
+{
+  "version": "488.06",
+  "previousVersion": "488.05",
+  "seenAt": "2021-07-01T11:40:36.000Z",
+  "builtAt": "2021-07-01",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 1476,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 1 small technical change",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "shoppingCarts:changed:internal-entries-shopping-carts",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (shopping carts) changed",
+      "name": "Internal entries (shopping carts)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Maximum level: 870 → 1,020"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

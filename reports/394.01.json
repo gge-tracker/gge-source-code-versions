@@ -1,0 +1,215 @@
+{
+  "version": "394.01",
+  "previousVersion": "391.06",
+  "seenAt": "2020-03-23T08:21:02.000Z",
+  "builtAt": "2020-03-18",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 17,
+    "changed": 89,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "2 new build items",
+    "points": [
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "keepbuildingelvenkeep",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Old tree keep",
+            "lead": "+100 public order",
+            "effects": [
+              "+100 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "This tree offers a strong foundation for the keep to stand for centuries to come.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingelvenkeep",
+            "note": "Unique",
+            "art": "constructionitemelvenkeep"
+          },
+          {
+            "name": "Old tree farmhouse",
+            "lead": "+100 public order",
+            "effects": [
+              "+100 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The flavour of the food produced in this farmhouse is enriched by ancient spirits inside the tree.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingelvenfarm",
+            "note": "Unique",
+            "art": "constructionitemelvenfarm"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Old tree keep (Unique)",
+        "Old tree farmhouse (Unique)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Bell of Spring",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialspringbell",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Bell of Spring",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialspringbell"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (1 offer)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chargesPVPEffects:changed:internal-entries-charges-pvp-effects",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (charges pvp effects) changed",
+      "name": "Internal entries (charges pvp effects)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Effect Increase: 10 → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tempServerSettings:changed:internal-entries-temp-server-settings",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (temp server settings) changed",
+      "name": "Internal entries (temp server settings)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Start Currency Amount: 10,000 → 30,000",
+        "Tonic: 4 → 0",
+        "Minimum Currency Amount To Score: none → 20,000"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "keepbuildingelvenkeep"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,3853 @@
+{
+  "version": "758.03",
+  "previousVersion": "757.02",
+  "seenAt": "2025-12-08T14:08:08.000Z",
+  "builtAt": "2025-12-05",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1066,
+    "changed": 72,
+    "removed": 7
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Rift Raid",
+    "points": [
+      {
+        "title": "Rift Raid",
+        "text": "",
+        "factIds": [
+          "event:new:133"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Corrupted Subject",
+        "text": "",
+        "factIds": [
+          "unit:new:corrupted-subject"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Decayed Axe Bearer",
+        "text": "",
+        "factIds": [
+          "unit:new:decayed-axe-bearer"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Equipment of the Radiant Soldier",
+        "text": "",
+        "factIds": [
+          "set:new:1084"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Equipment of the Radiant Knight",
+        "text": "",
+        "factIds": [
+          "set:new:1085"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:133",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Rift Raid",
+      "name": "Rift Raid",
+      "weight": 100,
+      "isMinor": false,
+      "art": "collectablecurrencyashiratoken",
+      "view": {
+        "type": "event",
+        "text": "In the Rift Raid event, your Alliance works together to defeat a powerful Boss. Each Boss features unique effects that change how you fight. Boss Effects Each Boss has several Health Stages, represented by segments on its Health Bar. At each Health Stage, the Boss gains or changes special effects that alter combat behavior. You can review these effects in the Boss Effects section on the left side of the UI. Boss Health and Reserves The Boss’s total Health depends on its Reserve - a pool of troops used to defend the Courtyard. Each time your Alliance successfully defeats Courtyard troops, they are resupplied from the Reserve.",
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "70"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:corrupted-subject",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Corrupted Subject",
+      "name": "Corrupted Subject",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitzombiedefender",
+      "view": {
+        "type": "unit",
+        "text": "Frail defensive unit created from fallen troops",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "30",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "100",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "80",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:decayed-axe-bearer",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Decayed Axe Bearer",
+      "name": "Decayed Axe Bearer",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitzombieguardian",
+      "view": {
+        "type": "unit",
+        "text": "Sturdy melee defender. Excels at holding points and slowing down incoming attackers",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "81",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "300",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "30",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:decayed-bolt-slinger",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Decayed Bolt Slinger",
+      "name": "Decayed Bolt Slinger",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunitunitzombiemarksman",
+      "view": {
+        "type": "unit",
+        "text": "Ranged defensive unit. Harasses enemies from a distance while guarding its positions",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "92",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "28",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "290",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "9 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "bakerybuildingxmasbakery",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Wintertide Bakery",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "In the bakery, preparations for the holidays are in full swing. A scent of gingerbread and cinnamon lures hungry soldiers in from all over the castle.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingxmasbakery",
+            "note": "Legendary",
+            "art": "constructionitemxmasbakery"
+          },
+          {
+            "name": "Wintertide defense workshop",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The need for a strong defense never hibernates, as not even the cold winter will cool the ambitions of your enemies.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingxmasdefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitemxmasdefensiveworkshop"
+          },
+          {
+            "name": "Wintertide siege workshop",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "It's often said that the best ways to keep your hands warm during the a winter is to keep them busy building siege tools!",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingxmasworkshop",
+            "note": "Legendary",
+            "art": "constructionitemxmasworkshop"
+          },
+          {
+            "name": "Christmas Dwelling",
+            "lead": "+35% recruitment speed",
+            "effects": [
+              "+35% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The warmth of crackling fires mingles with hushed laughter as guards share stories and ready festive decorations.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "pdwellingbuildingchristmasdwelling",
+            "note": "Legendary",
+            "art": "constructionitemchristmasdwelling"
+          },
+          {
+            "name": "Christmas Greenhouse",
+            "lead": "+5,000 honey production per hour",
+            "effects": [
+              "+5,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Inside, soldiers bustle amid the rustle of fir branches and the clink of tools, preparing gifts and gathering trees.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicfarmgreenbuildingchristmasgreenhouse",
+            "note": "Legendary",
+            "art": "constructionitemchristmasgreenhouse"
+          },
+          {
+            "name": "Christmas Relic Woodcutter",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Woodcutters shape timber into festive decorations and sturdy tools, their hands busy crafting wonders for the season.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicwoodcutterbuildingchristmaswoodcutter",
+            "note": "Legendary",
+            "art": "constructionitemchristmaswoodcutter"
+          },
+          {
+            "name": "Winter Stronghold",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "When days get shorter, strong walls and hot drinks keep out the cold, raising the spirits of the soldiers.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "strongholdbuildingxmasstronghold",
+            "note": "Legendary",
+            "art": "constructionitemxmasstronghold"
+          },
+          {
+            "name": "Winter farm",
+            "lead": "+50% range unit strength when attacking",
+            "effects": [
+              "+50% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Produces food for your people during the brutal cold of winter.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "farmbuildingwinterfarm",
+            "note": "Legendary",
+            "art": "constructionitemwinterfarm"
+          },
+          {
+            "name": "Winter storehouse",
+            "lead": "+85% strength in courtyard when attacking",
+            "effects": [
+              "+85% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Keeps your hard earned resources protected against the merciless chill of winter.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingwinterstorehouse",
+            "note": "Legendary",
+            "art": "constructionitemwinterstorehouse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Wintertide Bakery (Legendary)",
+        "Wintertide defense workshop (Legendary)",
+        "Wintertide siege workshop (Legendary)",
+        "Christmas Dwelling (Legendary)",
+        "Christmas Greenhouse (Legendary)",
+        "Christmas Relic Woodcutter (Legendary)",
+        "Winter Stronghold (Legendary)",
+        "Winter farm (Legendary)",
+        "Winter storehouse (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1084",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Equipment of the Radiant Soldier",
+      "name": "Equipment of the Radiant Soldier",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1365",
+      "view": {
+        "type": "set",
+        "family": "Equipment of the Radiant Soldier",
+        "tier": null,
+        "pieces": [
+          {
+            "name": "Bronze Amethyst Armor",
+            "art": "itemunique1365",
+            "lead": "+200% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+200% ranged units attack strength in the Rift Raid Event",
+              "+50% army travel speed in the Rift Raid Event",
+              "+200% flank unit limit in the Rift Raid Event",
+              "+200% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Amethyst Halberd",
+            "art": "itemunique1366",
+            "lead": "+200% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+200% ranged units attack strength in the Rift Raid Event",
+              "+200% melee units attack strength in the Rift Raid Event",
+              "+200% flank attack combat strength in the Rift Raid Event",
+              "+50% army return travel speed in the RIft Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Amethyst Helmet",
+            "art": "itemunique1367",
+            "lead": "+200% front attack combat strength in the Rift Raid Event",
+            "effects": [
+              "+200% front attack combat strength in the Rift Raid Event",
+              "+50% army travel speed in the Rift Raid Event",
+              "+200% melee units attack strength in the Rift Raid Event",
+              "+60% flank attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Amethyst Book",
+            "art": "itemunique1368",
+            "lead": "+200% melee units attack strength in the Rift Raid Event",
+            "effects": [
+              "+200% melee units attack strength in the Rift Raid Event",
+              "+50% army travel speed in the Rift Raid Event",
+              "+200% unit limit on the front in the RIft Raid Event",
+              "+200% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Radiant Soldier",
+            "art": "itemunique1369",
+            "lead": "+2 additional wave(s) in the Rift Raid Event",
+            "effects": [
+              "+2 additional wave(s) in the Rift Raid Event",
+              "+400% castle wall reduction in the Rift Raid Event",
+              "+400% gate reduction in the Rift Raid Event",
+              "+60% courtyard attack combat strength in the Rift Raid Event",
+              "+100% flank unit limit in the Rift Raid Event",
+              "+50% army travel speed in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Bastion Amethyst",
+            "art": "itemgemunique450",
+            "lead": "-1% of zombie infection rate on wall area",
+            "effects": [
+              "-1% of zombie infection rate on wall area",
+              "+25% front attack combat strength in the Rift Raid Event",
+              "+25% flank attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Vanguard Amethyst",
+            "art": "itemgemunique451",
+            "lead": "-1% of zombie infection rate for melee units",
+            "effects": [
+              "-1% of zombie infection rate for melee units",
+              "+25% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Marksman Amethyst",
+            "art": "itemgemunique452",
+            "lead": "-1% of zombie infection rate for ranged units",
+            "effects": [
+              "-1% of zombie infection rate for ranged units",
+              "+25% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bronze Courtyard Amethyst",
+            "art": "itemgemunique453",
+            "lead": "-1% of zombie infection rate on courtyard area",
+            "effects": [
+              "-1% of zombie infection rate on courtyard area",
+              "+25% courtyard attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "-15% of zombie infection rate on wall area"
+          },
+          {
+            "pieces": 3,
+            "text": "+100% castle wall reduction in the Rift Raid Event"
+          },
+          {
+            "pieces": 4,
+            "text": "-15% of zombie infection rate for melee units"
+          },
+          {
+            "pieces": 5,
+            "text": "+100% gate reduction in the Rift Raid Event"
+          },
+          {
+            "pieces": 6,
+            "text": "-15% of zombie infection rate for ranged units"
+          },
+          {
+            "pieces": 7,
+            "text": "+100% castle wall reduction in the Rift Raid Event"
+          },
+          {
+            "pieces": 8,
+            "text": "-15% of zombie infection rate on courtyard area"
+          },
+          {
+            "pieces": 9,
+            "text": "+100% gate reduction in the Rift Raid Event"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: -15% of zombie infection rate on wall area",
+        "3 pieces: +100% castle wall reduction in the Rift Raid Event",
+        "4 pieces: -15% of zombie infection rate for melee units",
+        "5 pieces: +100% gate reduction in the Rift Raid Event",
+        "6 pieces: -15% of zombie infection rate for ranged units",
+        "7 pieces: +100% castle wall reduction in the Rift Raid Event",
+        "8 pieces: -15% of zombie infection rate on courtyard area",
+        "9 pieces: +100% gate reduction in the Rift Raid Event"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1085",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Equipment of the Radiant Knight",
+      "name": "Equipment of the Radiant Knight",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1370",
+      "view": {
+        "type": "set",
+        "family": "Equipment of the Radiant Knight",
+        "tier": null,
+        "pieces": [
+          {
+            "name": "Silver Amethyst Armor",
+            "art": "itemunique1370",
+            "lead": "+400% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+400% ranged units attack strength in the Rift Raid Event",
+              "+75% army travel speed in the Rift Raid Event",
+              "+400% flank unit limit in the Rift Raid Event",
+              "+400% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Amethyst Halberd",
+            "art": "itemunique1371",
+            "lead": "+400% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+400% ranged units attack strength in the Rift Raid Event",
+              "+400% melee units attack strength in the Rift Raid Event",
+              "+400% flank attack combat strength in the Rift Raid Event",
+              "+75% army return travel speed in the RIft Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Amethyst Helmet",
+            "art": "itemunique1372",
+            "lead": "+400% front attack combat strength in the Rift Raid Event",
+            "effects": [
+              "+400% front attack combat strength in the Rift Raid Event",
+              "+75% army travel speed in the Rift Raid Event",
+              "+400% melee units attack strength in the Rift Raid Event",
+              "+120% flank attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Amethyst Book",
+            "art": "itemunique1373",
+            "lead": "+400% melee units attack strength in the Rift Raid Event",
+            "effects": [
+              "+400% melee units attack strength in the Rift Raid Event",
+              "+75% army travel speed in the Rift Raid Event",
+              "+400% unit limit on the front in the RIft Raid Event",
+              "+400% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Radiant Knight",
+            "art": "itemunique1374",
+            "lead": "+3 additional wave(s) in the Rift Raid Event",
+            "effects": [
+              "+3 additional wave(s) in the Rift Raid Event",
+              "+500% castle wall reduction in the Rift Raid Event",
+              "+500% gate reduction in the Rift Raid Event",
+              "+120% courtyard attack combat strength in the Rift Raid Event",
+              "+200% flank unit limit in the Rift Raid Event",
+              "+75% army travel speed in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Bastion Amethyst",
+            "art": "itemgemunique454",
+            "lead": "-3% of zombie infection rate on wall area",
+            "effects": [
+              "-3% of zombie infection rate on wall area",
+              "+50% front attack combat strength in the Rift Raid Event",
+              "+50% flank attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Vanguard Amethyst",
+            "art": "itemgemunique455",
+            "lead": "-3% of zombie infection rate for melee units",
+            "effects": [
+              "-3% of zombie infection rate for melee units",
+              "+50% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Marksman Amethyst",
+            "art": "itemgemunique456",
+            "lead": "-3% of zombie infection rate for ranged units",
+            "effects": [
+              "-3% of zombie infection rate for ranged units",
+              "+50% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Silver Courtyard Amethyst",
+            "art": "itemgemunique457",
+            "lead": "-3% of zombie infection rate on courtyard area",
+            "effects": [
+              "-3% of zombie infection rate on courtyard area",
+              "+50% courtyard attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "-30% of zombie infection rate on wall area"
+          },
+          {
+            "pieces": 3,
+            "text": "+200% castle wall reduction in the Rift Raid Event"
+          },
+          {
+            "pieces": 4,
+            "text": "-30% of zombie infection rate for melee units"
+          },
+          {
+            "pieces": 5,
+            "text": "+200% gate reduction in the Rift Raid Event"
+          },
+          {
+            "pieces": 6,
+            "text": "-30% of zombie infection rate for ranged units"
+          },
+          {
+            "pieces": 7,
+            "text": "+200% castle wall reduction in the Rift Raid Event"
+          },
+          {
+            "pieces": 8,
+            "text": "-30% of zombie infection rate on courtyard area"
+          },
+          {
+            "pieces": 9,
+            "text": "+200% gate reduction in the Rift Raid Event"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: -30% of zombie infection rate on wall area",
+        "3 pieces: +200% castle wall reduction in the Rift Raid Event",
+        "4 pieces: -30% of zombie infection rate for melee units",
+        "5 pieces: +200% gate reduction in the Rift Raid Event",
+        "6 pieces: -30% of zombie infection rate for ranged units",
+        "7 pieces: +200% castle wall reduction in the Rift Raid Event",
+        "8 pieces: -30% of zombie infection rate on courtyard area",
+        "9 pieces: +200% gate reduction in the Rift Raid Event"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1086",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Equipment of the Radiant Warrior",
+      "name": "Equipment of the Radiant Warrior",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique1375",
+      "view": {
+        "type": "set",
+        "family": "Equipment of the Radiant Warrior",
+        "tier": null,
+        "pieces": [
+          {
+            "name": "Gold Radiant Armor",
+            "art": "itemunique1375",
+            "lead": "+510% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+510% ranged units attack strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+510% flank unit limit in the Rift Raid Event",
+              "+510% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Amethyst Halberd",
+            "art": "itemunique1376",
+            "lead": "+510% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+510% ranged units attack strength in the Rift Raid Event",
+              "+510% melee units attack strength in the Rift Raid Event",
+              "+510% flank attack combat strength in the Rift Raid Event",
+              "+100% army return travel speed in the RIft Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Amethyst Helmet",
+            "art": "itemunique1377",
+            "lead": "+510% front attack combat strength in the Rift Raid Event",
+            "effects": [
+              "+510% front attack combat strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+510% melee units attack strength in the Rift Raid Event",
+              "+155% flank attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Amethyst Book",
+            "art": "itemunique1378",
+            "lead": "+510% melee units attack strength in the Rift Raid Event",
+            "effects": [
+              "+510% melee units attack strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+510% unit limit on the front in the RIft Raid Event",
+              "+510% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Radiant Warrior",
+            "art": "itemunique1379",
+            "lead": "+4 additional wave(s) in the Rift Raid Event",
+            "effects": [
+              "+4 additional wave(s) in the Rift Raid Event",
+              "+510% castle wall reduction in the Rift Raid Event",
+              "+510% gate reduction in the Rift Raid Event",
+              "+155% courtyard attack combat strength in the Rift Raid Event",
+              "+255% flank unit limit in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Bastion Amethyst",
+            "art": "itemgemunique458",
+            "lead": "-5% of zombie infection rate on wall area",
+            "effects": [
+              "-5% of zombie infection rate on wall area",
+              "+75% front attack combat strength in the Rift Raid Event",
+              "+75% flank attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Vanguard Amethyst",
+            "art": "itemgemunique459",
+            "lead": "-5% of zombie infection rate for melee units",
+            "effects": [
+              "-5% of zombie infection rate for melee units",
+              "+75% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Marksman Amethyst",
+            "art": "itemgemunique460",
+            "lead": "-5% of zombie infection rate for ranged units",
+            "effects": [
+              "-5% of zombie infection rate for ranged units",
+              "+75% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gold Courtyard Amethyst",
+            "art": "itemgemunique461",
+            "lead": "-5% of zombie infection rate on courtyard area",
+            "effects": [
+              "-5% of zombie infection rate on courtyard area",
+              "+75% courtyard attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "-45% of zombie infection rate on wall area"
+          },
+          {
+            "pieces": 3,
+            "text": "+300% castle wall reduction in the Rift Raid Event"
+          },
+          {
+            "pieces": 4,
+            "text": "-45% of zombie infection rate for melee units"
+          },
+          {
+            "pieces": 5,
+            "text": "+300% gate reduction in the Rift Raid Event"
+          },
+          {
+            "pieces": 6,
+            "text": "-45% of zombie infection rate for ranged units"
+          },
+          {
+            "pieces": 7,
+            "text": "+300% castle wall reduction in the Rift Raid Event"
+          },
+          {
+            "pieces": 8,
+            "text": "-45% of zombie infection rate on courtyard area"
+          },
+          {
+            "pieces": 9,
+            "text": "+300% gate reduction in the Rift Raid Event"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: -45% of zombie infection rate on wall area",
+        "3 pieces: +300% castle wall reduction in the Rift Raid Event",
+        "4 pieces: -45% of zombie infection rate for melee units",
+        "5 pieces: +300% gate reduction in the Rift Raid Event",
+        "6 pieces: -45% of zombie infection rate for ranged units",
+        "7 pieces: +300% castle wall reduction in the Rift Raid Event",
+        "8 pieces: -45% of zombie infection rate on courtyard area",
+        "9 pieces: +300% gate reduction in the Rift Raid Event"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1087",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Rift Regalia of the Eastern Raiders",
+      "name": "Rift Regalia of the Eastern Raiders",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique804",
+      "view": {
+        "type": "set",
+        "family": "Rift Regalia of the Eastern Raiders",
+        "tier": null,
+        "pieces": [
+          {
+            "name": "Lamellar armor of the Eastern Raiders",
+            "art": "itemunique804",
+            "lead": "+600% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+600% ranged units attack strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+600% flank unit limit in the Rift Raid Event",
+              "+600% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Blade of the Eastern Raiders",
+            "art": "itemunique805",
+            "lead": "+600% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+600% ranged units attack strength in the Rift Raid Event",
+              "+600% melee units attack strength in the Rift Raid Event",
+              "+600% flank attack combat strength in the Rift Raid Event",
+              "+100% army return travel speed in the RIft Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Toortsog of the Eastern Raiders",
+            "art": "itemunique806",
+            "lead": "+600% front attack combat strength in the Rift Raid Event",
+            "effects": [
+              "+600% front attack combat strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+600% melee units attack strength in the Rift Raid Event",
+              "+180% flank attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Tablet of the Warlord",
+            "art": "itemunique807",
+            "lead": "+600% melee units attack strength in the Rift Raid Event",
+            "effects": [
+              "+600% melee units attack strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+600% unit limit on the front in the RIft Raid Event",
+              "+600% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "9 piece Rift Raid set Nomad",
+            "art": null,
+            "lead": "+4 additional wave(s) in the Rift Raid Event",
+            "effects": [
+              "+4 additional wave(s) in the Rift Raid Event",
+              "+600% castle wall reduction in the Rift Raid Event",
+              "+600% gate reduction in the Rift Raid Event",
+              "+180% courtyard attack combat strength in the Rift Raid Event",
+              "+300% flank unit limit in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Rift Khan stone",
+            "art": "itemgemunique333",
+            "lead": "-5% of zombie infection rate on wall area",
+            "effects": [
+              "-5% of zombie infection rate on wall area",
+              "+75% front attack combat strength in the Rift Raid Event",
+              "+75% flank attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Cross of the riftborne Khan",
+            "art": "itemgemunique334",
+            "lead": "-5% of zombie infection rate for melee units",
+            "effects": [
+              "-5% of zombie infection rate for melee units",
+              "+75% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Wrath of the steppe",
+            "art": "itemgemunique335",
+            "lead": "-5% of zombie infection rate for ranged units",
+            "effects": [
+              "-5% of zombie infection rate for ranged units",
+              "+75% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Seal of the Eastern Raiders",
+            "art": "itemgemunique336",
+            "lead": "-5% of zombie infection rate on courtyard area",
+            "effects": [
+              "-5% of zombie infection rate on courtyard area",
+              "+75% courtyard attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "-45% of zombie infection rate on wall area"
+          },
+          {
+            "pieces": 3,
+            "text": "-45% of zombie infection rate for melee units"
+          },
+          {
+            "pieces": 4,
+            "text": "-45% of zombie infection rate for ranged units"
+          },
+          {
+            "pieces": 5,
+            "text": "-45% of zombie infection rate on courtyard area"
+          },
+          {
+            "pieces": 6,
+            "text": "+300% gate reduction in the Rift Raid Event"
+          },
+          {
+            "pieces": 7,
+            "text": "-45% of zombie infection rate for ranged units"
+          },
+          {
+            "pieces": 8,
+            "text": "-45% of zombie infection rate on courtyard area"
+          },
+          {
+            "pieces": 9,
+            "text": "+300% gate reduction in the Rift Raid Event"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: -45% of zombie infection rate on wall area",
+        "3 pieces: -45% of zombie infection rate for melee units",
+        "4 pieces: -45% of zombie infection rate for ranged units",
+        "5 pieces: -45% of zombie infection rate on courtyard area",
+        "6 pieces: +300% gate reduction in the Rift Raid Event",
+        "7 pieces: -45% of zombie infection rate for ranged units",
+        "8 pieces: -45% of zombie infection rate on courtyard area",
+        "9 pieces: +300% gate reduction in the Rift Raid Event"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1088",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Rift Armor of Yoshiro",
+      "name": "Rift Armor of Yoshiro",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique431",
+      "view": {
+        "type": "set",
+        "family": "Rift Armor of Yoshiro",
+        "tier": null,
+        "pieces": [
+          {
+            "name": "Muramasa dou",
+            "art": "itemunique431",
+            "lead": "+600% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+600% ranged units attack strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+600% flank unit limit in the Rift Raid Event",
+              "+600% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Sai of Yoshiro",
+            "art": "itemunique432",
+            "lead": "+600% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+600% ranged units attack strength in the Rift Raid Event",
+              "+600% melee units attack strength in the Rift Raid Event",
+              "+600% flank attack combat strength in the Rift Raid Event",
+              "+100% army return travel speed in the RIft Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Ornamental Kabuto of the Muramasa",
+            "art": "itemunique433",
+            "lead": "+600% front attack combat strength in the Rift Raid Event",
+            "effects": [
+              "+600% front attack combat strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+600% melee units attack strength in the Rift Raid Event",
+              "+180% flank attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Face of Okami",
+            "art": "itemunique434",
+            "lead": "+600% melee units attack strength in the Rift Raid Event",
+            "effects": [
+              "+600% melee units attack strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+600% unit limit on the front in the RIft Raid Event",
+              "+600% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "9 piece Rift Raid set Samurai",
+            "art": null,
+            "lead": "+4 additional wave(s) in the Rift Raid Event",
+            "effects": [
+              "+4 additional wave(s) in the Rift Raid Event",
+              "+600% castle wall reduction in the Rift Raid Event",
+              "+600% gate reduction in the Rift Raid Event",
+              "+180% courtyard attack combat strength in the Rift Raid Event",
+              "+300% flank unit limit in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Rift crane egg",
+            "art": "itemgemunique333",
+            "lead": "-5% of zombie infection rate on wall area",
+            "effects": [
+              "-5% of zombie infection rate on wall area",
+              "+75% front attack combat strength in the Rift Raid Event",
+              "+75% flank attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Nest of the crane",
+            "art": "itemgemunique334",
+            "lead": "-5% of zombie infection rate for melee units",
+            "effects": [
+              "-5% of zombie infection rate for melee units",
+              "+75% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Rise of the fire bird",
+            "art": "itemgemunique335",
+            "lead": "-5% of zombie infection rate for ranged units",
+            "effects": [
+              "-5% of zombie infection rate for ranged units",
+              "+75% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Tomb of the fire bird",
+            "art": "itemgemunique336",
+            "lead": "-5% of zombie infection rate on courtyard area",
+            "effects": [
+              "-5% of zombie infection rate on courtyard area",
+              "+75% courtyard attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "-45% of zombie infection rate on wall area"
+          },
+          {
+            "pieces": 3,
+            "text": "-45% of zombie infection rate for melee units"
+          },
+          {
+            "pieces": 4,
+            "text": "-45% of zombie infection rate for ranged units"
+          },
+          {
+            "pieces": 5,
+            "text": "-45% of zombie infection rate on courtyard area"
+          },
+          {
+            "pieces": 6,
+            "text": "+300% gate reduction in the Rift Raid Event"
+          },
+          {
+            "pieces": 7,
+            "text": "-45% of zombie infection rate for ranged units"
+          },
+          {
+            "pieces": 8,
+            "text": "-45% of zombie infection rate on courtyard area"
+          },
+          {
+            "pieces": 9,
+            "text": "+300% gate reduction in the Rift Raid Event"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: -45% of zombie infection rate on wall area",
+        "3 pieces: -45% of zombie infection rate for melee units",
+        "4 pieces: -45% of zombie infection rate for ranged units",
+        "5 pieces: -45% of zombie infection rate on courtyard area",
+        "6 pieces: +300% gate reduction in the Rift Raid Event",
+        "7 pieces: -45% of zombie infection rate for ranged units",
+        "8 pieces: -45% of zombie infection rate on courtyard area",
+        "9 pieces: +300% gate reduction in the Rift Raid Event"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1089",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Rift Relics of the House of Gerbrandt",
+      "name": "Rift Relics of the House of Gerbrandt",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique436",
+      "view": {
+        "type": "set",
+        "family": "Rift Relics of the House of Gerbrandt",
+        "tier": null,
+        "pieces": [
+          {
+            "name": "Breastplate of the Golden Lion",
+            "art": "itemunique436",
+            "lead": "+600% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+600% ranged units attack strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+600% flank unit limit in the Rift Raid Event",
+              "+600% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Blade of Gerbrandt",
+            "art": "itemunique437",
+            "lead": "+600% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+600% ranged units attack strength in the Rift Raid Event",
+              "+600% melee units attack strength in the Rift Raid Event",
+              "+600% flank attack combat strength in the Rift Raid Event",
+              "+100% army return travel speed in the RIft Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Helmet of the Golden Lion",
+            "art": "itemunique438",
+            "lead": "+600% front attack combat strength in the Rift Raid Event",
+            "effects": [
+              "+600% front attack combat strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+600% melee units attack strength in the Rift Raid Event",
+              "+180% flank attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Crown of the wilderness",
+            "art": "itemunique439",
+            "lead": "+600% melee units attack strength in the Rift Raid Event",
+            "effects": [
+              "+600% melee units attack strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+600% unit limit on the front in the RIft Raid Event",
+              "+600% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "9 piece Rift Raid set Berimond",
+            "art": null,
+            "lead": "+4 additional wave(s) in the Rift Raid Event",
+            "effects": [
+              "+4 additional wave(s) in the Rift Raid Event",
+              "+600% castle wall reduction in the Rift Raid Event",
+              "+600% gate reduction in the Rift Raid Event",
+              "+180% courtyard attack combat strength in the Rift Raid Event",
+              "+300% flank unit limit in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Rift Gerbrandt shard",
+            "art": "itemgemunique333",
+            "lead": "-5% of zombie infection rate on wall area",
+            "effects": [
+              "-5% of zombie infection rate on wall area",
+              "+75% front attack combat strength in the Rift Raid Event",
+              "+75% flank attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gerbrandt jewel",
+            "art": "itemgemunique334",
+            "lead": "-5% of zombie infection rate for melee units",
+            "effects": [
+              "-5% of zombie infection rate for melee units",
+              "+75% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gerbrandt spinel",
+            "art": "itemgemunique335",
+            "lead": "-5% of zombie infection rate for ranged units",
+            "effects": [
+              "-5% of zombie infection rate for ranged units",
+              "+75% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Gerbrandt gem",
+            "art": "itemgemunique336",
+            "lead": "-5% of zombie infection rate on courtyard area",
+            "effects": [
+              "-5% of zombie infection rate on courtyard area",
+              "+75% courtyard attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "-45% of zombie infection rate on wall area"
+          },
+          {
+            "pieces": 3,
+            "text": "-45% of zombie infection rate for melee units"
+          },
+          {
+            "pieces": 4,
+            "text": "-45% of zombie infection rate for ranged units"
+          },
+          {
+            "pieces": 5,
+            "text": "-45% of zombie infection rate on courtyard area"
+          },
+          {
+            "pieces": 6,
+            "text": "+300% gate reduction in the Rift Raid Event"
+          },
+          {
+            "pieces": 7,
+            "text": "-45% of zombie infection rate for ranged units"
+          },
+          {
+            "pieces": 8,
+            "text": "-45% of zombie infection rate on courtyard area"
+          },
+          {
+            "pieces": 9,
+            "text": "+300% gate reduction in the Rift Raid Event"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: -45% of zombie infection rate on wall area",
+        "3 pieces: -45% of zombie infection rate for melee units",
+        "4 pieces: -45% of zombie infection rate for ranged units",
+        "5 pieces: -45% of zombie infection rate on courtyard area",
+        "6 pieces: +300% gate reduction in the Rift Raid Event",
+        "7 pieces: -45% of zombie infection rate for ranged units",
+        "8 pieces: -45% of zombie infection rate on courtyard area",
+        "9 pieces: +300% gate reduction in the Rift Raid Event"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "set:new:1090",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment set: Rift Treasures of the Bloodcrow Caesar",
+      "name": "Rift Treasures of the Bloodcrow Caesar",
+      "weight": 75,
+      "isMinor": false,
+      "art": "itemunique379",
+      "view": {
+        "type": "set",
+        "family": "Rift Treasures of the Bloodcrow Caesar",
+        "tier": null,
+        "pieces": [
+          {
+            "name": "Blood gilded breastplate",
+            "art": "itemunique379",
+            "lead": "+600% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+600% ranged units attack strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+600% flank unit limit in the Rift Raid Event",
+              "+600% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Armor"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Crow mace",
+            "art": "itemunique380",
+            "lead": "+600% ranged units attack strength in the Rift Raid Event",
+            "effects": [
+              "+600% ranged units attack strength in the Rift Raid Event",
+              "+600% melee units attack strength in the Rift Raid Event",
+              "+600% flank attack combat strength in the Rift Raid Event",
+              "+100% army return travel speed in the RIft Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Weapon"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Blood winged galea",
+            "art": "itemunique381",
+            "lead": "+600% front attack combat strength in the Rift Raid Event",
+            "effects": [
+              "+600% front attack combat strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+600% melee units attack strength in the Rift Raid Event",
+              "+180% flank attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Helmet"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Talon of fate",
+            "art": "itemunique382",
+            "lead": "+600% melee units attack strength in the Rift Raid Event",
+            "effects": [
+              "+600% melee units attack strength in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event",
+              "+600% unit limit on the front in the RIft Raid Event",
+              "+600% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Artifact"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "9 piece Rift Raid set Glory",
+            "art": null,
+            "lead": "+4 additional wave(s) in the Rift Raid Event",
+            "effects": [
+              "+4 additional wave(s) in the Rift Raid Event",
+              "+600% castle wall reduction in the Rift Raid Event",
+              "+600% gate reduction in the Rift Raid Event",
+              "+180% courtyard attack combat strength in the Rift Raid Event",
+              "+300% flank unit limit in the Rift Raid Event",
+              "+100% army travel speed in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Hero"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Rift crow's blood",
+            "art": "itemgemunique333",
+            "lead": "-5% of zombie infection rate on wall area",
+            "effects": [
+              "-5% of zombie infection rate on wall area",
+              "+75% front attack combat strength in the Rift Raid Event",
+              "+75% flank attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Sapphire beak",
+            "art": "itemgemunique334",
+            "lead": "-5% of zombie infection rate for melee units",
+            "effects": [
+              "-5% of zombie infection rate for melee units",
+              "+75% melee units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Wing of fury",
+            "art": "itemgemunique335",
+            "lead": "-5% of zombie infection rate for ranged units",
+            "effects": [
+              "-5% of zombie infection rate for ranged units",
+              "+75% ranged units attack strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          },
+          {
+            "name": "Bloody crystal",
+            "art": "itemgemunique336",
+            "lead": "-5% of zombie infection rate on courtyard area",
+            "effects": [
+              "-5% of zombie infection rate on courtyard area",
+              "+75% courtyard attack combat strength in the Rift Raid Event"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null
+          }
+        ],
+        "bonuses": [
+          {
+            "pieces": 2,
+            "text": "-45% of zombie infection rate on wall area"
+          },
+          {
+            "pieces": 3,
+            "text": "-45% of zombie infection rate for melee units"
+          },
+          {
+            "pieces": 4,
+            "text": "-45% of zombie infection rate for ranged units"
+          },
+          {
+            "pieces": 5,
+            "text": "-45% of zombie infection rate on courtyard area"
+          },
+          {
+            "pieces": 6,
+            "text": "+300% gate reduction in the Rift Raid Event"
+          },
+          {
+            "pieces": 7,
+            "text": "-45% of zombie infection rate for ranged units"
+          },
+          {
+            "pieces": 8,
+            "text": "-45% of zombie infection rate on courtyard area"
+          },
+          {
+            "pieces": 9,
+            "text": "+300% gate reduction in the Rift Raid Event"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "2 pieces: -45% of zombie infection rate on wall area",
+        "3 pieces: -45% of zombie infection rate for melee units",
+        "4 pieces: -45% of zombie infection rate for ranged units",
+        "5 pieces: -45% of zombie infection rate on courtyard area",
+        "6 pieces: +300% gate reduction in the Rift Raid Event",
+        "7 pieces: -45% of zombie infection rate for ranged units",
+        "8 pieces: -45% of zombie infection rate on courtyard area",
+        "9 pieces: +300% gate reduction in the Rift Raid Event"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "4 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyashiratoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Ashira's Offering to Ulrich",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Exchange with Sir Ulrich in the Generals' Inn to get very valuable rewards. Reward draws always includes shards for Ashira. Exchanging Ashira's offering can only be done for a limited time!",
+            "note": null,
+            "art": "collectablecurrencyashiratoken"
+          },
+          {
+            "name": "Ashira's general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of Ashira's bond with the wild. Can be used to unlock or upgrade the star rating of General Ashira.",
+            "note": null,
+            "art": "collectablecurrencyshardashira"
+          },
+          {
+            "name": "Rift Coin",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Rift Coins can be traded for valuable rewards at the Master Blacksmith during the Rift Raid event. You can earn Rift Coins through attacks and rewards by playing in the event.",
+            "note": null,
+            "art": "collectablecurrencyriftcoin"
+          },
+          {
+            "name": "Legendary Rift Coin",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Legendary Rift Coins can be traded for valuable rewards at the Master Blacksmith during the Rift Raid event. You can purchase Legendary Rift Coins in Event Bundles in the webshop.",
+            "note": null,
+            "art": "collectablecurrencylegendaryriftcoin"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Ashira's Offering to Ulrich",
+        "Ashira's general shard",
+        "Rift Coin",
+        "Legendary Rift Coin"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:128",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Necromancer (full health)",
+      "name": "Necromancer (full health)",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait128",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "rare",
+        "summary": null,
+        "quote": null,
+        "story": null,
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Rare"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:129",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Necromancer (half health)",
+      "name": "Necromancer (half health)",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait129",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "rare",
+        "summary": null,
+        "quote": null,
+        "story": null,
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Rare"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:130",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Necromancer (low health)",
+      "name": "Necromancer (low health)",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait130",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "rare",
+        "summary": null,
+        "quote": null,
+        "story": null,
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Rare"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "16 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreenchristmaspyramidcandlepowered",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Green Christmas Pyramid Candle Powered",
+            "lead": "+12,500 honey production per hour",
+            "effects": [
+              "+12,500 honey production per hour",
+              "+12,500 food production per hour",
+              "+125,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenchristmaspyramidcandlepowered"
+          },
+          {
+            "name": "Exalted Green Christmas Pyramid Watermill Powered",
+            "lead": "+12,500 honey production per hour",
+            "effects": [
+              "+12,500 honey production per hour",
+              "+12,500 food production per hour",
+              "+125,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenchristmaspyramidwatermillpowered"
+          },
+          {
+            "name": "Exalted Red Christmas Pyramid Candle Powered",
+            "lead": "+38% to troop capacity on wall defense",
+            "effects": [
+              "+38% to troop capacity on wall defense",
+              "+30% combat strength when defending the courtyard",
+              "+37,500 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredchristmaspyramidcandlepowered"
+          },
+          {
+            "name": "Exalted Red Christmas Pyramid Watermill Powered",
+            "lead": "+38% to troop capacity on wall defense",
+            "effects": [
+              "+38% to troop capacity on wall defense",
+              "+30% combat strength when defending the courtyard",
+              "+37,500 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredchristmaspyramidwatermillpowered"
+          },
+          {
+            "name": "Exalted Purple Christmas Pyramid Candle Powered",
+            "lead": "+1,000% recruitment speed",
+            "effects": [
+              "+1,000% recruitment speed",
+              "+100% bonus production speed for all tools",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplechristmaspyramidcandlepowered"
+          },
+          {
+            "name": "Exalted Purple Christmas Pyramid Watermill Powered",
+            "lead": "+1,000% recruitment speed",
+            "effects": [
+              "+1,000% recruitment speed",
+              "+100% bonus production speed for all tools",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplechristmaspyramidwatermillpowered"
+          },
+          {
+            "name": "Exalted Green Cave of the Winter Fox",
+            "lead": "+6,250 honey production per hour",
+            "effects": [
+              "+6,250 honey production per hour",
+              "+6,250 food production per hour",
+              "+62,500 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreencaveofthewinterfox"
+          },
+          {
+            "name": "Exalted Green Cave of the Winter Polar Bear",
+            "lead": "+6,250 honey production per hour",
+            "effects": [
+              "+6,250 honey production per hour",
+              "+6,250 food production per hour",
+              "+62,500 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreencaveofthewinterpolarbear"
+          },
+          {
+            "name": "Exalted Red Cave of the Winter Fox",
+            "lead": "+18% to troop capacity on wall defense",
+            "effects": [
+              "+18% to troop capacity on wall defense",
+              "+15% combat strength when defending the courtyard",
+              "+18,750 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredcaveofthewinterfox"
+          },
+          {
+            "name": "Exalted Red Cave of the Winter Polar Bear",
+            "lead": "+18% to troop capacity on wall defense",
+            "effects": [
+              "+18% to troop capacity on wall defense",
+              "+15% combat strength when defending the courtyard",
+              "+18,750 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredcaveofthewinterpolarbear"
+          },
+          {
+            "name": "Exalted Purple Cave of the Winter Fox",
+            "lead": "+500% recruitment speed",
+            "effects": [
+              "+500% recruitment speed",
+              "+50% bonus production speed for all tools",
+              "+2% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplecaveofthewinterfox"
+          },
+          {
+            "name": "Exalted Purple Cave of the Winter Polar Bear",
+            "lead": "+500% recruitment speed",
+            "effects": [
+              "+500% recruitment speed",
+              "+50% bonus production speed for all tools",
+              "+2% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplecaveofthewinterpolarbear"
+          },
+          {
+            "name": "Exalted Red Taming of the wild",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredtamingofthewild"
+          },
+          {
+            "name": "Exalted Purple Taming of the wild",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurpletamingofthewild"
+          },
+          {
+            "name": "Exalted Green Taming of the wild",
+            "lead": "+200 honey production per hour",
+            "effects": [
+              "+200 honey production per hour",
+              "+1,500 castle's honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedgreentamingofthewild"
+          },
+          {
+            "name": "Exalted Green Frozen tarantula spring",
+            "lead": "+1,875 food production per hour",
+            "effects": [
+              "+1,875 food production per hour",
+              "+1,875 honey production per hour",
+              "+18,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "800"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenfrozentarantulaspring"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Green Christmas Pyramid Candle Powered",
+        "Exalted Green Christmas Pyramid Watermill Powered",
+        "Exalted Red Christmas Pyramid Candle Powered",
+        "Exalted Red Christmas Pyramid Watermill Powered",
+        "Exalted Purple Christmas Pyramid Candle Powered",
+        "Exalted Purple Christmas Pyramid Watermill Powered",
+        "Exalted Green Cave of the Winter Fox",
+        "Exalted Green Cave of the Winter Polar Bear",
+        "Exalted Red Cave of the Winter Fox",
+        "Exalted Red Cave of the Winter Polar Bear",
+        "Exalted Purple Cave of the Winter Fox",
+        "Exalted Purple Cave of the Winter Polar Bear",
+        "Exalted Red Taming of the wild",
+        "Exalted Purple Taming of the wild",
+        "Exalted Green Taming of the wild (level 1)",
+        "Exalted Green Frozen tarantula spring"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:alliance-raidboss-event",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Alliance Raidboss Event",
+      "name": "Alliance Raidboss Event",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventbuildingallianceraidbossevent",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Alliance Raidboss Event",
+            "note": null,
+            "art": "eventbuildingallianceraidbossevent",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "8 × 8"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "New chest reward pool: Xmas chest",
+      "name": "New chest reward pool",
+      "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlechristmasgacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Xmas chest",
+            "items": {
+              "title": "Rarest rewards, pull 50+",
+              "list": [
+                {
+                  "name": "15,000 generals XP",
+                  "art": "collectablecurrencygenxp15000",
+                  "detail": "0.30%"
+                },
+                {
+                  "name": "Kaelrith's Offering to Beatrice",
+                  "art": "collectablecurrencykaelrithtoken",
+                  "detail": "0.60%"
+                },
+                {
+                  "name": "12,500 generals XP",
+                  "art": "collectablecurrencygenxp12500",
+                  "detail": "0.90%"
+                },
+                {
+                  "name": "Giftwrapped Garrison",
+                  "art": "itemunique2014",
+                  "detail": "1.25%"
+                },
+                {
+                  "name": "Winter Wreath",
+                  "art": "itemunique960",
+                  "detail": "1.25%"
+                },
+                {
+                  "name": "Winter farm",
+                  "art": "farmbuildingwinterfarm",
+                  "detail": "1.25%"
+                },
+                {
+                  "name": "10,000 generals XP",
+                  "art": "collectablecurrencygenxp10000",
+                  "detail": "1.30%"
+                },
+                {
+                  "name": "Nutcracker's snow globe",
+                  "art": "itemunique751",
+                  "detail": "1.35%"
+                },
+                {
+                  "name": "Candy Cane Crest",
+                  "art": "itemunique948",
+                  "detail": "1.35%"
+                },
+                {
+                  "name": "Wintertide siege workshop",
+                  "art": "workshopbuildingxmasworkshop",
+                  "detail": "1.55%"
+                },
+                {
+                  "name": "Wintertide defense workshop",
+                  "art": "dworkshopbuildingxmasdefensiveworkshop",
+                  "detail": "1.55%"
+                },
+                {
+                  "name": "Wintertide Bakery",
+                  "art": "bakerybuildingxmasbakery",
+                  "detail": "1.55%"
+                },
+                {
+                  "name": "Winter Stronghold",
+                  "art": "strongholdbuildingxmasstronghold",
+                  "detail": "1.55%"
+                },
+                {
+                  "name": "Christmas Relic Woodcutter",
+                  "art": "relicwoodcutterbuildingchristmaswoodcutter",
+                  "detail": "1.55%"
+                },
+                {
+                  "name": "Christmas Dwelling",
+                  "art": "pdwellingbuildingchristmasdwelling",
+                  "detail": "0.45%"
+                },
+                {
+                  "name": "Christmas Greenhouse",
+                  "art": "relicfarmgreenbuildingchristmasgreenhouse",
+                  "detail": "0.90%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidlechristmasgacha"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:exalted-raid-ladder",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Exalted raid ladder",
+      "name": "Exalted raid ladder",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarewalldebuffpremium",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces wall protection of defenders. Can only be used in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "500%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:exalted-raid-ram",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Exalted raid ram",
+      "name": "Exalted raid ram",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitaregatedebuffpremium",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces gate protection of defenders. Can only be used in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "500%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:graveguard-potion",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Graveguard Potion",
+      "name": "Graveguard Potion",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitareinfectionrateboostweak",
+      "view": {
+        "type": "unit",
+        "text": "Greatly reduces the amount of units that get transformed into zombie units after a battle against the Mistress of Decay Raid Boss.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "-5% of zombie infection rate"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "-5% of zombie infection rate"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:great-graveguard-potion",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Great Graveguard Potion",
+      "name": "Great Graveguard Potion",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitareinfectionrateboostnormal",
+      "view": {
+        "type": "unit",
+        "text": "Reduces the amount of units that get transformed into zombie units after a battle against the Mistress of Decay Raid Boss.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "-15% of zombie infection rate"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "-15% of zombie infection rate"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:premium-graveguard-potion",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Premium Graveguard Potion",
+      "name": "Premium Graveguard Potion",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitareinfectionrateboostpremium",
+      "view": {
+        "type": "unit",
+        "text": "Slightly reduces the amount of units that get transformed into zombie units after a battle against the Mistress of Decay Raid Boss.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "-30% of zombie infection rate"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "-30% of zombie infection rate"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:raid-ladder",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Raid ladder",
+      "name": "Raid ladder",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitarewalldebuffnormal",
+      "view": {
+        "type": "unit",
+        "text": "Reduces wall protection of defenders. Can only be used in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "200%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:raid-ram",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Raid ram",
+      "name": "Raid ram",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitaregatedebuffnormal",
+      "view": {
+        "type": "unit",
+        "text": "Reduces gate protection of defenders. Can only be used in the Rift Raid Event.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "200%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "22 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Of ranged units attack strength",
+        "Of melee units attack strength",
+        "Of zombie infection rate",
+        "Of zombie infection rate for melee units",
+        "Of zombie infection rate for ranged units",
+        "Of zombie infection rate on wall area",
+        "Of zombie infection rate on courtyard area",
+        "All wall segments are instantly regenerated at the start of this health stage once",
+        "Wall protection",
+        "Gate protection",
+        "Additional wave(s) in the Rift Raid Event",
+        "Castle wall reduction in the Rift Raid Event",
+        "Gate reduction in the Rift Raid Event",
+        "Courtyard attack combat strength in the Rift Raid Event",
+        "Flank unit limit in the Rift Raid Event",
+        "Unit limit on the front in the RIft Raid Event",
+        "Army travel speed in the Rift Raid Event",
+        "Front attack combat strength in the Rift Raid Event",
+        "Melee units attack strength in the Rift Raid Event",
+        "Flank attack combat strength in the Rift Raid Event"
+      ],
+      "hiddenLines": 2
+    },
+    {
+      "id": "generals:changed:ashira",
+      "area": "Generals",
+      "kind": "changed",
+      "title": "Ashira changed",
+      "name": "Ashira",
+      "weight": 55,
+      "isMinor": true,
+      "art": "generalportrait124",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Is Preview: yes → no",
+        "Attack Slots: none → 101,241 / 101,242 / 101,243 / 101,244",
+        "Defense Slots: none → 101,246 / 101,247 / 101,248 / 101,249"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Frosty Carrots",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialxmas2025cast",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Frosty Carrots",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialxmas2025cast"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Frosty Snowman",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1388",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Frosty Snowman",
+            "lead": "+8 additional wave(s)",
+            "effects": [
+              "+8 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1388"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "2 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Master Blacksmith, Rift Coin offers (23 offers)",
+        "Master Blacksmith, Rift Raid ruby offers (11 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:bulk:areaspecificeffects-earlyunlockrequiredlevel-requiredlevel",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "1 building changed: Area Specific Effects, Early Unlock Required Level, Required Level",
+      "name": "1 building changed: Area Specific Effects, Early Unlock Required Level, Required Level",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Construction crane, Level 1, +1% construction Queue → +2% construction Queue",
+        "Construction crane, Level 1, Early Unlock Required Level: 30 → 15",
+        "Construction crane, Level 1, Required Level: 30 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:bulk:earlyunlockrequiredlevel-requiredlevel",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "8 buildings changed: Early Unlock Required Level, Required Level",
+      "name": "8 buildings changed: Early Unlock Required Level, Required Level",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Moat, Level 1, Early Unlock Required Level: 30 → 15",
+        "Moat, Level 1, Required Level: 30 → 15",
+        "Castle moat, Level 1, Early Unlock Required Level: 30 → 15",
+        "Castle moat, Level 1, Required Level: 30 → 15",
+        "Large tents, Level 1, Early Unlock Required Level: 30 → 15",
+        "Large tents, Level 1, Required Level: 30 → 15",
+        "Stables, Level 1, Early Unlock Required Level: 30 → 15",
+        "Stables, Level 1, Required Level: 30 → 15",
+        "Stables, Level 2, Early Unlock Required Level: 30 → 15",
+        "Stables, Level 2, Required Level: 30 → 15",
+        "Watchtower, Level 1, Early Unlock Required Level: 30 → 15",
+        "Watchtower, Level 1, Required Level: 30 → 15",
+        "Field hospital, Level 1, Early Unlock Required Level: 30 → 15",
+        "Field hospital, Level 1, Required Level: 30 → 15",
+        "Hunter's camp, Level 1, Early Unlock Required Level: 30 → 15",
+        "Hunter's camp, Level 1, Required Level: 30 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:bulk:isfusionsource-isfusiontarget",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "6 buildings changed: Is Fusion Source, Is Fusion Target",
+      "name": "6 buildings changed: Is Fusion Source, Is Fusion Target",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Exalted Red Spring of elation, Level 1, Is Fusion Source: no → yes",
+        "Exalted Red Spring of elation, Level 1, Is Fusion Target: no → yes",
+        "Exalted Purple Spring of elation, Level 1, Is Fusion Source: no → yes",
+        "Exalted Purple Spring of elation, Level 1, Is Fusion Target: no → yes",
+        "Exalted Green Spring of elation, Level 1, Is Fusion Source: no → yes",
+        "Exalted Green Spring of elation, Level 1, Is Fusion Target: no → yes",
+        "Exalted Green Royal pleasure nook, Level 1, Is Fusion Source: no → yes",
+        "Exalted Green Royal pleasure nook, Level 1, Is Fusion Target: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:bulk:requiredlevel",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "4 buildings changed: Required Level",
+      "name": "4 buildings changed: Required Level",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Faction Armory, Level 1, Required Level: 30 → 15",
+        "Faction Fieldkitchen, Level 1, Required Level: 30 → 15",
+        "Faction Flag, Level 1, Required Level: 30 → 15",
+        "Faction Trainingground, Level 1, Required Level: 30 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "characters:changed:sir-ulrich",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Sir Ulrich changed",
+      "name": "Sir Ulrich",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Reward pools: 1 added"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:alien-invasion",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Alien Invasion changed",
+      "name": "Alien Invasion",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 20 → 70",
+        "Event Extension Unlock: none → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:battle-for-berimond",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Battle for Berimond changed",
+      "name": "Battle for Berimond",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 40 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:berimond-armorer",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Berimond Armorer changed",
+      "name": "Berimond Armorer",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 40 → 15",
+        "Minimum level: 50 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:berimond-invasion",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Berimond Invasion changed",
+      "name": "Berimond Invasion",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 50 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:bloodcrow-invasion",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bloodcrow invasion changed",
+      "name": "Bloodcrow invasion",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 40 → 70",
+        "Event Extension Unlock: none → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:traveling-merchant-event",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Traveling merchant: event changed",
+      "name": "Traveling merchant: event",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 40 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:war-of-the-realms",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "War of the Realms changed",
+      "name": "War of the Realms",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 20 → 70",
+        "Event Extension Unlock: none → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "kingdoms:changed:kingdoms",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Kingdoms changed",
+      "name": "Kingdoms",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 30 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:berimond-shield",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Berimond shield changed",
+      "name": "Berimond shield",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 30 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:fanged-bridge",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Fanged bridge changed",
+      "name": "Fanged bridge",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 30 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:paw-ladder",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Paw ladder changed",
+      "name": "Paw ladder",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 30 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:the-claw",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "The claw changed",
+      "name": "The claw",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 30 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:the-glory-of-berimond",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "The glory of Berimond changed",
+      "name": "The glory of Berimond",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 30 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:the-splendor-of-berimond",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "The splendor of Berimond changed",
+      "name": "The splendor of Berimond",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 30 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:the-treasure-of-berimond",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "The treasure of Berimond changed",
+      "name": "The treasure of Berimond",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 30 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "prebuiltcastles:changed:internal-entries-prebuiltcastles",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (prebuiltcastles) changed",
+      "name": "Internal entries (prebuiltcastles)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 30 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "quests:changed:quests",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Quests changed",
+      "name": "Quests",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Required Level: 40 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "7 event level brackets removed",
+      "name": "7 event level brackets removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "generalportrait128"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

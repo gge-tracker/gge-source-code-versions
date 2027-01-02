@@ -1,0 +1,3053 @@
+{
+  "version": "571.13",
+  "previousVersion": "570.01",
+  "seenAt": "2022-10-04T13:39:39.000Z",
+  "builtAt": "2022-10-04",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 991,
+    "changed": 981,
+    "removed": 259
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New general: Toril",
+    "points": [
+      {
+        "title": "Toril",
+        "text": "",
+        "factIds": [
+          "general:new:101"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Leo the Hunter",
+        "text": "",
+        "factIds": [
+          "general:new:102"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Barracks",
+        "text": "",
+        "factIds": [
+          "buildings:changed:barracks"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Castle gate",
+        "text": "",
+        "factIds": [
+          "buildings:changed:castle-gate"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "general:new:101",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New general: Toril",
+      "name": "Toril",
+      "weight": 95,
+      "isMinor": false,
+      "art": "generalportrait101",
+      "view": {
+        "type": "general",
+        "isEnemy": false,
+        "rarity": "legendary",
+        "summary": "Unrivaled in attack and strong in defense.",
+        "quote": "“My name? They call me Toril. I lost part of my name way back when my old self was killed... No, it’s not Victoria.”",
+        "story": "A deadly warrior raised by her parents in the arts of the dragon cult, with the goal of making Toril the next Lady of the Flames. The inhuman training and dark nature of the dragon cult scarred her body and mind, but also made her a master of the glaive, an unrivaled dragon rider, and awoke a strategic mindset and unyielding bravery within her. But most importantly, and despite all the hardship, she never lost her heart. Toril's skills always ensured her victory in every battle against the enemies of the dragon cult, fighting side by side with her cousin Yigris. But the true dangers came from her fellow cultists: rivalries, murder, backstabbing.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          },
+          {
+            "label": "Highest level",
+            "value": "60"
+          },
+          {
+            "label": "Highest star rating",
+            "value": "5"
+          }
+        ],
+        "tree": [
+          {
+            "tier": 1,
+            "needs": null,
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Aspect Of The Dragon",
+                "art": "generalsabilitygroup1020",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 1,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Reduce combat strength of defense units. Scales 1% for every 1% difference between average combat strength of the attackers and defenders. Activates every 2 waves.",
+                    "defense": "Reduce combat strength of attack units. Scales 1.2% for every 1% difference between average combat strength of the defenders and attackers. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Reduce combat strength of defense units. Scales 1.3% for every 1% difference between average combat strength of the attackers and defenders. Activates every 2 waves.",
+                    "defense": "Reduce combat strength of attack units. Scales 1.5% for every 1% difference between average combat strength of the defenders and attackers. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Reduce combat strength of defense units. Scales 1.6% for every 1% difference between average combat strength of the attackers and defenders. Activates every 2 waves.",
+                    "defense": "Reduce combat strength of attack units. Scales 1.8% for every 1% difference between average combat strength of the defenders and attackers. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Tailwhip",
+                "art": "generalsabilitygroup1034",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 2,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Kill 1.5% of all melee defenders on the wall during a wave, if your army has more units than the enemy wall. Activates every 3 waves.",
+                    "defense": "Kills 20% of all melee attackers on the front and both flanks of a wave. Activates every 3 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Kill 2% of all melee defenders on the wall during a wave, if your army has more units than the enemy wall. Activates every 3 waves.",
+                    "defense": "Kills 26% of all melee attackers on the front and both flanks of a wave. Activates every 3 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Kill 2.5% of all melee defenders on the wall during a wave, if your army has more units than the enemy wall. Activates every 3 waves.",
+                    "defense": "Kills 32% of all melee attackers on the front and both flanks of a wave. Activates every 3 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Intimidate",
+                "art": "generalsabilitygroup1005",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 3,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Decrease combat strength of defending units, based on power superiority of remaining attackers compared to remaining wall defenders. Activates every 3 waves.",
+                    "defense": "Decrease combat strength of attacking units, based on power superiority of remaining wall defenders compared to remaining attackers. Activates every 3 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Decrease combat strength of defending units, based on power superiority of remaining attackers compared to remaining wall defenders. Activates every 3 waves.",
+                    "defense": "Decrease combat strength of attacking units, based on power superiority of remaining wall defenders compared to remaining attackers. Activates every 3 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Decrease combat strength of defending units, based on power superiority of remaining attackers compared to remaining wall defenders. Activates every 3 waves.",
+                    "defense": "Decrease combat strength of attacking units, based on power superiority of remaining wall defenders compared to remaining attackers. Activates every 3 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Final Rally Cry",
+                "art": "effectgroupiconboostyardgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+250 to troop capacity in courtyard defense"
+                  },
+                  {
+                    "level": 12,
+                    "defense": "+3,000 to troop capacity in courtyard defense"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Sending The Reserves",
+                "art": "effecticon20",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+200 to troop capacity for final assault"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+2,400 to troop capacity for final assault"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 2,
+            "needs": "10 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Vengeance",
+                "art": "generalsabilitygroup1030",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 4,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+0.1% attack units combat strength in the courtyard battle for every 100 attack units lost during the wall fight. Capped at 30%.",
+                    "defense": "+0.1% defense units combat strength in the courtyard battle for every 100 defense units lost during the wall fight. Capped at 30%."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "+0.13% attack units combat strength in the courtyard battle for every 100 attack units lost during the wall fight. Capped at 30%.",
+                    "defense": "+0.13% defense units combat strength in the courtyard battle for every 100 defense units lost during the wall fight. Capped at 30%."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "+0.16% attack units combat strength in the courtyard battle for every 100 attack units lost during the wall fight. Capped at 30%.",
+                    "defense": "+0.16% defense units combat strength in the courtyard battle for every 100 defense units lost during the wall fight. Capped at 30%."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Dragonscale Armor",
+                "art": "generalsabilitygroup1035",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 3,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "-15% melee defense power and -2% ranged defense power for enemy defenders. Activates every {2} waves.",
+                    "defense": "-15% melee attack power and -2% ranged attack power for enemy attackers. Activates every {2} waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "-20% melee defense power and -2% ranged defense power for enemy defenders. Activates every {2} waves.",
+                    "defense": "-20% melee attack power and -2% ranged attack power for enemy attackers. Activates every {2} waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "-25% melee defense power and -2% ranged defense power for enemy defenders. Activates every {2} waves.",
+                    "defense": "-25% melee attack power and -2% ranged attack power for enemy attackers. Activates every {2} waves."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Sneaky Attack",
+                "art": "constructionitemattackunitamountflank",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+5% unit limit on the flanks when attacking"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+60% unit limit on the flanks when attacking"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Breaking The Barricades",
+                "art": "effectgroupiconattackboostyardgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+2% combat strength when attacking enemy courtyards"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+24% combat strength when attacking enemy courtyards"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 4,
+            "needs": "6 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Strenght In Numbers",
+                "art": "generalsabilitygroup1006",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+6% attack units combat strength for each 100 attackers in the wave. Activates every 3 waves.",
+                    "defense": "+3% defense unit combat strength for each 100 defenders on the walls during the wave. Activates every 3 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "+7% attack units combat strength for each 100 attackers in the wave. Activates every 3 waves.",
+                    "defense": "+3.5% defense unit combat strength for each 100 defenders on the walls during the wave. Activates every 3 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "+8% attack units combat strength for each 100 attackers in the wave. Activates every 3 waves.",
+                    "defense": "+4% defense unit combat strength for each 100 defenders on the walls during the wave. Activates every 3 waves."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:102",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New general: Leo the Hunter",
+      "name": "Leo the Hunter",
+      "weight": 95,
+      "isMinor": false,
+      "art": "generalportrait102",
+      "view": {
+        "type": "general",
+        "isEnemy": false,
+        "rarity": "rare",
+        "summary": "Skilled and cunning defender",
+        "quote": "“It’s the circle of life that keeps us alive, not what big leaders say. Trust your gut and your surroundings more than mere words.”",
+        "story": "During uncertain times, even the noblest ruler requires people with special talents to accomplish tasks unsuitable for knights or warriors. When stealth and discretion are required, the noble lords of the Empire can turn to Leo and his loyal falcon Ayala. A true son of the forest, Leo is a hunter and gatherer of food and intelligence. Leo trusts his instincts more than any person. His skills don't stop there though! Leo is also a master of close range weapons, especially a dagger. Rumor even has it, that the dagger he owns was a gift from the Emperor for a successful hunt.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Rare"
+          },
+          {
+            "label": "Highest level",
+            "value": "60"
+          },
+          {
+            "label": "Highest star rating",
+            "value": "5"
+          }
+        ],
+        "tree": [
+          {
+            "tier": 1,
+            "needs": null,
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Reinforced Arrows",
+                "art": "generalsabilitygroup1025",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 1,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "-30% to all of the defender's effects which reduce the attack units' ranged combat strength. Activates every 2 waves.",
+                    "defense": "-30% to all of the attacker's effects which reduce the defense units' ranged combat strength. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "-35% to all of the defender's effects which reduce the attack units' ranged combat strength. Activates every 2 waves.",
+                    "defense": "-35% to all of the attacker's effects which reduce the defense units' ranged combat strength. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "-40% to all of the defender's effects which reduce the attack units' ranged combat strength. Activates every 2 waves.",
+                    "defense": "-40% to all of the attacker's effects which reduce the defense units' ranged combat strength. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Power Surge",
+                "art": "generalsabilitygroup1001",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 2,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+20% combat strength for attack units during a single attack wave. Activates every 2 waves.",
+                    "defense": "+20% combat strength for defense units during a single attack wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "+30% combat strength for attack units during a single attack wave. Activates every 2 waves.",
+                    "defense": "+30% combat strength for defense units during a single attack wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "+40% combat strength for attack units during a single attack wave. Activates every 2 waves.",
+                    "defense": "+40% combat strength for defense units during a single attack wave. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Final Rally Cry",
+                "art": "effectgroupiconboostyardgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+150 to troop capacity in courtyard defense"
+                  },
+                  {
+                    "level": 12,
+                    "defense": "+1,800 to troop capacity in courtyard defense"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Sending The Reserves",
+                "art": "effecticon20",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+100 to troop capacity for final assault"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+1,200 to troop capacity for final assault"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 2,
+            "needs": "10 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Longbows",
+                "art": "generalsabilitygroup1023",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 2,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Set minimum ranged combat strength for attackers to +100% and gain +2% bonus ranged attack power. Activates every {2} waves.",
+                    "defense": "Set minimum ranged defense strength for defenders to +100% and gain +2% bonus ranged attack power. Activates every {2} waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Set minimum ranged combat strength for attackers to +125% and gain +2% bonus ranged attack power. Activates every {2} waves.",
+                    "defense": "Set minimum ranged defense strength for defenders to +120% and gain +2% bonus ranged attack power. Activates every {2} waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Set minimum ranged combat strength for attackers to +150% and gain +2% bonus ranged attack power. Activates every {2} waves.",
+                    "defense": "Set minimum ranged defense strength for defenders to +140% and gain +2% bonus ranged attack power. Activates every {2} waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Tool Foul Up",
+                "art": "generalsabilitygroup1013",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 3,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Reduces combat effects of defender's tools on the walls by 20%. Activates every 3 waves.",
+                    "defense": "Reduces combat effects of attacker's tools used against the walls by 20%. Activates every 3 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Reduces combat effects of defender's tools on the walls by 25%. Activates every 3 waves.",
+                    "defense": "Reduces combat effects of attacker's tools used against the walls by 25%. Activates every 3 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Reduces combat effects of defender's tools on the walls by 30%. Activates every 3 waves.",
+                    "defense": "Reduces combat effects of attacker's tools used against the walls by 30%. Activates every 3 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Steadfast Sentry",
+                "art": "effectgroupiconunitamounwallgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+1.5% unit limit on the castle wall"
+                  },
+                  {
+                    "level": 12,
+                    "defense": "+18% unit limit on the castle wall"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Sneaky Attack",
+                "art": "constructionitemattackunitamountflank",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+3% unit limit on the flanks when attacking"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+36% unit limit on the flanks when attacking"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 3,
+            "needs": "10 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Hordebreaker",
+                "art": "generalsabilitygroup1007",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+5% attack units combat strength for each 100 enemy units on the walls during the wave. Activates every 2 waves.",
+                    "defense": "+5% defense unit combat strength for each 100 attacking units in the wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "+6% attack units combat strength for each 100 enemy units on the walls during the wave. Activates every 2 waves.",
+                    "defense": "+6% defense unit combat strength for each 100 attacking units in the wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "+7% attack units combat strength for each 100 enemy units on the walls during the wave. Activates every 2 waves.",
+                    "defense": "+7% defense unit combat strength for each 100 attacking units in the wave. Activates every 2 waves."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:103",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New general: Alyssa",
+      "name": "Alyssa",
+      "weight": 95,
+      "isMinor": false,
+      "art": "generalportrait103",
+      "view": {
+        "type": "general",
+        "isEnemy": false,
+        "rarity": "rare",
+        "summary": "Strong attacker. Boosted by loot capacity.",
+        "quote": "“Don’t tell me your life story! Tell me for how much gold you’d sell your boots, and I’ll know everything there is to know about you!”",
+        "story": "There are many words you could use to describe Alyssa. Adventurous, courageous, ruthless, greedy … but the most suitable word would be \"clever\" … maybe sometimes even too clever for her own good. A daughter of the mighty Storm Islands warriors, she was given the birth name Atami, which means \"clever\" in their native language. Even at a young age, it was clear the girl was born to sail the length of the seventeen seas on the ocean breeze. Reading the wind and the sky when the sun was high, and at night she knew every star. Young Atami was cunning and always out for a profit.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Rare"
+          },
+          {
+            "label": "Highest level",
+            "value": "60"
+          },
+          {
+            "label": "Highest star rating",
+            "value": "5"
+          }
+        ],
+        "tree": [
+          {
+            "tier": 1,
+            "needs": null,
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Hordebreaker",
+                "art": "generalsabilitygroup1007",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 1,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+5% attack units combat strength for each 100 enemy units on the walls during the wave. Activates every 2 waves.",
+                    "defense": "+5% defense unit combat strength for each 100 attacking units in the wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "+6% attack units combat strength for each 100 enemy units on the walls during the wave. Activates every 2 waves.",
+                    "defense": "+6% defense unit combat strength for each 100 attacking units in the wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "+7% attack units combat strength for each 100 enemy units on the walls during the wave. Activates every 2 waves.",
+                    "defense": "+7% defense unit combat strength for each 100 attacking units in the wave. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Power Surge",
+                "art": "generalsabilitygroup1001",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 2,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+20% combat strength for attack units during a single attack wave. Activates every 2 waves.",
+                    "defense": "+20% combat strength for defense units during a single attack wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "+30% combat strength for attack units during a single attack wave. Activates every 2 waves.",
+                    "defense": "+30% combat strength for defense units during a single attack wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "+40% combat strength for attack units during a single attack wave. Activates every 2 waves.",
+                    "defense": "+40% combat strength for defense units during a single attack wave. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Final Rally Cry",
+                "art": "effectgroupiconboostyardgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+150 to troop capacity in courtyard defense"
+                  },
+                  {
+                    "level": 12,
+                    "defense": "+1,800 to troop capacity in courtyard defense"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Sending The Reserves",
+                "art": "effecticon20",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+100 to troop capacity for final assault"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+1,200 to troop capacity for final assault"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 2,
+            "needs": "10 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Vengeance",
+                "art": "generalsabilitygroup1030",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 2,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+0.1% attack units combat strength in the courtyard battle for every 100 attack units lost during the wall fight. Capped at 30%.",
+                    "defense": "+0.1% defense units combat strength in the courtyard battle for every 100 defense units lost during the wall fight. Capped at 30%."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "+0.13% attack units combat strength in the courtyard battle for every 100 attack units lost during the wall fight. Capped at 30%.",
+                    "defense": "+0.13% defense units combat strength in the courtyard battle for every 100 defense units lost during the wall fight. Capped at 30%."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "+0.16% attack units combat strength in the courtyard battle for every 100 attack units lost during the wall fight. Capped at 30%.",
+                    "defense": "+0.16% defense units combat strength in the courtyard battle for every 100 defense units lost during the wall fight. Capped at 30%."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Sneaky Attack",
+                "art": "constructionitemattackunitamountflank",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+3% unit limit on the flanks when attacking"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+36% unit limit on the flanks when attacking"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Manning The Barricades",
+                "art": "effectgroupiconboostyardgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+1% combat strength when defending the courtyard"
+                  },
+                  {
+                    "level": 12,
+                    "defense": "+12% combat strength when defending the courtyard"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 3,
+            "needs": "10 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Your Cut",
+                "art": "generalsabilitygroup1027",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Increase combat strength for attack units in a wave by 1% of their average loot capacity. Activates every 2 waves. Capped at 30%.",
+                    "defense": "Increase combat strength for defense units in a wave by 10% of their average loot capacity. Activates every 2 waves. Capped at 30%."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Increase combat strength for attack units in a wave by 1.3% of their average loot capacity. Activates every 2 waves. Capped at 30%.",
+                    "defense": "Increase combat strength for defense units in a wave by 13% of their average loot capacity. Activates every 2 waves. Capped at 30%."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Increase combat strength for attack units in a wave by 1.6% of their average loot capacity. Activates every 2 waves. Capped at 30%.",
+                    "defense": "Increase combat strength for defense units in a wave by 16% of their average loot capacity. Activates every 2 waves. Capped at 30%."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 4,
+            "needs": "6 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Strenght In Numbers",
+                "art": "generalsabilitygroup1006",
+                "maxLevel": 3,
+                "points": 7,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+6% attack units combat strength for each 100 attackers in the wave. Activates every 3 waves.",
+                    "defense": "+3% defense unit combat strength for each 100 defenders on the walls during the wave. Activates every 3 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "+7% attack units combat strength for each 100 attackers in the wave. Activates every 3 waves.",
+                    "defense": "+3.5% defense unit combat strength for each 100 defenders on the walls during the wave. Activates every 3 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "+8% attack units combat strength for each 100 attackers in the wave. Activates every 3 waves.",
+                    "defense": "+4% defense unit combat strength for each 100 defenders on the walls during the wave. Activates every 3 waves."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:104",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New general: Lord Horatio",
+      "name": "Lord Horatio",
+      "weight": 95,
+      "isMinor": false,
+      "art": "generalportrait104",
+      "view": {
+        "type": "general",
+        "isEnemy": false,
+        "rarity": "epic",
+        "summary": "Strong defender even against superior numbers.",
+        "quote": "“I might have seen much in my lifetime, but there is just as much that I have yet to lay my eyes upon.”",
+        "story": "What can be said about Horatio Bannington ... a man whose deeds have made him a living legend among the people of the Great Empire? One might listen to the stories of how Horatio is the most decorated general across all kingdoms, the leader of countless battles? Or perhaps talk about his legendary campaign against the diabolical robber king, Wolfgard the Flayer? Or maybe let the bards sing about young Horatio's earliest accomplishments, when he was a loyal companion to the great Emperor during his days as an adventurous prince? Songs of adventure and great deeds, and about how the two supposedly left a trail of broken hearts behind them in every town and village...",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Epic"
+          },
+          {
+            "label": "Highest level",
+            "value": "60"
+          },
+          {
+            "label": "Highest star rating",
+            "value": "5"
+          }
+        ],
+        "tree": [
+          {
+            "tier": 1,
+            "needs": null,
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Power Surge",
+                "art": "generalsabilitygroup1001",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 2,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+20% combat strength for attack units during a single attack wave. Activates every 2 waves.",
+                    "defense": "+20% combat strength for defense units during a single attack wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "+30% combat strength for attack units during a single attack wave. Activates every 2 waves.",
+                    "defense": "+30% combat strength for defense units during a single attack wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "+40% combat strength for attack units during a single attack wave. Activates every 2 waves.",
+                    "defense": "+40% combat strength for defense units during a single attack wave. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Towering Shield",
+                "art": "generalsabilitygroup1015",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 1,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "-10% combat strength for ranged defenders when calculating attacker casualties. Activates every 3 waves.",
+                    "defense": "-10% combat strength for ranged attackers when calculating defender casualties. Activates every 3 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "-12% combat strength for ranged defenders when calculating attacker casualties. Activates every 3 waves.",
+                    "defense": "-12% combat strength for ranged attackers when calculating defender casualties. Activates every 3 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "-14% combat strength for ranged defenders when calculating attacker casualties. Activates every 3 waves.",
+                    "defense": "-14% combat strength for ranged attackers when calculating defender casualties. Activates every 3 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Heroic Defense",
+                "art": "generalsabilitygroup1018",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 2,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "None",
+                    "defense": "Increase combat strength for defense units on the flanks. The fewer units on the flanks, the greater the bonus. Activates every 2 waves. Cap: 50%"
+                  },
+                  {
+                    "level": 2,
+                    "attack": "None",
+                    "defense": "Increase combat strength for defense units on the flanks. The fewer units on the flanks, the greater the bonus. Activates every 2 waves. Cap: 50%"
+                  },
+                  {
+                    "level": 3,
+                    "attack": "None",
+                    "defense": "Increase combat strength for defense units on the flanks. The fewer units on the flanks, the greater the bonus. Activates every 2 waves. Cap: 50%"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Final Rally Cry",
+                "art": "effectgroupiconboostyardgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+200 to troop capacity in courtyard defense"
+                  },
+                  {
+                    "level": 12,
+                    "defense": "+2,400 to troop capacity in courtyard defense"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Sending The Reserves",
+                "art": "effecticon20",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+150 to troop capacity for final assault"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+1,800 to troop capacity for final assault"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 2,
+            "needs": "10 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Hordebreaker",
+                "art": "generalsabilitygroup1007",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 3,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+5% attack units combat strength for each 100 enemy units on the walls during the wave. Activates every 2 waves.",
+                    "defense": "+5% defense unit combat strength for each 100 attacking units in the wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "+6% attack units combat strength for each 100 enemy units on the walls during the wave. Activates every 2 waves.",
+                    "defense": "+6% defense unit combat strength for each 100 attacking units in the wave. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "+7% attack units combat strength for each 100 enemy units on the walls during the wave. Activates every 2 waves.",
+                    "defense": "+7% defense unit combat strength for each 100 attacking units in the wave. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Rise To The Task",
+                "art": "generalsabilitygroup1002",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": 2,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Increase attack units' combat strength by 35% of the power difference between attackers and defenders in each wall section. Activates every 2 waves.",
+                    "defense": "Increase defense units' defense power by 35% of the power difference between attackers and defenders in each wall section. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Increase attack units' combat strength by 45% of the power difference between attackers and defenders in each wall section. Activates every 2 waves.",
+                    "defense": "Increase defense units' defense power by 45% of the power difference between attackers and defenders in each wall section. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Increase attack units' combat strength by 55% of the power difference between attackers and defenders in each wall section. Activates every 2 waves.",
+                    "defense": "Increase defense units' defense power by 55% of the power difference between attackers and defenders in each wall section. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "defense",
+                "name": "Steadfast Sentry",
+                "art": "effectgroupiconunitamounwallgroup",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "defense": "+2% unit limit on the castle wall"
+                  },
+                  {
+                    "level": 12,
+                    "defense": "+24% unit limit on the castle wall"
+                  }
+                ]
+              },
+              {
+                "kind": "bonus",
+                "side": "attack",
+                "name": "Leading The Charge",
+                "art": "constructionitemattackunitamountfront",
+                "maxLevel": 12,
+                "points": 12,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "+5% front unit limit when attacking"
+                  },
+                  {
+                    "level": 12,
+                    "attack": "+60% front unit limit when attacking"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tier": 3,
+            "needs": "10 skill points in the previous tiers",
+            "skills": [
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Many Foes, Much Honor",
+                "art": "generalsabilitygroup1008",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Increase combat strength for attack units based on number of defenders surpassing number of attackers. Activates every 2 waves.",
+                    "defense": "Increase combat strength for defense units based on amount of attackers surpassing amount of defenders. Activates every 2 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Increase combat strength for attack units based on number of defenders surpassing number of attackers. Activates every 2 waves.",
+                    "defense": "Increase combat strength for defense units based on amount of attackers surpassing amount of defenders. Activates every 2 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Increase combat strength for attack units based on number of defenders surpassing number of attackers. Activates every 2 waves.",
+                    "defense": "Increase combat strength for defense units based on amount of attackers surpassing amount of defenders. Activates every 2 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Intimidate",
+                "art": "generalsabilitygroup1005",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Decrease combat strength of defending units, based on power superiority of remaining attackers compared to remaining wall defenders. Activates every 3 waves.",
+                    "defense": "Decrease combat strength of attacking units, based on power superiority of remaining wall defenders compared to remaining attackers. Activates every 3 waves."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Decrease combat strength of defending units, based on power superiority of remaining attackers compared to remaining wall defenders. Activates every 3 waves.",
+                    "defense": "Decrease combat strength of attacking units, based on power superiority of remaining wall defenders compared to remaining attackers. Activates every 3 waves."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Decrease combat strength of defending units, based on power superiority of remaining attackers compared to remaining wall defenders. Activates every 3 waves.",
+                    "defense": "Decrease combat strength of attacking units, based on power superiority of remaining wall defenders compared to remaining attackers. Activates every 3 waves."
+                  }
+                ]
+              },
+              {
+                "kind": "ability",
+                "side": "both",
+                "name": "Iron Will",
+                "art": "generalsabilitygroup1012",
+                "maxLevel": 3,
+                "points": 3,
+                "slot": null,
+                "levels": [
+                  {
+                    "level": 1,
+                    "attack": "Decrease the effect of the defending general's abilities targeting the attacking army by 1%. Activates every wave.",
+                    "defense": "Decrease the effect of the attacking general's abilities targeting the defending army by 15%. Activates every wave."
+                  },
+                  {
+                    "level": 2,
+                    "attack": "Decrease the effect of the defending general's abilities targeting the attacking army by 2%. Activates every wave.",
+                    "defense": "Decrease the effect of the attacking general's abilities targeting the defending army by 20%. Activates every wave."
+                  },
+                  {
+                    "level": 3,
+                    "attack": "Decrease the effect of the defending general's abilities targeting the attacking army by 3%. Activates every wave.",
+                    "defense": "Decrease the effect of the attacking general's abilities targeting the defending army by 25%. Activates every wave."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:105",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New general: Sasaki",
+      "name": "Sasaki",
+      "weight": 95,
+      "isMinor": false,
+      "art": "generalportrait105",
+      "view": {
+        "type": "general",
+        "isEnemy": false,
+        "rarity": "epic",
+        "summary": "Unrelenting attacker and inspiring leader",
+        "quote": null,
+        "story": "Far to the east, at the edges of the known world, lie the Sunrise Kingdoms. Few travelers from the Great Empire have made the journey to those realms, but those who return tell tall tales of an exotic land of a thousand islands. Eternally blooming cherry trees, tall towering mountains crowned by mighty castles, and a people whose very heart and soul is rooted in the philosophy of Bushido, the way of the Samurai warrior. Sasaki has been walking the path of the warrior since her earliest childhood. In the Sunrise Kingdoms, a child is presented with three items on their third birthday: a tool, a coin, and a blade. Which item the child chooses will guide its destiny.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Epic"
+          },
+          {
+            "label": "Highest level",
+            "value": "60"
+          },
+          {
+            "label": "Highest star rating",
+            "value": "5"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "6 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "barracksbuildingelvenbarrack",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tree village barracks",
+            "lead": "+10% to troop capacity for final assault",
+            "effects": [
+              "+10% to troop capacity for final assault"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": "Molded by the old tree, only the strongest warriors emerge from these barracks.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingelvenbarrack",
+            "note": "Legendary",
+            "art": "constructionitemelvenbarrack"
+          },
+          {
+            "name": "Old tree estate",
+            "lead": "+1,000 to troop capacity for final assault",
+            "effects": [
+              "+1,000 to troop capacity for final assault"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": "The old tree estate offers shelter for humans and animals alike.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingelvenestate",
+            "note": "Legendary",
+            "art": "constructionitemelvenestate"
+          },
+          {
+            "name": "Old tree keep",
+            "lead": "+1,200 to troop capacity in courtyard defense",
+            "effects": [
+              "+1,200 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": "This tree offers a strong foundation for the keep to stand for centuries to come.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingelvenkeep",
+            "note": "Legendary",
+            "art": "constructionitemelvenkeep"
+          },
+          {
+            "name": "Tree village hospital",
+            "lead": "+1,000 to troop capacity for final assault",
+            "effects": [
+              "+1,000 to troop capacity for final assault"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": "Even the most injured warriors can find a tranquil place inside the tree village hospital.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hospitalbuildingelvenhospital",
+            "note": "Legendary",
+            "art": "constructionitemelvenhospital"
+          },
+          {
+            "name": "Old tree farmhouse",
+            "lead": "+2% to troop capacity in courtyard defense",
+            "effects": [
+              "+2% to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": "The flavour of the food produced in this farmhouse is enriched by ancient spirits inside the tree.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingelvenfarm",
+            "note": "Legendary",
+            "art": "constructionitemelvenfarm"
+          },
+          {
+            "name": "Witches' manor",
+            "lead": "+1,200 to troop capacity in courtyard defense",
+            "effects": [
+              "+1,200 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Many people enter the manor, never to be seen again.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingwitchesmanor",
+            "note": "Legendary",
+            "art": "constructionitemwitchesmanor"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Tree village barracks (Legendary)",
+        "Old tree estate (Legendary)",
+        "Old tree keep (Legendary)",
+        "Tree village hospital (Legendary)",
+        "Old tree farmhouse (Legendary)",
+        "Witches' manor (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:barracks",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Barracks changed",
+      "name": "Barracks",
+      "weight": 70,
+      "isMinor": false,
+      "art": "barracksbuildinglevel8",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "5",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 2",
+            "art": null,
+            "before": "5",
+            "after": "10",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 3",
+            "art": null,
+            "before": "10",
+            "after": "15",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 4",
+            "art": null,
+            "before": "15",
+            "after": "20",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 5",
+            "art": null,
+            "before": "20",
+            "after": "25",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 6",
+            "art": null,
+            "before": "25",
+            "after": "30",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 7",
+            "art": null,
+            "before": "25",
+            "after": "35",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 8",
+            "art": null,
+            "before": "30",
+            "after": "40",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 9",
+            "art": null,
+            "before": "30",
+            "after": "45",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 10",
+            "art": null,
+            "before": "30",
+            "after": "50",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 11",
+            "art": null,
+            "before": "30",
+            "after": "55",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 12",
+            "art": null,
+            "before": "35",
+            "after": "60",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 13",
+            "art": null,
+            "before": "35",
+            "after": "65",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 14",
+            "art": null,
+            "before": "35",
+            "after": "70",
+            "trend": "better"
+          },
+          {
+            "label": "Recruit Speed Boost",
+            "note": "Level 15",
+            "art": null,
+            "before": "35",
+            "after": "75",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Recruit Speed Boost: none → 5",
+        "Level 2, Recruit Speed Boost: 5 → 10",
+        "Level 3, Recruit Speed Boost: 10 → 15",
+        "Level 4, Recruit Speed Boost: 15 → 20",
+        "Level 5, Recruit Speed Boost: 20 → 25",
+        "Level 6, Recruit Speed Boost: 25 → 30",
+        "Level 7, Recruit Speed Boost: 25 → 35",
+        "Level 8, Recruit Speed Boost: 30 → 40",
+        "Level 9, Recruit Speed Boost: 30 → 45",
+        "Level 10, Recruit Speed Boost: 30 → 50",
+        "Level 11, Recruit Speed Boost: 30 → 55",
+        "Level 12, Recruit Speed Boost: 35 → 60",
+        "Level 13, Recruit Speed Boost: 35 → 65",
+        "Level 14, Recruit Speed Boost: 35 → 70",
+        "Level 15, Recruit Speed Boost: 35 → 75"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:castle-gate",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Castle gate changed",
+      "name": "Castle gate",
+      "weight": 70,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Gate Bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "20",
+            "after": "30",
+            "trend": "better"
+          },
+          {
+            "label": "Gate Bonus",
+            "note": "Level 2",
+            "art": null,
+            "before": "40",
+            "after": "50",
+            "trend": "better"
+          },
+          {
+            "label": "Gate Bonus",
+            "note": "Level 3",
+            "art": null,
+            "before": "60",
+            "after": "70",
+            "trend": "better"
+          },
+          {
+            "label": "Gate Bonus",
+            "note": "Level 4",
+            "art": null,
+            "before": "80",
+            "after": "90",
+            "trend": "better"
+          },
+          {
+            "label": "Gate Bonus",
+            "note": "Level 5",
+            "art": null,
+            "before": "100",
+            "after": "120",
+            "trend": "better"
+          },
+          {
+            "label": "Might Value",
+            "note": "Level 7",
+            "art": null,
+            "before": "130",
+            "after": "150",
+            "trend": "better"
+          },
+          {
+            "label": "Gate Bonus",
+            "note": "Level 7",
+            "art": null,
+            "before": "120",
+            "after": "160",
+            "trend": "better"
+          },
+          {
+            "label": "Public order",
+            "note": "Level 7",
+            "art": null,
+            "before": "125",
+            "after": "150",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Gate Bonus: 20 → 30",
+        "Level 2, Gate Bonus: 40 → 50",
+        "Level 3, Gate Bonus: 60 → 70",
+        "Level 4, Gate Bonus: 80 → 90",
+        "Level 5, Gate Bonus: 100 → 120",
+        "Level 7, Xp: 80 → 100",
+        "Level 7, Might Value: 130 → 150",
+        "Level 7, Gate Bonus: 120 → 160",
+        "Level 7, Public order: 125 → 150"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:castle-wall",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Castle wall changed",
+      "name": "Castle wall",
+      "weight": 70,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Wall Bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "20",
+            "after": "30",
+            "trend": "better"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 2",
+            "art": null,
+            "before": "40",
+            "after": "50",
+            "trend": "better"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 3",
+            "art": null,
+            "before": "60",
+            "after": "70",
+            "trend": "better"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 4",
+            "art": null,
+            "before": "80",
+            "after": "90",
+            "trend": "better"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 5",
+            "art": null,
+            "before": "100",
+            "after": "120",
+            "trend": "better"
+          },
+          {
+            "label": "Wall Bonus",
+            "note": "Level 7",
+            "art": null,
+            "before": "120",
+            "after": "160",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Wall Bonus: 20 → 30",
+        "Level 2, Wall Bonus: 40 → 50",
+        "Level 3, Wall Bonus: 60 → 70",
+        "Level 4, Wall Bonus: 80 → 90",
+        "Level 5, Wall Bonus: 100 → 120",
+        "Level 7, Wall Bonus: 120 → 160"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:guardhouse",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Guardhouse changed",
+      "name": "Guardhouse",
+      "weight": 70,
+      "isMinor": false,
+      "art": "guardpostbuildinglevel4",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+10",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+20",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+30",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+40",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+50",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "+60",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 7",
+            "art": null,
+            "before": null,
+            "after": "+70",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +10 to troop capacity in courtyard defense",
+        "Level 2, added +20 to troop capacity in courtyard defense",
+        "Level 3, added +30 to troop capacity in courtyard defense",
+        "Level 4, added +40 to troop capacity in courtyard defense",
+        "Level 5, added +50 to troop capacity in courtyard defense",
+        "Level 6, added +60 to troop capacity in courtyard defense",
+        "Level 7, added +70 to troop capacity in courtyard defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:stronghold",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Stronghold changed",
+      "name": "Stronghold",
+      "weight": 70,
+      "isMinor": false,
+      "art": "strongholdbuildinglevel5",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Public order",
+            "note": "Level 1",
+            "art": null,
+            "before": "20",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+75",
+            "trend": "better"
+          },
+          {
+            "label": "Public order",
+            "note": "Level 2",
+            "art": null,
+            "before": "40",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+150",
+            "trend": "better"
+          },
+          {
+            "label": "Public order",
+            "note": "Level 3",
+            "art": null,
+            "before": "60",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+300",
+            "trend": "better"
+          },
+          {
+            "label": "Public order",
+            "note": "Level 4",
+            "art": null,
+            "before": "80",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+600",
+            "trend": "better"
+          },
+          {
+            "label": "Public order",
+            "note": "Level 5",
+            "art": null,
+            "before": "110",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+1,200",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Public order: 20 → none",
+        "Level 1, added +75 to troop capacity in courtyard defense",
+        "Level 2, Public order: 40 → none",
+        "Level 2, added +150 to troop capacity in courtyard defense",
+        "Level 3, Public order: 60 → none",
+        "Level 3, added +300 to troop capacity in courtyard defense",
+        "Level 4, Public order: 80 → none",
+        "Level 4, added +600 to troop capacity in courtyard defense",
+        "Level 5, Public order: 110 → none",
+        "Level 5, added +1,200 to troop capacity in courtyard defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:the-keep",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "The Keep changed",
+      "name": "The Keep",
+      "weight": 70,
+      "isMinor": false,
+      "art": "keepbuildinglevel7",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+100",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+200",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+350",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+750",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+1,500",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "+2,500",
+            "trend": "better"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 7",
+            "art": null,
+            "before": null,
+            "after": "+3,500",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +100 to troop capacity in courtyard defense",
+        "Level 2, added +200 to troop capacity in courtyard defense",
+        "Level 3, added +350 to troop capacity in courtyard defense",
+        "Level 4, added +750 to troop capacity in courtyard defense",
+        "Level 5, added +1,500 to troop capacity in courtyard defense",
+        "Level 6, added +2,500 to troop capacity in courtyard defense",
+        "Level 7, added +3,500 to troop capacity in courtyard defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "20 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyfatkingtoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Offering to Ludwig",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Exchange with King Ludwig in the Generals' Inn to get rewards.",
+            "note": null,
+            "art": "collectablecurrencyfatkingtoken"
+          },
+          {
+            "name": "Offering to Ulrich",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Exchange with Sir Ulrich in the Generals' Inn to get rewards.",
+            "note": null,
+            "art": "collectablecurrencyknighttoken"
+          },
+          {
+            "name": "Offering to Beatrice",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Exchange with Princess Beatrice in the Generals' Inn to get rewards.",
+            "note": null,
+            "art": "collectablecurrencyprincesstoken"
+          },
+          {
+            "name": "Universal general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of universal imperial authority. Can be used to upgrade the star rating of any general.",
+            "note": null,
+            "art": "collectablecurrencysharduniversal"
+          },
+          {
+            "name": "Toril's general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of Toril's prowess. Can be used to unlock or upgrade the star rating of General Toril.",
+            "note": null,
+            "art": "collectablecurrencyshardtoril"
+          },
+          {
+            "name": "Leo's general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of Leo's daring. Can be used to unlock or upgrade the star rating of General Leo.",
+            "note": null,
+            "art": "collectablecurrencyshardleo"
+          },
+          {
+            "name": "Alyssa's general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of Alyssa's cunning. Can be used to unlock or upgrade the star rating of General Alyssa.",
+            "note": null,
+            "art": "collectablecurrencyshardalyssa"
+          },
+          {
+            "name": "Horatio's general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of Horatio's righteousness. Can be used to unlock or upgrade the star rating of General Horatio.",
+            "note": null,
+            "art": "collectablecurrencyshardhoratio"
+          },
+          {
+            "name": "Sasaki's general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of Sasaki's dedication. Can be used to unlock or upgrade the star rating of General Sasaki.",
+            "note": null,
+            "art": "collectablecurrencyshardsasaki"
+          },
+          {
+            "name": "Diana's general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of Diana's courage. Can be used to unlock or upgrade the star rating of General Diana.",
+            "note": null,
+            "art": "collectablecurrencysharddiana"
+          },
+          {
+            "name": "Generals skill reset token",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Can be used in a general's skill tree to reset the skills and regain the spent skill points",
+            "note": null,
+            "art": "collectablecurrencygeneralsskillsresettoken"
+          },
+          {
+            "name": "250 generals XP",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Boost a general's experience by 250 points. Can be used in the generals overview.",
+            "note": null,
+            "art": "collectablecurrencygenxp250"
+          },
+          {
+            "name": "500 generals XP",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Boost a general's experience by 500 points. Can be used in the generals overview.",
+            "note": null,
+            "art": "collectablecurrencygenxp500"
+          },
+          {
+            "name": "1,000 generals XP",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Boost a general's experience by 1,000 points. Can be used in the generals overview.",
+            "note": null,
+            "art": "collectablecurrencygenxp1000"
+          },
+          {
+            "name": "2,500 generals XP",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Boost a general's experience by 2,500 points. Can be used in the generals overview.",
+            "note": null,
+            "art": "collectablecurrencygenxp2500"
+          },
+          {
+            "name": "5,000 generals XP",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Boost a general's experience by 5,000 points. Can be used in the generals overview.",
+            "note": null,
+            "art": "collectablecurrencygenxp5000"
+          },
+          {
+            "name": "7,500 generals XP",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Boost a general's experience by 7,500 points. Can be used in the generals overview.",
+            "note": null,
+            "art": "collectablecurrencygenxp7500"
+          },
+          {
+            "name": "10,000 generals XP",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Boost a general's experience by 10,000 points. Can be used in the generals overview.",
+            "note": null,
+            "art": "collectablecurrencygenxp10000"
+          },
+          {
+            "name": "12,500 generals XP",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Boost a general's experience by 12,500 points. Can be used in the generals overview.",
+            "note": null,
+            "art": "collectablecurrencygenxp12500"
+          },
+          {
+            "name": "15,000 generals XP",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Boost a general's experience by 15,000 points. Can be used in the generals overview.",
+            "note": null,
+            "art": "collectablecurrencygenxp15000"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Offering to Ludwig",
+        "Offering to Ulrich",
+        "Offering to Beatrice",
+        "Universal general shard",
+        "Toril's general shard",
+        "Leo's general shard",
+        "Alyssa's general shard",
+        "Horatio's general shard",
+        "Sasaki's general shard",
+        "Diana's general shard",
+        "Generals skill reset token",
+        "250 generals XP",
+        "500 generals XP",
+        "1,000 generals XP",
+        "2,500 generals XP",
+        "5,000 generals XP",
+        "7,500 generals XP",
+        "10,000 generals XP",
+        "12,500 generals XP",
+        "15,000 generals XP"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "general:new:106",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New enemy general: Wolfgard the Flayer",
+      "name": "Wolfgard the Flayer",
+      "weight": 70,
+      "isMinor": false,
+      "art": "generalportrait106",
+      "view": {
+        "type": "general",
+        "isEnemy": true,
+        "rarity": "legendary",
+        "summary": "The Flayer",
+        "quote": "\"Every fortress has a weakness. Every defense a crack. The wolf waits and watches, and then strikes without mercy.\"",
+        "story": "Years ago, he was just a whisper, a cautionary tale from the Great Empire's turbulent past. Wolfgard the Flayer: a cruel and cunning man, a traitor who once stood among the highest-ranking generals of the Empire, only to turn his back on his duty for the sake of ruthless ambition. Wolfgard's eyes gleam with an unnerving, predatory intelligence. His wolf-like grin and sharp features are a chilling testament to his brutal nature. With a broadsword in one hand and a dagger in the other, he strikes with a ferocity that has earned him his fearsome moniker. In the Empire's bygone days, Wolfgard was a scourge that spread fear throughout the land.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Legendary"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:castle-moat",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Castle moat changed",
+      "name": "Castle moat",
+      "weight": 65,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Moat Bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "20",
+            "after": "30",
+            "trend": "better"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 2",
+            "art": null,
+            "before": "30",
+            "after": "50",
+            "trend": "better"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 3",
+            "art": null,
+            "before": "40",
+            "after": "70",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Moat Bonus: 20 → 30",
+        "Level 2, Moat Bonus: 30 → 50",
+        "Level 3, Moat Bonus: 40 → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:moat",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Moat changed",
+      "name": "Moat",
+      "weight": 65,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Moat Bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "10",
+            "after": "20",
+            "trend": "better"
+          },
+          {
+            "label": "Might Value",
+            "note": "Level 2",
+            "art": null,
+            "before": "104",
+            "after": "152",
+            "trend": "better"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 2",
+            "art": null,
+            "before": "15",
+            "after": "40",
+            "trend": "better"
+          },
+          {
+            "label": "Might Value",
+            "note": "Level 3",
+            "art": null,
+            "before": "200",
+            "after": "306",
+            "trend": "better"
+          },
+          {
+            "label": "Moat Bonus",
+            "note": "Level 3",
+            "art": null,
+            "before": "25",
+            "after": "60",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Moat Bonus: 10 → 20",
+        "Level 2, Might Value: 104 → 152",
+        "Level 2, Moat Bonus: 15 → 40",
+        "Level 3, Might Value: 200 → 306",
+        "Level 3, Moat Bonus: 25 → 60"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:castle-gate",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Castle gate (levels 6 to 8)",
+      "name": "Castle gate",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Castle gate",
+            "note": "Levels 6 to 8",
+            "art": null,
+            "lead": "+200 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "200"
+              },
+              {
+                "label": "Might",
+                "value": "200"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 4"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:castle-moat",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Castle moat (level 4)",
+      "name": "Castle moat",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Castle moat",
+            "note": "Level 4",
+            "art": null,
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "450"
+              },
+              {
+                "label": "Size",
+                "value": "0 × 0"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:castle-wall",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Castle wall (levels 6 to 8)",
+      "name": "Castle wall",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Castle wall",
+            "note": "Levels 6 to 8",
+            "art": null,
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "0 × 0"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:guard",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Guard (levels 6 to 8)",
+      "name": "Guard",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Guard",
+            "note": "Levels 6 to 8",
+            "art": null,
+            "lead": "+50 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "50"
+              },
+              {
+                "label": "Might",
+                "value": "100"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 2"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:moat",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Moat (level 4)",
+      "name": "Moat",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Moat",
+            "note": "Level 4",
+            "art": null,
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Size",
+                "value": "0 × 0"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:removed",
+      "area": "Buildings and decorations",
+      "kind": "removed",
+      "title": "16 buildings removed",
+      "name": "16 buildings removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Ancestral calavera altar (level 1)",
+        "Hunter's rest (level 1), others stay",
+        "Triumph of honor, others stay",
+        "Triumph of strength, others stay",
+        "Headsman's lair (level 1), others stay",
+        "Putrid pumpkin plaza (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:removed",
+      "area": "Build items",
+      "kind": "removed",
+      "title": "9 build items removed",
+      "name": "9 build items removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Sword Brothers' barracks (level 4), others stay",
+        "Spooky guardhouse (level 4)",
+        "Transylvanian bakery (levels 2 to 4), others stay",
+        "Spider storage (levels 3 to 4), others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "22 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Unlock Ability",
+        "Troop capacity for final assault",
+        "Troop capacity in courtyard defense",
+        "Defense Unit Amount Yard Boost",
+        "Combat strength for ranged units when defending",
+        "Power Surge",
+        "Risetothe Task",
+        "Intimidate",
+        "Strenghtin Numbers",
+        "Hordebreaker",
+        "Outnumberednot Outmatched",
+        "Reinforcements",
+        "Sabotage",
+        "Towering Shield",
+        "Heroic Defense",
+        "Aspect of the Dragon",
+        "Longbows",
+        "Reinforced Arrows",
+        "Your Cut",
+        "Vengence"
+      ],
+      "hiddenLines": 2
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique973",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Gjallarhorn",
+            "lead": "+750 to troop capacity for final assault",
+            "effects": [
+              "+750 to troop capacity for final assault"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique973"
+          },
+          {
+            "name": "Fylgja totem",
+            "lead": "+10% unit limit on the castle wall",
+            "effects": [
+              "+10% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique976"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Gjallarhorn",
+        "Fylgja totem"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "2 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shop offer (4 offers)",
+        "Halloween Long-Term Point Event Shop - 2022 (3 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:guard",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Guard changed",
+      "name": "Guard",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Unit Wall Count: 3 → 8",
+        "Level 2, Unit Wall Count: 6 → 12",
+        "Level 3, Unit Wall Count: 10 → 16",
+        "Level 4, Unit Wall Count: 13 → 20",
+        "Level 5, Unit Wall Count: 16 → 26",
+        "Level 7, Unit Wall Count: 20 → 40"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:unnamed-decoration",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Unnamed decoration changed",
+      "name": "Unnamed decoration",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 0, Unit Wall Count: 1 → 2"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "eventAutoScalingCamps:changed:internal-entries-event-auto-scaling-camps",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (event auto scaling camps) changed",
+      "name": "Internal entries (event auto scaling camps)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Troop Capacity Defense: 3,000 → 3,750",
+        "Max Troop Capacity Defense: 4,000 → 5,000",
+        "Max Troop Capacity Defense: 5,000 → 7,500",
+        "Max Troop Capacity Defense: 6,000 → 9,000",
+        "Max Troop Capacity Defense: 7,000 → 14,000",
+        "Max Troop Capacity Defense: 8,000 → 16,000",
+        "Max Troop Capacity Defense: 9,000 → 18,000",
+        "Max Troop Capacity Defense: 10,000 → 20,000",
+        "Max Troop Capacity Defense: 11,000 → 22,000",
+        "Max Troop Capacity Defense: 18 → 19",
+        "Max Troop Capacity Defense: 23 → 24",
+        "Max Troop Capacity Defense: 28 → 29",
+        "Max Troop Capacity Defense: 32 → 34",
+        "Max Troop Capacity Defense: 37 → 39",
+        "Max Troop Capacity Defense: 42 → 44",
+        "Max Troop Capacity Defense: 47 → 49",
+        "Max Troop Capacity Defense: 52 → 55",
+        "Max Troop Capacity Defense: 57 → 60",
+        "Max Troop Capacity Defense: 61 → 64",
+        "Max Troop Capacity Defense: 66 → 73"
+      ],
+      "hiddenLines": 584
+    },
+    {
+      "id": "eventAutoScalingLordEffects:changed:internal-entries-event-auto-scaling-lord-effects",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (event auto scaling lord effects) changed",
+      "name": "Internal entries (event auto scaling lord effects)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Min Value: 3 → 9",
+        "Max Value: 5 → 15",
+        "Min Value: 5 → 15",
+        "Max Value: 10 → 30",
+        "Min Value: 8 → 24",
+        "Max Value: 15 → 45",
+        "Min Value: 10 → 30",
+        "Max Value: 20 → 60",
+        "Min Value: 20 → 60",
+        "Max Value: 30 → 90",
+        "Min Value: 30 → 90",
+        "Max Value: 40 → 120",
+        "Min Value: 40 → 120",
+        "Max Value: 52 → 156",
+        "Min Value: 50 → 150",
+        "Max Value: 63 → 189",
+        "Min Value: 57 → 171",
+        "Max Value: 69 → 207",
+        "Min Value: 63 → 189",
+        "Max Value: 75 → 225"
+      ],
+      "hiddenLines": 33
+    },
+    {
+      "id": "eventAutoScalings:changed:internal-entries-event-auto-scalings",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (event auto scalings) changed",
+      "name": "Internal entries (event auto scalings)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Wall Reduction Boost: 4 → 1",
+        "Gate Reduction Boost: 3 → 0",
+        "Moat Reduction Boost: 5 → 2",
+        "Waves Per Tool: 1 → 2",
+        "Wall Reduction Boost: 0 → -5",
+        "Gate Reduction Boost: 0 → -5",
+        "Moat Reduction Boost: 0 → -5",
+        "Wall Reduction Boost: -4 → -14",
+        "Gate Reduction Boost: -3 → -13",
+        "Moat Reduction Boost: -5 → -15",
+        "Wall Reduction Boost: -8 → -18",
+        "Gate Reduction Boost: -6 → -16",
+        "Moat Reduction Boost: -10 → -20",
+        "Wall Reduction Boost: -12 → -32",
+        "Gate Reduction Boost: -9 → -29",
+        "Moat Reduction Boost: -15 → -35",
+        "Waves Per Tool: 1 → 3",
+        "Wall Reduction Boost: -16 → -36",
+        "Gate Reduction Boost: -12 → -32",
+        "Moat Reduction Boost: -20 → -40"
+      ],
+      "hiddenLines": 45
+    },
+    {
+      "id": "equipments:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 equipment piece removed",
+      "name": "1 equipment piece removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Ring of ruin, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "3 event point reward lists removed",
+      "name": "3 event point reward lists removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Grand Nobility Prize point rewards, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "lootBoxes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "8 internal entries (loot boxes) removed",
+      "name": "8 internal entries (loot boxes) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "lootBoxKeyTombolas:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "12 internal entries (loot box key tombolas) removed",
+      "name": "12 internal entries (loot box key tombolas) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "lootBoxTombolas:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "41 chest rewards removed",
+      "name": "41 chest rewards removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packageCategoryCurrencyRelations:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 internal entries (package category currency relations) removed",
+      "name": "2 internal entries (package category currency relations) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "36 shop offers removed",
+      "name": "36 shop offers removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Halloween Long-Term Point Event Shop - 2022, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "rewards:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "130 rewards removed",
+      "name": "130 rewards removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "worldmapskins:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 castle look removed",
+      "name": "1 castle look removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": "generalsbackground101",
+    "figure": "general101animated"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

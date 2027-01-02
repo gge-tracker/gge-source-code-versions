@@ -1,0 +1,346 @@
+{
+  "version": "408.03",
+  "previousVersion": "396.09",
+  "seenAt": "2020-05-26T14:14:12.000Z",
+  "builtAt": "2020-05-26",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 99,
+    "changed": 411,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Kill Global Effect",
+    "points": [
+      {
+        "title": "Kill Global Effect",
+        "text": "",
+        "factIds": [
+          "event:new:611"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Global Effect Buff",
+        "text": "",
+        "factIds": [
+          "event:new:612"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gem",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:611",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Kill Global Effect",
+      "name": "Kill Global Effect",
+      "weight": 100,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "10"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "event:new:612",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Global Effect Buff",
+      "name": "Global Effect Buff",
+      "weight": 100,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "10"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "event:new:613",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Kill Global Effect Buff",
+      "name": "Kill Global Effect Buff",
+      "weight": 100,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "10"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "3 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingredturtlehut",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Red turtle hut",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "450"
+              },
+              {
+                "label": "Fusion level",
+                "value": "180"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingredturtlehut"
+          },
+          {
+            "name": "Green turtle hut",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "450"
+              },
+              {
+                "label": "Fusion level",
+                "value": "230"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinggreenturtlehut"
+          },
+          {
+            "name": "Gold turtle hut",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "450"
+              },
+              {
+                "label": "Fusion level",
+                "value": "280"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinggoldturtlehut"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Red turtle hut",
+        "Green turtle hut",
+        "Gold turtle hut"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment pieces and gem: Birdhouse",
+      "name": "New equipment pieces and gem",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique835",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Birdhouse",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique835"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (1 offer)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "allianceBattleGroundSettings:changed:beyond-the-horizon-settings",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Beyond the Horizon settings changed",
+      "name": "Beyond the Horizon settings",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Start Currency Amount: 0 → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "researches:changed:researches",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Researches changed",
+      "name": "Researches",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Global Server Research Duration: none → 9,216",
+        "Level 1, Global Server Cost Wood: none → 1,000",
+        "Level 1, Global Server Cost Stone: none → 1,000",
+        "Level 2, Global Server Research Duration: none → 9,216",
+        "Level 2, Global Server Cost Wood: none → 1,000",
+        "Level 2, Global Server Cost Stone: none → 1,000",
+        "Level 3, Global Server Research Duration: none → 9,216",
+        "Level 3, Global Server Cost Wood: none → 1,000",
+        "Level 3, Global Server Cost Stone: none → 1,000",
+        "Level 4, Global Server Research Duration: none → 2,178",
+        "Level 4, Global Server Cost Wood: none → 1,576",
+        "Level 4, Global Server Cost Stone: none → 1,576",
+        "Level 5, Global Server Research Duration: none → 2,178",
+        "Level 5, Global Server Cost Wood: none → 1,576",
+        "Level 5, Global Server Cost Stone: none → 1,576",
+        "Level 6, Global Server Research Duration: none → 2,178",
+        "Level 6, Global Server Cost Wood: none → 1,576",
+        "Level 6, Global Server Cost Stone: none → 1,576",
+        "Level 7, Global Server Research Duration: none → 4,393",
+        "Level 7, Global Server Cost Wood: none → 7,627"
+      ],
+      "hiddenLines": 284
+    },
+    {
+      "id": "tmapnodes:changed:internal-entries-tmapnodes",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (tmapnodes) changed",
+      "name": "Internal entries (tmapnodes)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 40, Dungeon Type: sub → main",
+        "Level 70, Dungeon Type: sub → main",
+        "Level 12, Dungeon Type: sub → main"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingredturtlehut"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

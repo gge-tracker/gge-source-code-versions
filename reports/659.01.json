@@ -1,0 +1,447 @@
+{
+  "version": "659.01",
+  "previousVersion": "655.03",
+  "seenAt": "2023-11-23T09:22:10.000Z",
+  "builtAt": "2023-11-17",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 383,
+    "changed": 116,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "2 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Relic mead district",
+        "text": "",
+        "factIds": [
+          "building:new:relic-mead-district"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "legendfarmbuildingpiratefarm",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirates' farmhouse",
+            "lead": "+30% front unit limit when attacking",
+            "effects": [
+              "+30% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "No pirate would set sail without enough food and grog.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingpiratefarm",
+            "note": "Legendary",
+            "art": "constructionitempiratefarm"
+          },
+          {
+            "name": "Old tree farmhouse",
+            "lead": "+25,000 to troop capacity in courtyard defense",
+            "effects": [
+              "+25,000 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "The flavour of the food produced in this farmhouse is enriched by ancient spirits inside the tree.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingelvenfarm",
+            "note": "Legendary",
+            "art": "constructionitemelvenfarm"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Pirates' farmhouse (Legendary)",
+        "Old tree farmhouse (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "4 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingroyalbanquetfood",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted banquet table",
+            "lead": "+300 food production in the castle where the equipped castellan is stationed",
+            "effects": [
+              "+300 food production in the castle where the equipped castellan is stationed",
+              "+5,000 food storage capacity in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingroyalbanquetfood"
+          },
+          {
+            "name": "Exalted timeless king",
+            "lead": "+3% melee unit strength when attacking",
+            "effects": [
+              "+3% melee unit strength when attacking",
+              "+3% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtimelesskingattackcombat"
+          },
+          {
+            "name": "Exalted chess garden",
+            "lead": "+2% bonus production speed for all tools",
+            "effects": [
+              "+2% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingchesshybrid"
+          },
+          {
+            "name": "Exalted wolf slayer",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingslayerofthewolvesdefensecombat"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted banquet table",
+        "Exalted timeless king",
+        "Exalted chess garden",
+        "Exalted wolf slayer"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-mead-district",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic mead district (levels 1 to 11)",
+      "name": "Relic mead district",
+      "weight": 60,
+      "isMinor": false,
+      "art": "meaddistrictbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic mead district",
+            "note": "Levels 1 to 11",
+            "art": "meaddistrictbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "425"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:triumph-of-honor",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Triumph of honor changed",
+      "name": "Triumph of honor",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingtriumphalarch1",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+1%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+1%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, removed +1% to troop capacity in courtyard defense",
+        "Level 1, added +1% to troop capacity in courtyard defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:triumph-of-strength",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Triumph of strength changed",
+      "name": "Triumph of strength",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingtriumphalarch2",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 1",
+            "art": null,
+            "before": "+15%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Combat strength when defending the courtyard",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, removed +15% combat strength when defending the courtyard",
+        "Level 1, added +15% combat strength when defending the courtyard"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "New effect: Honey storage capacity",
+      "name": "New effect",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:dovecote",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Dovecote changed",
+      "name": "Dovecote",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingchicktower",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Height: 10 → 5"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-apiary",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic apiary changed",
+      "name": "Relic apiary",
+      "weight": 20,
+      "isMinor": true,
+      "art": "relicbeekeeperbuildinglevel4",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Maximum Count: 10 → 15",
+        "Level 2, Maximum Count: 10 → 15",
+        "Level 3, Maximum Count: 10 → 15",
+        "Level 4, Maximum Count: 10 → 15",
+        "Level 5, Maximum Count: 10 → 15",
+        "Level 6, Maximum Count: 10 → 15",
+        "Level 7, Maximum Count: 10 → 15",
+        "Level 8, Maximum Count: 10 → 15",
+        "Level 9, Maximum Count: 10 → 15",
+        "Level 10, Maximum Count: 10 → 15",
+        "Level 11, Maximum Count: 10 → 15",
+        "Level 12, Maximum Count: 10 → 15",
+        "Level 13, Maximum Count: 10 → 15",
+        "Level 14, Maximum Count: 10 → 15",
+        "Level 15, Maximum Count: 10 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tempServerRankRewards:changed:internal-entries-temp-server-rank-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (temp server rank rewards) changed",
+      "name": "Internal entries (temp server rank rewards)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Rank: 4 → 5"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "legendfarmbuildingpiratefarm"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

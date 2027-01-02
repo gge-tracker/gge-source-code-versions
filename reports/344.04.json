@@ -1,0 +1,1406 @@
+{
+  "version": "344.04",
+  "previousVersion": "338.07",
+  "seenAt": "2019-06-06T09:08:08.000Z",
+  "builtAt": "2019-05-28",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 604,
+    "changed": 511,
+    "removed": 20
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Build item with new levels: Base food production build item (levels 16 to 20)",
+    "points": [
+      {
+        "title": "Build item with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decoration",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Military academy",
+        "text": "",
+        "factIds": [
+          "building:new:military-academy"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Case of the Shogun",
+        "text": "",
+        "factIds": [
+          "unit:new:case-of-the-shogun"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Chest of the Shogun",
+        "text": "",
+        "factIds": [
+          "unit:new:chest-of-the-shogun"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "Build item with new levels: Base food production build item (levels 16 to 20)",
+      "name": "Build item with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "constructionitemfoodproduction",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Base food production build item",
+            "lead": "+158 food production bonus",
+            "effects": [
+              "+158 food production bonus"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 20"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 20,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 16 to 20",
+            "art": "constructionitemfoodproduction"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "lumbermillbuildingpiratessawmill",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirates' sawmill",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The wood processed in this shipwreck is infused with the soul of the sea.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "lumbermillbuildingpiratessawmill",
+            "note": "Unique",
+            "art": "constructionitempiratessawmill"
+          },
+          {
+            "name": "Pirates' woodcutter",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The woods used to craft a pirate's ship have long been destined for a life at sea.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendwoodcutterbuildingpirateswoodcutter",
+            "note": "Unique",
+            "art": "constructionitempirateswoodcutter"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Pirates' sawmill (Unique)",
+        "Pirates' woodcutter (Unique)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New decoration: Oinari messenger",
+      "name": "New decoration",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingoinarimessenger",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Oinari messenger",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "60"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingoinarimessenger"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:military-academy",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Military academy (levels 1 to 10)",
+      "name": "Military academy",
+      "weight": 60,
+      "isMinor": false,
+      "art": "officersschoolbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Military academy",
+            "note": "Levels 1 to 10",
+            "art": "officersschoolbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "100"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:case-of-the-shogun",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Case of the Shogun",
+      "name": "Case of the Shogun",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitcaseoftheshogun",
+      "view": {
+        "type": "unit",
+        "text": "Increases the number of samurai tokens looted",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:chest-of-the-shogun",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Chest of the Shogun",
+      "name": "Chest of the Shogun",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitchestoftheshogun",
+      "view": {
+        "type": "unit",
+        "text": "Increases the number of samurai tokens looted",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:gold-khan-chest",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Gold Khan chest",
+      "name": "Gold Khan chest",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitgoldkhanchest",
+      "view": {
+        "type": "unit",
+        "text": "Increases the amount of Khan tablets looted",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:improved-fire-cart",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Improved fire cart",
+      "name": "Improved fire cart",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitimprovedfireram",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces gate protection. Can only be used against nomad camps.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "25%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:improved-rolling-shield",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Improved rolling shield",
+      "name": "Improved rolling shield",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitimprovedrollingshield",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces the strength of ranged defenders. Can only be used against nomad camps.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against ranged defenders",
+            "value": "20%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:improved-tree-ladder",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Improved tree ladder",
+      "name": "Improved tree ladder",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitimprovedtreeladder",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces castle wall protection. Can only be used against nomad camps.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "25%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:ladder-of-the-shogun",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Ladder of the Shogun",
+      "name": "Ladder of the Shogun",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitladderoftheshogun",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces castle wall protection. Can only be used against samurai camps.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against walls",
+            "value": "25%",
+            "art": "effectgroupiconwallgroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:ram-of-the-shogun",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Ram of the Shogun",
+      "name": "Ram of the Shogun",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitramoftheshogun",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces gate protection. Can only be used against samurai camps.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against gates",
+            "value": "25%",
+            "art": "effectgroupicongategroup"
+          },
+          {
+            "label": "Speed",
+            "value": "75"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:royal-khan-chest",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Royal Khan chest",
+      "name": "Royal Khan chest",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitroyalkhanchest",
+      "view": {
+        "type": "unit",
+        "text": "Increases the amount of Khan tablets looted",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:shield-of-the-shogun",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Shield of the Shogun",
+      "name": "Shield of the Shogun",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitshieldoftheshogun",
+      "view": {
+        "type": "unit",
+        "text": "Significantly reduces the strength of ranged defenders. Can only be used against samurai camps.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Against ranged defenders",
+            "value": "20%",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:silver-khan-chest",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New tool: Silver Khan chest",
+      "name": "Silver Khan chest",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventtoolunitsilverkhanchest",
+      "view": {
+        "type": "unit",
+        "text": "Increases the amount of Khan tablets looted",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "6 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Feature Loyalty Gift",
+        "Combat strength when attacking nomad and Khan camps",
+        "Combat strength when attacking samurai targets",
+        "Combat strength when attacking Foreign castles",
+        "Combat strength when attacking Bloodcrow castles",
+        "Attack Bonus Unit Berimond Invasion"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:case-of-samurai-tokens",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Case of samurai tokens changed",
+      "name": "Case of samurai tokens",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitsamuraipointboost",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "95",
+            "after": "17",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "95",
+            "after": "17",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 95 → 17",
+        "Temp Server Cost C2: 95 → 17"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:chest-of-samurai-tokens",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Chest of samurai tokens changed",
+      "name": "Chest of samurai tokens",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitelitesamuraipointboost",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "145",
+            "after": "21",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "145",
+            "after": "21",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 145 → 21",
+        "Temp Server Cost C2: 145 → 21"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:elite-nomad-ram",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Elite nomad ram changed",
+      "name": "Elite nomad ram",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitelitenomadcomboram",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "192",
+            "after": "37",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "192",
+            "after": "37",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 192 → 37",
+        "Temp Server Cost C2: 192 → 37"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:elite-nomad-rope-ladder",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Elite nomad rope ladder changed",
+      "name": "Elite nomad rope ladder",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitelitenomadcomboladder",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "185",
+            "after": "32",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "185",
+            "after": "32",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 185 → 32",
+        "Temp Server Cost C2: 185 → 32"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:elite-nomad-shield",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Elite nomad shield changed",
+      "name": "Elite nomad shield",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitelitenomadcomboshield",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "203",
+            "after": "35",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "203",
+            "after": "35",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 203 → 35",
+        "Temp Server Cost C2: 203 → 35"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:fire-cart",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Fire cart changed",
+      "name": "Fire cart",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitfireram",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "99",
+            "after": "23",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "99",
+            "after": "23",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 99 → 23",
+        "Temp Server Cost C2: 99 → 23"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:folding-ladder",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Folding ladder changed",
+      "name": "Folding ladder",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitsamuraiantiladder",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "99",
+            "after": "20",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "99",
+            "after": "20",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 99 → 20",
+        "Temp Server Cost C2: 99 → 20"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:gate-stormer",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Gate stormer changed",
+      "name": "Gate stormer",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitsamuraiantiram",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "99",
+            "after": "23",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "99",
+            "after": "23",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 99 → 23",
+        "Temp Server Cost C2: 99 → 23"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:khan-chest",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Khan chest changed",
+      "name": "Khan chest",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitnomadtabletboost",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "95",
+            "after": "17",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "95",
+            "after": "17",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 95 → 17",
+        "Temp Server Cost C2: 95 → 17"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:rolling-shield",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Rolling shield changed",
+      "name": "Rolling shield",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitrollingshields",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "104",
+            "after": "21",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "104",
+            "after": "21",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 104 → 21",
+        "Temp Server Cost C2: 104 → 21"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:swiveling-shield",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Swiveling shield changed",
+      "name": "Swiveling shield",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitsamuraiantishield",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "104",
+            "after": "21",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "104",
+            "after": "21",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 104 → 21",
+        "Temp Server Cost C2: 104 → 21"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:tree-trunk-ladder",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Tree trunk ladder changed",
+      "name": "Tree trunk ladder",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunittrunkladder",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Rubies",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "99",
+            "after": "20",
+            "trend": "better"
+          },
+          {
+            "label": "Temp Server Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "99",
+            "after": "20",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rubies: 99 → 20",
+        "Temp Server Cost C2: 99 → 20"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Royal chest",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialtreasurechest",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Royal chest",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialtreasurechest"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "19 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Khan chest (1 offer)",
+        "Silver Khan chest (1 offer)",
+        "Gold Khan chest (1 offer)",
+        "Royal Khan chest (1 offer)",
+        "Improved fire cart (1 offer)",
+        "Improved tree ladder (1 offer)",
+        "Improved rolling shield (1 offer)",
+        "Case of the Shogun (1 offer)",
+        "Chest of the Shogun (1 offer)",
+        "Ram of the Shogun (1 offer)",
+        "Ladder of the Shogun (1 offer)",
+        "Shield of the Shogun (1 offer)",
+        "The claw (1 offer)",
+        "Paw ladder (1 offer)",
+        "Fanged bridge (1 offer)",
+        "Berimond shield (1 offer)",
+        "The glory of Berimond (1 offer)",
+        "Case of samurai tokens (1 offer)",
+        "Shop offer (191 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "collectorEventRewards:changed:internal-entries-collector-event-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (collector event rewards) changed",
+      "name": "Internal entries (collector event rewards)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Min Currency Amount: 7,500 → 10,000",
+        "Min Currency Amount: 60,000 → 80,000",
+        "Reward ID: 1,350 → 2,642"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:apprentice-smith",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Apprentice Smith changed",
+      "name": "Apprentice Smith",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 70 → 60"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:amethyst-lotus",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Amethyst lotus changed",
+      "name": "Amethyst lotus",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemgemunique80",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Droppable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:emerald-lotus",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Emerald lotus changed",
+      "name": "Emerald lotus",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemgemunique71",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Droppable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:fire-lotus",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Fire lotus changed",
+      "name": "Fire lotus",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemgemunique70",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Droppable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:changed:ice-lotus",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Ice lotus changed",
+      "name": "Ice lotus",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemgemunique72",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Droppable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:grand-nobility-prize-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Grand Nobility Prize point rewards changed",
+      "name": "Grand Nobility Prize point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "some rewards are different"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:notrebuyable-stock",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "10 shop offers changed: Not Rebuyable, Stock",
+      "name": "10 shop offers changed: Not Rebuyable, Stock",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shop offer, Not Rebuyable: 1 → none",
+        "Shop offer, Stock: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:packagepricec2",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "14 shop offers changed: Price (rubies)",
+      "name": "14 shop offers changed: Price (rubies)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Fire cart, Price (rubies): 99 → 23",
+        "Rolling shield, Price (rubies): 104 → 21",
+        "Tree trunk ladder, Price (rubies): 99 → 20",
+        "Khan chest, Price (rubies): 95 → 17",
+        "Elite nomad ram, Price (rubies): 192 → 37",
+        "Elite nomad rope ladder, Price (rubies): 185 → 32",
+        "Elite nomad shield, Price (rubies): 203 → 35",
+        "Gate stormer, Price (rubies): 99 → 23",
+        "Folding ladder, Price (rubies): 99 → 20",
+        "Swiveling shield, Price (rubies): 104 → 21",
+        "Case of samurai tokens, Price (rubies): 95 → 17",
+        "Chest of samurai tokens, Price (rubies): 145 → 21",
+        "Shop offer, Price (rubies): 1,000,000 → 300,000",
+        "Shop offer, Price (rubies): 550,000 → 100,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:packagepricec2-stock",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "154 shop offers changed: Price (rubies), Stock",
+      "name": "154 shop offers changed: Price (rubies), Stock",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shop offer, Price (rubies): 420,000 → 125,000",
+        "Shop offer, Stock: 1 → none",
+        "Shop offer, Price (rubies): 119,000 → 31,250",
+        "Shop offer, Price (rubies): 109,000 → 31,250",
+        "Shop offer, Price (rubies): 129,000 → 37,500",
+        "Shop offer, Price (rubies): 29,000 → 18,750",
+        "Shop offer, Price (rubies): 650,000 → 190,000",
+        "Shop offer, Price (rubies): 159,000 → 47,500",
+        "Shop offer, Price (rubies): 149,000 → 38,000",
+        "Shop offer, Price (rubies): 139,000 → 38,000",
+        "Shop offer, Price (rubies): 49,000 → 19,000",
+        "Shop offer, Price (rubies): 129,000 → 47,500",
+        "Shop offer, Price (rubies): 119,000 → 36,000",
+        "Shop offer, Price (rubies): 159,000 → 48,000",
+        "Shop offer, Price (rubies): 139,000 → 42,000",
+        "Shop offer, Price (rubies): 129,000 → 39,000",
+        "Shop offer, Price (rubies): 109,000 → 33,000",
+        "Shop offer, Price (rubies): 1,000,000 → 300,000",
+        "Shop offer, Price (rubies): 580,000 → 100,000",
+        "Shop offer, Price (rubies): 99,000 → 12,000"
+      ],
+      "hiddenLines": 89
+    },
+    {
+      "id": "packages:bulk:stock",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "167 shop offers changed: Stock",
+      "name": "167 shop offers changed: Stock",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shop offer, Stock: 1 → none",
+        "Shop offer, Stock: 3 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "quests:changed:quests",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Quests changed",
+      "name": "Quests",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Is Relic Quest: no → yes",
+        "the goal is different"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "randomgroups:changed:internal-entries-randomgroups",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (randomgroups) changed",
+      "name": "Internal entries (randomgroups)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Wod ID: changed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "alienRerollCosts:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "20 internal entries (alien reroll costs) removed",
+      "name": "20 internal entries (alien reroll costs) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "constructionitemfoodproduction"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

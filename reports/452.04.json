@@ -1,0 +1,630 @@
+{
+  "version": "452.04",
+  "previousVersion": "448.01",
+  "seenAt": "2021-02-01T08:08:37.000Z",
+  "builtAt": "2021-01-28",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 40,
+    "changed": 2847,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "2 new decorations",
+    "points": [
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Relic inner district",
+        "text": "",
+        "factIds": [
+          "building:new:relic-inner-district"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New commander look",
+        "text": "",
+        "factIds": [
+          "look:new:commander"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "2 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildinglovepedestalred",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pedestal of passionate love",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "500"
+              },
+              {
+                "label": "Fusion level",
+                "value": "480"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinglovepedestalred"
+          },
+          {
+            "name": "Pedestal of eternal love",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "550"
+              },
+              {
+                "label": "Fusion level",
+                "value": "500"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinglovepedestalpurple"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Pedestal of passionate love",
+        "Pedestal of eternal love"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-inner-district",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic inner district (levels 1 to 13)",
+      "name": "Relic inner district",
+      "weight": 60,
+      "isMinor": false,
+      "art": "innerdistrictbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic inner district",
+            "note": "Levels 1 to 13",
+            "art": "innerdistrictbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "455"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Olafson's shield",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialvikingbaron",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Olafson's shield",
+            "lead": "+10% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+10% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialvikingbaron"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Longship figurehead",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique905",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Longship figurehead",
+            "lead": "+10% combat strength when attacking",
+            "effects": [
+              "+10% combat strength when attacking",
+              "+3 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique905"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "9 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Trade district (1 offer)",
+        "Defense rocks (1 offer)",
+        "Machicolation (1 offer)",
+        "Castle gate reinforcement (1 offer)",
+        "Portcullis (1 offer)",
+        "Flaming arrows (1 offer)",
+        "Arrow slit (1 offer)",
+        "Sharpened stakes (1 offer)",
+        "Fire moat (1 offer)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:barracks",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Barracks changed",
+      "name": "Barracks",
+      "weight": 20,
+      "isMinor": true,
+      "art": "barracksbuildinglevel8",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 14, Is Relic Building: no → yes",
+        "Level 15, Is Relic Building: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:military-hospital",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Military hospital changed",
+      "name": "Military hospital",
+      "weight": 20,
+      "isMinor": true,
+      "art": "hospitalbuildinglevel6",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 11, Is Relic Building: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-bakery",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic bakery changed",
+      "name": "Relic bakery",
+      "weight": 20,
+      "isMinor": true,
+      "art": "bgbakerybuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Storeable: none → 1",
+        "Level 2, Storeable: none → 1",
+        "Level 3, Storeable: none → 1",
+        "Level 4, Storeable: none → 1",
+        "Level 5, Storeable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-conservatory",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic conservatory changed",
+      "name": "Relic conservatory",
+      "weight": 20,
+      "isMinor": true,
+      "art": "relicfarmgreenbuildinglevel3",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Storeable: none → 1",
+        "Level 2, Storeable: none → 1",
+        "Level 3, Storeable: none → 1",
+        "Level 4, Storeable: none → 1",
+        "Level 5, Storeable: none → 1",
+        "Level 6, Storeable: none → 1",
+        "Level 7, Storeable: none → 1",
+        "Level 8, Storeable: none → 1",
+        "Level 9, Storeable: none → 1",
+        "Level 10, Storeable: none → 1",
+        "Level 11, Storeable: none → 1",
+        "Level 12, Storeable: none → 1",
+        "Level 13, Storeable: none → 1",
+        "Level 14, Storeable: none → 1",
+        "Level 15, Storeable: none → 1",
+        "Level 16, Storeable: none → 1",
+        "Level 17, Storeable: none → 1",
+        "Level 18, Storeable: none → 1",
+        "Level 19, Storeable: none → 1",
+        "Level 20, Storeable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-greenhouse",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic greenhouse changed",
+      "name": "Relic greenhouse",
+      "weight": 20,
+      "isMinor": true,
+      "art": "relicfarmbuildinglevel3",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Storeable: none → 1",
+        "Level 2, Storeable: none → 1",
+        "Level 3, Storeable: none → 1",
+        "Level 4, Storeable: none → 1",
+        "Level 5, Storeable: none → 1",
+        "Level 6, Storeable: none → 1",
+        "Level 7, Storeable: none → 1",
+        "Level 8, Storeable: none → 1",
+        "Level 9, Storeable: none → 1",
+        "Level 10, Storeable: none → 1",
+        "Level 11, Storeable: none → 1",
+        "Level 12, Storeable: none → 1",
+        "Level 13, Storeable: none → 1",
+        "Level 14, Storeable: none → 1",
+        "Level 15, Storeable: none → 1",
+        "Level 16, Storeable: none → 1",
+        "Level 17, Storeable: none → 1",
+        "Level 18, Storeable: none → 1",
+        "Level 19, Storeable: none → 1",
+        "Level 20, Storeable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-military-district",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic military district changed",
+      "name": "Relic military district",
+      "weight": 20,
+      "isMinor": true,
+      "art": "militarydistrictbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Storeable: none → 1",
+        "Level 2, Storeable: none → 1",
+        "Level 3, Storeable: none → 1",
+        "Level 4, Storeable: none → 1",
+        "Level 5, Storeable: none → 1",
+        "Level 6, Storeable: none → 1",
+        "Level 7, Storeable: none → 1",
+        "Level 8, Storeable: none → 1",
+        "Level 9, Storeable: none → 1",
+        "Level 10, Storeable: none → 1",
+        "Level 11, Storeable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-quarry",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic quarry changed",
+      "name": "Relic quarry",
+      "weight": 20,
+      "isMinor": true,
+      "art": "relicquarrybuildinglevel3",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Storeable: none → 1",
+        "Level 2, Storeable: none → 1",
+        "Level 3, Storeable: none → 1",
+        "Level 4, Storeable: none → 1",
+        "Level 5, Storeable: none → 1",
+        "Level 6, Storeable: none → 1",
+        "Level 7, Storeable: none → 1",
+        "Level 8, Storeable: none → 1",
+        "Level 9, Storeable: none → 1",
+        "Level 10, Storeable: none → 1",
+        "Level 11, Storeable: none → 1",
+        "Level 12, Storeable: none → 1",
+        "Level 13, Storeable: none → 1",
+        "Level 14, Storeable: none → 1",
+        "Level 15, Storeable: none → 1",
+        "Level 16, Storeable: none → 1",
+        "Level 17, Storeable: none → 1",
+        "Level 18, Storeable: none → 1",
+        "Level 19, Storeable: none → 1",
+        "Level 20, Storeable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-storehouse",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic storehouse changed",
+      "name": "Relic storehouse",
+      "weight": 20,
+      "isMinor": true,
+      "art": "bgstorehousebuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Storeable: none → 1",
+        "Level 2, Storeable: none → 1",
+        "Level 3, Storeable: none → 1",
+        "Level 4, Storeable: none → 1",
+        "Level 5, Storeable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-trade-district",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic trade district changed",
+      "name": "Relic trade district",
+      "weight": 20,
+      "isMinor": true,
+      "art": "tradedistrictbuildinglevel1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Storeable: none → 1",
+        "Level 2, Storeable: none → 1",
+        "Level 3, Storeable: none → 1",
+        "Level 4, Storeable: none → 1",
+        "Level 5, Storeable: none → 1",
+        "Level 6, Storeable: none → 1",
+        "Level 7, Storeable: none → 1",
+        "Level 8, Storeable: none → 1",
+        "Level 9, Storeable: none → 1",
+        "Level 10, Storeable: none → 1",
+        "Level 11, Storeable: none → 1",
+        "Level 12, Storeable: none → 1",
+        "Level 13, Storeable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-woodcutter",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic woodcutter changed",
+      "name": "Relic woodcutter",
+      "weight": 20,
+      "isMinor": true,
+      "art": "relicwoodcutterbuildinglevel3",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Storeable: none → 1",
+        "Level 2, Storeable: none → 1",
+        "Level 3, Storeable: none → 1",
+        "Level 4, Storeable: none → 1",
+        "Level 5, Storeable: none → 1",
+        "Level 6, Storeable: none → 1",
+        "Level 7, Storeable: none → 1",
+        "Level 8, Storeable: none → 1",
+        "Level 9, Storeable: none → 1",
+        "Level 10, Storeable: none → 1",
+        "Level 11, Storeable: none → 1",
+        "Level 12, Storeable: none → 1",
+        "Level 13, Storeable: none → 1",
+        "Level 14, Storeable: none → 1",
+        "Level 15, Storeable: none → 1",
+        "Level 16, Storeable: none → 1",
+        "Level 17, Storeable: none → 1",
+        "Level 18, Storeable: none → 1",
+        "Level 19, Storeable: none → 1",
+        "Level 20, Storeable: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:storehouse",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Storehouse changed",
+      "name": "Storehouse",
+      "weight": 20,
+      "isMinor": true,
+      "art": "storehousebuildinglevel8",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 8, Is Relic Building: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:castle-transportation-temp-server",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Castle Transportation Temp Server changed",
+      "name": "Castle Transportation Temp Server",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Package Price C1: 50,000,000 → 15,000,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "sceatSkills:changed:hall-of-legends-skills",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Hall of Legends skills changed",
+      "name": "Hall of Legends skills",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 2, Disable Units: 195 → Disable Units: 196",
+        "Level 3, Disable Units: 195 → Disable Units: 197",
+        "Level 4, Disable Units: 195 → Disable Units: 198",
+        "Level 5, Disable Units: 195 → Disable Units: 199",
+        "Level 6, Disable Units: 195 → Disable Units: 200",
+        "Level 7, Disable Units: 195 → Disable Units: 201",
+        "Level 8, Disable Units: 195 → Disable Units: 202",
+        "Level 9, Disable Units: 195 → Disable Units: 203",
+        "Level 10, Disable Units: 195 → Disable Units: 204",
+        "Level 2, Disable Units: 205 → Disable Units: 206",
+        "Level 3, Disable Units: 205 → Disable Units: 207",
+        "Level 4, Disable Units: 205 → Disable Units: 208",
+        "Level 5, Disable Units: 205 → Disable Units: 209",
+        "Level 6, Disable Units: 205 → Disable Units: 210",
+        "Level 7, Disable Units: 205 → Disable Units: 211",
+        "Level 8, Disable Units: 205 → Disable Units: 212",
+        "Level 9, Disable Units: 205 → Disable Units: 213",
+        "Level 10, Disable Units: 205 → Disable Units: 214"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tempServerDailyTaskRewards:changed:internal-entries-temp-server-daily-task-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (temp server daily task rewards) changed",
+      "name": "Internal entries (temp server daily task rewards)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Min Daily Task Points Per Day: 5 → 30",
+        "Min Daily Task Points Per Day: 10 → 60",
+        "Min Daily Task Points Per Day: 15 → 90",
+        "Min Daily Task Points Per Day: 35 → 210",
+        "Min Daily Task Points Per Day: 40 → 240"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildinglovepedestalred"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

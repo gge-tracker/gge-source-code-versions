@@ -1,0 +1,461 @@
+{
+  "version": "703.03",
+  "previousVersion": "702.02",
+  "seenAt": "2024-04-11T09:07:48.000Z",
+  "builtAt": "2024-04-05",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 379,
+    "changed": 409,
+    "removed": 266
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "7 new decorations",
+    "points": [
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "7 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingspringdecowitheffect",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Elemental knight",
+            "lead": "+150% recruitment speed",
+            "effects": [
+              "+150% recruitment speed",
+              "+4% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingspringdecowitheffect"
+          },
+          {
+            "name": "Exalted pirate ship",
+            "lead": "+150% recruitment speed",
+            "effects": [
+              "+150% recruitment speed",
+              "+4% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingsummerdecowitheffect"
+          },
+          {
+            "name": "Exalted summer gazebo",
+            "lead": "+150% recruitment speed",
+            "effects": [
+              "+150% recruitment speed",
+              "+4% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinganniversarydecowitheffect"
+          },
+          {
+            "name": "Exalted Halloween altar",
+            "lead": "+150% recruitment speed",
+            "effects": [
+              "+150% recruitment speed",
+              "+4% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinghalloweendecowitheffect"
+          },
+          {
+            "name": "Exalted present base",
+            "lead": "+150% recruitment speed",
+            "effects": [
+              "+150% recruitment speed",
+              "+4% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingchristmasdecowitheffect"
+          },
+          {
+            "name": "Exalted Viking statues",
+            "lead": "+150% recruitment speed",
+            "effects": [
+              "+150% recruitment speed",
+              "+4% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingwinterdecowitheffect"
+          },
+          {
+            "name": "Exalted jester's mask",
+            "lead": "+150% recruitment speed",
+            "effects": [
+              "+150% recruitment speed",
+              "+4% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingcarnivaldecowitheffect"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Elemental knight (level 1)",
+        "Exalted pirate ship (level 1)",
+        "Exalted summer gazebo (level 1)",
+        "Exalted Halloween altar (level 1)",
+        "Exalted present base (level 1)",
+        "Exalted Viking statues (level 1)",
+        "Exalted jester's mask (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique915",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Mistwood fern",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique915"
+          },
+          {
+            "name": "Mistwood bastion",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique917"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Mistwood fern",
+        "Mistwood bastion"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:bulk:effects-isrelicbuilding-selllegendarymaterial",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "1 building changed: Effects, Is Relic Building, Sell Legendary Material",
+      "name": "1 building changed: Effects, Is Relic Building, Sell Legendary Material",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Barracks, Level 6, removed +…% disable Units",
+        "Barracks, Level 6, Is Relic Building: no → yes",
+        "Barracks, Level 6, Sell Legendary Material: none → 25"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:bulk:isrelicbuilding",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "38 buildings changed: Is Relic Building",
+      "name": "38 buildings changed: Is Relic Building",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Defense workshop, Level 4, Is Relic Building: no → yes",
+        "Relic military district, Level 1, Is Relic Building: no → yes",
+        "Relic military district, Level 2, Is Relic Building: no → yes",
+        "Relic military district, Level 3, Is Relic Building: no → yes",
+        "Relic military district, Level 4, Is Relic Building: no → yes",
+        "Relic military district, Level 5, Is Relic Building: no → yes",
+        "Relic military district, Level 6, Is Relic Building: no → yes",
+        "Relic military district, Level 7, Is Relic Building: no → yes",
+        "Relic military district, Level 8, Is Relic Building: no → yes",
+        "Relic military district, Level 9, Is Relic Building: no → yes",
+        "Relic military district, Level 10, Is Relic Building: no → yes",
+        "Relic military district, Level 11, Is Relic Building: no → yes",
+        "Relic trade district, Level 1, Is Relic Building: no → yes",
+        "Relic trade district, Level 2, Is Relic Building: no → yes",
+        "Relic trade district, Level 3, Is Relic Building: no → yes",
+        "Relic trade district, Level 4, Is Relic Building: no → yes",
+        "Relic trade district, Level 5, Is Relic Building: no → yes",
+        "Relic trade district, Level 6, Is Relic Building: no → yes",
+        "Relic trade district, Level 7, Is Relic Building: no → yes",
+        "Relic trade district, Level 8, Is Relic Building: no → yes"
+      ],
+      "hiddenLines": 18
+    },
+    {
+      "id": "buildings:bulk:isrelicbuilding-selllegendarymaterial-selllegendarytoken",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "12 buildings changed: Is Relic Building, Sell Legendary Material, Sell Legendary Token",
+      "name": "12 buildings changed: Is Relic Building, Sell Legendary Material, Sell Legendary Token",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Barracks, Level 7, Is Relic Building: no → yes",
+        "Barracks, Level 7, Sell Legendary Material: none → 50",
+        "Barracks, Level 7, Sell Legendary Token: none → 25",
+        "Barracks, Level 8, Is Relic Building: no → yes",
+        "Barracks, Level 8, Sell Legendary Material: none → 100",
+        "Barracks, Level 8, Sell Legendary Token: none → 25",
+        "Barracks, Level 9, Is Relic Building: no → yes",
+        "Barracks, Level 9, Sell Legendary Material: none → 150",
+        "Barracks, Level 9, Sell Legendary Token: none → 63",
+        "Barracks, Level 10, Is Relic Building: no → yes",
+        "Barracks, Level 10, Sell Legendary Material: none → 200",
+        "Barracks, Level 10, Sell Legendary Token: none → 63",
+        "Barracks, Level 11, Is Relic Building: no → yes",
+        "Barracks, Level 11, Sell Legendary Material: none → 250",
+        "Barracks, Level 11, Sell Legendary Token: none → 113",
+        "Barracks, Level 12, Is Relic Building: no → yes",
+        "Barracks, Level 12, Sell Legendary Material: none → 300",
+        "Barracks, Level 12, Sell Legendary Token: none → 163",
+        "Barracks, Level 13, Is Relic Building: no → yes",
+        "Barracks, Level 13, Sell Legendary Material: none → 375"
+      ],
+      "hiddenLines": 16
+    },
+    {
+      "id": "buildings:bulk:selllegendarymaterial-selllegendarytoken",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "182 buildings changed: Sell Legendary Material, Sell Legendary Token",
+      "name": "182 buildings changed: Sell Legendary Material, Sell Legendary Token",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Relic woodcutter, Level 2, Sell Legendary Material: none → 13",
+        "Relic woodcutter, Level 2, Sell Legendary Token: none → 30",
+        "Relic woodcutter, Level 3, Sell Legendary Material: none → 25",
+        "Relic woodcutter, Level 3, Sell Legendary Token: none → 30",
+        "Relic woodcutter, Level 4, Sell Legendary Material: none → 38",
+        "Relic woodcutter, Level 4, Sell Legendary Token: none → 30",
+        "Relic woodcutter, Level 5, Sell Legendary Material: none → 50",
+        "Relic woodcutter, Level 5, Sell Legendary Token: none → 30",
+        "Relic woodcutter, Level 6, Sell Legendary Material: none → 63",
+        "Relic woodcutter, Level 6, Sell Legendary Token: none → 30",
+        "Relic woodcutter, Level 7, Sell Legendary Material: none → 75",
+        "Relic woodcutter, Level 7, Sell Legendary Token: none → 30",
+        "Relic woodcutter, Level 8, Sell Legendary Material: none → 88",
+        "Relic woodcutter, Level 8, Sell Legendary Token: none → 30",
+        "Relic woodcutter, Level 9, Sell Legendary Material: none → 100",
+        "Relic woodcutter, Level 9, Sell Legendary Token: none → 30",
+        "Relic woodcutter, Level 10, Sell Legendary Material: none → 113",
+        "Relic woodcutter, Level 10, Sell Legendary Token: none → 30",
+        "Relic woodcutter, Level 11, Sell Legendary Material: none → 128",
+        "Relic woodcutter, Level 11, Sell Legendary Token: none → 30"
+      ],
+      "hiddenLines": 344
+    },
+    {
+      "id": "buildings:bulk:selllegendarytoken",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "3 buildings changed: Sell Legendary Token",
+      "name": "3 buildings changed: Sell Legendary Token",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Relic woodcutter, Level 1, Sell Legendary Token: none → 30",
+        "Relic quarry, Level 1, Sell Legendary Token: none → 30",
+        "Relic greenhouse, Level 1, Sell Legendary Token: none → 60"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "dungeons:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "266 robber baron castles removed",
+      "name": "266 robber baron castles removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingspringdecowitheffect"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,516 @@
+{
+  "version": "617.01",
+  "previousVersion": "613.03",
+  "seenAt": "2023-05-30T11:39:20.000Z",
+  "builtAt": "2023-05-25",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 166,
+    "changed": 577,
+    "removed": 12
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Build item with new levels: Mountain goat tavern (Legendary)",
+    "points": [
+      {
+        "title": "Build item with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build item",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Maya LTPE Camp",
+        "text": "",
+        "factIds": [
+          "building:new:maya-ltpe-camp"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "Build item with new levels: Mountain goat tavern (Legendary)",
+      "name": "Build item with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "tavernbuildinggoattavern",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Mountain goat tavern",
+            "lead": "+150 unit limit on the wall",
+            "effects": [
+              "+150 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Nothing more satisfying than a refreshing drink after a day of scaling the empire's majestic mountains.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildinggoattavern",
+            "note": "Legendary",
+            "art": "constructionitemgoattavern"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Sunrise tokens",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencymayaltpetoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sunrise tokens",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "These golden tokens of the sun god were found in ancient jungle shrines. Can be exchanged for rewards at the Master Blacksmith for a limited time.",
+            "note": null,
+            "art": "collectablecurrencymayaltpetoken"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Wilderness Hunting Lodge (Legendary)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "hunterbuildingmayahunter",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Wilderness Hunting Lodge",
+            "lead": "+800 to troop capacity for final assault",
+            "effects": [
+              "+800 to troop capacity for final assault"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Wildland Hunter Leo used this structure as a base camp when hunting prey in the Tangled Wilderness.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hunterbuildingmayahunter",
+            "note": "Legendary",
+            "art": "constructionitemmayahunter"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "4 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingmayaruinsred",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Ometecuhtli's Treasure",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "440"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingmayaruinsred"
+          },
+          {
+            "name": "Shrine of Ometecuhtli",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "440"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingmayaruinsblue"
+          },
+          {
+            "name": "Tiki Shrine",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingtikivolcano"
+          },
+          {
+            "name": "Tiki Volcano",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingtikivolcanored"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Ometecuhtli's Treasure (level 1)",
+        "Shrine of Ometecuhtli (level 1)",
+        "Tiki Shrine (level 1)",
+        "Tiki Volcano (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:maya-ltpe-camp",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Maya LTPE Camp",
+      "name": "Maya LTPE Camp",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventbuildingmayaltpecamp",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Maya LTPE Camp",
+            "note": null,
+            "art": "eventbuildingmayaltpecamp",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "8 × 8"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Confetti cannon",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialfireworkbaron",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Confetti cannon",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialfireworkbaron"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Revelry rocket",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1196",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Revelry rocket",
+            "lead": "+4 additional wave(s)",
+            "effects": [
+              "+4 additional wave(s)",
+              "+15% unit limit on the front",
+              "+5% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1196"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment pieces and gem: Wilderness Insignia",
+      "name": "New equipment pieces and gem",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique745",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Wilderness Insignia",
+            "lead": "+7% unit limit on the castle wall",
+            "effects": [
+              "+7% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique745"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: June Long-Term Point Event Shop - 2023 (48 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generalAbilities:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "3 general abilities removed",
+      "name": "3 general abilities removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generalAbilityEffects:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "9 internal entries (general ability effects) removed",
+      "name": "9 internal entries (general ability effects) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "tavernbuildinggoattavern"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

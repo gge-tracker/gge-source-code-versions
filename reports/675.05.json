@@ -1,0 +1,253 @@
+{
+  "version": "675.05",
+  "previousVersion": "672.02",
+  "seenAt": "2024-01-29T10:12:57.000Z",
+  "builtAt": "2024-01-24",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 13,
+    "changed": 10,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "7 new decorations",
+    "points": [
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "7 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingchesshybrid",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted chess garden",
+            "lead": "-2% recruitment coin cost",
+            "effects": [
+              "-2% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingchesshybrid"
+          },
+          {
+            "name": "Exalted goddess of nature",
+            "lead": "+10% wood production in a Great Empire castle",
+            "effects": [
+              "+10% wood production in a Great Empire castle",
+              "+10% stone production in a Great Empire castle",
+              "+10% iron production in castle"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinggreenkingdomgoddessofnature"
+          },
+          {
+            "name": "Exalted dragon bones",
+            "lead": "+5% food production increase",
+            "effects": [
+              "+5% food production increase"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingicekingdomdragonbones"
+          },
+          {
+            "name": "Exalted scorpion temple",
+            "lead": "+5% food production increase",
+            "effects": [
+              "+5% food production increase"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingdessertkingdomscorpiontomb"
+          },
+          {
+            "name": "Exalted giant's agony",
+            "lead": "+5% food production increase",
+            "effects": [
+              "+5% food production increase"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingfirekingdommoltengiant"
+          },
+          {
+            "name": "Exalted beehive meadow",
+            "lead": "+10,000 mead production per hour",
+            "effects": [
+              "+10,000 mead production per hour",
+              "+10,000 mead storage capacity in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingbeehivemeadowhoneymead"
+          },
+          {
+            "name": "Exalted banquet table",
+            "lead": "+5% food production increase",
+            "effects": [
+              "+5% food production increase"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingroyalbanquetfood"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted chess garden (level 1)",
+        "Exalted goddess of nature",
+        "Exalted dragon bones (level 1)",
+        "Exalted scorpion temple (level 1)",
+        "Exalted giant's agony (level 1)",
+        "Exalted beehive meadow",
+        "Exalted banquet table"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "2 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Bonus to wood production in a Great Empire castle",
+        "Bonus to stone production in a Great Empire castle"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingchesshybrid"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

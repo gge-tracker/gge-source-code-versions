@@ -1,0 +1,132 @@
+{
+  "version": "726.01",
+  "previousVersion": "725.03",
+  "seenAt": "2025-02-05T10:05:18.000Z",
+  "builtAt": "2025-01-31",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 23,
+    "changed": 16,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New version of a tool: Warwagon (level 4)",
+    "points": [
+      {
+        "title": "Warwagon",
+        "text": "",
+        "factIds": [
+          "unit:new:warwagon"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: February  Long-Term Point Event Shop - 2025 (1 offer)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:warwagon",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Warwagon (level 4)",
+      "name": "Warwagon",
+      "weight": 45,
+      "isMinor": false,
+      "art": "workshopunitsceatsuppattwaves",
+      "view": {
+        "type": "unit",
+        "text": "Support tool. Increases the number of attack waves.",
+        "levels": "level 4",
+        "statsLevel": 4,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "30"
+          }
+        ],
+        "effects": [
+          "+4 additional wave(s)",
+          "+7% combat strength when attacking"
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+4 additional wave(s)",
+        "+7% combat strength when attacking"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "2 other rewards changed",
+      "name": "2 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "donationItems:changed:imperial-patronage-donations",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Imperial Patronage donations changed",
+      "name": "Imperial Patronage donations",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Most points from this donation: 79,650 → none",
+        "Most points from this donation: 11,400 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "worldmapskins:changed:castle-looks",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Castle looks changed",
+      "name": "Castle looks",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Increased Size: none → 1"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "workshopunitsceatsuppattwaves"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

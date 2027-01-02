@@ -1,0 +1,422 @@
+{
+  "version": "433.04",
+  "previousVersion": "433.03",
+  "seenAt": "2020-10-29T15:22:05.000Z",
+  "builtAt": "2020-10-28",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 16,
+    "changed": 16,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "16 new equipment pieces and gems",
+    "points": [
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "16 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Earth rune",
+            "lead": "+20% combat strength when attacking enemy courtyards",
+            "effects": [
+              "+20% combat strength when attacking enemy courtyards",
+              "-20% enemy wall protection",
+              "-15% enemy gate protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Ice rune",
+            "lead": "-25% enemy wall protection",
+            "effects": [
+              "-25% enemy wall protection",
+              "+15% combat strength when attacking enemy courtyards",
+              "-15% enemy moat protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Fire rune",
+            "lead": "-20% enemy moat protection",
+            "effects": [
+              "-20% enemy moat protection",
+              "-15% enemy gate protection",
+              "+15% combat strength when attacking enemy courtyards"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Desert rune",
+            "lead": "+10% unit limit on the flanks",
+            "effects": [
+              "+10% unit limit on the flanks",
+              "-20% enemy moat protection",
+              "-15% enemy gate protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Earth stone",
+            "lead": "+15% combat strength when attacking enemy courtyards",
+            "effects": [
+              "+15% combat strength when attacking enemy courtyards",
+              "-15% enemy wall protection",
+              "-10% enemy gate protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Ice stone",
+            "lead": "-15% enemy wall protection",
+            "effects": [
+              "-15% enemy wall protection",
+              "+10% combat strength when attacking enemy courtyards",
+              "-10% enemy moat protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Fire stone",
+            "lead": "-15% enemy moat protection",
+            "effects": [
+              "-15% enemy moat protection",
+              "-10% enemy gate protection",
+              "+15% combat strength when attacking enemy courtyards"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Desert stone",
+            "lead": "+5% unit limit on the flanks",
+            "effects": [
+              "+5% unit limit on the flanks",
+              "-10% enemy moat protection",
+              "-10% enemy gate protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Sorcery stone",
+            "lead": "+10% wall protection",
+            "effects": [
+              "+10% wall protection",
+              "+10% earlier attack warning",
+              "+10% combat strength when defending the courtyard against enemy castle lords"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Shadow spikes",
+            "lead": "+15% gate protection",
+            "effects": [
+              "+15% gate protection",
+              "+10% wall protection",
+              "+15% moat protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Shade splinters",
+            "lead": "+10% earlier attack warning",
+            "effects": [
+              "+10% earlier attack warning",
+              "+15% wall protection",
+              "+10% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Sphere of darkness",
+            "lead": "+10% combat strength when defending the courtyard",
+            "effects": [
+              "+10% combat strength when defending the courtyard",
+              "-15% resources lost after being looted",
+              "+15% gate protection"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Lizard's eye",
+            "lead": "+10% combat strength when defending the courtyard",
+            "effects": [
+              "+10% combat strength when defending the courtyard",
+              "+15% earlier attack warning"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Eagle's eye",
+            "lead": "+20% unit limit on the castle wall",
+            "effects": [
+              "+20% unit limit on the castle wall",
+              "+17% combat strength for melee units when defending"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Fly's eye",
+            "lead": "+5% combat strength when defending the courtyard",
+            "effects": [
+              "+5% combat strength when defending the courtyard",
+              "+15% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          },
+          {
+            "name": "Goat's eye",
+            "lead": "+10% unit limit on the castle wall",
+            "effects": [
+              "+10% unit limit on the castle wall",
+              "+15% combat strength for ranged units when defending"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Gem"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Earth rune",
+        "Ice rune",
+        "Fire rune",
+        "Desert rune",
+        "Earth stone",
+        "Ice stone",
+        "Fire stone",
+        "Desert stone",
+        "Sorcery stone",
+        "Shadow spikes",
+        "Shade splinters",
+        "Sphere of darkness",
+        "Lizard's eye",
+        "Eagle's eye",
+        "Fly's eye",
+        "Goat's eye"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

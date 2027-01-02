@@ -1,0 +1,62 @@
+{
+  "version": "724.01",
+  "previousVersion": "723.04",
+  "seenAt": "2024-12-17T12:59:32.000Z",
+  "builtAt": "2024-12-17",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 2,
+    "removed": 804
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 2 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "titles:changed:berimond-titles",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Berimond titles changed",
+      "name": "Berimond titles",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Food Production Boost Kingdoms: 10 → Food Production Boost Kingdoms: 20"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "804 buildings removed",
+      "name": "804 buildings removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Fatal Flora Trap (levels 201 to 1001), others stay",
+        "Fatal Devouring Beauty (level 1), others stay"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

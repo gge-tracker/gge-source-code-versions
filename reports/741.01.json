@@ -1,0 +1,1471 @@
+{
+  "version": "741.01",
+  "previousVersion": "740.02",
+  "seenAt": "2025-06-11T09:39:46.000Z",
+  "builtAt": "2025-06-06",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 344,
+    "changed": 153,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Sands of Fortune",
+    "points": [
+      {
+        "title": "Sands of Fortune",
+        "text": "",
+        "factIds": [
+          "event:new:130"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New chest reward pool",
+        "text": "",
+        "factIds": [
+          "chest:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:130",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Sands of Fortune",
+      "name": "Sands of Fortune",
+      "weight": 100,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlesummergacha",
+      "view": {
+        "type": "event",
+        "text": "As the summer sun blazes over the golden coastline, an ancient marvel stirs beneath the dunes. A living sandcastle, sculpted by forgotten tides and bound by seaside magic, rises with quiet majesty. It clutches a glowing watermelon in its sandy arms. An artifact pulsing with mysterious energy, known as the Watermelon of Wonders. But the castle will not yield its treasures for free. It hungers for Wishing Oranges. Sun-kissed fruits infused with hope and delight, said to grant luck to those who offer them. Some already adorn the castle’s towers, gleaming like tiny suns. But more are needed to keep its magic alive. Present your Wishing Oranges, and the sandcastle will stir.",
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "10"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "10 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "workshopbuildingpiratesworkshop",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirates' siege workshop",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The pirates of the Blade Coast never let a sunken ship go to waste.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingpiratesworkshop",
+            "note": "Legendary",
+            "art": "constructionitempiratesworkshop"
+          },
+          {
+            "name": "Pirates' defense workshop",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Even the roughest of seas can't weaken the hulls, masts and sails produced in this workshop.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingpiratesdefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitempiratesdefensiveworkshop"
+          },
+          {
+            "name": "Pirates' tavern",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Come all you young sailor men, listen to me, I'll sing you a song of the fish in the sea.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildingpiratestavern",
+            "note": "Legendary",
+            "art": "constructionitempiratestavern"
+          },
+          {
+            "name": "Pirates' stable",
+            "lead": "+35% recruitment speed",
+            "effects": [
+              "+35% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Peg legs aren't ideal for long distance treks, which is why pirates favor horse back.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildingpiratesstable",
+            "note": "Legendary",
+            "art": "constructionitempiratesstable"
+          },
+          {
+            "name": "Pirates' keep",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The captain never leaves his ship even if it is grounded.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingpirateskeep",
+            "note": "Legendary",
+            "art": "constructionitempirateskeep"
+          },
+          {
+            "name": "Pirates' mill",
+            "lead": "+7,500 food production per hour",
+            "effects": [
+              "+7,500 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Since naysayers claim that grog alone is insufficient nourishment...",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "millbuildingpiratemill",
+            "note": "Legendary",
+            "art": "constructionitempiratemill"
+          },
+          {
+            "name": "Pirates' woodcutter",
+            "lead": "+25,000 mead production per hour",
+            "effects": [
+              "+25,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The woods used to craft a pirate's ship have long been destined for a life at sea.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendwoodcutterbuildingpirateswoodcutter",
+            "note": "Legendary",
+            "art": "constructionitempirateswoodcutter"
+          },
+          {
+            "name": "Pirates' sawmill",
+            "lead": "+5,000 honey production per hour",
+            "effects": [
+              "+5,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The wood processed in this shipwreck is infused with the soul of the sea.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "lumbermillbuildingpiratessawmill",
+            "note": "Legendary",
+            "art": "constructionitempiratessawmill"
+          },
+          {
+            "name": "Pirates' storehouse",
+            "lead": "+25% range unit strength when attacking",
+            "effects": [
+              "+25% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "A lack of lumber forces the pirates of the Blade Coast to turn ship wrecks into buildings.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingpiratesstorehouse",
+            "note": "Legendary",
+            "art": "constructionitempiratesstorehouse"
+          },
+          {
+            "name": "Pirates' drillground",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Without the waves rocking the ship, training has become much easier for the pirates.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "drillgroundbuildingpiratesdrillground",
+            "note": "Legendary",
+            "art": "constructionitempiratesdrillground"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Pirates' siege workshop (Legendary)",
+        "Pirates' defense workshop (Legendary)",
+        "Pirates' tavern (Legendary)",
+        "Pirates' stable (Legendary)",
+        "Pirates' keep (Legendary)",
+        "Pirates' mill (Legendary)",
+        "Pirates' woodcutter (Legendary)",
+        "Pirates' sawmill (Legendary)",
+        "Pirates' storehouse (Legendary)",
+        "Pirates' drillground (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Wishing Orange",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyorange",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Wishing Orange",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Wishing Oranges, bursting with midsummer magic, are cherished by the Sunkeeper. Offer them during the Midsummer Mirage event to unlock radiant rewards!",
+            "note": null,
+            "art": "collectablecurrencyorange"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "relicbrewerybuildingpiratesbrewery",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirates' brewery",
+            "lead": "+30% strength in courtyard when attacking",
+            "effects": [
+              "+30% strength in courtyard when attacking",
+              "+15% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Built from shipwreck scraps, this brewery bubbles with sea-soaked brews and rogue spirit, as pirates toast to storms weathered and treasures won.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicbrewerybuildingpiratesbrewery",
+            "note": "Legendary",
+            "art": "constructionitempiratesbrewery"
+          },
+          {
+            "name": "Pirates' honey garden",
+            "lead": "+25% flank unit limit when attacking",
+            "effects": [
+              "+25% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Golden honey drips from barrels as parrots chatter and bees buzz through tangled vines. Peg-legged gardeners tend sweet blooms, brewing nectar fit for the rowdiest crew on the high seas.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "honeygardensbuildingpirateshoneygarden",
+            "note": "Legendary",
+            "art": "constructionitempirateshoneygarden"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Pirates' brewery (Legendary)",
+        "Pirates' honey garden (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "16 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreenwaterspidertemple",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted Green Water Spider Temple",
+            "lead": "+12,500 honey production per hour",
+            "effects": [
+              "+12,500 honey production per hour",
+              "+12,500 food production per hour",
+              "+125,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenwaterspidertemple"
+          },
+          {
+            "name": "Exalted Green Lava Scorpion Temple",
+            "lead": "+12,500 honey production per hour",
+            "effects": [
+              "+12,500 honey production per hour",
+              "+12,500 food production per hour",
+              "+125,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenlavascorpiontemple"
+          },
+          {
+            "name": "Exalted Red Water Spider Temple",
+            "lead": "+38% to troop capacity on wall defense",
+            "effects": [
+              "+38% to troop capacity on wall defense",
+              "+30% combat strength when defending the courtyard",
+              "+37,500 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredwaterspidertemple"
+          },
+          {
+            "name": "Exalted Red Lava Scorpion Temple",
+            "lead": "+38% to troop capacity on wall defense",
+            "effects": [
+              "+38% to troop capacity on wall defense",
+              "+30% combat strength when defending the courtyard",
+              "+37,500 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredlavascorpiontemple"
+          },
+          {
+            "name": "Exalted Purple Water Spider Temple",
+            "lead": "+1,000% recruitment speed",
+            "effects": [
+              "+1,000% recruitment speed",
+              "+100% bonus production speed for all tools",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplewaterspidertemple"
+          },
+          {
+            "name": "Exalted Purple Lava Scorpion Temple",
+            "lead": "+1,000% recruitment speed",
+            "effects": [
+              "+1,000% recruitment speed",
+              "+100% bonus production speed for all tools",
+              "+5% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "17,600"
+              },
+              {
+                "label": "Might",
+                "value": "4,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplelavascorpiontemple"
+          },
+          {
+            "name": "Exalted Green Water Mountain of Wrath",
+            "lead": "+6,250 honey production per hour",
+            "effects": [
+              "+6,250 honey production per hour",
+              "+6,250 food production per hour",
+              "+62,500 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenwatermountainofwrath"
+          },
+          {
+            "name": "Exalted Green Lava Mountain of Wrath",
+            "lead": "+6,250 honey production per hour",
+            "effects": [
+              "+6,250 honey production per hour",
+              "+6,250 food production per hour",
+              "+62,500 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenlavamountainofwrath"
+          },
+          {
+            "name": "Exalted Red Water Mountain of Wrath",
+            "lead": "+18% to troop capacity on wall defense",
+            "effects": [
+              "+18% to troop capacity on wall defense",
+              "+15% combat strength when defending the courtyard",
+              "+18,750 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredwatermountainofwrath"
+          },
+          {
+            "name": "Exalted Red Lava Mountain of Wrath",
+            "lead": "+18% to troop capacity on wall defense",
+            "effects": [
+              "+18% to troop capacity on wall defense",
+              "+15% combat strength when defending the courtyard",
+              "+18,750 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredlavamountainofwrath"
+          },
+          {
+            "name": "Exalted Purple Water Mountain of Wrath",
+            "lead": "+500% recruitment speed",
+            "effects": [
+              "+500% recruitment speed",
+              "+50% bonus production speed for all tools",
+              "+2% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplewatermountainofwrath"
+          },
+          {
+            "name": "Exalted Purple Lava Mountain of Wrath",
+            "lead": "+500% recruitment speed",
+            "effects": [
+              "+500% recruitment speed",
+              "+50% bonus production speed for all tools",
+              "+2% recruitment coin cost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "16,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplelavamountainofwrath"
+          },
+          {
+            "name": "Exalted Red Pirate Water Slide",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredpiratewaterslide"
+          },
+          {
+            "name": "Exalted Purple Pirate Water Slide",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplepiratewaterslide"
+          },
+          {
+            "name": "Exalted Green Pirate Water Slide",
+            "lead": "+200 honey production per hour",
+            "effects": [
+              "+200 honey production per hour",
+              "+1,500 castle's honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedgreenpiratewaterslide"
+          },
+          {
+            "name": "Exalted Green Lizard's Cove",
+            "lead": "+1,875 food production per hour",
+            "effects": [
+              "+1,875 food production per hour",
+              "+1,875 honey production per hour",
+              "+18,750 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedgreenlizardscove"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted Green Water Spider Temple",
+        "Exalted Green Lava Scorpion Temple",
+        "Exalted Red Water Spider Temple",
+        "Exalted Red Lava Scorpion Temple",
+        "Exalted Purple Water Spider Temple",
+        "Exalted Purple Lava Scorpion Temple",
+        "Exalted Green Water Mountain of Wrath",
+        "Exalted Green Lava Mountain of Wrath",
+        "Exalted Red Water Mountain of Wrath",
+        "Exalted Red Lava Mountain of Wrath",
+        "Exalted Purple Water Mountain of Wrath",
+        "Exalted Purple Lava Mountain of Wrath",
+        "Exalted Red Pirate Water Slide",
+        "Exalted Purple Pirate Water Slide",
+        "Exalted Green Pirate Water Slide (level 1)",
+        "Exalted Green Lizard's Cove"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "New chest reward pool: Summer chest",
+      "name": "New chest reward pool",
+      "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlesummergacha",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Summer chest",
+            "items": {
+              "title": "Rarest rewards, pull 50+",
+              "list": [
+                {
+                  "name": "12,500 generals XP",
+                  "art": "collectablecurrencygenxp12500",
+                  "detail": "0.93%"
+                },
+                {
+                  "name": "Diana's Offering to Ulrich",
+                  "art": "collectablecurrencydianatoken",
+                  "detail": "1.03%"
+                },
+                {
+                  "name": "15,000 generals XP",
+                  "art": "collectablecurrencygenxp15000",
+                  "detail": "1.03%"
+                },
+                {
+                  "name": "Seashell",
+                  "art": "itemunique837",
+                  "detail": "1.25%"
+                },
+                {
+                  "name": "Melon seed",
+                  "art": "itemunique1025",
+                  "detail": "1.25%"
+                },
+                {
+                  "name": "General Melon",
+                  "art": "itemunique1083",
+                  "detail": "1.25%"
+                },
+                {
+                  "name": "Bucket of endless sands",
+                  "art": "itemunique693",
+                  "detail": "1.25%"
+                },
+                {
+                  "name": "10,000 generals XP",
+                  "art": "collectablecurrencygenxp10000",
+                  "detail": "1.33%"
+                },
+                {
+                  "name": "Pirates' woodcutter",
+                  "art": "legendwoodcutterbuildingpirateswoodcutter",
+                  "detail": "0.82%"
+                },
+                {
+                  "name": "Pirates' tavern",
+                  "art": "tavernbuildingpiratestavern",
+                  "detail": "1.25%"
+                },
+                {
+                  "name": "Pirates' storehouse",
+                  "art": "storehousebuildingpiratesstorehouse",
+                  "detail": "1.25%"
+                },
+                {
+                  "name": "Pirates' stable",
+                  "art": "stablebuildingpiratesstable",
+                  "detail": "0.93%"
+                },
+                {
+                  "name": "Pirates' siege workshop",
+                  "art": "workshopbuildingpiratesworkshop",
+                  "detail": "1.55%"
+                },
+                {
+                  "name": "Pirates' sawmill",
+                  "art": "lumbermillbuildingpiratessawmill",
+                  "detail": "0.62%"
+                },
+                {
+                  "name": "Pirates' keep",
+                  "art": "keepbuildingpirateskeep",
+                  "detail": "1.55%"
+                },
+                {
+                  "name": "Pirates' drillground",
+                  "art": "drillgroundbuildingpiratesdrillground",
+                  "detail": "1.55%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidlesummergacha"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-green-easter-hotspring",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Green Easter Hotspring changed",
+      "name": "Exalted Green Easter Hotspring",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreeneasterhotspring",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,000",
+            "after": "8,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Might Value: 1,000 → 8,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-green-easter-ruins",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Green Easter Ruins changed",
+      "name": "Exalted Green Easter Ruins",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedgreeneasterruins",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,000",
+            "after": "6,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Might Value: 1,000 → 6,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-purple-easter-hotspring",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Purple Easter Hotspring changed",
+      "name": "Exalted Purple Easter Hotspring",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedpurpleeasterhotspring",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,000",
+            "after": "8,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Might Value: 1,000 → 8,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-purple-easter-ruins",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Purple Easter Ruins changed",
+      "name": "Exalted Purple Easter Ruins",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedpurpleeasterruins",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,000",
+            "after": "6,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Might Value: 1,000 → 6,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-red-easter-hotspring",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Red Easter Hotspring changed",
+      "name": "Exalted Red Easter Hotspring",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedredeasterhotspring",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,000",
+            "after": "8,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Might Value: 1,000 → 8,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:exalted-red-easter-ruins",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Exalted Red Easter Ruins changed",
+      "name": "Exalted Red Easter Ruins",
+      "weight": 55,
+      "isMinor": false,
+      "art": "decobuildingexaltedredeasterruins",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Might Value",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,000",
+            "after": "6,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Might Value: 1,000 → 6,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Summer Fortress Orange",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialcitrusfortress",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Summer Fortress Orange",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialcitrusfortress"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Summer Orange Tower",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1272",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Summer Orange Tower",
+            "lead": "+8 additional wave(s)",
+            "effects": [
+              "+8 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1272"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "3 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique837",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Seashell",
+            "lead": "+4 additional wave(s)",
+            "effects": [
+              "+4 additional wave(s)",
+              "+15% unit limit on the front",
+              "+5% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique837"
+          },
+          {
+            "name": "Bucket of endless sands",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique693"
+          },
+          {
+            "name": "General Melon",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1083"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Seashell",
+        "Bucket of endless sands",
+        "General Melon"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Orange (2 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "gachaeventmainanimationidlesummergacha"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,795 @@
+{
+  "version": "768.01",
+  "previousVersion": "766.03",
+  "seenAt": "2026-04-14T09:17:42.000Z",
+  "builtAt": "2026-04-09",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1659,
+    "changed": 144,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Private Prime Time offers",
+    "points": [
+      {
+        "title": "Private Prime Time offers",
+        "text": "",
+        "factIds": [
+          "event:new:136"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Fatal Flora Trap",
+        "text": "",
+        "factIds": [
+          "building:new:fatal-flora-trap"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:136",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Private Prime Time offers",
+      "name": "Private Prime Time offers",
+      "weight": 100,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "6"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "5 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "barracksbuildingrosewoodbarracks",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Rosewood barracks",
+            "lead": "+15% mead production bonus",
+            "effects": [
+              "+15% mead production bonus",
+              "+50% food production increase"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "20 days"
+              }
+            ],
+            "text": "Roses may be pretty, but their thorns cut deep.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingrosewoodbarracks",
+            "note": "Legendary",
+            "art": "constructionitemrosewoodbarracks"
+          },
+          {
+            "name": "Lotus Drillground",
+            "lead": "+80,000 mead production per hour",
+            "effects": [
+              "+80,000 mead production per hour",
+              "+8,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "This Drillground is the remark of the Lotus King dynasty, truly magnificent by showing their royal colors.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "drillgroundbuildingindiadrillground",
+            "note": "Legendary",
+            "art": "constructionitemindiadrillground"
+          },
+          {
+            "name": "Wilderness Hunting Lodge",
+            "lead": "+80,000 mead production per hour",
+            "effects": [
+              "+80,000 mead production per hour",
+              "+8,000 honey production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Wildland Hunter Leo used this structure as a base camp when hunting prey in the Tangled Wilderness.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hunterbuildingmayahunter",
+            "note": "Legendary",
+            "art": "constructionitemmayahunter"
+          },
+          {
+            "name": "Spring Stronghold",
+            "lead": "+10% combat strength for melee units when defending",
+            "effects": [
+              "+10% combat strength for melee units when defending",
+              "+10% combat strength for ranged units when defending",
+              "+150 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "20 days"
+              }
+            ],
+            "text": "When days get longer nature's spirit awakes again, raising the spirits of the soldiers.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "strongholdbuildingspringstronghold",
+            "note": "Legendary",
+            "art": "constructionitemspringstronghold"
+          },
+          {
+            "name": "Rosewood keep",
+            "lead": "+800% recruitment speed",
+            "effects": [
+              "+800% recruitment speed",
+              "+15,000 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "20 days"
+              }
+            ],
+            "text": "Nature's growth cannot be stopped by even the strongest stones.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingrosekeep",
+            "note": "Legendary",
+            "art": "constructionitemrosekeep"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rosewood barracks (Legendary)",
+        "Lotus Drillground (Legendary)",
+        "Wilderness Hunting Lodge (Legendary)",
+        "Spring Stronghold (Legendary)",
+        "Rosewood keep (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "3 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingspringtower2",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Swamp predator's ruin",
+            "lead": "+4,350 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,350"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingspringtower2"
+          },
+          {
+            "name": "Ivory Mahabodhi fountain",
+            "lead": "+4,350 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,350"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingindianwatertemplewhite"
+          },
+          {
+            "name": "Shrine of Ometecuhtli",
+            "lead": "+4,350 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,350"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "850"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingmayaruinsblue"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Swamp predator's ruin",
+        "Ivory Mahabodhi fountain",
+        "Shrine of Ometecuhtli"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:fatal-flora-trap",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Fatal Flora Trap (levels 327 to 426)",
+      "name": "Fatal Flora Trap",
+      "weight": 60,
+      "isMinor": false,
+      "art": "decodistrict2x2buildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Flora Trap",
+            "note": "Levels 327 to 426",
+            "art": "decodistrict2x2buildinglevel1",
+            "lead": "+3,850 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,850"
+              },
+              {
+                "label": "Might",
+                "value": "1,937,500"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "6 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1213",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Grand Sapphire Brooch",
+            "lead": "+15% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+15% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength when defending the courtyard",
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "30 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1213"
+          },
+          {
+            "name": "Grand Amethyst Lotus",
+            "lead": "+15% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+15% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength when defending the courtyard",
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "30 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1215"
+          },
+          {
+            "name": "Grand Feather Crest",
+            "lead": "+15% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+15% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength when defending the courtyard",
+              "+5% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "30 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1214"
+          },
+          {
+            "name": "Imperial tulip",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1105"
+          },
+          {
+            "name": "Sir Gilligan's refuge",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1117"
+          },
+          {
+            "name": "Wilderness Insignia",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique745"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Grand Sapphire Brooch",
+        "Grand Amethyst Lotus",
+        "Grand Feather Crest",
+        "Imperial tulip",
+        "Sir Gilligan's refuge",
+        "Wilderness Insignia"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "3 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "April Long-Term Point Event Shop - 2025 (81 offers)",
+        "May Long-Term Point Event Shop - 2025 (81 offers)",
+        "June Long-Term Point Event Shop - 2025 (81 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:defiled-crypt",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Defiled crypt changed",
+      "name": "Defiled crypt",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildinghalloweensludgecrypt",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Fusion Source: no → yes",
+        "Level 1, Is Fusion Target: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:dragon-hatchery",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Dragon hatchery changed",
+      "name": "Dragon hatchery",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingdragonriderdragonnest",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Fusion Source: no → yes",
+        "Level 1, Is Fusion Target: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:fabulous-holidays",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Fabulous holidays changed",
+      "name": "Fabulous holidays",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingxmasunicorn",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Fusion Source: no → yes",
+        "Level 1, Is Fusion Target: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:shamrock-wagon",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shamrock wagon changed",
+      "name": "Shamrock wagon",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingstpatrickswagon",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Fusion Source: no → yes",
+        "Level 1, Is Fusion Target: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:the-frozen-emperor",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "The frozen emperor changed",
+      "name": "The frozen emperor",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingwintericeyetigold",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Fusion Source: no → yes",
+        "Level 1, Is Fusion Target: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:vernal-crown-monument",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Vernal crown monument changed",
+      "name": "Vernal crown monument",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingnewkingbridgegreen",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Fusion Source: no → yes",
+        "Level 1, Is Fusion Target: no → yes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:bulk:sellc1",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "20 equipment pieces changed: Sale price (coins)",
+      "name": "20 equipment pieces changed: Sale price (coins)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Master robe, Sale price (coins): none → 128",
+        "Master blade, Sale price (coins): none → 128",
+        "Master hood, Sale price (coins): none → 128",
+        "Book of the master runes, Sale price (coins): none → 128",
+        "Shapeshifter Ranking Hero - Castle Transportation, Sale price (coins): none → 128",
+        "Robe of dark rituals, Sale price (coins): none → 48",
+        "Sacrificial blade, Sale price (coins): none → 48",
+        "Summoner's mask, Sale price (coins): none → 48",
+        "Book of the summoning, Sale price (coins): none → 48",
+        "Shapeshifter Activity Hero - Castle Transportation, Sale price (coins): none → 48",
+        "Sorcerer's sash, Sale price (coins): none → 128",
+        "Blood scimitar, Sale price (coins): none → 128",
+        "Mask of darkness, Sale price (coins): none → 128",
+        "Seeing orb, Sale price (coins): none → 128",
+        "Shapeshifter Baron Hero - Castle Transportation, Sale price (coins): none → 128",
+        "Nechra's breastplate, Sale price (coins): none → 48",
+        "Nechra's greataxe, Sale price (coins): none → 48",
+        "Nechra's helmet, Sale price (coins): none → 48",
+        "Nechra's bracelet, Sale price (coins): none → 48",
+        "9 piece whale set Hero - Castle Transportation, Sale price (coins): none → 48"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:bulk:sellriftcoin-sellriftdust",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "5 equipment pieces changed: Sell Rift Coin, Sell Rift Dust",
+      "name": "5 equipment pieces changed: Sell Rift Coin, Sell Rift Dust",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Bronze Amethyst Armor, Sell Rift Coin: 1 → none",
+        "Bronze Amethyst Armor, Sell Rift Dust: none → 1",
+        "Bronze Amethyst Halberd, Sell Rift Coin: 1 → none",
+        "Bronze Amethyst Halberd, Sell Rift Dust: none → 1",
+        "Bronze Amethyst Helmet, Sell Rift Coin: 1 → none",
+        "Bronze Amethyst Helmet, Sell Rift Dust: none → 1",
+        "Bronze Amethyst Book, Sell Rift Coin: 1 → none",
+        "Bronze Amethyst Book, Sell Rift Dust: none → 1",
+        "Radiant Soldier, Sell Rift Coin: 1 → none",
+        "Radiant Soldier, Sell Rift Dust: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "gems:bulk:sellc1",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "68 gems changed: Sale price (coins)",
+      "name": "68 gems changed: Sale price (coins)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Earth rune, Sale price (coins): none → 128",
+        "Ice rune, Sale price (coins): none → 128",
+        "Fire rune, Sale price (coins): none → 128",
+        "Desert rune, Sale price (coins): none → 128",
+        "Earth stone, Sale price (coins): none → 48",
+        "Ice stone, Sale price (coins): none → 48",
+        "Fire stone, Sale price (coins): none → 48",
+        "Desert stone, Sale price (coins): none → 48",
+        "Sorcery stone, Sale price (coins): none → 128",
+        "Shadow spikes, Sale price (coins): none → 128",
+        "Shade splinters, Sale price (coins): none → 128",
+        "Sphere of darkness, Sale price (coins): none → 128",
+        "Lizard's eye, Sale price (coins): none → 48",
+        "Eagle's eye, Sale price (coins): none → 48",
+        "Fly's eye, Sale price (coins): none → 48",
+        "Goat's eye, Sale price (coins): none → 48",
+        "Bronze Bastion Amethyst, Sale price (coins): none → 48",
+        "Bronze Vanguard Amethyst, Sale price (coins): none → 48",
+        "Bronze Marksman Amethyst, Sale price (coins): none → 48",
+        "Bronze Courtyard Amethyst, Sale price (coins): none → 48"
+      ],
+      "hiddenLines": 48
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "barracksbuildingrosewoodbarracks"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

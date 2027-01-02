@@ -16,4 +16,6 @@ This is an unofficial fan project, not affiliated with Goodgame Studios. Game na
 4. A summary is written, by AI or by plain rules. The AI only gets the facts, and a program refuses its text when a point holds a number its facts do not, or quotes an official line that does not exist.
 5. The files and the report are published in one commit, whose message is the summary.
 
+Versions from February 2019 to April 2026, and a few later ones, were rebuilt from the old `items.json` files Goodgame Studios still serves. Their date is the upload date, or the build date when the file was uploaded again years later, and they list no new image because the old picture files are gone.
+
 Changes made on the game servers only are not in these files, so no report can show them. Empire: Four Kingdoms publishes no such files.

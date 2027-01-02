@@ -1,0 +1,518 @@
+{
+  "version": "706.01",
+  "previousVersion": "705.03",
+  "seenAt": "2024-05-22T09:13:25.000Z",
+  "builtAt": "2024-05-16",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 35,
+    "changed": 952,
+    "removed": 2
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "3 new decorations",
+    "points": [
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Refinery",
+        "text": "",
+        "factIds": [
+          "building:new:refinery"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "buildings:changed:refinery",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Refinery changed",
+      "name": "Refinery",
+      "weight": 70,
+      "isMinor": true,
+      "art": "refinerybuildinglevel4",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, no longer unlocks crafting recipes",
+        "Level 1, now unlocks crafting recipes",
+        "Level 2, no longer unlocks crafting recipes",
+        "Level 2, now unlocks crafting recipes",
+        "Level 3, no longer unlocks crafting recipes",
+        "Level 3, now unlocks crafting recipes",
+        "Level 4, no longer unlocks crafting recipes",
+        "Level 4, now unlocks crafting recipes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:toolsmith",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Toolsmith changed",
+      "name": "Toolsmith",
+      "weight": 70,
+      "isMinor": true,
+      "art": "toolsmithbuildinglevel4",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, no longer unlocks crafting recipes",
+        "Level 1, now unlocks crafting recipes",
+        "Level 2, no longer unlocks crafting recipes",
+        "Level 2, now unlocks crafting recipes",
+        "Level 3, no longer unlocks crafting recipes",
+        "Level 3, now unlocks crafting recipes",
+        "Level 4, no longer unlocks crafting recipes",
+        "Level 4, now unlocks crafting recipes"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "3 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingseafight",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Seas of death",
+            "lead": "+4,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,000"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingseafight"
+          },
+          {
+            "name": "Treasures of the deep",
+            "lead": "+3,800 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,800"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingmuseumofthesea"
+          },
+          {
+            "name": "Wrath of the kraken",
+            "lead": "+950 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "950"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "3 × 4"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtentaclestatue"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Seas of death",
+        "Treasures of the deep",
+        "Wrath of the kraken"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:refinery",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Refinery (levels 1 to 4)",
+      "name": "Refinery",
+      "weight": 60,
+      "isMinor": false,
+      "art": "refinerybuildinglevel4",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Refinery",
+            "note": "Levels 1 to 4",
+            "art": "refinerybuildinglevel4",
+            "lead": "Unlocks crafting recipes",
+            "effects": [
+              "Unlocks crafting recipes"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "2,500"
+              },
+              {
+                "label": "Might",
+                "value": "150"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:reinforced-vault",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Reinforced Vault (levels 1 to 10)",
+      "name": "Reinforced Vault",
+      "weight": 60,
+      "isMinor": false,
+      "art": "reinforcedvaultbuildinglevel5",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Reinforced Vault",
+            "note": "Levels 1 to 10",
+            "art": "reinforcedvaultbuildinglevel5",
+            "lead": "+65,000 to troop capacity in courtyard defense",
+            "effects": [
+              "+65,000 to troop capacity in courtyard defense",
+              "+100,000 to alliance support troop capacity"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "401"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:toolsmith",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Toolsmith (levels 1 to 4)",
+      "name": "Toolsmith",
+      "weight": 60,
+      "isMinor": false,
+      "art": "toolsmithbuildinglevel4",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Toolsmith",
+            "note": "Levels 1 to 4",
+            "art": "toolsmithbuildinglevel4",
+            "lead": "Unlocks crafting recipes",
+            "effects": [
+              "Unlocks crafting recipes"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "2,500"
+              },
+              {
+                "label": "Might",
+                "value": "150"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1018",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sir Ducky",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1018"
+          },
+          {
+            "name": "Snake easter's hide",
+            "lead": "+6 additional wave(s)",
+            "effects": [
+              "+6 additional wave(s)",
+              "+15% unit limit on the front",
+              "+15% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1187"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Sir Ducky",
+        "Snake easter's hide"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "9 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Silver Coins (1 offer)",
+        "Gold Coins (1 offer)",
+        "Tentaclestatue (1 offer)",
+        "Shop offer (1 offer)",
+        "5H Timeskips (1 offer)",
+        "24H Timeskips (1 offer)",
+        "1H Timeskips (1 offer)",
+        "30M Timeskips (1 offer)",
+        "Offering to Beatrice (1 offer)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:castle-wall",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Castle wall changed",
+      "name": "Castle wall",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 6, Sceat Skill Locked: none → 49",
+        "Level 6, Effect Locked: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:the-blade-coast",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "The Blade Coast changed",
+      "name": "The Blade Coast",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Rewards: Blood of the end of time, Sundial of the cunning → Snake easter's hide, Sir Ducky"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "researches:changed:researches",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Researches changed",
+      "name": "Researches",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Required Buildings: 49 / 203 / 204 / 94 / 258 → 49 / 203 / 204 / 94 / 258 / 2,989",
+        "Level 2, Required Buildings: 49 / 203 / 204 / 94 / 258 → 49 / 203 / 204 / 94 / 258 / 2,989",
+        "Level 3, Required Buildings: 49 / 203 / 204 / 94 / 258 → 49 / 203 / 204 / 94 / 258 / 2,989",
+        "Level 4, Required Buildings: 49 / 203 / 204 / 94 / 258 → 49 / 203 / 204 / 94 / 258 / 2,989",
+        "Level 5, Required Buildings: 49 / 203 / 204 / 94 / 258 → 49 / 203 / 204 / 94 / 258 / 2,989",
+        "Level 1, Required Buildings: 203 / 204 / 94 / 258 → 203 / 204 / 94 / 258 / 2,989",
+        "Level 2, Required Buildings: 203 / 204 / 94 / 258 → 203 / 204 / 94 / 258 / 2,989",
+        "Level 3, Required Buildings: 203 / 204 / 94 / 258 → 203 / 204 / 94 / 258 / 2,989",
+        "Level 4, Required Buildings: 203 / 204 / 94 / 258 → 203 / 204 / 94 / 258 / 2,989",
+        "Level 5, Required Buildings: 203 / 204 / 94 / 258 → 203 / 204 / 94 / 258 / 2,989",
+        "Level 6, Required Buildings: 203 / 204 / 94 / 258 → 203 / 204 / 94 / 258 / 2,989",
+        "Level 7, Required Buildings: 203 / 204 / 94 / 258 → 203 / 204 / 94 / 258 / 2,989",
+        "Level 8, Required Buildings: 203 / 204 / 94 / 258 → 203 / 204 / 94 / 258 / 2,989",
+        "Level 9, Required Buildings: 203 / 204 / 94 / 258 → 203 / 204 / 94 / 258 / 2,989",
+        "Level 10, Required Buildings: 203 / 204 / 94 / 258 → 203 / 204 / 94 / 258 / 2,989",
+        "Level 11, Required Buildings: 203 / 204 / 94 / 258 → 203 / 204 / 94 / 258 / 2,989",
+        "Level 12, Required Buildings: 203 / 204 / 94 / 258 → 203 / 204 / 94 / 258 / 2,989",
+        "Level 13, Required Buildings: 203 / 204 / 94 / 258 → 203 / 204 / 94 / 258 / 2,989",
+        "Level 14, Required Buildings: 203 / 204 / 94 / 258 → 203 / 204 / 94 / 258 / 2,989",
+        "Level 15, Required Buildings: 203 / 204 / 94 / 258 → 203 / 204 / 94 / 258 / 2,989"
+      ],
+      "hiddenLines": 39
+    },
+    {
+      "id": "sceatSkills:changed:hall-of-legends-skills",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Hall of Legends skills changed",
+      "name": "Hall of Legends skills",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, unlocks Castle wall (level 7) → unlocks Castle wall (level 6)",
+        "Level 1, Is Preview: yes → no",
+        "Level 1, unlocks The Keep (level 8) → unlocks Refinery",
+        "Level 1, unlocks The Keep (level 8) → unlocks Toolsmith",
+        "Level 1, unlocks The Keep (level 8) → unlocks Reinforced Vault",
+        "Level 2, Is Preview: yes → no",
+        "Level 2, Required Buildings: 2,987 → 3,088",
+        "Level 2, unlocks The Keep (level 8) → unlocks Reinforced Vault (level 7)",
+        "Level 3, Is Preview: yes → no",
+        "Level 3, Required Buildings: 2,987 → 3,091",
+        "Level 3, unlocks The Keep (level 8) → unlocks Reinforced Vault (level 10)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "researches:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 researches removed",
+      "name": "2 researches removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingseafight"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

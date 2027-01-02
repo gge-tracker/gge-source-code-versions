@@ -1,0 +1,596 @@
+{
+  "version": "566.02",
+  "previousVersion": "564.03",
+  "seenAt": "2022-07-14T08:47:40.000Z",
+  "builtAt": "2022-07-11",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 362,
+    "changed": 206,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "2 new build items",
+    "points": [
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New commander looks",
+        "text": "",
+        "factIds": [
+          "look:new:commander"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "dworkshopbuildinganniversarydefensiveworkshop",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Festive defensive workshop",
+            "lead": "+200 unit limit on the wall",
+            "effects": [
+              "+200 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The confetti cannons pack quite the punch. Friend and foe alike are invited to celebrate together.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildinganniversarydefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitemanniversarydefensiveworkshop"
+          },
+          {
+            "name": "Majestic anniversary keep",
+            "lead": "+36% combat strength when defending the courtyard",
+            "effects": [
+              "+36% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The Great Empire celebrates its anniversary. No costs were held back to make this a memorable occasion.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildinggenericanniversarykeep",
+            "note": "Legendary",
+            "art": "constructionitemgenericanniversarykeep"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Festive defensive workshop (Legendary)",
+        "Majestic anniversary keep (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "7 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildinggoldturtlehut",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Gold turtle hut",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinggoldturtlehut"
+          },
+          {
+            "name": "Glorious crown court",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "460"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinganniversarycrown"
+          },
+          {
+            "name": "Celebratory banquet",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "460"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinganniversarytable"
+          },
+          {
+            "name": "Sweet surprise cake",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinganniversarycake"
+          },
+          {
+            "name": "Beer barrel well",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingbeerbarrelwell"
+          },
+          {
+            "name": "Oktoberforest",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingoktoberfestforestpond"
+          },
+          {
+            "name": "Grand Anniversary Banquet",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "700"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinggrandanniversarybanquet"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Gold turtle hut (level 1)",
+        "Glorious crown court (level 1)",
+        "Celebratory banquet (level 1)",
+        "Sweet surprise cake (level 1)",
+        "Beer barrel well (level 1)",
+        "Oktoberforest (level 1)",
+        "Grand Anniversary Banquet"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new commander looks",
+      "name": "New commander looks",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1127",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Battle brew",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1127"
+          },
+          {
+            "name": "Anniversary party badge",
+            "lead": "+5% combat strength when attacking enemy courtyards",
+            "effects": [
+              "+5% combat strength when attacking enemy courtyards"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1140"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Battle brew",
+        "Anniversary party badge"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "4 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique926",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Anniversary Party Cannon",
+            "lead": "+10% combat strength when defending the courtyard",
+            "effects": [
+              "+10% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique926"
+          },
+          {
+            "name": "Beer barrel",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+15% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique742"
+          },
+          {
+            "name": "Medal of the Long Reigning",
+            "lead": "+5% unit limit on the flanks",
+            "effects": [
+              "+5% unit limit on the flanks",
+              "+15% unit limit on the front",
+              "+4 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1034"
+          },
+          {
+            "name": "Cannon of Celebration",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+15% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1035"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Anniversary Party Cannon",
+        "Beer barrel",
+        "Medal of the Long Reigning",
+        "Cannon of Celebration"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Anniversary Long-Term Point Event Shop - Aug 2022 (41 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "6 other rewards changed",
+      "name": "6 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "saleDaysLuckyWheelClasses:changed:internal-entries-sale-days-lucky-wheel-classes",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (sale days lucky wheel classes) changed",
+      "name": "Internal entries (sale days lucky wheel classes)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Normal Preview: changed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "saleDaysLuckyWheelRewardSets:changed:internal-entries-sale-days-lucky-wheel-reward-sets",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (sale days lucky wheel reward sets) changed",
+      "name": "Internal entries (sale days lucky wheel reward sets)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Rewards: Relic Commander Gem, 2 Construction token → Relic Castellan Helmet - Gen 2, 8 Construction token",
+        "Rewards: 4 Upgrade token, Relic Castellan Gem → 16 Upgrade token, Relic Castellan PvP Hero - Gen 2",
+        "Rewards: Relic Castellan Armor, Relic Castellan Weapon → 4 Common summer mystery box, 3 Rare summer mystery box",
+        "Rewards: Relic Commander Armor, Relic Commander Weapon → Relic Castellan PvP Gem - Gen 2, Relic Castellan Armor - Gen 2",
+        "Rewards: Relic Castellan Helmet, Relic Castellan Artifact → 2 Epic summer mystery box, 1 Legendary summer mystery box",
+        "Rewards: Relic Commander Helmet, Relic Commander Artifact → Relic Castellan Weapon - Gen 2, Relic Castellan Artifact - Gen 2",
+        "Rewards: Relic Commander Gem, 4 Construction token → Relic Castellan Helmet - Gen 2, 16 Construction token",
+        "Rewards: 8 Upgrade token, Relic Castellan Gem → 32 Upgrade token, Relic Castellan PvP Hero - Gen 2",
+        "Rewards: Relic Commander Gem, 8 Construction token → Relic Castellan Helmet - Gen 2, 32 Construction token",
+        "Rewards: 16 Upgrade token, Relic Castellan Gem → 64 Upgrade token, Relic Castellan PvP Hero - Gen 2",
+        "Rewards: Relic Castellan Armor, Relic Castellan Weapon → 8 Common summer mystery box, 6 Rare summer mystery box",
+        "Rewards: Relic Castellan Helmet, Relic Castellan Artifact → 4 Epic summer mystery box, 2 Legendary summer mystery box",
+        "Rewards: Relic Commander Gem, 12 Construction token → Relic Castellan Helmet - Gen 2, 48 Construction token",
+        "Rewards: 24 Upgrade token, Relic Castellan Gem → 96 Upgrade token, Relic Castellan PvP Hero - Gen 2",
+        "Rewards: Relic Commander Gem, 16 Construction token → Relic Castellan Helmet - Gen 2, 64 Construction token",
+        "Rewards: 32 Upgrade token, Relic Castellan Gem → 128 Upgrade token, Relic Castellan PvP Hero - Gen 2",
+        "Rewards: Relic Castellan Armor, Relic Castellan Weapon → 16 Common summer mystery box, 12 Rare summer mystery box",
+        "Rewards: Relic Castellan Helmet, Relic Castellan Artifact → 8 Epic summer mystery box, 4 Legendary summer mystery box",
+        "Rewards: Relic Commander Gem, 20 Construction token → Relic Castellan Helmet - Gen 2, 80 Construction token",
+        "Rewards: 40 Upgrade token, Relic Castellan Gem → 160 Upgrade token, Relic Castellan PvP Hero - Gen 2"
+      ],
+      "hiddenLines": 14
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "dworkshopbuildinganniversarydefensiveworkshop"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,1337 @@
+{
+  "version": "388.05",
+  "previousVersion": "385.16",
+  "seenAt": "2020-01-30T09:20:54.000Z",
+  "builtAt": "2020-01-27",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 408,
+    "changed": 735,
+    "removed": 36
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Relicus changed",
+    "points": [
+      {
+        "title": "Relicus",
+        "text": "",
+        "factIds": [
+          "buildings:changed:relicus"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Sundial of the colossal",
+        "text": "",
+        "factIds": [
+          "equipments:changed:sundial-of-the-colossal"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Sundial of the cunning",
+        "text": "",
+        "factIds": [
+          "equipments:changed:sundial-of-the-cunning"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Boarding ladder",
+        "text": "",
+        "factIds": [
+          "units:changed:boarding-ladder"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "buildings:changed:relicus",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Relicus changed",
+      "name": "Relicus",
+      "weight": 70,
+      "isMinor": false,
+      "art": "relicenchanterbuildinglevel1",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 1",
+            "art": null,
+            "before": "3",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 2",
+            "art": null,
+            "before": "3",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 3",
+            "art": null,
+            "before": "3",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 4",
+            "art": null,
+            "before": "3",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 5",
+            "art": null,
+            "before": "3",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 6",
+            "art": null,
+            "before": "8",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 7",
+            "art": null,
+            "before": "8",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 8",
+            "art": null,
+            "before": "8",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 9",
+            "art": null,
+            "before": "8",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 10",
+            "art": null,
+            "before": "8",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 11",
+            "art": null,
+            "before": "13",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 12",
+            "art": null,
+            "before": "13",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 13",
+            "art": null,
+            "before": "13",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 14",
+            "art": null,
+            "before": "13",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 15",
+            "art": null,
+            "before": "13",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 16",
+            "art": null,
+            "before": "13",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 17",
+            "art": null,
+            "before": "13",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 18",
+            "art": null,
+            "before": "13",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 19",
+            "art": null,
+            "before": "23",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 20",
+            "art": null,
+            "before": "23",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 21",
+            "art": null,
+            "before": "23",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 22",
+            "art": null,
+            "before": "23",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 23",
+            "art": null,
+            "before": "23",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 24",
+            "art": null,
+            "before": "23",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Low Level Build Duration",
+            "note": "Level 25",
+            "art": null,
+            "before": "63",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Low Level Build Duration: 3 → none",
+        "Level 2, Low Level Build Duration: 3 → none",
+        "Level 3, Low Level Build Duration: 3 → none",
+        "Level 4, Low Level Build Duration: 3 → none",
+        "Level 5, Low Level Build Duration: 3 → none",
+        "Level 6, Low Level Build Duration: 8 → none",
+        "Level 7, Low Level Build Duration: 8 → none",
+        "Level 8, Low Level Build Duration: 8 → none",
+        "Level 9, Low Level Build Duration: 8 → none",
+        "Level 10, Low Level Build Duration: 8 → none",
+        "Level 11, Low Level Build Duration: 13 → none",
+        "Level 12, Low Level Build Duration: 13 → none",
+        "Level 13, Low Level Build Duration: 13 → none",
+        "Level 14, Low Level Build Duration: 13 → none",
+        "Level 15, Low Level Build Duration: 13 → none",
+        "Level 16, Low Level Build Duration: 13 → none",
+        "Level 17, Low Level Build Duration: 13 → none",
+        "Level 18, Low Level Build Duration: 13 → none",
+        "Level 19, Low Level Build Duration: 23 → none",
+        "Level 20, Low Level Build Duration: 23 → none"
+      ],
+      "hiddenLines": 5
+    },
+    {
+      "id": "equipments:changed:sundial-of-the-colossal",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Sundial of the colossal changed",
+      "name": "Sundial of the colossal",
+      "weight": 70,
+      "isMinor": false,
+      "art": "itemunique762",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+10%",
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+15%",
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+25%",
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+10%",
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+15%",
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+25%",
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+10%",
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+15%",
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+25%",
+            "after": "+30%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "added +10% flank unit limit when attacking",
+        "+10% flank unit limit when attacking → +15% flank unit limit when attacking",
+        "+15% flank unit limit when attacking → +20% flank unit limit when attacking",
+        "+20% flank unit limit when attacking → +25% flank unit limit when attacking",
+        "+25% flank unit limit when attacking → +30% flank unit limit when attacking"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:sundial-of-the-cunning",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Sundial of the cunning changed",
+      "name": "Sundial of the cunning",
+      "weight": 70,
+      "isMinor": false,
+      "art": "itemunique757",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+10%",
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": "+10%",
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+15%",
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": "+15%",
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+25%",
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": "+25%",
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+10%",
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": "+10%",
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+15%",
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": "+15%",
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+25%",
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": "+25%",
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+10%",
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": "+10%",
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+15%",
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": "+15%",
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": "+20%",
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Flank unit limit when attacking",
+            "note": null,
+            "art": null,
+            "before": "+25%",
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Unit limit on the front",
+            "note": null,
+            "art": null,
+            "before": "+25%",
+            "after": "+30%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "added +10% flank unit limit when attacking",
+        "added +10% unit limit on the front",
+        "+10% flank unit limit when attacking → +15% flank unit limit when attacking",
+        "+10% unit limit on the front → +15% unit limit on the front",
+        "+15% flank unit limit when attacking → +20% flank unit limit when attacking",
+        "+15% unit limit on the front → +20% unit limit on the front",
+        "+20% flank unit limit when attacking → +25% flank unit limit when attacking",
+        "+20% unit limit on the front → +25% unit limit on the front",
+        "+25% flank unit limit when attacking → +30% flank unit limit when attacking",
+        "+25% unit limit on the front → +30% unit limit on the front"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "estatebuildingwinterestate",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Winter estate",
+            "lead": "+100 public order",
+            "effects": [
+              "+100 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "This icy estate offers a sanctuary for peaceful reflection during the biting winter season.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingwinterestate",
+            "note": "Unique",
+            "art": "constructionitemwinterestate"
+          },
+          {
+            "name": "Winter bakery",
+            "lead": "+100 public order",
+            "effects": [
+              "+100 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The King ordered to keep the bread fresh by any means necessary and this is the result of his order.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingwinterbakery",
+            "note": "Unique",
+            "art": "constructionitemwinterbakery"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Winter estate (Unique)",
+        "Winter bakery (Unique)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "3 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingmuseumofthesea",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Treasures of the deep",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "350"
+              },
+              {
+                "label": "Fusion level",
+                "value": "100"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingmuseumofthesea"
+          },
+          {
+            "name": "Well of love",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "100"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinglovewell"
+          },
+          {
+            "name": "Jester's mask",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "60"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingjestersmask"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Treasures of the deep",
+        "Well of love",
+        "Jester's mask"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-military-district",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic military district (levels 1 to 11)",
+      "name": "Relic military district",
+      "weight": 60,
+      "isMinor": false,
+      "art": "militarydistrictbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic military district",
+            "note": "Levels 1 to 11",
+            "art": "militarydistrictbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "425"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:boarding-ladder",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Boarding ladder changed",
+      "name": "Boarding ladder",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitseaqueenladder",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Pearl Booster",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "3",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "can be used in other places",
+        "can now travel to: kingdom 27, kingdom 28",
+        "Rubies: none → 20",
+        "Pearl Booster: none → 3"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:kraken-banner",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Kraken banner changed",
+      "name": "Kraken banner",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitseaqueenbanner",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Pearl Booster",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "3",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "can be used in other places",
+        "can now travel to: kingdom 27, kingdom 28",
+        "Rubies: none → 25",
+        "Pearl Booster: none → 3"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:nautical-ballista",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Nautical ballista changed",
+      "name": "Nautical ballista",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitseaqueenballista",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Pearl Booster",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "3",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "can be used in other places",
+        "can now travel to: kingdom 27, kingdom 28",
+        "Rubies: none → 27",
+        "Pearl Booster: none → 3"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:shark-shield",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Shark shield changed",
+      "name": "Shark shield",
+      "weight": 55,
+      "isMinor": false,
+      "art": "eventtoolunitseaqueenshields",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Pearl Booster",
+            "note": null,
+            "art": null,
+            "before": null,
+            "after": "3",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "can be used in other places",
+        "can now travel to: kingdom 27, kingdom 28",
+        "Rubies: none → 21",
+        "Pearl Booster: none → 3"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "8 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shop offer (13 offers)",
+        "Traveling knight (1 offer)",
+        "Traveling crossbowman (1 offer)",
+        "Iron ram (1 offer)",
+        "Siege tower (1 offer)",
+        "Cast iron mantlet (1 offer)",
+        "Knight of the Elite Guard (1 offer)",
+        "Crossbowman of the Elite Guard (1 offer)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:costgoldtoken-costsilvertoken",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "8 shop offers changed: Gold pieces, Silver pieces",
+      "name": "8 shop offers changed: Gold pieces, Silver pieces",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Boulders, Gold pieces: 11 → none",
+        "Boulders, Silver pieces: none → 33",
+        "Breaching tower, Gold pieces: 26 → none",
+        "Breaching tower, Silver pieces: none → 78",
+        "Heavy ram, Gold pieces: 22 → none",
+        "Heavy ram, Silver pieces: none → 65",
+        "Shield wall, Gold pieces: 45 → none",
+        "Shield wall, Silver pieces: none → 130",
+        "Knight of the Elite Guard, Gold pieces: 17 → none",
+        "Knight of the Elite Guard, Silver pieces: none → 60",
+        "Crossbowman of the Elite Guard, Gold pieces: 35 → none",
+        "Crossbowman of the Elite Guard, Silver pieces: none → 80",
+        "Composite bowman, Gold pieces: 53 → none",
+        "Composite bowman, Silver pieces: none → 160",
+        "Flame bearer, Gold pieces: 63 → none",
+        "Flame bearer, Silver pieces: none → 180"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:seas-of-death",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Seas of death changed",
+      "name": "Seas of death",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingseafight",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Fusion level: 22 → 40"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:treasure-chest",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Treasure chest changed",
+      "name": "Treasure chest",
+      "weight": 20,
+      "isMinor": true,
+      "art": "treasurechestbuildinglevel1",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Expansion Reward Position: 2 added",
+        "Level 1, Expansion Reward Position: 3 added, 1 removed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:treasures-of-the-deep",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Treasures of the deep changed",
+      "name": "Treasures of the deep",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingmuseumofthesea",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Fusion level: 21 → 40"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:the-blade-coast",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "The Blade Coast changed",
+      "name": "The Blade Coast",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "some rewards are different"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:packagepricec2",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "4 shop offers changed: Price (rubies)",
+      "name": "4 shop offers changed: Price (rubies)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Boarding ladder, Price (rubies): 63 → 20",
+        "Shark shield, Price (rubies): 91 → 21",
+        "Kraken banner, Price (rubies): 94 → 25",
+        "Nautical ballista, Price (rubies): 98 → 27"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:stock",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "24 shop offers changed: Stock",
+      "name": "24 shop offers changed: Stock",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Deathly horror, Stock: 10 → 34",
+        "Demon horror, Stock: 10 → 34",
+        "Tree trunk ladder, Stock: 10 → 11",
+        "Khan chest, Stock: 10 → 11",
+        "Rolling shield, Stock: 10 → 11",
+        "Rage banner, Stock: 10 → 11",
+        "Fire cart, Stock: 10 → 11",
+        "Plunderer's chest, Stock: 10 → 11",
+        "Folding ladder, Stock: 10 → 11",
+        "Case of samurai tokens, Stock: 10 → 11",
+        "Swiveling shield, Stock: 10 → 11",
+        "Gate stormer, Stock: 10 → 11",
+        "Reputation booster, Stock: 10 → 11",
+        "The claw, Stock: 10 → 11",
+        "Golden reputation booster, Stock: 10 → 11",
+        "Invader ladder, Stock: 10 → 11",
+        "Hero's banner, Stock: 10 → 17",
+        "Invader mask, Stock: 10 → 11",
+        "Invader ram, Stock: 10 → 11",
+        "Banner of the foreign invaders, Stock: 10 → 11"
+      ],
+      "hiddenLines": 4
+    },
+    {
+      "id": "rerollCosts:changed:internal-entries-reroll-costs",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (reroll costs) changed",
+      "name": "Internal entries (reroll costs)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "C2 Cost: 7,936,250 → 350",
+        "C2 Cost: 15,872,490 → 350"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tmapnodes:changed:internal-entries-tmapnodes",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (tmapnodes) changed",
+      "name": "Internal entries (tmapnodes)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 5, Dungeon Type: none → main",
+        "Level 5, Cool Down: 3,600 → none",
+        "Level 5, Dungeon Type: none → sub",
+        "Level 15, Dungeon Type: none → main",
+        "Level 10, Cool Down: 3,600 → none",
+        "Level 10, Dungeon Type: none → sub",
+        "Level 25, Dungeon Type: none → main",
+        "Level 25, Cool Down: 7,200 → none",
+        "Level 25, Dungeon Type: none → sub",
+        "Level 30, Cool Down: 10,800 → none",
+        "Level 30, Dungeon Type: none → sub",
+        "Level 30, Dungeon Type: none → main",
+        "Level 40, Dungeon Type: none → sub",
+        "Level 35, Dungeon Type: none → main",
+        "Level 40, Cool Down: 10,800 → none",
+        "Level 40, Dungeon Type: none → main",
+        "Level 45, Cool Down: 14,400 → none",
+        "Level 45, Dungeon Type: none → sub",
+        "Level 45, Dungeon Type: none → main",
+        "Level 60, Cool Down: 28,800 → none"
+      ],
+      "hiddenLines": 243
+    },
+    {
+      "id": "tmaps:changed:internal-entries-tmaps",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (tmaps) changed",
+      "name": "Internal entries (tmaps)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Packages: changed",
+        "Resource Travel Tax Rate: 70 → 25"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "dungeons:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "20 robber baron castles removed",
+      "name": "20 robber baron castles removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "expansions:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "16 expansions removed",
+      "name": "16 expansions removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "relicenchanterbuildinglevel1"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

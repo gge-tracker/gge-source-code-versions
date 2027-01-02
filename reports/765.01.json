@@ -1,0 +1,194 @@
+{
+  "version": "765.01",
+  "previousVersion": "764.03",
+  "seenAt": "2026-03-10T10:08:55.000Z",
+  "builtAt": "2026-03-05",
+  "official": {
+    "dates": [
+      "2026-03-10"
+    ],
+    "url": "https://communityhub.goodgamestudios.com/2026/05/18/goodgame-empire-changelog/"
+  },
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 14,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 10 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "packages:changed:bestseller-shop-coin",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Bestseller Shop, Coin changed",
+      "name": "Bestseller Shop, Coin",
+      "weight": 60,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Ignore Resource Storage Capacity: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:bestseller-shop-food",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Bestseller Shop, Food changed",
+      "name": "Bestseller Shop, Food",
+      "weight": 60,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Ignore Resource Storage Capacity: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:bestseller-shop-coal",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Bestseller Shop, Coal changed",
+      "name": "Bestseller Shop, Coal",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Ignore Resource Storage Capacity: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:bestseller-shop-glass",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Bestseller Shop, Glass changed",
+      "name": "Bestseller Shop, Glass",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Ignore Resource Storage Capacity: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:bestseller-shop-mead",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Bestseller Shop, Mead changed",
+      "name": "Bestseller Shop, Mead",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Ignore Resource Storage Capacity: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:bestseller-shop-olive-oil",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Bestseller Shop, Olive Oil changed",
+      "name": "Bestseller Shop, Olive Oil",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Ignore Resource Storage Capacity: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:bestseller-shop-stone",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Bestseller Shop, Stone changed",
+      "name": "Bestseller Shop, Stone",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Ignore Resource Storage Capacity: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:bestseller-shop-stone-c1",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Bestseller Shop, Stone (C1) changed",
+      "name": "Bestseller Shop, Stone (C1)",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Ignore Resource Storage Capacity: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:bestseller-shop-wood",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Bestseller Shop, Wood changed",
+      "name": "Bestseller Shop, Wood",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Ignore Resource Storage Capacity: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:bestseller-shop-wood-c1",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Bestseller Shop, Wood (C1) changed",
+      "name": "Bestseller Shop, Wood (C1)",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Ignore Resource Storage Capacity: none → 1"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

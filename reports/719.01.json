@@ -1,0 +1,238 @@
+{
+  "version": "719.01",
+  "previousVersion": "718.01",
+  "seenAt": "2024-10-15T14:22:51.000Z",
+  "builtAt": "2024-10-09",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 7,
+    "changed": 24,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "5 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "5 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "keepbuildinganniversarykeep",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Palace of the Grand Anniversary Party",
+            "lead": "+1,000 loot Bonus PVE",
+            "effects": [
+              "+1,000 loot Bonus PVE",
+              "+10,000% bonus production speed for all tools",
+              "+100,000 beef production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "0 hours"
+              }
+            ],
+            "text": "A palace built for a party... a perfect setting to celebrate 10 years of the Great Empire.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildinganniversarykeep",
+            "note": "Legendary",
+            "art": "constructionitemanniversarykeep"
+          },
+          {
+            "name": "Oktoberfest Guardhouse",
+            "lead": "+50% crafting Queue Production Boost",
+            "effects": [
+              "+50% crafting Queue Production Boost",
+              "+20% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Unfortunately, the guards don't get any beer during their watch. Seems water in beermugs does satisfy them.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingoctoberfestguardhouse",
+            "note": "Legendary",
+            "art": "constructionitemoctoberfestguardhouse"
+          },
+          {
+            "name": "Beer Tower",
+            "lead": "+500% recruitment speed",
+            "effects": [
+              "+500% recruitment speed",
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Cheers to innovation! Here the kegs of knowledge ferment and ideas flow freely.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "researchtowerbuildingoctoberfesttower",
+            "note": "Legendary",
+            "art": "constructionitemoctoberfesttower"
+          },
+          {
+            "name": "Witches' manor",
+            "lead": "+50% crafting Queue Production Boost",
+            "effects": [
+              "+50% crafting Queue Production Boost",
+              "+20% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Many people enter the manor, never to be seen again.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingwitchesmanor",
+            "note": "Legendary",
+            "art": "constructionitemwitchesmanor"
+          },
+          {
+            "name": "Spooky guardhouse",
+            "lead": "-35% travel cost for stationing troops",
+            "effects": [
+              "-35% travel cost for stationing troops",
+              "+15,000 Public Order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Ice-cold fog surrounds this guardhouse, and cries of pain and cruel laughter can be heard from miles away.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingspookyguardhouse",
+            "note": "Legendary",
+            "art": "constructionitemspookyguardhouse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Palace of the Grand Anniversary Party (Legendary)",
+        "Oktoberfest Guardhouse (Legendary)",
+        "Beer Tower (Legendary)",
+        "Witches' manor (Legendary)",
+        "Spooky guardhouse (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "3 other rewards changed",
+      "name": "3 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "keepbuildinganniversarykeep"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

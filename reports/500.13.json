@@ -1,0 +1,67 @@
+{
+  "version": "500.13",
+  "previousVersion": "500.09",
+  "seenAt": "2021-08-27T13:46:30.000Z",
+  "builtAt": "2021-08-27",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 1,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Beer barrel changed",
+    "points": [
+      {
+        "title": "Beer barrel",
+        "text": "",
+        "factIds": [
+          "equipments:changed:beer-barrel"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "equipments:changed:beer-barrel",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Beer barrel changed",
+      "name": "Beer barrel",
+      "weight": 55,
+      "isMinor": false,
+      "art": "itemunique928",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Food production in the castle where the equipped castellan is stationed",
+            "note": null,
+            "art": null,
+            "before": "+200,000",
+            "after": "+2,000",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "+200,000 food production in the castle where the equipped castellan is stationed → +2,000 food production in the castle where the equipped castellan is stationed"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "itemunique928"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

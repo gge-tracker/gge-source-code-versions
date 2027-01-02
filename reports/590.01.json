@@ -1,0 +1,1174 @@
+{
+  "version": "590.01",
+  "previousVersion": "585.01",
+  "seenAt": "2023-01-30T09:21:24.000Z",
+  "builtAt": "2023-01-23",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1179,
+    "changed": 1118,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "5 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Guardhouse",
+        "text": "",
+        "factIds": [
+          "buildings:changed:guardhouse"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Large tents",
+        "text": "",
+        "factIds": [
+          "buildings:changed:large-tents"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build item",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "5 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "barracksbuildingberimondbarracks",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Berimond barracks",
+            "lead": "+300% recruitment speed",
+            "effects": [
+              "+300% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": "The pride of Berimond will inspire brave men to join your noble cause.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingberimondbarracks",
+            "note": "Legendary",
+            "art": "constructionitemberimondbarracks"
+          },
+          {
+            "name": "Clifftop farmhouse",
+            "lead": "+15,000 to troop capacity in courtyard defense",
+            "effects": [
+              "+15,000 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": "Goat cheese has recently become very popular. This style of farmhouse may attract more goats!",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "farmbuildingtowerfarmhouse",
+            "note": "Legendary",
+            "art": "constructionitemtowerfarmhouse"
+          },
+          {
+            "name": "The manor of dark manners",
+            "lead": "+12% flank unit limit when attacking",
+            "effects": [
+              "+12% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "This ghoulish estate provides surprisingly comfortable refuge for those willing to ignore its grotesques facade.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingestatealien",
+            "note": "Legendary",
+            "art": "constructionitemestatealien"
+          },
+          {
+            "name": "Keep of the foreign invaders",
+            "lead": "+12% strength in courtyard when attacking",
+            "effects": [
+              "+12% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "3 days"
+              }
+            ],
+            "text": "Inspired by the legend of the colossus Basaran.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingalienkeep",
+            "note": "Legendary",
+            "art": "constructionitemalienkeep"
+          },
+          {
+            "name": "Clockwork flour mill",
+            "lead": "+24% flank unit limit when attacking",
+            "effects": [
+              "+24% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "An artistic miller loved to tinker with gears and cogs. This unique mill is the result of his work.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "millbuildingclockworkmill",
+            "note": "Legendary",
+            "art": "constructionitemclockworkmill"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Berimond barracks (Legendary)",
+        "Clifftop farmhouse (Legendary)",
+        "The manor of dark manners (Legendary)",
+        "Keep of the foreign invaders (Legendary)",
+        "Clockwork flour mill (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:guardhouse",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Guardhouse changed",
+      "name": "Guardhouse",
+      "weight": 70,
+      "isMinor": false,
+      "art": "guardpostbuildinglevel4",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+500",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+1,000",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+1,500",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+2,000",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+2,500",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "+3,000",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 7",
+            "art": null,
+            "before": null,
+            "after": "+3,500",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +500 to alliance support troop capacity",
+        "Level 2, added +1,000 to alliance support troop capacity",
+        "Level 3, added +1,500 to alliance support troop capacity",
+        "Level 4, added +2,000 to alliance support troop capacity",
+        "Level 5, added +2,500 to alliance support troop capacity",
+        "Level 6, added +3,000 to alliance support troop capacity",
+        "Level 7, added +3,500 to alliance support troop capacity"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:large-tents",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Large tents changed",
+      "name": "Large tents",
+      "weight": 70,
+      "isMinor": false,
+      "art": "factionpunittentbuildinglevel4",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+2",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+3",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+4",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+5",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +2 to alliance support troop capacity",
+        "Level 2, added +3 to alliance support troop capacity",
+        "Level 3, added +4 to alliance support troop capacity",
+        "Level 4, added +5 to alliance support troop capacity"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:small-tents",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Small tents changed",
+      "name": "Small tents",
+      "weight": 70,
+      "isMinor": false,
+      "art": "factionunittentbuildinglevel4",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+1",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+2",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+3",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+4",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +1 to alliance support troop capacity",
+        "Level 2, added +2 to alliance support troop capacity",
+        "Level 3, added +3 to alliance support troop capacity",
+        "Level 4, added +4 to alliance support troop capacity"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:stronghold",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Stronghold changed",
+      "name": "Stronghold",
+      "weight": 70,
+      "isMinor": false,
+      "art": "strongholdbuildinglevel5",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+2,500",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+5,000",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+10,000",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+15,000",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+20,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +2,500 to alliance support troop capacity",
+        "Level 1, Public order: none → 20",
+        "Level 2, added +5,000 to alliance support troop capacity",
+        "Level 2, Public order: none → 40",
+        "Level 3, added +10,000 to alliance support troop capacity",
+        "Level 3, Public order: none → 60",
+        "Level 4, added +15,000 to alliance support troop capacity",
+        "Level 4, Public order: none → 80",
+        "Level 5, added +20,000 to alliance support troop capacity",
+        "Level 5, Public order: none → 110"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:the-keep",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "The Keep changed",
+      "name": "The Keep",
+      "weight": 70,
+      "isMinor": false,
+      "art": "keepbuildinglevel7",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+100,000",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+100,000",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+100,000",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+150,000",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+200,000",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "+200,000",
+            "trend": "better"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 7",
+            "art": null,
+            "before": null,
+            "after": "+200,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +100,000 to alliance support troop capacity",
+        "Level 2, added +100,000 to alliance support troop capacity",
+        "Level 3, added +100,000 to alliance support troop capacity",
+        "Level 4, added +150,000 to alliance support troop capacity",
+        "Level 5, added +200,000 to alliance support troop capacity",
+        "Level 6, added +200,000 to alliance support troop capacity",
+        "Level 7, added +200,000 to alliance support troop capacity"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generalSkills:changed:general-skills",
+      "area": "Generals",
+      "kind": "changed",
+      "title": "General skills changed",
+      "name": "General skills",
+      "weight": 70,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, +15,000 to troop capacity in courtyard defense → +7,500 to troop capacity in courtyard defense",
+        "Level 2, +30,000 to troop capacity in courtyard defense → +15,000 to troop capacity in courtyard defense",
+        "Level 3, +45,000 to troop capacity in courtyard defense → +22,500 to troop capacity in courtyard defense",
+        "Level 4, +60,000 to troop capacity in courtyard defense → +30,000 to troop capacity in courtyard defense",
+        "Level 5, +75,000 to troop capacity in courtyard defense → +37,500 to troop capacity in courtyard defense",
+        "Level 6, +90,000 to troop capacity in courtyard defense → +45,000 to troop capacity in courtyard defense",
+        "Level 7, +105,000 to troop capacity in courtyard defense → +52,500 to troop capacity in courtyard defense",
+        "Level 8, +120,000 to troop capacity in courtyard defense → +60,000 to troop capacity in courtyard defense",
+        "Level 9, +135,000 to troop capacity in courtyard defense → +67,500 to troop capacity in courtyard defense",
+        "Level 10, +150,000 to troop capacity in courtyard defense → +75,000 to troop capacity in courtyard defense",
+        "Level 11, +165,000 to troop capacity in courtyard defense → +82,500 to troop capacity in courtyard defense",
+        "Level 12, +180,000 to troop capacity in courtyard defense → +90,000 to troop capacity in courtyard defense",
+        "Level 1, +12,500 to troop capacity in courtyard defense → +6,500 to troop capacity in courtyard defense",
+        "Level 2, +25,000 to troop capacity in courtyard defense → +13,000 to troop capacity in courtyard defense",
+        "Level 3, +37,500 to troop capacity in courtyard defense → +19,500 to troop capacity in courtyard defense",
+        "Level 4, +50,000 to troop capacity in courtyard defense → +26,000 to troop capacity in courtyard defense",
+        "Level 5, +62,500 to troop capacity in courtyard defense → +32,500 to troop capacity in courtyard defense",
+        "Level 6, +75,000 to troop capacity in courtyard defense → +39,000 to troop capacity in courtyard defense",
+        "Level 7, +87,500 to troop capacity in courtyard defense → +45,500 to troop capacity in courtyard defense",
+        "Level 8, +100,000 to troop capacity in courtyard defense → +52,000 to troop capacity in courtyard defense"
+      ],
+      "hiddenLines": 16
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Imperial Guardhouse (Legendary)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "guardpostbuildingnewkingguardhouse",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Imperial Guardhouse",
+            "lead": "+24% strength in courtyard when attacking",
+            "effects": [
+              "+24% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "These guards proudly bear the colors of King Eric. Better stay out of trouble and not draw their attention.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingnewkingguardhouse",
+            "note": "Legendary",
+            "art": "constructionitemnewkingguardhouse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "8 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingvalentineslovenest",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Honeymoon hideout",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingvalentineslovenest"
+          },
+          {
+            "name": "Shamrock wagon",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingstpatrickswagon"
+          },
+          {
+            "name": "Wintertide sleigh coaster",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingxmasrollercoaster"
+          },
+          {
+            "name": "Wintertide candy cane coaster",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingxmasrollercoaster2"
+          },
+          {
+            "name": "Carnival canal",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingrialtogondola"
+          },
+          {
+            "name": "Lizard's cove",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinglizardslide"
+          },
+          {
+            "name": "Vernal crown monument",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "440"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingnewkingbridgegreen"
+          },
+          {
+            "name": "Garden of splendor",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingmagnificentgarden"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Honeymoon hideout (level 1)",
+        "Shamrock wagon (level 1)",
+        "Wintertide sleigh coaster",
+        "Wintertide candy cane coaster",
+        "Carnival canal (level 1)",
+        "Lizard's cove (level 1)",
+        "Vernal crown monument (level 1)",
+        "Garden of splendor (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:main-tent",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Main tent changed",
+      "name": "Main tent",
+      "weight": 60,
+      "isMinor": false,
+      "art": "factionmaintentbuildinglevel1",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+10,000",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To alliance support troop capacity",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+50",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, removed +10,000 to troop capacity in courtyard defense",
+        "Level 1, added +50 to alliance support troop capacity"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "2 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Alliance support troop capacity",
+        "Alliance Defense Unit Amount Yard Boost"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Lucky shamrock",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialstpatrickbaron",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Lucky shamrock",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+15% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialstpatrickbaron"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "3 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique750",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Emperor's chess set",
+            "lead": "+7% combat strength when defending the courtyard",
+            "effects": [
+              "+7% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique750"
+          },
+          {
+            "name": "Carnival mask",
+            "lead": "+4 additional wave(s)",
+            "effects": [
+              "+4 additional wave(s)",
+              "+15% unit limit on the front",
+              "+5% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique967"
+          },
+          {
+            "name": "Smuggler's gondola",
+            "lead": "+50,000 food storage capacity in the castle where the equipped castellan is stationed",
+            "effects": [
+              "+50,000 food storage capacity in the castle where the equipped castellan is stationed",
+              "+5,000 food production in the castle where the equipped castellan is stationed",
+              "+3% food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique970"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Emperor's chess set",
+        "Carnival mask",
+        "Smuggler's gondola"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: February Long-Term Point Event Shop - 2023 (43 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "882 other rewards changed",
+      "name": "882 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "seasonEventRewards:changed:internal-entries-season-event-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (season event rewards) changed",
+      "name": "Internal entries (season event rewards)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Rewards: 26 Construction token, 147 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 27 Construction token, 150 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 28 Construction token, 153 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 29 Construction token, 156 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 31 Construction token, 159 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 32 Construction token, 162 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 33 Construction token, 165 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 34 Construction token, 168 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 35 Construction token, 171 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 36 Construction token, 174 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 37 Construction token, 177 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 38 Construction token, 180 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 40 Construction token, 183 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 41 Construction token, 186 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 42 Construction token, 189 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 43 Construction token, 192 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 44 Construction token, 195 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 45 Construction token, 198 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 46 Construction token, 201 Upgrade token → 50 Construction token, 200 Upgrade token",
+        "Rewards: 47 Construction token, 204 Upgrade token → 50 Construction token, 200 Upgrade token"
+      ],
+      "hiddenLines": 1
+    },
+    {
+      "id": "seasonPromotionRewards:changed:internal-entries-season-promotion-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (season promotion rewards) changed",
+      "name": "Internal entries (season promotion rewards)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Rewards: 10 Sceat → 50 Sceat",
+        "Rewards: 15 Sceat → 50 Sceat",
+        "Rewards: 20 Sceat → 50 Sceat",
+        "Rewards: 25 Sceat → 50 Sceat",
+        "Rewards: 30 Sceat → 50 Sceat",
+        "Rewards: 35 Sceat → 50 Sceat",
+        "Rewards: 40 Sceat → 50 Sceat"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "barracksbuildingberimondbarracks"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

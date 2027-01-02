@@ -1,0 +1,2773 @@
+{
+  "version": "549.08",
+  "previousVersion": "547.03",
+  "seenAt": "2022-03-28T09:11:31.000Z",
+  "builtAt": "2022-03-25",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1504,
+    "changed": 1811,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "5 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Honey production build item",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:honey-production-build-item"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Forest hunter",
+        "text": "",
+        "factIds": [
+          "unit:new:forest-hunter"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Forest warrior",
+        "text": "",
+        "factIds": [
+          "unit:new:forest-warrior"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "5 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "constructionitemunboostedfoodproduction",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Food production build item",
+            "lead": "+240 food production per hour",
+            "effects": [
+              "+240 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 12"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 12,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 11 to 12",
+            "art": "constructionitemunboostedfoodproduction"
+          },
+          {
+            "name": "Rosewood barracks",
+            "lead": "+12% flank unit limit when attacking",
+            "effects": [
+              "+12% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Roses may be pretty, but their thorns cut deep.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingrosewoodbarracks",
+            "note": "Legendary",
+            "art": "constructionitemrosewoodbarracks"
+          },
+          {
+            "name": "Rosewood keep",
+            "lead": "+40% combat strength for ranged units when defending",
+            "effects": [
+              "+40% combat strength for ranged units when defending"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Nature's growth cannot be stopped by even the strongest stones.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingrosekeep",
+            "note": "Legendary",
+            "art": "constructionitemrosekeep"
+          },
+          {
+            "name": "Pirates' drillground",
+            "lead": "+65% flank unit limit when attacking",
+            "effects": [
+              "+65% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": "Without the waves rocking the ship, training has become much easier for the pirates.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "drillgroundbuildingpiratesdrillground",
+            "note": "Legendary",
+            "art": "constructionitempiratesdrillground"
+          },
+          {
+            "name": "Pirates' sawmill",
+            "lead": "+65% front unit limit when attacking",
+            "effects": [
+              "+65% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": "The wood processed in this shipwreck is infused with the soul of the sea.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "lumbermillbuildingpiratessawmill",
+            "note": "Legendary",
+            "art": "constructionitempiratessawmill"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Food production build item (levels 11 to 12)",
+        "Rosewood barracks (Legendary)",
+        "Rosewood keep (Legendary)",
+        "Pirates' drillground (Legendary)",
+        "Pirates' sawmill (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:honey-production-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Honey production build item changed",
+      "name": "Honey production build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemunboostedhoneyproduction",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Honeyproduction",
+            "note": "Level 1",
+            "art": null,
+            "before": "15",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "+15",
+            "after": "+30",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 2",
+            "art": null,
+            "before": "20",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 2",
+            "art": null,
+            "before": "+20",
+            "after": "+40",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 3",
+            "art": null,
+            "before": "25",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 3",
+            "art": null,
+            "before": "+25",
+            "after": "+50",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 4",
+            "art": null,
+            "before": "30",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 4",
+            "art": null,
+            "before": "+30",
+            "after": "+60",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 5",
+            "art": null,
+            "before": "35",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 5",
+            "art": null,
+            "before": "+35",
+            "after": "+70",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 6",
+            "art": null,
+            "before": "40",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 6",
+            "art": null,
+            "before": "+40",
+            "after": "+80",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 7",
+            "art": null,
+            "before": "45",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 7",
+            "art": null,
+            "before": "+45",
+            "after": "+90",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 8",
+            "art": null,
+            "before": "50",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 8",
+            "art": null,
+            "before": "+50",
+            "after": "+100",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 9",
+            "art": null,
+            "before": "57",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 9",
+            "art": null,
+            "before": "+57",
+            "after": "+114",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 10",
+            "art": null,
+            "before": "65",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 10",
+            "art": null,
+            "before": "+65",
+            "after": "+130",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 11",
+            "art": null,
+            "before": "73",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 11",
+            "art": null,
+            "before": "+73",
+            "after": "+146",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 12",
+            "art": null,
+            "before": "81",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 12",
+            "art": null,
+            "before": "+81",
+            "after": "+162",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 13",
+            "art": null,
+            "before": "90",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 13",
+            "art": null,
+            "before": "+90",
+            "after": "+180",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 14",
+            "art": null,
+            "before": "99",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 14",
+            "art": null,
+            "before": "+99",
+            "after": "+198",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 15",
+            "art": null,
+            "before": "108",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 15",
+            "art": null,
+            "before": "+108",
+            "after": "+216",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 16",
+            "art": null,
+            "before": "118",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 16",
+            "art": null,
+            "before": "+118",
+            "after": "+236",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 17",
+            "art": null,
+            "before": "128",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 17",
+            "art": null,
+            "before": "+128",
+            "after": "+256",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 18",
+            "art": null,
+            "before": "138",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 18",
+            "art": null,
+            "before": "+138",
+            "after": "+276",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 19",
+            "art": null,
+            "before": "148",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 19",
+            "art": null,
+            "before": "+148",
+            "after": "+296",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 20",
+            "art": null,
+            "before": "158",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 20",
+            "art": null,
+            "before": "+158",
+            "after": "+316",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 21",
+            "art": null,
+            "before": "168",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 21",
+            "art": null,
+            "before": "+168",
+            "after": "+336",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 22",
+            "art": null,
+            "before": "178",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 22",
+            "art": null,
+            "before": "+178",
+            "after": "+356",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 23",
+            "art": null,
+            "before": "188",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 23",
+            "art": null,
+            "before": "+188",
+            "after": "+376",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 24",
+            "art": null,
+            "before": "198",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 24",
+            "art": null,
+            "before": "+198",
+            "after": "+396",
+            "trend": "better"
+          },
+          {
+            "label": "Honeyproduction",
+            "note": "Level 25",
+            "art": null,
+            "before": "209",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production bonus",
+            "note": "Level 25",
+            "art": null,
+            "before": "+209",
+            "after": "+418",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 1",
+            "art": null,
+            "before": "1,100",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 1",
+            "art": null,
+            "before": "+1,100",
+            "after": "+2,200",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 2",
+            "art": null,
+            "before": "1,200",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 2",
+            "art": null,
+            "before": "+1,200",
+            "after": "+2,400",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 3",
+            "art": null,
+            "before": "1,300",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 3",
+            "art": null,
+            "before": "+1,300",
+            "after": "+2,600",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 4",
+            "art": null,
+            "before": "1,400",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 4",
+            "art": null,
+            "before": "+1,400",
+            "after": "+2,800",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 5",
+            "art": null,
+            "before": "1,500",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 5",
+            "art": null,
+            "before": "+1,500",
+            "after": "+3,000",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 6",
+            "art": null,
+            "before": "1,600",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 6",
+            "art": null,
+            "before": "+1,600",
+            "after": "+3,200",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 7",
+            "art": null,
+            "before": "1,700",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 7",
+            "art": null,
+            "before": "+1,700",
+            "after": "+3,400",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 8",
+            "art": null,
+            "before": "1,800",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 8",
+            "art": null,
+            "before": "+1,800",
+            "after": "+3,600",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 9",
+            "art": null,
+            "before": "1,900",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 9",
+            "art": null,
+            "before": "+1,900",
+            "after": "+3,800",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 10",
+            "art": null,
+            "before": "2,000",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 10",
+            "art": null,
+            "before": "+2,000",
+            "after": "+4,000",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 11",
+            "art": null,
+            "before": "2,100",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 11",
+            "art": null,
+            "before": "+2,100",
+            "after": "+4,200",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 12",
+            "art": null,
+            "before": "2,200",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 12",
+            "art": null,
+            "before": "+2,200",
+            "after": "+4,400",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 13",
+            "art": null,
+            "before": "2,300",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 13",
+            "art": null,
+            "before": "+2,300",
+            "after": "+4,600",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 14",
+            "art": null,
+            "before": "2,400",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 14",
+            "art": null,
+            "before": "+2,400",
+            "after": "+4,800",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 15",
+            "art": null,
+            "before": "2,500",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 15",
+            "art": null,
+            "before": "+2,500",
+            "after": "+5,000",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 16",
+            "art": null,
+            "before": "2,600",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 16",
+            "art": null,
+            "before": "+2,600",
+            "after": "+5,200",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 17",
+            "art": null,
+            "before": "2,700",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 17",
+            "art": null,
+            "before": "+2,700",
+            "after": "+5,400",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 18",
+            "art": null,
+            "before": "2,800",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 18",
+            "art": null,
+            "before": "+2,800",
+            "after": "+5,600",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 19",
+            "art": null,
+            "before": "2,900",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 19",
+            "art": null,
+            "before": "+2,900",
+            "after": "+5,800",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Honey Production",
+            "note": "Level 20",
+            "art": null,
+            "before": "3,000",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Honey production per hour",
+            "note": "Level 20",
+            "art": null,
+            "before": "+3,000",
+            "after": "+6,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Honeyproduction: 15 → none",
+        "Level 1, +15 honey production bonus → +30 honey production bonus",
+        "Level 2, Honeyproduction: 20 → none",
+        "Level 2, +20 honey production bonus → +40 honey production bonus",
+        "Level 3, Honeyproduction: 25 → none",
+        "Level 3, +25 honey production bonus → +50 honey production bonus",
+        "Level 4, Honeyproduction: 30 → none",
+        "Level 4, +30 honey production bonus → +60 honey production bonus",
+        "Level 5, Honeyproduction: 35 → none",
+        "Level 5, +35 honey production bonus → +70 honey production bonus",
+        "Level 6, Honeyproduction: 40 → none",
+        "Level 6, +40 honey production bonus → +80 honey production bonus",
+        "Level 7, Honeyproduction: 45 → none",
+        "Level 7, +45 honey production bonus → +90 honey production bonus",
+        "Level 8, Honeyproduction: 50 → none",
+        "Level 8, +50 honey production bonus → +100 honey production bonus",
+        "Level 9, Honeyproduction: 57 → none",
+        "Level 9, +57 honey production bonus → +114 honey production bonus",
+        "Level 10, Honeyproduction: 65 → none",
+        "Level 10, +65 honey production bonus → +130 honey production bonus"
+      ],
+      "hiddenLines": 70
+    },
+    {
+      "id": "constructionItems:changed:mead-production-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Mead production build item changed",
+      "name": "Mead production build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemmeadproduction",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Meadproduction",
+            "note": "Level 1",
+            "art": null,
+            "before": "35",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 1",
+            "art": null,
+            "before": "+35",
+            "after": "+70",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 2",
+            "art": null,
+            "before": "45",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 2",
+            "art": null,
+            "before": "+45",
+            "after": "+90",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 3",
+            "art": null,
+            "before": "55",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 3",
+            "art": null,
+            "before": "+55",
+            "after": "+110",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 4",
+            "art": null,
+            "before": "65",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 4",
+            "art": null,
+            "before": "+65",
+            "after": "+130",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 5",
+            "art": null,
+            "before": "75",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 5",
+            "art": null,
+            "before": "+75",
+            "after": "+150",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 6",
+            "art": null,
+            "before": "85",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 6",
+            "art": null,
+            "before": "+85",
+            "after": "+170",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 7",
+            "art": null,
+            "before": "95",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 7",
+            "art": null,
+            "before": "+95",
+            "after": "+190",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 8",
+            "art": null,
+            "before": "125",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 8",
+            "art": null,
+            "before": "+125",
+            "after": "+250",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 9",
+            "art": null,
+            "before": "150",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 9",
+            "art": null,
+            "before": "+150",
+            "after": "+300",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 10",
+            "art": null,
+            "before": "175",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 10",
+            "art": null,
+            "before": "+175",
+            "after": "+350",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 11",
+            "art": null,
+            "before": "200",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 11",
+            "art": null,
+            "before": "+200",
+            "after": "+400",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 12",
+            "art": null,
+            "before": "225",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 12",
+            "art": null,
+            "before": "+225",
+            "after": "+450",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 13",
+            "art": null,
+            "before": "250",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 13",
+            "art": null,
+            "before": "+250",
+            "after": "+500",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 14",
+            "art": null,
+            "before": "275",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 14",
+            "art": null,
+            "before": "+275",
+            "after": "+550",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 15",
+            "art": null,
+            "before": "300",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 15",
+            "art": null,
+            "before": "+300",
+            "after": "+600",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 16",
+            "art": null,
+            "before": "325",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 16",
+            "art": null,
+            "before": "+325",
+            "after": "+650",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 17",
+            "art": null,
+            "before": "350",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 17",
+            "art": null,
+            "before": "+350",
+            "after": "+700",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 18",
+            "art": null,
+            "before": "375",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 18",
+            "art": null,
+            "before": "+375",
+            "after": "+750",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 19",
+            "art": null,
+            "before": "400",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 19",
+            "art": null,
+            "before": "+400",
+            "after": "+800",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 20",
+            "art": null,
+            "before": "425",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 20",
+            "art": null,
+            "before": "+425",
+            "after": "+850",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 21",
+            "art": null,
+            "before": "450",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 21",
+            "art": null,
+            "before": "+450",
+            "after": "+900",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 22",
+            "art": null,
+            "before": "500",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 22",
+            "art": null,
+            "before": "+500",
+            "after": "+1,000",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 23",
+            "art": null,
+            "before": "550",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 23",
+            "art": null,
+            "before": "+550",
+            "after": "+1,100",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 24",
+            "art": null,
+            "before": "600",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 24",
+            "art": null,
+            "before": "+600",
+            "after": "+1,200",
+            "trend": "better"
+          },
+          {
+            "label": "Meadproduction",
+            "note": "Level 25",
+            "art": null,
+            "before": "675",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production bonus",
+            "note": "Level 25",
+            "art": null,
+            "before": "+675",
+            "after": "+1,350",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Meadproduction: 35 → none",
+        "Level 1, +35 mead production bonus → +70 mead production bonus",
+        "Level 2, Meadproduction: 45 → none",
+        "Level 2, +45 mead production bonus → +90 mead production bonus",
+        "Level 3, Meadproduction: 55 → none",
+        "Level 3, +55 mead production bonus → +110 mead production bonus",
+        "Level 4, Meadproduction: 65 → none",
+        "Level 4, +65 mead production bonus → +130 mead production bonus",
+        "Level 5, Meadproduction: 75 → none",
+        "Level 5, +75 mead production bonus → +150 mead production bonus",
+        "Level 6, Meadproduction: 85 → none",
+        "Level 6, +85 mead production bonus → +170 mead production bonus",
+        "Level 7, Meadproduction: 95 → none",
+        "Level 7, +95 mead production bonus → +190 mead production bonus",
+        "Level 8, Meadproduction: 125 → none",
+        "Level 8, +125 mead production bonus → +250 mead production bonus",
+        "Level 9, Meadproduction: 150 → none",
+        "Level 9, +150 mead production bonus → +300 mead production bonus",
+        "Level 10, Meadproduction: 175 → none",
+        "Level 10, +175 mead production bonus → +350 mead production bonus"
+      ],
+      "hiddenLines": 30
+    },
+    {
+      "id": "constructionItems:changed:relic-mead-production-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Relic mead production build item changed",
+      "name": "Relic mead production build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemunboostedmeadproduction",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 1",
+            "art": null,
+            "before": "5,100",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 1",
+            "art": null,
+            "before": "+5,100",
+            "after": "+10,200",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 2",
+            "art": null,
+            "before": "5,200",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 2",
+            "art": null,
+            "before": "+5,200",
+            "after": "+10,400",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 3",
+            "art": null,
+            "before": "5,300",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 3",
+            "art": null,
+            "before": "+5,300",
+            "after": "+10,600",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 4",
+            "art": null,
+            "before": "5,400",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 4",
+            "art": null,
+            "before": "+5,400",
+            "after": "+10,800",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 5",
+            "art": null,
+            "before": "5,500",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 5",
+            "art": null,
+            "before": "+5,500",
+            "after": "+11,000",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 6",
+            "art": null,
+            "before": "5,600",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 6",
+            "art": null,
+            "before": "+5,600",
+            "after": "+11,200",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 7",
+            "art": null,
+            "before": "5,700",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 7",
+            "art": null,
+            "before": "+5,700",
+            "after": "+11,400",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 8",
+            "art": null,
+            "before": "5,800",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 8",
+            "art": null,
+            "before": "+5,800",
+            "after": "+11,600",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 9",
+            "art": null,
+            "before": "5,900",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 9",
+            "art": null,
+            "before": "+5,900",
+            "after": "+11,800",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 10",
+            "art": null,
+            "before": "6,000",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 10",
+            "art": null,
+            "before": "+6,000",
+            "after": "+12,000",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 11",
+            "art": null,
+            "before": "6,100",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 11",
+            "art": null,
+            "before": "+6,100",
+            "after": "+12,200",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 12",
+            "art": null,
+            "before": "6,200",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 12",
+            "art": null,
+            "before": "+6,200",
+            "after": "+12,400",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 13",
+            "art": null,
+            "before": "6,300",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 13",
+            "art": null,
+            "before": "+6,300",
+            "after": "+12,600",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 14",
+            "art": null,
+            "before": "6,400",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 14",
+            "art": null,
+            "before": "+6,400",
+            "after": "+12,800",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 15",
+            "art": null,
+            "before": "6,500",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 15",
+            "art": null,
+            "before": "+6,500",
+            "after": "+13,000",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 16",
+            "art": null,
+            "before": "6,600",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 16",
+            "art": null,
+            "before": "+6,600",
+            "after": "+13,200",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 17",
+            "art": null,
+            "before": "6,700",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 17",
+            "art": null,
+            "before": "+6,700",
+            "after": "+13,400",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 18",
+            "art": null,
+            "before": "6,800",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 18",
+            "art": null,
+            "before": "+6,800",
+            "after": "+13,600",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 19",
+            "art": null,
+            "before": "6,900",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 19",
+            "art": null,
+            "before": "+6,900",
+            "after": "+13,800",
+            "trend": "better"
+          },
+          {
+            "label": "Unboosted Mead Production",
+            "note": "Level 20",
+            "art": null,
+            "before": "7,000",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Mead production per hour",
+            "note": "Level 20",
+            "art": null,
+            "before": "+7,000",
+            "after": "+14,000",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Unboosted Mead Production: 5,100 → none",
+        "Level 1, +5,100 mead production per hour → +10,200 mead production per hour",
+        "Level 2, Unboosted Mead Production: 5,200 → none",
+        "Level 2, +5,200 mead production per hour → +10,400 mead production per hour",
+        "Level 3, Unboosted Mead Production: 5,300 → none",
+        "Level 3, +5,300 mead production per hour → +10,600 mead production per hour",
+        "Level 4, Unboosted Mead Production: 5,400 → none",
+        "Level 4, +5,400 mead production per hour → +10,800 mead production per hour",
+        "Level 5, Unboosted Mead Production: 5,500 → none",
+        "Level 5, +5,500 mead production per hour → +11,000 mead production per hour",
+        "Level 6, Unboosted Mead Production: 5,600 → none",
+        "Level 6, +5,600 mead production per hour → +11,200 mead production per hour",
+        "Level 7, Unboosted Mead Production: 5,700 → none",
+        "Level 7, +5,700 mead production per hour → +11,400 mead production per hour",
+        "Level 8, Unboosted Mead Production: 5,800 → none",
+        "Level 8, +5,800 mead production per hour → +11,600 mead production per hour",
+        "Level 9, Unboosted Mead Production: 5,900 → none",
+        "Level 9, +5,900 mead production per hour → +11,800 mead production per hour",
+        "Level 10, Unboosted Mead Production: 6,000 → none",
+        "Level 10, +6,000 mead production per hour → +12,000 mead production per hour"
+      ],
+      "hiddenLines": 20
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Spring blossoms",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyspringltpetoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Spring blossoms",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "As valuable as they are beautiful. Can be exchanged for rewards at the Master Blacksmith for a limited time.",
+            "note": null,
+            "art": "collectablecurrencyspringltpetoken"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:forest-hunter",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Forest hunter",
+      "name": "Forest hunter",
+      "weight": 70,
+      "isMinor": false,
+      "art": "eventunitunitelitespringattackerrange",
+      "view": {
+        "type": "unit",
+        "text": "Powerful in attack. Ideal against melee defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "195",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "20",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "28",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "50",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          },
+          {
+            "label": "Might",
+            "value": "8"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:forest-warrior",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Forest warrior",
+      "name": "Forest warrior",
+      "weight": 70,
+      "isMinor": false,
+      "art": "eventunitunitelitespringattackermelee",
+      "view": {
+        "type": "unit",
+        "text": "Powerful in attack. Ideal against ranged defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "220",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "24",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "8",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "45",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          },
+          {
+            "label": "Might",
+            "value": "9"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:veteran-saber-cleaver",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Veteran saber cleaver (levels 1 to 10)",
+      "name": "Veteran saber cleaver",
+      "weight": 70,
+      "isMinor": false,
+      "art": "eventunitunitveteransaberslasher",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against ranged defenders.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "295",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "37",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "13",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "29",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "50"
+          },
+          {
+            "label": "Might",
+            "value": "6"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:veteran-slingshot",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Veteran slingshot (levels 1 to 10)",
+      "name": "Veteran slingshot",
+      "weight": 70,
+      "isMinor": false,
+      "art": "eventunitunitveteranslingshotmarksman",
+      "view": {
+        "type": "unit",
+        "text": "Very powerful in attack. Ideal against melee defenders.",
+        "levels": "levels 1 to 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "280",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "25",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "43",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "25",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "50"
+          },
+          {
+            "label": "Might",
+            "value": "6"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: The Broken Egg tavern (Legendary)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "tavernbuildingeasterntavern",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "The Broken Egg tavern",
+            "lead": "+24% strength in courtyard when attacking",
+            "effects": [
+              "+24% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Put a spring in your step and unwind in the Great Empire's most eggselent tavern.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildingeasterntavern",
+            "note": "Legendary",
+            "art": "constructionitemeasterntavern"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "8 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingeastertower",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Spring time tower",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingeastertower"
+          },
+          {
+            "name": "Wicker bunny",
+            "lead": "+1,200 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "1,200"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingwickerbunny"
+          },
+          {
+            "name": "Guardian of Nurture",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "740"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingeggtree"
+          },
+          {
+            "name": "Pool of Fortune",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "740"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingsamuraigoldfish"
+          },
+          {
+            "name": "Spirit of nature",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "480"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingspiritofnature"
+          },
+          {
+            "name": "Pond of the Nymph",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "630"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingpondofthenymph"
+          },
+          {
+            "name": "Guardian of the Empire",
+            "lead": "+1,750 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "1,750"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingguardianoftheempire"
+          },
+          {
+            "name": "Gold turtle hut",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "740"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinggoldturtlehut"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Spring time tower (level 1)",
+        "Wicker bunny (level 1)",
+        "Guardian of Nurture (level 1)",
+        "Pool of Fortune (level 1)",
+        "Spirit of nature",
+        "Pond of the Nymph",
+        "Guardian of the Empire",
+        "Gold turtle hut (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:nomad-eds-shop-2022-khan-tablets",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Nomad EDS Shop (2022) - Khan Tablets changed",
+      "name": "Nomad EDS Shop (2022) - Khan Tablets",
+      "weight": 60,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Khan tablets: 7,495 → 5,180",
+        "Khan tablets: 6,475 → 4,660"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Gift of Spring",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialbaroneastertree",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Gift of Spring",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialbaroneastertree"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Koi kite",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique980",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Koi kite",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique980"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "3 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique716",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Frozen honey blossom",
+            "lead": "+20% unit limit on the flanks",
+            "effects": [
+              "+20% unit limit on the flanks",
+              "+20% unit limit on the front",
+              "+4 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique716"
+          },
+          {
+            "name": "Honeycomb",
+            "lead": "+5% food production in the castle where the equipped castellan is stationed",
+            "effects": [
+              "+5% food production in the castle where the equipped castellan is stationed",
+              "+1,000 food production in the castle where the equipped castellan is stationed",
+              "+20% mead production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique718"
+          },
+          {
+            "name": "Royal Yolk",
+            "lead": "+100 food production in the castle where the equipped castellan is stationed",
+            "effects": [
+              "+100 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique420"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Frozen honey blossom",
+        "Honeycomb",
+        "Royal Yolk"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "11 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Nomad EDS Shop (2022) - Khan Medals (47 offers)",
+        "Collector Event - Easter 2022 (12 offers)",
+        "Shop offer (8 offers)",
+        "Trade District (2 offers)",
+        "Xmas Deco Tier 3 (6 offers)",
+        "Timeskips 24h (1 offer)",
+        "Equipment Appearence General (1 offer)",
+        "Ranged Horrors (2 offers)",
+        "Melee Horrors (1 offer)",
+        "Horsetail standard (1 offer)",
+        "Legendary Tokens (7 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "5 other rewards changed",
+      "name": "5 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "achievements:changed:achievements",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Achievements changed",
+      "name": "Achievements",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Defeat Alien On Difficulty: 200 → 75",
+        "Defeat Alien On Difficulty: 250 → 80",
+        "Defeat Alien On Difficulty: 300 → 85",
+        "Defeat Alien On Difficulty: 350 → 90",
+        "Defeat Alien On Difficulty: 400 → 95",
+        "Defeat Alien On Difficulty: 450 → 100",
+        "Defeat Red Alien On Difficulty: 200 → 75",
+        "Defeat Red Alien On Difficulty: 250 → 80",
+        "Defeat Red Alien On Difficulty: 300 → 85",
+        "Defeat Red Alien On Difficulty: 350 → 90",
+        "Defeat Red Alien On Difficulty: 400 → 95",
+        "Defeat Red Alien On Difficulty: 450 → 100",
+        "Defeat Samurai On Difficulty: 200 → 600",
+        "Defeat Samurai On Difficulty: 250 → 640",
+        "Defeat Samurai On Difficulty: 300 → 680",
+        "Defeat Samurai On Difficulty: 350 → 720",
+        "Defeat Samurai On Difficulty: 400 → 760",
+        "Defeat Samurai On Difficulty: 450 → 800",
+        "Defeat Nomad On Difficulty: 200 → 600",
+        "Defeat Nomad On Difficulty: 250 → 640"
+      ],
+      "hiddenLines": 4
+    },
+    {
+      "id": "allianceInvasionCamps:changed:internal-entries-alliance-invasion-camps",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (alliance invasion camps) changed",
+      "name": "Internal entries (alliance invasion camps)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 105, Target level: 85 → 105",
+        "Level 105, Base Level: 85 → 105",
+        "Level 106, Target level: 86 → 106",
+        "Level 106, Base Level: 85 → 105",
+        "Level 107, Target level: 87 → 107",
+        "Level 107, Base Level: 85 → 105",
+        "Level 108, Target level: 88 → 108",
+        "Level 108, Base Level: 85 → 105",
+        "Level 109, Target level: 89 → 109",
+        "Level 109, Base Level: 85 → 105",
+        "Level 110, Target level: 90 → 110",
+        "Level 110, Base Level: 85 → 105",
+        "Level 111, Target level: 91 → 111",
+        "Level 111, Base Level: 85 → 105",
+        "Level 112, Target level: 92 → 112",
+        "Level 112, Base Level: 85 → 105",
+        "Level 113, Target level: 93 → 113",
+        "Level 113, Base Level: 85 → 105",
+        "Level 114, Target level: 94 → 114",
+        "Level 114, Base Level: 85 → 105"
+      ],
+      "hiddenLines": 12
+    },
+    {
+      "id": "equipments:changed:bell-of-spring",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bell of Spring changed",
+      "name": "Bell of Spring",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemunique827",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Star Level: 1 → 2",
+        "Star Rarity: 1 → 2",
+        "Star Level: 2 → 3",
+        "Star Level: 3 → 4",
+        "Star Rarity: 1 → 3",
+        "Star Level: 2 → 5",
+        "Star Rarity: 1 → 4",
+        "Star Level: 3 → 6"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:sundial-of-the-cunning",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Sundial of the cunning changed",
+      "name": "Sundial of the cunning",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemunique757",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Star Level: 1 → 3",
+        "Star Rarity: 1 → 2",
+        "Star Level: 2 → 3",
+        "Star Level: 3 → 4",
+        "Star Rarity: 1 → 3",
+        "Star Rarity: 1 → 4"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:sundial-of-the-gallant",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Sundial of the gallant changed",
+      "name": "Sundial of the gallant",
+      "weight": 20,
+      "isMinor": true,
+      "art": "itemunique752",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Star Level: 1 → 3",
+        "Star Rarity: 1 → 2",
+        "Star Level: 2 → 4",
+        "Star Level: 3 → 5",
+        "Star Rarity: 1 → 3",
+        "Star Level: 4 → 6",
+        "Star Rarity: 1 → 4",
+        "Star Level: 5 → 7"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "eventAutoScalingCamps:changed:internal-entries-event-auto-scaling-camps",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (event auto scaling camps) changed",
+      "name": "Internal entries (event auto scaling camps)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Troop Capacity: 1,000 → none",
+        "Random Factor: 2 → none",
+        "Normal Diff Def Strength Boost Min: -10 → none",
+        "Premium Diff Def Strength Boost Min: 20 → none",
+        "Premium Diff Def Strength Boost Max: 40 → none",
+        "Area Type: none → 21",
+        "Max Troop Capacity Defense: none → 1,000",
+        "Random Factor Defense: none → 2",
+        "Normal Diff Def Strength Boost Min Defense: none → -10",
+        "Premium Diff Def Strength Boost Min Defense: none → 20",
+        "Premium Diff Def Strength Boost Max Defense: none → 40",
+        "Max Troop Capacity: 2,000 → none",
+        "Random Factor: 4 → none",
+        "Max Troop Capacity Defense: none → 2,000",
+        "Random Factor Defense: none → 4",
+        "Max Troop Capacity: 3,000 → none",
+        "Random Factor: 6 → none",
+        "Max Troop Capacity Defense: none → 3,000",
+        "Random Factor Defense: none → 6",
+        "Max Troop Capacity: 4,000 → none"
+      ],
+      "hiddenLines": 1356
+    },
+    {
+      "id": "eventAutoScalings:changed:internal-entries-event-auto-scalings",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (event auto scalings) changed",
+      "name": "Internal entries (event auto scalings)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Default Attack Units: none → 940 / 950",
+        "Default Wall Attack Tools: none → 614",
+        "Default Gate Attack Tools: none → 611",
+        "Default Moat Attack Tools: none → 617",
+        "Default Range Attack Tools: none → 620"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:nomad-invasion-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Nomad Invasion point rewards changed",
+      "name": "Nomad Invasion point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Needed Points For Rewards: changed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "saleDaysLuckyWheelClasses:changed:internal-entries-sale-days-lucky-wheel-classes",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (sale days lucky wheel classes) changed",
+      "name": "Internal entries (sale days lucky wheel classes)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Normal Preview: changed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "saleDaysLuckyWheelRewardSets:changed:internal-entries-sale-days-lucky-wheel-reward-sets",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (sale days lucky wheel reward sets) changed",
+      "name": "Internal entries (sale days lucky wheel reward sets)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Rewards: Jungle hall of legends, Base food production build item → Pirates' drillground, Food storage build item",
+        "Rewards: Food storage build item → Base food production build item",
+        "Rewards: Bell of Spring → Pirates' sawmill",
+        "Rewards: Base food production build item → Food storage build item"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "constructionitemunboostedfoodproduction"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

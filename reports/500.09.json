@@ -1,0 +1,1776 @@
+{
+  "version": "500.09",
+  "previousVersion": "494.08",
+  "seenAt": "2021-08-27T12:48:46.000Z",
+  "builtAt": "2021-08-27",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1312,
+    "changed": 701,
+    "removed": 34
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "14 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Oktoberfest LTPE Camp",
+        "text": "",
+        "factIds": [
+          "building:new:oktoberfest-ltpe-camp"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New commander look",
+        "text": "",
+        "factIds": [
+          "look:new:commander"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "14 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "bakerybuildingpiratebakery",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirates' bakery",
+            "lead": "+45% combat strength for melee units when defending",
+            "effects": [
+              "+45% combat strength for melee units when defending"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Bakes sturdy hardtack suitable for long ocean voyages.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingpiratebakery",
+            "note": "Legendary",
+            "art": "constructionitempiratebakery"
+          },
+          {
+            "name": "Pirates' estate",
+            "lead": "+170,000 mead storage capacity",
+            "effects": [
+              "+170,000 mead storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "While not used frequently from pirates, their estates are filled with treasures.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingpirateestate",
+            "note": "Legendary",
+            "art": "constructionitempirateestate"
+          },
+          {
+            "name": "Pirates' farmhouse",
+            "lead": "+2,250 mead production per hour",
+            "effects": [
+              "+2,250 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "No pirate would set sail without enough food and grog.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingpiratefarm",
+            "note": "Legendary",
+            "art": "constructionitempiratefarm"
+          },
+          {
+            "name": "Pirates' market",
+            "lead": "+45% melee unit strength when attacking",
+            "effects": [
+              "+45% melee unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Black market goods from all seventeen seas are sold here.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "marketbuildingpiratemarket",
+            "note": "Legendary",
+            "art": "constructionitempiratemarket"
+          },
+          {
+            "name": "Pirates' mill",
+            "lead": "+250 unit limit on the wall",
+            "effects": [
+              "+250 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Since naysayers claim that grog alone is insufficient nourishment...",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "millbuildingpiratemill",
+            "note": "Legendary",
+            "art": "constructionitempiratemill"
+          },
+          {
+            "name": "Pirates' defense workshop",
+            "lead": "+54% strength in courtyard when attacking",
+            "effects": [
+              "+54% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Even the roughest of seas can't weaken the hulls, masts and sails produced in this workshop.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingpiratesdefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitempiratesdefensiveworkshop"
+          },
+          {
+            "name": "Pirates' drillground",
+            "lead": "+65% flank unit limit when attacking",
+            "effects": [
+              "+65% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Without the waves rocking the ship, training has become much easier for the pirates.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "drillgroundbuildingpiratesdrillground",
+            "note": "Legendary",
+            "art": "constructionitempiratesdrillground"
+          },
+          {
+            "name": "Pirates' keep",
+            "lead": "+45% combat strength for ranged units when defending",
+            "effects": [
+              "+45% combat strength for ranged units when defending"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The captain never leaves his ship even if it is grounded.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingpirateskeep",
+            "note": "Legendary",
+            "art": "constructionitempirateskeep"
+          },
+          {
+            "name": "Pirates' sawmill",
+            "lead": "+65% front unit limit when attacking",
+            "effects": [
+              "+65% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The wood processed in this shipwreck is infused with the soul of the sea.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "lumbermillbuildingpiratessawmill",
+            "note": "Legendary",
+            "art": "constructionitempiratessawmill"
+          },
+          {
+            "name": "Pirates' stable",
+            "lead": "+54% combat strength when defending the courtyard",
+            "effects": [
+              "+54% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Peg legs aren't ideal for long distance treks, which is why pirates favor horse back.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildingpiratesstable",
+            "note": "Legendary",
+            "art": "constructionitempiratesstable"
+          },
+          {
+            "name": "Pirates' tavern",
+            "lead": "+115,000 food storage capacity",
+            "effects": [
+              "+115,000 food storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Come all you young sailor men, listen to me, I'll sing you a song of the fish in the sea.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildingpiratestavern",
+            "note": "Legendary",
+            "art": "constructionitempiratestavern"
+          },
+          {
+            "name": "Pirates' woodcutter",
+            "lead": "+17,500 food production per hour",
+            "effects": [
+              "+17,500 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The woods used to craft a pirate's ship have long been destined for a life at sea.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendwoodcutterbuildingpirateswoodcutter",
+            "note": "Legendary",
+            "art": "constructionitempirateswoodcutter"
+          },
+          {
+            "name": "Pirates' siege workshop",
+            "lead": "+45% range unit strength when attacking",
+            "effects": [
+              "+45% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The pirates of the Blade Coast never let a sunken ship go to waste.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingpiratesworkshop",
+            "note": "Legendary",
+            "art": "constructionitempiratesworkshop"
+          },
+          {
+            "name": "Tree village barracks",
+            "lead": "-30% feast costs",
+            "effects": [
+              "-30% feast costs"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Molded by the old tree, only the strongest warriors emerge from these barracks.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingelvenbarrack",
+            "note": "Legendary",
+            "art": "constructionitemelvenbarrack"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Pirates' bakery (Legendary)",
+        "Pirates' estate (Legendary)",
+        "Pirates' farmhouse (Legendary)",
+        "Pirates' market (Legendary)",
+        "Pirates' mill (Legendary)",
+        "Pirates' defense workshop (Legendary)",
+        "Pirates' drillground (Legendary)",
+        "Pirates' keep (Legendary)",
+        "Pirates' sawmill (Legendary)",
+        "Pirates' stable (Legendary)",
+        "Pirates' tavern (Legendary)",
+        "Pirates' woodcutter (Legendary)",
+        "Pirates' siege workshop (Legendary)",
+        "Tree village barracks (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "keepbuildingautumnkeepchestnut",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Autumn keep",
+            "lead": "+32% range unit strength when attacking",
+            "effects": [
+              "+32% range unit strength when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "The leaves and foliage makes your castle shine in the golden autumn sun.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingautumnkeepchestnut",
+            "note": "Legendary",
+            "art": "constructionitemautumnkeepchestnut"
+          },
+          {
+            "name": "Autumn workshop",
+            "lead": "+48% flank unit limit when attacking",
+            "effects": [
+              "+48% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": "Giant chestnuts turned out to be an inadequate substitute for catapult ammunition.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingautumnworkshopchestnut",
+            "note": "Legendary",
+            "art": "constructionitemautumnworkshopchestnut"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Autumn keep (Legendary)",
+        "Autumn workshop (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "6 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingoktoberfestforestpond",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Oktoberforest",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingoktoberfestforestpond"
+          },
+          {
+            "name": "Grandpa NomNom",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinggrandpanomnom"
+          },
+          {
+            "name": "Beer wagon",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "180"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingbeerwagon"
+          },
+          {
+            "name": "Beer pond",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "180"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingbeerpool"
+          },
+          {
+            "name": "Barrel of joy",
+            "lead": "+1,600 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "1,600"
+              },
+              {
+                "label": "Might",
+                "value": "500"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingbarrelofjoy"
+          },
+          {
+            "name": "Pool of tranquility",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "640"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingpooloftranquility"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Oktoberforest (level 1)",
+        "Grandpa NomNom (level 1)",
+        "Beer wagon (level 1)",
+        "Beer pond (level 1)",
+        "Barrel of joy (level 1)",
+        "Pool of tranquility (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:oktoberfest-ltpe-camp",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Oktoberfest LTPE Camp",
+      "name": "Oktoberfest LTPE Camp",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventbuildingoktoberfestltpecamp",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Oktoberfest LTPE Camp",
+            "note": null,
+            "art": "eventbuildingoktoberfestltpecamp",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "8 × 8"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "11 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Unit limit on the castle wall",
+        "Combat strength for defense units",
+        "Combat strength when defending the courtyard",
+        "Kill Attacking Melee Troops Yard",
+        "Instantly kills a number of ranged attackers in the courtyard battle",
+        "Kills a number of melee defenders in the courtyard",
+        "Kills a number of ranged defenders in the courtyard",
+        "Instantly kills a number of enemy attackers in the courtyard battle",
+        "Kills a number of defenders in the courtyard",
+        "Combat strength for melee units when defending",
+        "Combat strength for ranged units when defending"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:removed",
+      "area": "Troops and tools",
+      "kind": "removed",
+      "title": "24 troops and tools removed",
+      "name": "24 troops and tools removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Hookshot cannon, others stay",
+        "Hwacha, others stay",
+        "Siege mortar, others stay",
+        "Sceat Def Gate Moat",
+        "Trebuchet, others stay",
+        "Field cannon, others stay",
+        "Warwagon, others stay",
+        "Sceat Supp Kill Defenders",
+        "Test Tool SE Trange Def Bonus"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Bounty of Seasons",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialbaronnuts",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Bounty of Seasons",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialbaronnuts"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Autumn Gold",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1055",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Autumn Gold",
+            "lead": "+5% unit limit on the flanks",
+            "effects": [
+              "+5% unit limit on the flanks",
+              "+5% unit limit on the front",
+              "+4 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1055"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique742",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sales Days September 2021",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+10% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique742"
+          },
+          {
+            "name": "Beer barrel",
+            "lead": "+200,000 food production in the castle where the equipped castellan is stationed",
+            "effects": [
+              "+200,000 food production in the castle where the equipped castellan is stationed",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique928"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Sales Days September 2021",
+        "Beer barrel"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:bulk:amountperwave-cleavageofcellscost-costcomponent1-costcompone",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "11 troops and tools changed: Limit per wave, Cleavage Of Cells Cost, Screws, Leather strips, Ranged defense bonus (%)",
+      "name": "11 troops and tools changed: Limit per wave, Cleavage Of Cells Cost, Screws, Leather strips, Ranged defense bonus (%)",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Fortified ram, Level 1, Limit per wave: none → 5",
+        "Fortified ram, Level 1, Cleavage Of Cells Cost: none → 46",
+        "Fortified ram, Level 1, Screws: none → 12",
+        "Fortified ram, Level 1, Leather strips: none → 8",
+        "Fortified ram, Level 1, Ranged defense bonus (%): 80 → 15",
+        "Fortified ram, Level 1, Gate Bonus: 120 → 30",
+        "Fortified ram, Level 1, Recruitment time: 1 h → 20 min",
+        "Fortified ram, Level 2, Limit per wave: none → 5",
+        "Fortified ram, Level 2, Cleavage Of Cells Cost: none → 46",
+        "Fortified ram, Level 2, Screws: none → 12",
+        "Fortified ram, Level 2, Leather strips: none → 8",
+        "Fortified ram, Level 2, Ranged defense bonus (%): 80 → 15",
+        "Fortified ram, Level 2, Gate Bonus: 125 → 31",
+        "Fortified ram, Level 2, Recruitment time: 1 h → 20 min",
+        "Fortified ram, Level 3, Limit per wave: none → 5",
+        "Fortified ram, Level 3, Cleavage Of Cells Cost: none → 46",
+        "Fortified ram, Level 3, Screws: none → 12",
+        "Fortified ram, Level 3, Leather strips: none → 8",
+        "Fortified ram, Level 3, Ranged defense bonus (%): 80 → 15",
+        "Fortified ram, Level 3, Gate Bonus: 130 → 32"
+      ],
+      "hiddenLines": 57
+    },
+    {
+      "id": "units:bulk:amountperwave-cleavageofcellscost-costcomponent3-costcompone",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "10 troops and tools changed: Limit per wave, Cleavage Of Cells Cost, Saw, Metal plates, Ranged defense bonus (%)",
+      "name": "10 troops and tools changed: Limit per wave, Cleavage Of Cells Cost, Saw, Metal plates, Ranged defense bonus (%)",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Glory tower, Level 1, Limit per wave: none → 20",
+        "Glory tower, Level 1, Cleavage Of Cells Cost: none → 23",
+        "Glory tower, Level 1, Saw: none → 1",
+        "Glory tower, Level 1, Metal plates: none → 1",
+        "Glory tower, Level 1, Ranged defense bonus (%): 15 → 20",
+        "Glory tower, Level 1, Recruitment time: 1 h → 10 min",
+        "Glory tower, Level 2, Limit per wave: none → 21",
+        "Glory tower, Level 2, Cleavage Of Cells Cost: none → 23",
+        "Glory tower, Level 2, Saw: none → 1",
+        "Glory tower, Level 2, Metal plates: none → 1",
+        "Glory tower, Level 2, Ranged defense bonus (%): 16 → 21",
+        "Glory tower, Level 2, Recruitment time: 1 h → 10 min",
+        "Glory tower, Level 3, Limit per wave: none → 22",
+        "Glory tower, Level 3, Cleavage Of Cells Cost: none → 23",
+        "Glory tower, Level 3, Saw: none → 1",
+        "Glory tower, Level 3, Metal plates: none → 1",
+        "Glory tower, Level 3, Ranged defense bonus (%): 17 → 22",
+        "Glory tower, Level 3, Recruitment time: 1 h → 10 min",
+        "Glory tower, Level 4, Limit per wave: none → 23",
+        "Glory tower, Level 4, Cleavage Of Cells Cost: none → 23"
+      ],
+      "hiddenLines": 40
+    },
+    {
+      "id": "units:bulk:amountperwave-cleavageofcellscost-costcomponent3-costcompone",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "1 troop or tool changed: Limit per wave, Cleavage Of Cells Cost, Saw, Metal plates, Ranged defense bonus (%)",
+      "name": "1 troop or tool changed: Limit per wave, Cleavage Of Cells Cost, Saw, Metal plates, Ranged defense bonus (%)",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Glory tower, Level 11, Limit per wave: none → 30",
+        "Glory tower, Level 11, Cleavage Of Cells Cost: none → 23",
+        "Glory tower, Level 11, Saw: none → 1",
+        "Glory tower, Level 11, Metal plates: none → 1",
+        "Glory tower, Level 11, Ranged defense bonus (%): 25 → 30",
+        "Glory tower, Level 11, Glory bonus: 2 → 3",
+        "Glory tower, Level 11, Recruitment time: 1 h → 10 min"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:bulk:amountperwave-cleavageofcellscost-costcomponent3-costcompone",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "30 troops and tools changed: Limit per wave, Cleavage Of Cells Cost, Saw, Drill",
+      "name": "30 troops and tools changed: Limit per wave, Cleavage Of Cells Cost, Saw, Drill",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Hookshot cannon, Level 1, Limit per wave: none → 1",
+        "Hookshot cannon, Level 1, Cleavage Of Cells Cost: none → 138",
+        "Hookshot cannon, Level 1, Saw: none → 1",
+        "Hookshot cannon, Level 1, Drill: none → 1",
+        "Hookshot cannon, Level 2, Limit per wave: none → 1",
+        "Hookshot cannon, Level 2, Cleavage Of Cells Cost: none → 138",
+        "Hookshot cannon, Level 2, Saw: none → 1",
+        "Hookshot cannon, Level 2, Drill: none → 1",
+        "Hookshot cannon, Level 3, Limit per wave: none → 1",
+        "Hookshot cannon, Level 3, Cleavage Of Cells Cost: none → 138",
+        "Hookshot cannon, Level 3, Saw: none → 1",
+        "Hookshot cannon, Level 3, Drill: none → 1",
+        "Hookshot cannon, Level 4, Limit per wave: none → 1",
+        "Hookshot cannon, Level 4, Cleavage Of Cells Cost: none → 138",
+        "Hookshot cannon, Level 4, Saw: none → 1",
+        "Hookshot cannon, Level 4, Drill: none → 1",
+        "Hookshot cannon, Level 5, Limit per wave: none → 1",
+        "Hookshot cannon, Level 5, Cleavage Of Cells Cost: none → 138",
+        "Hookshot cannon, Level 5, Saw: none → 1",
+        "Hookshot cannon, Level 5, Drill: none → 1"
+      ],
+      "hiddenLines": 100
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent1-costcomponent3-defrangebo",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "10 troops and tools changed: Cleavage Of Cells Cost, Screws, Saw, Ranged defense bonus (%), Effects",
+      "name": "10 troops and tools changed: Cleavage Of Cells Cost, Screws, Saw, Ranged defense bonus (%), Effects",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Mobile cauldron, Level 1, Cleavage Of Cells Cost: none → 138",
+        "Mobile cauldron, Level 1, Screws: none → 12",
+        "Mobile cauldron, Level 1, Saw: none → 2",
+        "Mobile cauldron, Level 1, Ranged defense bonus (%): 50 → none",
+        "Mobile cauldron, Level 1, added Kill Attacking Melee Troops Yard: 30",
+        "Mobile cauldron, Level 1, added +5% combat strength when defending the courtyard",
+        "Mobile cauldron, Level 1, Is Yard Tool: no → yes",
+        "Mobile cauldron, Level 1, Slot Types: 1 / 5 / 9 → 6",
+        "Mobile cauldron, Level 2, Cleavage Of Cells Cost: none → 138",
+        "Mobile cauldron, Level 2, Screws: none → 12",
+        "Mobile cauldron, Level 2, Saw: none → 2",
+        "Mobile cauldron, Level 2, Ranged defense bonus (%): 52 → none",
+        "Mobile cauldron, Level 2, added Kill Attacking Melee Troops Yard: 40",
+        "Mobile cauldron, Level 2, added +6% combat strength when defending the courtyard",
+        "Mobile cauldron, Level 2, Is Yard Tool: no → yes",
+        "Mobile cauldron, Level 2, Slot Types: 1 / 5 / 9 → 6",
+        "Mobile cauldron, Level 3, Cleavage Of Cells Cost: none → 138",
+        "Mobile cauldron, Level 3, Screws: none → 12",
+        "Mobile cauldron, Level 3, Saw: none → 2",
+        "Mobile cauldron, Level 3, Ranged defense bonus (%): 54 → none"
+      ],
+      "hiddenLines": 60
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent2-costcomponent5-defrangebo",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "2 troops and tools changed: Cleavage Of Cells Cost, Black powder, Crowbar, Ranged defense bonus (%), Fight Type",
+      "name": "2 troops and tools changed: Cleavage Of Cells Cost, Black powder, Crowbar, Ranged defense bonus (%), Fight Type",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Thunder crash bomb, Level 2, Cleavage Of Cells Cost: none → 138",
+        "Thunder crash bomb, Level 2, Black powder: none → 48",
+        "Thunder crash bomb, Level 2, Crowbar: none → 52",
+        "Thunder crash bomb, Level 2, Ranged defense bonus (%): 50 → 55",
+        "Thunder crash bomb, Level 2, Fight Type: 0 → 1",
+        "Thunder crash bomb, Level 2, Gate Bonus: 65 → 60",
+        "Thunder crash bomb, Level 2, Slot Types: 1 / 2 / 9 → 2 / 9",
+        "Thunder crash bomb, Level 5, Cleavage Of Cells Cost: none → 138",
+        "Thunder crash bomb, Level 5, Black powder: none → 48",
+        "Thunder crash bomb, Level 5, Crowbar: none → 52",
+        "Thunder crash bomb, Level 5, Ranged defense bonus (%): 60 → 65",
+        "Thunder crash bomb, Level 5, Fight Type: 0 → 1",
+        "Thunder crash bomb, Level 5, Gate Bonus: 70 → 65",
+        "Thunder crash bomb, Level 5, Slot Types: 1 / 2 / 9 → 2 / 9"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent2-costcomponent5-defrangebo",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "6 troops and tools changed: Cleavage Of Cells Cost, Black powder, Crowbar, Ranged defense bonus (%), Fight Type",
+      "name": "6 troops and tools changed: Cleavage Of Cells Cost, Black powder, Crowbar, Ranged defense bonus (%), Fight Type",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Thunder crash bomb, Level 6, Cleavage Of Cells Cost: none → 138",
+        "Thunder crash bomb, Level 6, Black powder: none → 48",
+        "Thunder crash bomb, Level 6, Crowbar: none → 52",
+        "Thunder crash bomb, Level 6, Ranged defense bonus (%): 65 → 70",
+        "Thunder crash bomb, Level 6, Fight Type: 0 → 1",
+        "Thunder crash bomb, Level 6, Slot Types: 1 / 2 / 9 → 2 / 9",
+        "Thunder crash bomb, Level 7, Cleavage Of Cells Cost: none → 138",
+        "Thunder crash bomb, Level 7, Black powder: none → 48",
+        "Thunder crash bomb, Level 7, Crowbar: none → 52",
+        "Thunder crash bomb, Level 7, Ranged defense bonus (%): 70 → 75",
+        "Thunder crash bomb, Level 7, Fight Type: 0 → 1",
+        "Thunder crash bomb, Level 7, Slot Types: 1 / 2 / 9 → 2 / 9",
+        "Thunder crash bomb, Level 8, Cleavage Of Cells Cost: none → 138",
+        "Thunder crash bomb, Level 8, Black powder: none → 48",
+        "Thunder crash bomb, Level 8, Crowbar: none → 52",
+        "Thunder crash bomb, Level 8, Ranged defense bonus (%): 70 → 75",
+        "Thunder crash bomb, Level 8, Fight Type: 0 → 1",
+        "Thunder crash bomb, Level 8, Slot Types: 1 / 2 / 9 → 2 / 9",
+        "Thunder crash bomb, Level 9, Cleavage Of Cells Cost: none → 138",
+        "Thunder crash bomb, Level 9, Black powder: none → 48"
+      ],
+      "hiddenLines": 16
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent2-costcomponent5-fighttype-",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "3 troops and tools changed: Cleavage Of Cells Cost, Black powder, Crowbar, Fight Type, Slot Types",
+      "name": "3 troops and tools changed: Cleavage Of Cells Cost, Black powder, Crowbar, Fight Type, Slot Types",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Thunder crash bomb, Level 1, Cleavage Of Cells Cost: none → 138",
+        "Thunder crash bomb, Level 1, Black powder: none → 48",
+        "Thunder crash bomb, Level 1, Crowbar: none → 52",
+        "Thunder crash bomb, Level 1, Fight Type: 0 → 1",
+        "Thunder crash bomb, Level 1, Slot Types: 1 / 2 / 9 → 2 / 9",
+        "Thunder crash bomb, Level 3, Cleavage Of Cells Cost: none → 138",
+        "Thunder crash bomb, Level 3, Black powder: none → 48",
+        "Thunder crash bomb, Level 3, Crowbar: none → 52",
+        "Thunder crash bomb, Level 3, Fight Type: 0 → 1",
+        "Thunder crash bomb, Level 3, Slot Types: 1 / 2 / 9 → 2 / 9",
+        "Thunder crash bomb, Level 4, Cleavage Of Cells Cost: none → 138",
+        "Thunder crash bomb, Level 4, Black powder: none → 48",
+        "Thunder crash bomb, Level 4, Crowbar: none → 52",
+        "Thunder crash bomb, Level 4, Fight Type: 0 → 1",
+        "Thunder crash bomb, Level 4, Slot Types: 1 / 2 / 9 → 2 / 9"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent2-costcomponent7-effects-mo",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "3 troops and tools changed: Cleavage Of Cells Cost, Black powder, Chains, Effects, Moat Bonus",
+      "name": "3 troops and tools changed: Cleavage Of Cells Cost, Black powder, Chains, Effects, Moat Bonus",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Warwagon, Level 1, Cleavage Of Cells Cost: none → 138",
+        "Warwagon, Level 1, Black powder: none → 8",
+        "Warwagon, Level 1, Chains: none → 48",
+        "Warwagon, Level 1, added +1 additional wave(s)",
+        "Warwagon, Level 1, added +5% combat strength when attacking",
+        "Warwagon, Level 1, Moat Bonus: 50 → none",
+        "Warwagon, Level 2, Cleavage Of Cells Cost: none → 138",
+        "Warwagon, Level 2, Black powder: none → 8",
+        "Warwagon, Level 2, Chains: none → 48",
+        "Warwagon, Level 2, added +2 additional wave(s)",
+        "Warwagon, Level 2, added +5% combat strength when attacking",
+        "Warwagon, Level 2, Moat Bonus: 52 → none",
+        "Warwagon, Level 3, Cleavage Of Cells Cost: none → 138",
+        "Warwagon, Level 3, Black powder: none → 8",
+        "Warwagon, Level 3, Chains: none → 48",
+        "Warwagon, Level 3, added +3 additional wave(s)",
+        "Warwagon, Level 3, added +5% combat strength when attacking",
+        "Warwagon, Level 3, Moat Bonus: 54 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent3-costcomponent7-defrangebo",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "10 troops and tools changed: Cleavage Of Cells Cost, Saw, Chains, Ranged defense bonus (%), Effects",
+      "name": "10 troops and tools changed: Cleavage Of Cells Cost, Saw, Chains, Ranged defense bonus (%), Effects",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Explosive arrows, Level 1, Cleavage Of Cells Cost: none → 138",
+        "Explosive arrows, Level 1, Saw: none → 2",
+        "Explosive arrows, Level 1, Chains: none → 48",
+        "Explosive arrows, Level 1, Ranged defense bonus (%): 50 → none",
+        "Explosive arrows, Level 1, added Instantly kills a number of ranged attackers in the courtyard battle: 30",
+        "Explosive arrows, Level 1, added +5% combat strength when defending the courtyard",
+        "Explosive arrows, Level 1, Is Yard Tool: no → yes",
+        "Explosive arrows, Level 1, Slot Types: 1 / 5 / 9 → 6",
+        "Explosive arrows, Level 2, Cleavage Of Cells Cost: none → 138",
+        "Explosive arrows, Level 2, Saw: none → 2",
+        "Explosive arrows, Level 2, Chains: none → 48",
+        "Explosive arrows, Level 2, Ranged defense bonus (%): 52 → none",
+        "Explosive arrows, Level 2, added Instantly kills a number of ranged attackers in the courtyard battle: 40",
+        "Explosive arrows, Level 2, added +5% combat strength when defending the courtyard",
+        "Explosive arrows, Level 2, Is Yard Tool: no → yes",
+        "Explosive arrows, Level 2, Slot Types: 1 / 5 / 9 → 6",
+        "Explosive arrows, Level 3, Cleavage Of Cells Cost: none → 138",
+        "Explosive arrows, Level 3, Saw: none → 2",
+        "Explosive arrows, Level 3, Chains: none → 48",
+        "Explosive arrows, Level 3, Ranged defense bonus (%): 54 → none"
+      ],
+      "hiddenLines": 60
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent3-costcomponent7-effects-ga",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "10 troops and tools changed: Cleavage Of Cells Cost, Saw, Chains, Effects, Gate Bonus",
+      "name": "10 troops and tools changed: Cleavage Of Cells Cost, Saw, Chains, Effects, Gate Bonus",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Fire trap, Level 1, Cleavage Of Cells Cost: none → 138",
+        "Fire trap, Level 1, Saw: none → 2",
+        "Fire trap, Level 1, Chains: none → 48",
+        "Fire trap, Level 1, added +10% combat strength when defending the courtyard",
+        "Fire trap, Level 1, Gate Bonus: 50 → none",
+        "Fire trap, Level 1, Is Yard Tool: no → yes",
+        "Fire trap, Level 1, Slot Types: 1 / 5 / 9 → 6",
+        "Fire trap, Level 2, Cleavage Of Cells Cost: none → 138",
+        "Fire trap, Level 2, Saw: none → 2",
+        "Fire trap, Level 2, Chains: none → 48",
+        "Fire trap, Level 2, added +11% combat strength when defending the courtyard",
+        "Fire trap, Level 2, Gate Bonus: 52 → none",
+        "Fire trap, Level 2, Is Yard Tool: no → yes",
+        "Fire trap, Level 2, Slot Types: 1 / 5 / 9 → 6",
+        "Fire trap, Level 3, Cleavage Of Cells Cost: none → 138",
+        "Fire trap, Level 3, Saw: none → 2",
+        "Fire trap, Level 3, Chains: none → 48",
+        "Fire trap, Level 3, added +12% combat strength when defending the courtyard",
+        "Fire trap, Level 3, Gate Bonus: 54 → none",
+        "Fire trap, Level 3, Is Yard Tool: no → yes"
+      ],
+      "hiddenLines": 50
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent3-costcomponent7-effects-is",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "10 troops and tools changed: Cleavage Of Cells Cost, Saw, Chains, Effects, Is Yard Tool",
+      "name": "10 troops and tools changed: Cleavage Of Cells Cost, Saw, Chains, Effects, Is Yard Tool",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Spear trap, Level 1, Cleavage Of Cells Cost: none → 138",
+        "Spear trap, Level 1, Saw: none → 1",
+        "Spear trap, Level 1, Chains: none → 48",
+        "Spear trap, Level 1, added Instantly kills a number of enemy attackers in the courtyard battle: 50",
+        "Spear trap, Level 1, Is Yard Tool: no → yes",
+        "Spear trap, Level 1, Wall Bonus: 50 → none",
+        "Spear trap, Level 2, Cleavage Of Cells Cost: none → 138",
+        "Spear trap, Level 2, Saw: none → 1",
+        "Spear trap, Level 2, Chains: none → 48",
+        "Spear trap, Level 2, added Instantly kills a number of enemy attackers in the courtyard battle: 51",
+        "Spear trap, Level 2, Is Yard Tool: no → yes",
+        "Spear trap, Level 2, Wall Bonus: 52 → none",
+        "Spear trap, Level 3, Cleavage Of Cells Cost: none → 138",
+        "Spear trap, Level 3, Saw: none → 1",
+        "Spear trap, Level 3, Chains: none → 48",
+        "Spear trap, Level 3, added Instantly kills a number of enemy attackers in the courtyard battle: 52",
+        "Spear trap, Level 3, Is Yard Tool: no → yes",
+        "Spear trap, Level 3, Wall Bonus: 54 → none",
+        "Spear trap, Level 4, Cleavage Of Cells Cost: none → 138",
+        "Spear trap, Level 4, Saw: none → 1"
+      ],
+      "hiddenLines": 40
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent3-costcomponent7-effects-mo",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "10 troops and tools changed: Cleavage Of Cells Cost, Saw, Chains, Effects, Moat Bonus",
+      "name": "10 troops and tools changed: Cleavage Of Cells Cost, Saw, Chains, Effects, Moat Bonus",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Wooden hoarding, Level 1, Cleavage Of Cells Cost: none → 138",
+        "Wooden hoarding, Level 1, Saw: none → 2",
+        "Wooden hoarding, Level 1, Chains: none → 48",
+        "Wooden hoarding, Level 1, added +10% unit limit on the castle wall",
+        "Wooden hoarding, Level 1, added +5% combat strength for defense units",
+        "Wooden hoarding, Level 1, Moat Bonus: 50 → none",
+        "Wooden hoarding, Level 1, Slot Types: 1 / 5 / 9 → 6",
+        "Wooden hoarding, Level 2, Cleavage Of Cells Cost: none → 138",
+        "Wooden hoarding, Level 2, Saw: none → 2",
+        "Wooden hoarding, Level 2, Chains: none → 48",
+        "Wooden hoarding, Level 2, added +12% unit limit on the castle wall",
+        "Wooden hoarding, Level 2, added +5% combat strength for defense units",
+        "Wooden hoarding, Level 2, Moat Bonus: 52 → none",
+        "Wooden hoarding, Level 2, Slot Types: 1 / 5 / 9 → 6",
+        "Wooden hoarding, Level 3, Cleavage Of Cells Cost: none → 138",
+        "Wooden hoarding, Level 3, Saw: none → 2",
+        "Wooden hoarding, Level 3, Chains: none → 48",
+        "Wooden hoarding, Level 3, added +14% unit limit on the castle wall",
+        "Wooden hoarding, Level 3, added +5% combat strength for defense units",
+        "Wooden hoarding, Level 3, Moat Bonus: 54 → none"
+      ],
+      "hiddenLines": 50
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent4-costcomponent7-moatbonus-",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "1 troop or tool changed: Cleavage Of Cells Cost, Drill, Chains, Moat Bonus, Slot Types",
+      "name": "1 troop or tool changed: Cleavage Of Cells Cost, Drill, Chains, Moat Bonus, Slot Types",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Trebuchet, Level 11, Cleavage Of Cells Cost: none → 138",
+        "Trebuchet, Level 11, Drill: none → 52",
+        "Trebuchet, Level 11, Chains: none → 48",
+        "Trebuchet, Level 11, Moat Bonus: 110 → 120",
+        "Trebuchet, Level 11, Slot Types: 1 / 9 → 4 / 9"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent4-costcomponent7-slottypes",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "10 troops and tools changed: Cleavage Of Cells Cost, Drill, Chains, Slot Types",
+      "name": "10 troops and tools changed: Cleavage Of Cells Cost, Drill, Chains, Slot Types",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Trebuchet, Level 1, Cleavage Of Cells Cost: none → 138",
+        "Trebuchet, Level 1, Drill: none → 52",
+        "Trebuchet, Level 1, Chains: none → 48",
+        "Trebuchet, Level 1, Slot Types: 1 / 9 → 4 / 9",
+        "Trebuchet, Level 2, Cleavage Of Cells Cost: none → 138",
+        "Trebuchet, Level 2, Drill: none → 52",
+        "Trebuchet, Level 2, Chains: none → 48",
+        "Trebuchet, Level 2, Slot Types: 1 / 9 → 4 / 9",
+        "Trebuchet, Level 3, Cleavage Of Cells Cost: none → 138",
+        "Trebuchet, Level 3, Drill: none → 52",
+        "Trebuchet, Level 3, Chains: none → 48",
+        "Trebuchet, Level 3, Slot Types: 1 / 9 → 4 / 9",
+        "Trebuchet, Level 4, Cleavage Of Cells Cost: none → 138",
+        "Trebuchet, Level 4, Drill: none → 52",
+        "Trebuchet, Level 4, Chains: none → 48",
+        "Trebuchet, Level 4, Slot Types: 1 / 9 → 4 / 9",
+        "Trebuchet, Level 5, Cleavage Of Cells Cost: none → 138",
+        "Trebuchet, Level 5, Drill: none → 52",
+        "Trebuchet, Level 5, Chains: none → 48",
+        "Trebuchet, Level 5, Slot Types: 1 / 9 → 4 / 9"
+      ],
+      "hiddenLines": 20
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent6-costcomponent7",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "30 troops and tools changed: Cleavage Of Cells Cost, Leather strips, Chains",
+      "name": "30 troops and tools changed: Cleavage Of Cells Cost, Leather strips, Chains",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Field cannon, Level 1, Cleavage Of Cells Cost: none → 138",
+        "Field cannon, Level 1, Leather strips: none → 48",
+        "Field cannon, Level 1, Chains: none → 48",
+        "Field cannon, Level 2, Cleavage Of Cells Cost: none → 138",
+        "Field cannon, Level 2, Leather strips: none → 48",
+        "Field cannon, Level 2, Chains: none → 48",
+        "Field cannon, Level 3, Cleavage Of Cells Cost: none → 138",
+        "Field cannon, Level 3, Leather strips: none → 48",
+        "Field cannon, Level 3, Chains: none → 48",
+        "Field cannon, Level 4, Cleavage Of Cells Cost: none → 138",
+        "Field cannon, Level 4, Leather strips: none → 48",
+        "Field cannon, Level 4, Chains: none → 48",
+        "Field cannon, Level 5, Cleavage Of Cells Cost: none → 138",
+        "Field cannon, Level 5, Leather strips: none → 48",
+        "Field cannon, Level 5, Chains: none → 48",
+        "Field cannon, Level 6, Cleavage Of Cells Cost: none → 138",
+        "Field cannon, Level 6, Leather strips: none → 48",
+        "Field cannon, Level 6, Chains: none → 48",
+        "Field cannon, Level 7, Cleavage Of Cells Cost: none → 138",
+        "Field cannon, Level 7, Leather strips: none → 48"
+      ],
+      "hiddenLines": 70
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent6-costcomponent7-defrangebo",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "10 troops and tools changed: Cleavage Of Cells Cost, Leather strips, Chains, Ranged defense bonus (%), Effects",
+      "name": "10 troops and tools changed: Cleavage Of Cells Cost, Leather strips, Chains, Ranged defense bonus (%), Effects",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shrapnel bomb, Level 1, Cleavage Of Cells Cost: none → 138",
+        "Shrapnel bomb, Level 1, Leather strips: none → 48",
+        "Shrapnel bomb, Level 1, Chains: none → 48",
+        "Shrapnel bomb, Level 1, Ranged defense bonus (%): 50 → none",
+        "Shrapnel bomb, Level 1, added Kills a number of melee defenders in the courtyard: 100",
+        "Shrapnel bomb, Level 1, added +5% combat strength when attacking enemy courtyards",
+        "Shrapnel bomb, Level 1, Fight Type: 1 → 0",
+        "Shrapnel bomb, Level 1, Gate Bonus: 50 → none",
+        "Shrapnel bomb, Level 1, Is Yard Tool: no → yes",
+        "Shrapnel bomb, Level 1, Slot Types: 1 / 9 → 10",
+        "Shrapnel bomb, Level 2, Cleavage Of Cells Cost: none → 138",
+        "Shrapnel bomb, Level 2, Leather strips: none → 48",
+        "Shrapnel bomb, Level 2, Chains: none → 48",
+        "Shrapnel bomb, Level 2, Ranged defense bonus (%): 52 → none",
+        "Shrapnel bomb, Level 2, added Kills a number of melee defenders in the courtyard: 110",
+        "Shrapnel bomb, Level 2, added +6% combat strength when attacking enemy courtyards",
+        "Shrapnel bomb, Level 2, Fight Type: 1 → 0",
+        "Shrapnel bomb, Level 2, Gate Bonus: 52 → none",
+        "Shrapnel bomb, Level 2, Is Yard Tool: no → yes",
+        "Shrapnel bomb, Level 2, Slot Types: 1 / 9 → 10"
+      ],
+      "hiddenLines": 80
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent6-costcomponent7-defrangebo",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "10 troops and tools changed: Cleavage Of Cells Cost, Leather strips, Chains, Ranged defense bonus (%), Effects",
+      "name": "10 troops and tools changed: Cleavage Of Cells Cost, Leather strips, Chains, Ranged defense bonus (%), Effects",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Organ cannon, Level 1, Cleavage Of Cells Cost: none → 138",
+        "Organ cannon, Level 1, Leather strips: none → 48",
+        "Organ cannon, Level 1, Chains: none → 48",
+        "Organ cannon, Level 1, Ranged defense bonus (%): 50 → none",
+        "Organ cannon, Level 1, added Kills a number of ranged defenders in the courtyard: 100",
+        "Organ cannon, Level 1, added +5% combat strength when attacking enemy courtyards",
+        "Organ cannon, Level 1, Fight Type: 1 → 0",
+        "Organ cannon, Level 1, Is Yard Tool: no → yes",
+        "Organ cannon, Level 1, Moat Bonus: 50 → none",
+        "Organ cannon, Level 1, Slot Types: 1 / 9 → 10",
+        "Organ cannon, Level 2, Cleavage Of Cells Cost: none → 138",
+        "Organ cannon, Level 2, Leather strips: none → 48",
+        "Organ cannon, Level 2, Chains: none → 48",
+        "Organ cannon, Level 2, Ranged defense bonus (%): 52 → none",
+        "Organ cannon, Level 2, added Kills a number of ranged defenders in the courtyard: 110",
+        "Organ cannon, Level 2, added +6% combat strength when attacking enemy courtyards",
+        "Organ cannon, Level 2, Fight Type: 1 → 0",
+        "Organ cannon, Level 2, Is Yard Tool: no → yes",
+        "Organ cannon, Level 2, Moat Bonus: 52 → none",
+        "Organ cannon, Level 2, Slot Types: 1 / 9 → 10"
+      ],
+      "hiddenLines": 80
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent6-costcomponent7-effects-ga",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "10 troops and tools changed: Cleavage Of Cells Cost, Leather strips, Chains, Effects, Gate Bonus",
+      "name": "10 troops and tools changed: Cleavage Of Cells Cost, Leather strips, Chains, Effects, Gate Bonus",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Assault flame thrower, Level 1, Cleavage Of Cells Cost: none → 138",
+        "Assault flame thrower, Level 1, Leather strips: none → 48",
+        "Assault flame thrower, Level 1, Chains: none → 48",
+        "Assault flame thrower, Level 1, added +10% combat strength when attacking enemy courtyards",
+        "Assault flame thrower, Level 1, Gate Bonus: 50 → none",
+        "Assault flame thrower, Level 1, Is Yard Tool: no → yes",
+        "Assault flame thrower, Level 2, Cleavage Of Cells Cost: none → 138",
+        "Assault flame thrower, Level 2, Leather strips: none → 48",
+        "Assault flame thrower, Level 2, Chains: none → 48",
+        "Assault flame thrower, Level 2, added +11% combat strength when attacking enemy courtyards",
+        "Assault flame thrower, Level 2, Gate Bonus: 52 → none",
+        "Assault flame thrower, Level 2, Is Yard Tool: no → yes",
+        "Assault flame thrower, Level 3, Cleavage Of Cells Cost: none → 138",
+        "Assault flame thrower, Level 3, Leather strips: none → 48",
+        "Assault flame thrower, Level 3, Chains: none → 48",
+        "Assault flame thrower, Level 3, added +12% combat strength when attacking enemy courtyards",
+        "Assault flame thrower, Level 3, Gate Bonus: 54 → none",
+        "Assault flame thrower, Level 3, Is Yard Tool: no → yes",
+        "Assault flame thrower, Level 4, Cleavage Of Cells Cost: none → 138",
+        "Assault flame thrower, Level 4, Leather strips: none → 48"
+      ],
+      "hiddenLines": 40
+    },
+    {
+      "id": "units:bulk:cleavageofcellscost-costcomponent6-costcomponent7-effects-is",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "10 troops and tools changed: Cleavage Of Cells Cost, Leather strips, Chains, Effects, Is Yard Tool",
+      "name": "10 troops and tools changed: Cleavage Of Cells Cost, Leather strips, Chains, Effects, Is Yard Tool",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Hand cannon, Level 1, Cleavage Of Cells Cost: none → 138",
+        "Hand cannon, Level 1, Leather strips: none → 48",
+        "Hand cannon, Level 1, Chains: none → 48",
+        "Hand cannon, Level 1, added Kills a number of defenders in the courtyard: 50",
+        "Hand cannon, Level 1, Is Yard Tool: no → yes",
+        "Hand cannon, Level 1, Wall Bonus: 52 → none",
+        "Hand cannon, Level 2, Cleavage Of Cells Cost: none → 138",
+        "Hand cannon, Level 2, Leather strips: none → 48",
+        "Hand cannon, Level 2, Chains: none → 48",
+        "Hand cannon, Level 2, added Kills a number of defenders in the courtyard: 51",
+        "Hand cannon, Level 2, Is Yard Tool: no → yes",
+        "Hand cannon, Level 2, Wall Bonus: 54 → none",
+        "Hand cannon, Level 3, Cleavage Of Cells Cost: none → 138",
+        "Hand cannon, Level 3, Leather strips: none → 48",
+        "Hand cannon, Level 3, Chains: none → 48",
+        "Hand cannon, Level 3, added Kills a number of defenders in the courtyard: 52",
+        "Hand cannon, Level 3, Is Yard Tool: no → yes",
+        "Hand cannon, Level 3, Wall Bonus: 56 → none",
+        "Hand cannon, Level 4, Cleavage Of Cells Cost: none → 138",
+        "Hand cannon, Level 4, Leather strips: none → 48"
+      ],
+      "hiddenLines": 40
+    },
+    {
+      "id": "sceatSkills:changed:hall-of-legends-skills",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Hall of Legends skills changed",
+      "name": "Hall of Legends skills",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, unlocks Defense workshop (level 4) → unlocks Research tower (level 5)",
+        "Level 2, unlocks Sceat Moat Range → unlocks Thunder crash bomb (level 3)",
+        "Level 2, Disable Units: 315 → Disable Units: 300",
+        "Level 3, unlocks Sceat Moat Range → unlocks Thunder crash bomb (level 4)",
+        "Level 3, Disable Units: 315 → Disable Units: 300",
+        "Level 4, unlocks Sceat Moat Range → unlocks Thunder crash bomb (level 5)",
+        "Level 4, Disable Units: 315 → Disable Units: 300",
+        "Level 5, unlocks Sceat Moat Range → unlocks Thunder crash bomb (level 6)",
+        "Level 5, Disable Units: 315 → Disable Units: 300",
+        "Level 6, unlocks Sceat Moat Range → unlocks Thunder crash bomb (level 7)",
+        "Level 6, Disable Units: 315 → Disable Units: 300",
+        "Level 7, unlocks Sceat Moat Range → unlocks Thunder crash bomb (level 8)",
+        "Level 7, Disable Units: 315 → Disable Units: 300",
+        "Level 8, unlocks Sceat Moat Range → unlocks Thunder crash bomb (level 9)",
+        "Level 8, Disable Units: 315 → Disable Units: 300",
+        "Level 9, unlocks Sceat Moat Range → unlocks Thunder crash bomb (level 10)",
+        "Level 9, Disable Units: 315 → Disable Units: 300",
+        "Level 10, unlocks Sceat Moat Range → unlocks Thunder crash bomb (level 11)",
+        "Level 10, Disable Units: 315 → Disable Units: 300",
+        "Level 1, now unlocks Trebuchet (level 2)"
+      ],
+      "hiddenLines": 258
+    },
+    {
+      "id": "tempServerRankPoints:changed:internal-entries-temp-server-rank-points",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (temp server rank points) changed",
+      "name": "Internal entries (temp server rank points)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Rank Points: 90 → 9,000",
+        "Rank Points: 100 → 10,000",
+        "Rank Points: 110 → 11,000",
+        "Rank Points: 120 → 12,000",
+        "Rank Points: 130 → 13,000",
+        "Rank Points: 140 → 14,000",
+        "Rank Points: 150 → 15,000",
+        "Rank Points: 160 → 16,000",
+        "Rank Points: 170 → 17,000",
+        "Rank Points: 180 → 18,000",
+        "Rank Points: 190 → 19,000",
+        "Rank Points: 200 → 20,000",
+        "Rank Points: 210 → 21,000",
+        "Rank Points: 220 → 22,000",
+        "Rank Points: 230 → 23,000",
+        "Rank Points: 240 → 24,000",
+        "Rank Points: 250 → 25,000",
+        "Rank Points: 260 → 26,000",
+        "Rank Points: 270 → 27,000",
+        "Rank Points: 280 → 28,000"
+      ],
+      "hiddenLines": 27
+    },
+    {
+      "id": "researches:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "10 researches removed",
+      "name": "10 researches removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "bakerybuildingpiratebakery"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

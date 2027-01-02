@@ -1,0 +1,372 @@
+{
+  "version": "332.11",
+  "previousVersion": "331.06",
+  "seenAt": "2019-03-07T17:04:44.000Z",
+  "builtAt": "2019-03-07",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 601,
+    "changed": 340,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New currency: Relic Fragments",
+    "points": [
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Relic hammerman",
+        "text": "",
+        "factIds": [
+          "units:changed:relic-hammerman"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Relic longbowman",
+        "text": "",
+        "factIds": [
+          "units:changed:relic-longbowman"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Relic Fragments",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyrelicfragments",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic Fragments",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencyrelicfragments"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "119 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Relic Base Offensive Melee Bonus",
+        "Relic Base Offensive Range Bonus",
+        "Relic Base Wall Reduction",
+        "Relic Base Gate Reduction",
+        "Relic Base Moat Reduction",
+        "Relic Base Speed Bonus",
+        "Relic Base Loot Bonus",
+        "Relic Offensive Melee Bonus",
+        "Relic Offensive Range Bonus",
+        "Relic Wall Reduction",
+        "Relic Gate Reduction",
+        "Relic Moat Reduction",
+        "Relic Speed Bonus",
+        "Relic Loot Bonus",
+        "Relic Attack Unit Amount Flank Cap A",
+        "Relic Attack Boost Yard Cap A",
+        "Relic Wall Reduction PVE",
+        "Relic Gate Reduction PVE",
+        "Relic Offensive Melee Bonus PVE",
+        "Relic Offensive Range Bonus PVE"
+      ],
+      "hiddenLines": 99
+    },
+    {
+      "id": "units:changed:relic-hammerman",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Relic hammerman changed",
+      "name": "Relic hammerman",
+      "weight": 55,
+      "isMinor": false,
+      "art": "barracksunitrelichammer",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Recruitment time",
+            "note": null,
+            "art": null,
+            "before": "22 min 17 s",
+            "after": "22 min 28 s",
+            "trend": "worse"
+          },
+          {
+            "label": "Coins",
+            "note": null,
+            "art": null,
+            "before": "350",
+            "after": "1,942",
+            "trend": "worse"
+          },
+          {
+            "label": "Healing Cost C1",
+            "note": null,
+            "art": null,
+            "before": "265",
+            "after": "168",
+            "trend": "better"
+          },
+          {
+            "label": "Healing Time",
+            "note": null,
+            "art": null,
+            "before": "2,543",
+            "after": "2,200",
+            "trend": "better"
+          },
+          {
+            "label": "Revive All Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "135",
+            "after": "82",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Travelling Cost",
+            "note": null,
+            "art": null,
+            "before": "346",
+            "after": "189",
+            "trend": "better"
+          },
+          {
+            "label": "Melee Attack",
+            "note": null,
+            "art": null,
+            "before": "144",
+            "after": "16",
+            "trend": "worse"
+          },
+          {
+            "label": "Melee Defence",
+            "note": null,
+            "art": null,
+            "before": "24",
+            "after": "162",
+            "trend": "better"
+          },
+          {
+            "label": "Range Defence",
+            "note": null,
+            "art": null,
+            "before": "7",
+            "after": "60",
+            "trend": "better"
+          },
+          {
+            "label": "Loot capacity",
+            "note": null,
+            "art": null,
+            "before": "35",
+            "after": "18",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Recruitment time: 22 min 17 s → 22 min 28 s",
+        "Coins: 350 → 1,942",
+        "Healing Cost C1: 265 → 168",
+        "Skip cost (rubies): 99 → 82",
+        "Healing Time: 2,543 → 2,200",
+        "Revive All Cost C2: 135 → 82",
+        "Cleavage Of Cells Cost: 180 / 720 / 2,880 → 83 / 332 / 1,328",
+        "Skip Cost: 950 → 666",
+        "Kingdom Travelling Cost: 346 → 189",
+        "Melee Attack: 144 → 16",
+        "Melee Defence: 24 → 162",
+        "Range Defence: 7 → 60",
+        "Loot capacity: 35 → 18",
+        "Fame As Def: 0.29 → 2",
+        "Fame As Off: 5.77 → 0.7",
+        "Fight Type: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:relic-longbowman",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Relic longbowman changed",
+      "name": "Relic longbowman",
+      "weight": 55,
+      "isMinor": false,
+      "art": "barracksunitreliclongbow",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Recruitment time",
+            "note": null,
+            "art": null,
+            "before": "21 min 41 s",
+            "after": "22 min",
+            "trend": "worse"
+          },
+          {
+            "label": "Coins",
+            "note": null,
+            "art": null,
+            "before": "345",
+            "after": "1,899",
+            "trend": "worse"
+          },
+          {
+            "label": "Healing Cost C1",
+            "note": null,
+            "art": null,
+            "before": "359",
+            "after": "154",
+            "trend": "better"
+          },
+          {
+            "label": "Healing Time",
+            "note": null,
+            "art": null,
+            "before": "2,512",
+            "after": "2,187",
+            "trend": "better"
+          },
+          {
+            "label": "Revive All Cost C2",
+            "note": null,
+            "art": "btnbestsellershoprubiessparklehub",
+            "before": "129",
+            "after": "79",
+            "trend": "better"
+          },
+          {
+            "label": "Kingdom Travelling Cost",
+            "note": null,
+            "art": null,
+            "before": "338",
+            "after": "164",
+            "trend": "better"
+          },
+          {
+            "label": "Range Attack",
+            "note": null,
+            "art": null,
+            "before": "154",
+            "after": "18",
+            "trend": "worse"
+          },
+          {
+            "label": "Melee Defence",
+            "note": null,
+            "art": null,
+            "before": "16",
+            "after": "70",
+            "trend": "better"
+          },
+          {
+            "label": "Range Defence",
+            "note": null,
+            "art": null,
+            "before": "24",
+            "after": "148",
+            "trend": "better"
+          },
+          {
+            "label": "Might Value",
+            "note": null,
+            "art": null,
+            "before": "5",
+            "after": "6",
+            "trend": "better"
+          },
+          {
+            "label": "Loot capacity",
+            "note": null,
+            "art": null,
+            "before": "35",
+            "after": "17",
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Recruitment time: 21 min 41 s → 22 min",
+        "Coins: 345 → 1,899",
+        "Healing Cost C1: 359 → 154",
+        "Skip cost (rubies): 96 → 78",
+        "Healing Time: 2,512 → 2,187",
+        "Revive All Cost C2: 129 → 79",
+        "Cleavage Of Cells Cost: 169 / 676 / 2,704 → 78 / 312 / 1,248",
+        "Skip Cost: 942 → 631",
+        "Kingdom Travelling Cost: 338 → 164",
+        "Range Attack: 154 → 18",
+        "Melee Defence: 16 → 70",
+        "Range Defence: 24 → 148",
+        "Might Value: 5 → 6",
+        "Loot capacity: 35 → 17",
+        "Fame As Def: 0.28 → 2",
+        "Fame As Off: 5.69 → 0.7",
+        "Fight Type: none → 1"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (19 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "collectablecurrencyrelicfragments"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

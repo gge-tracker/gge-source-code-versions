@@ -1,0 +1,1513 @@
+{
+  "version": "705.02",
+  "previousVersion": "704.03",
+  "seenAt": "2024-04-29T09:12:04.000Z",
+  "builtAt": "2024-04-25",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 889,
+    "changed": 314,
+    "removed": 17
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Relic refinery production build item changed",
+    "points": [
+      {
+        "title": "Relic refinery production build item",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:relic-refinery-production-build-item"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Relic toolsmith production build item",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:relic-toolsmith-production-build-item"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Dragon hoard",
+        "text": "",
+        "factIds": [
+          "building:new:dragon-hoard"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "constructionItems:changed:relic-refinery-production-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Relic refinery production build item changed",
+      "name": "Relic refinery production build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemrefineryboost",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+1%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 1",
+            "art": null,
+            "before": "+1%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+2%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 2",
+            "art": null,
+            "before": "+2%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+3%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 3",
+            "art": null,
+            "before": "+3%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+4%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 4",
+            "art": null,
+            "before": "+4%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 5",
+            "art": null,
+            "before": "+5%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "+6%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 6",
+            "art": null,
+            "before": "+6%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 7",
+            "art": null,
+            "before": null,
+            "after": "+7%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 7",
+            "art": null,
+            "before": "+7%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 8",
+            "art": null,
+            "before": null,
+            "after": "+8%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 8",
+            "art": null,
+            "before": "+8%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 9",
+            "art": null,
+            "before": null,
+            "after": "+9%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 9",
+            "art": null,
+            "before": "+9%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 10",
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 10",
+            "art": null,
+            "before": "+10%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 11",
+            "art": null,
+            "before": null,
+            "after": "+11%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 11",
+            "art": null,
+            "before": "+11%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 12",
+            "art": null,
+            "before": null,
+            "after": "+12%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 12",
+            "art": null,
+            "before": "+12%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 13",
+            "art": null,
+            "before": null,
+            "after": "+13%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 13",
+            "art": null,
+            "before": "+13%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 14",
+            "art": null,
+            "before": null,
+            "after": "+14%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 14",
+            "art": null,
+            "before": "+14%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 15",
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 15",
+            "art": null,
+            "before": "+15%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 16",
+            "art": null,
+            "before": null,
+            "after": "+16%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 16",
+            "art": null,
+            "before": "+16%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 17",
+            "art": null,
+            "before": null,
+            "after": "+17%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 17",
+            "art": null,
+            "before": "+17%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 18",
+            "art": null,
+            "before": null,
+            "after": "+18%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 18",
+            "art": null,
+            "before": "+18%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 19",
+            "art": null,
+            "before": null,
+            "after": "+19%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 19",
+            "art": null,
+            "before": "+19%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 20",
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 20",
+            "art": null,
+            "before": "+20%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 21",
+            "art": null,
+            "before": null,
+            "after": "+21%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 21",
+            "art": null,
+            "before": "+21%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 22",
+            "art": null,
+            "before": null,
+            "after": "+22%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 22",
+            "art": null,
+            "before": "+22%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 23",
+            "art": null,
+            "before": null,
+            "after": "+23%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 23",
+            "art": null,
+            "before": "+23%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 24",
+            "art": null,
+            "before": null,
+            "after": "+24%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 24",
+            "art": null,
+            "before": "+24%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 25",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 25",
+            "art": null,
+            "before": "+25%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 26",
+            "art": null,
+            "before": null,
+            "after": "+26%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 26",
+            "art": null,
+            "before": "+26%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 27",
+            "art": null,
+            "before": null,
+            "after": "+27%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 27",
+            "art": null,
+            "before": "+27%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 28",
+            "art": null,
+            "before": null,
+            "after": "+28%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 28",
+            "art": null,
+            "before": "+28%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 29",
+            "art": null,
+            "before": null,
+            "after": "+29%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 29",
+            "art": null,
+            "before": "+29%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 30",
+            "art": null,
+            "before": null,
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for refinery resources",
+            "note": "Level 30",
+            "art": null,
+            "before": "+30%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +1% crafting Queue Production Boost",
+        "Level 1, removed +1% bonus output for refinery resources",
+        "Level 2, added +2% crafting Queue Production Boost",
+        "Level 2, removed +2% bonus output for refinery resources",
+        "Level 3, added +3% crafting Queue Production Boost",
+        "Level 3, removed +3% bonus output for refinery resources",
+        "Level 4, added +4% crafting Queue Production Boost",
+        "Level 4, removed +4% bonus output for refinery resources",
+        "Level 5, added +5% crafting Queue Production Boost",
+        "Level 5, removed +5% bonus output for refinery resources",
+        "Level 6, added +6% crafting Queue Production Boost",
+        "Level 6, removed +6% bonus output for refinery resources",
+        "Level 7, added +7% crafting Queue Production Boost",
+        "Level 7, removed +7% bonus output for refinery resources",
+        "Level 8, added +8% crafting Queue Production Boost",
+        "Level 8, removed +8% bonus output for refinery resources",
+        "Level 9, added +9% crafting Queue Production Boost",
+        "Level 9, removed +9% bonus output for refinery resources",
+        "Level 10, added +10% crafting Queue Production Boost",
+        "Level 10, removed +10% bonus output for refinery resources"
+      ],
+      "hiddenLines": 40
+    },
+    {
+      "id": "constructionItems:changed:relic-toolsmith-production-build-item",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Relic toolsmith production build item changed",
+      "name": "Relic toolsmith production build item",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemtoolsmithboost",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+1%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 1",
+            "art": null,
+            "before": "+1%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+2%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 2",
+            "art": null,
+            "before": "+2%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 3",
+            "art": null,
+            "before": null,
+            "after": "+3%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 3",
+            "art": null,
+            "before": "+3%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 4",
+            "art": null,
+            "before": null,
+            "after": "+4%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 4",
+            "art": null,
+            "before": "+4%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 5",
+            "art": null,
+            "before": null,
+            "after": "+5%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 5",
+            "art": null,
+            "before": "+5%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 6",
+            "art": null,
+            "before": null,
+            "after": "+6%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 6",
+            "art": null,
+            "before": "+6%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 7",
+            "art": null,
+            "before": null,
+            "after": "+7%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 7",
+            "art": null,
+            "before": "+7%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 8",
+            "art": null,
+            "before": null,
+            "after": "+8%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 8",
+            "art": null,
+            "before": "+8%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 9",
+            "art": null,
+            "before": null,
+            "after": "+9%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 9",
+            "art": null,
+            "before": "+9%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 10",
+            "art": null,
+            "before": null,
+            "after": "+10%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 10",
+            "art": null,
+            "before": "+10%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 11",
+            "art": null,
+            "before": null,
+            "after": "+11%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 11",
+            "art": null,
+            "before": "+11%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 12",
+            "art": null,
+            "before": null,
+            "after": "+12%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 12",
+            "art": null,
+            "before": "+12%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 13",
+            "art": null,
+            "before": null,
+            "after": "+13%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 13",
+            "art": null,
+            "before": "+13%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 14",
+            "art": null,
+            "before": null,
+            "after": "+14%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 14",
+            "art": null,
+            "before": "+14%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 15",
+            "art": null,
+            "before": null,
+            "after": "+15%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 15",
+            "art": null,
+            "before": "+15%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 16",
+            "art": null,
+            "before": null,
+            "after": "+16%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 16",
+            "art": null,
+            "before": "+16%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 17",
+            "art": null,
+            "before": null,
+            "after": "+17%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 17",
+            "art": null,
+            "before": "+17%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 18",
+            "art": null,
+            "before": null,
+            "after": "+18%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 18",
+            "art": null,
+            "before": "+18%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 19",
+            "art": null,
+            "before": null,
+            "after": "+19%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 19",
+            "art": null,
+            "before": "+19%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 20",
+            "art": null,
+            "before": null,
+            "after": "+20%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 20",
+            "art": null,
+            "before": "+20%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 21",
+            "art": null,
+            "before": null,
+            "after": "+21%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 21",
+            "art": null,
+            "before": "+21%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 22",
+            "art": null,
+            "before": null,
+            "after": "+22%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 22",
+            "art": null,
+            "before": "+22%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 23",
+            "art": null,
+            "before": null,
+            "after": "+23%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 23",
+            "art": null,
+            "before": "+23%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 24",
+            "art": null,
+            "before": null,
+            "after": "+24%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 24",
+            "art": null,
+            "before": "+24%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 25",
+            "art": null,
+            "before": null,
+            "after": "+25%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 25",
+            "art": null,
+            "before": "+25%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 26",
+            "art": null,
+            "before": null,
+            "after": "+26%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 26",
+            "art": null,
+            "before": "+26%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 27",
+            "art": null,
+            "before": null,
+            "after": "+27%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 27",
+            "art": null,
+            "before": "+27%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 28",
+            "art": null,
+            "before": null,
+            "after": "+28%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 28",
+            "art": null,
+            "before": "+28%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 29",
+            "art": null,
+            "before": null,
+            "after": "+29%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 29",
+            "art": null,
+            "before": "+29%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Crafting Queue Production Boost",
+            "note": "Level 30",
+            "art": null,
+            "before": null,
+            "after": "+30%",
+            "trend": "better"
+          },
+          {
+            "label": "Bonus output for toolsmith components",
+            "note": "Level 30",
+            "art": null,
+            "before": "+30%",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, added +1% crafting Queue Production Boost",
+        "Level 1, removed +1% bonus output for toolsmith components",
+        "Level 2, added +2% crafting Queue Production Boost",
+        "Level 2, removed +2% bonus output for toolsmith components",
+        "Level 3, added +3% crafting Queue Production Boost",
+        "Level 3, removed +3% bonus output for toolsmith components",
+        "Level 4, added +4% crafting Queue Production Boost",
+        "Level 4, removed +4% bonus output for toolsmith components",
+        "Level 5, added +5% crafting Queue Production Boost",
+        "Level 5, removed +5% bonus output for toolsmith components",
+        "Level 6, added +6% crafting Queue Production Boost",
+        "Level 6, removed +6% bonus output for toolsmith components",
+        "Level 7, added +7% crafting Queue Production Boost",
+        "Level 7, removed +7% bonus output for toolsmith components",
+        "Level 8, added +8% crafting Queue Production Boost",
+        "Level 8, removed +8% bonus output for toolsmith components",
+        "Level 9, added +9% crafting Queue Production Boost",
+        "Level 9, removed +9% bonus output for toolsmith components",
+        "Level 10, added +10% crafting Queue Production Boost",
+        "Level 10, removed +10% bonus output for toolsmith components"
+      ],
+      "hiddenLines": 40
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "3 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyplaster",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Plaster",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "However easy this may look to be made, the ingredients make the big difference if your buildings will falter and break easily or if they will endure. This plaster is the best.",
+            "note": null,
+            "art": "collectablecurrencyplaster"
+          },
+          {
+            "name": "Dragon scale tiles",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "You could never dream how tough the scales from a dragon are. Imagine what excellent things you can craft with these!",
+            "note": null,
+            "art": "collectablecurrencydragonscaletile"
+          },
+          {
+            "name": "Imperial ducats",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Precious metal coins with the Emperor's face imprinted, guaranteed in value. Only used for the most significant trades.",
+            "note": null,
+            "art": "collectablecurrencyimperialducat"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Plaster",
+        "Dragon scale tiles",
+        "Imperial ducats"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "4 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildinglionstatue",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Leopold's gratitude",
+            "lead": "+1,750 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "1,750"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "3 × 4"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinglionstatue"
+          },
+          {
+            "name": "Grimbert's oath",
+            "lead": "+1,750 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "1,750"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "3 × 4"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingbearstatue"
+          },
+          {
+            "name": "Legend of Berimond",
+            "lead": "+3,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,000"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinglionagainstbear"
+          },
+          {
+            "name": "Pool of the Berimond kings",
+            "lead": "+3,500 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,500"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingpoolofkings"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Leopold's gratitude",
+        "Grimbert's oath",
+        "Legend of Berimond",
+        "Pool of the Berimond kings"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:dragon-hoard",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Dragon hoard (levels 1 to 5)",
+      "name": "Dragon hoard",
+      "weight": 60,
+      "isMinor": false,
+      "art": "dragonhoardbuildinglevel5",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Dragon hoard",
+            "note": "Levels 1 to 5",
+            "art": "dragonhoardbuildinglevel5",
+            "lead": "Unlocks crafting recipes",
+            "effects": [
+              "Unlocks crafting recipes",
+              "+50% crafting Queue Production Boost"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,750"
+              },
+              {
+                "label": "Might",
+                "value": "300"
+              },
+              {
+                "label": "Size",
+                "value": "8 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-greenhouse",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Relic greenhouse",
+      "name": "Relic greenhouse",
+      "weight": 60,
+      "isMinor": false,
+      "art": "relicfarmbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic greenhouse",
+            "note": null,
+            "art": "relicfarmbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,600"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:research-tower",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Research tower (level 6)",
+      "name": "Research tower",
+      "weight": 60,
+      "isMinor": false,
+      "art": "researchtowerbuildinglevel6",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Research tower",
+            "note": "Level 6",
+            "art": "researchtowerbuildinglevel6",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "175"
+              },
+              {
+                "label": "Size",
+                "value": "3 × 4"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:tavern",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Tavern (levels 8 to 10)",
+      "name": "Tavern",
+      "weight": 60,
+      "isMinor": false,
+      "art": "tavernbuildinglevel5",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tavern",
+            "note": "Levels 8 to 10",
+            "art": "tavernbuildinglevel5",
+            "lead": "+1,250 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "1,250"
+              },
+              {
+                "label": "Might",
+                "value": "85"
+              },
+              {
+                "label": "Size",
+                "value": "6 × 6"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:the-keep",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: The Keep (level 8)",
+      "name": "The Keep",
+      "weight": 60,
+      "isMinor": false,
+      "art": "keepbuildinglevel8",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "The Keep",
+            "note": "Level 8",
+            "art": "keepbuildinglevel8",
+            "lead": "+350,000 to troop capacity in courtyard defense",
+            "effects": [
+              "+350,000 to troop capacity in courtyard defense",
+              "+250,000 to alliance support troop capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "1,000"
+              },
+              {
+                "label": "Might",
+                "value": "250"
+              },
+              {
+                "label": "Size",
+                "value": "12 × 12"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "New effect: Crafting Queue Production Boost",
+      "name": "New effect",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Master Blacksmith - Mystery Box Shop (7 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packageCategoryCurrencyRelations:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "17 internal entries (package category currency relations) removed",
+      "name": "17 internal entries (package category currency relations) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "constructionitemrefineryboost"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

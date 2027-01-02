@@ -1,0 +1,402 @@
+{
+  "version": "585.01",
+  "previousVersion": "581.01",
+  "seenAt": "2022-12-13T11:04:57.000Z",
+  "builtAt": "2022-12-08",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 129,
+    "changed": 39,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "2 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "tavernbuildinggoattavern",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Mountain goat tavern",
+            "lead": "+20% strength in courtyard when attacking",
+            "effects": [
+              "+20% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Nothing more satisfying than a refreshing drink after a day of scaling the empire's majestic mountains.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "tavernbuildinggoattavern",
+            "note": "Legendary",
+            "art": "constructionitemgoattavern"
+          },
+          {
+            "name": "Winter hospital",
+            "lead": "+8,000 to troop capacity in courtyard defense",
+            "effects": [
+              "+8,000 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Doctor Bonebreaker's special spicy hot cocoa helps patients to fully recover in the cold season.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hospitalbuildingwinterhospital",
+            "note": "Legendary",
+            "art": "constructionitemwinterhospital"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Mountain goat tavern (Legendary)",
+        "Winter hospital (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "3 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingwinterstonespider",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Frozen tarantula spring",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingwinterstonespider"
+          },
+          {
+            "name": "Light from the deep",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "440"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingcrystalfountain"
+          },
+          {
+            "name": "Terror of the north",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "440"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingwintericeyeti"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Frozen tarantula spring (level 1)",
+        "Light from the deep (level 1)",
+        "Terror of the north (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Winter's seed",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialpineconebaron",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Winter's seed",
+            "lead": "+20% combat strength for all units stationed in main castles and townships",
+            "effects": [
+              "+20% combat strength for all units stationed in main castles and townships",
+              "+15% combat strength for all units stationed in outposts, capitals, and trading metropolises",
+              "+20% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "12 hours"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialpineconebaron"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "2 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Nomad EDS Shop (2022) - Khan Tablets (8 offers)",
+        "January Long-Term Point Event Shop - 2023 (43 offers)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:grand-nobility-prize-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Grand Nobility Prize point rewards changed",
+      "name": "Grand Nobility Prize point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "several rewards are different"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:nomad-eds-shop-2022-khan-tablets",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Nomad EDS Shop (2022) - Khan Tablets changed",
+      "name": "Nomad EDS Shop (2022) - Khan Tablets",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Buy Per Click: none → 100,000",
+        "Stock: 1 → 2"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:renegade-bow-master",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Renegade bow master changed",
+      "name": "Renegade bow master",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Buy Per Click: none → 100,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:renegade-katana-warrior",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Renegade katana warrior changed",
+      "name": "Renegade katana warrior",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Buy Per Click: none → 100,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:renegade-kunai-thrower",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Renegade kunai thrower changed",
+      "name": "Renegade kunai thrower",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Buy Per Click: none → 100,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:renegade-sai-warrior",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Renegade sai warrior changed",
+      "name": "Renegade sai warrior",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Buy Per Click: none → 100,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:shop-offer",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shop offer changed",
+      "name": "Shop offer",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Buy Per Click: none → 100,000"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "tavernbuildinggoattavern"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

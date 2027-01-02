@@ -1,0 +1,738 @@
+{
+  "version": "369.14",
+  "previousVersion": "369.13",
+  "seenAt": "2019-10-24T11:12:02.000Z",
+  "builtAt": "2019-10-22",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 0,
+    "changed": 10,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Ranking rewards changed: Beyond the Horizon (reward table 1)",
+    "points": [
+      {
+        "title": "Beyond the Horizon, ranking",
+        "text": "",
+        "factIds": [
+          "ranking-reward:changed:113-1"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "ranking-reward:changed:113-1",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "Ranking rewards changed: Beyond the Horizon (reward table 1)",
+      "name": "Beyond the Horizon, ranking",
+      "weight": 92,
+      "isMinor": false,
+      "art": "collectablecurrencycommontimber",
+      "view": {
+        "type": "rewards",
+        "rows": [
+          {
+            "label": "Ranks 6 to 10",
+            "before": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×67,456"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×50,588"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×33,721"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×16,868"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×6,738"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×289"
+              }
+            ],
+            "after": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×6,746"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×5,059"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×3,372"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×1,687"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×674"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×29"
+              }
+            ]
+          },
+          {
+            "label": "Ranks 11 to 20",
+            "before": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×47,219"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×35,412"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×23,605"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×11,808"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×4,717"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×202"
+              }
+            ],
+            "after": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×4,722"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×3,541"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×2,361"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×1,181"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×472"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×20"
+              }
+            ]
+          },
+          {
+            "label": "Ranks 21 to 30",
+            "before": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×33,053"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×24,788"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×16,524"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×8,266"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×3,302"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×141"
+              }
+            ],
+            "after": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×3,305"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×2,479"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×1,652"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×827"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×330"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×14"
+              }
+            ]
+          },
+          {
+            "label": "Ranks 31 to 50",
+            "before": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×24,790"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×18,591"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×12,393"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×6,200"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×2,477"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×106"
+              }
+            ],
+            "after": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×2,479"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×1,859"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×1,239"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×620"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×248"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×11"
+              }
+            ]
+          },
+          {
+            "label": "Ranks 51 to 100",
+            "before": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×18,593"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×13,943"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×9,295"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×4,650"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×1,858"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×80"
+              }
+            ],
+            "after": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×1,859"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×1,394"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×930"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×465"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×186"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×8"
+              }
+            ]
+          },
+          {
+            "label": "Ranks 101 to 200",
+            "before": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×14,874"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×11,154"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×7,436"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×3,720"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×1,486"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×64"
+              }
+            ],
+            "after": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×1,487"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×1,115"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×744"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×372"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×149"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×6"
+              }
+            ]
+          },
+          {
+            "label": "Ranks 201 to 300",
+            "before": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×11,899"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×8,923"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×5,949"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×2,976"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×1,189"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×51"
+              }
+            ],
+            "after": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×1,190"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×892"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×595"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×298"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×119"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×5"
+              }
+            ]
+          },
+          {
+            "label": "Ranks 301 to 400",
+            "before": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×10,114"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×7,585"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×5,057"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×2,530"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×1,011"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×43"
+              }
+            ],
+            "after": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×1,011"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×759"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×506"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×253"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×101"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×4"
+              }
+            ]
+          },
+          {
+            "label": "Ranks 401 to 600",
+            "before": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×8,597"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×6,447"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×4,298"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×2,151"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×859"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×37"
+              }
+            ],
+            "after": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×860"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×645"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×430"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×215"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×86"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×4"
+              }
+            ]
+          },
+          {
+            "label": "Ranks 601 to 1,000",
+            "before": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×7,737"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×5,802"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×3,868"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×1,936"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×773"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×33"
+              }
+            ],
+            "after": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×774"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×580"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×387"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×194"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×77"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×3"
+              }
+            ]
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Ranks 6 to 10: 67,456 Timber, 50,588 Straw, 33,721 Nails, 16,868 Glue, 6,738 Cobblestone, 289 Fabric → 6,746 Timber, 5,059 Straw, 3,372 Nails, 1,687 Glue, 674 Cobblestone, 29 Fabric",
+        "Ranks 11 to 20: 47,219 Timber, 35,412 Straw, 23,605 Nails, 11,808 Glue, 4,717 Cobblestone, 202 Fabric → 4,722 Timber, 3,541 Straw, 2,361 Nails, 1,181 Glue, 472 Cobblestone, 20 Fabric",
+        "Ranks 21 to 30: 33,053 Timber, 24,788 Straw, 16,524 Nails, 8,266 Glue, 3,302 Cobblestone, 141 Fabric → 3,305 Timber, 2,479 Straw, 1,652 Nails, 827 Glue, 330 Cobblestone, 14 Fabric",
+        "Ranks 31 to 50: 24,790 Timber, 18,591 Straw, 12,393 Nails, 6,200 Glue, 2,477 Cobblestone, 106 Fabric → 2,479 Timber, 1,859 Straw, 1,239 Nails, 620 Glue, 248 Cobblestone, 11 Fabric",
+        "Ranks 51 to 100: 18,593 Timber, 13,943 Straw, 9,295 Nails, 4,650 Glue, 1,858 Cobblestone, 80 Fabric → 1,859 Timber, 1,394 Straw, 930 Nails, 465 Glue, 186 Cobblestone, 8 Fabric",
+        "Ranks 101 to 200: 14,874 Timber, 11,154 Straw, 7,436 Nails, 3,720 Glue, 1,486 Cobblestone, 64 Fabric → 1,487 Timber, 1,115 Straw, 744 Nails, 372 Glue, 149 Cobblestone, 6 Fabric",
+        "Ranks 201 to 300: 11,899 Timber, 8,923 Straw, 5,949 Nails, 2,976 Glue, 1,189 Cobblestone, 51 Fabric → 1,190 Timber, 892 Straw, 595 Nails, 298 Glue, 119 Cobblestone, 5 Fabric",
+        "Ranks 301 to 400: 10,114 Timber, 7,585 Straw, 5,057 Nails, 2,530 Glue, 1,011 Cobblestone, 43 Fabric → 1,011 Timber, 759 Straw, 506 Nails, 253 Glue, 101 Cobblestone, 4 Fabric",
+        "Ranks 401 to 600: 8,597 Timber, 6,447 Straw, 4,298 Nails, 2,151 Glue, 859 Cobblestone, 37 Fabric → 860 Timber, 645 Straw, 430 Nails, 215 Glue, 86 Cobblestone, 4 Fabric",
+        "Ranks 601 to 1,000: 7,737 Timber, 5,802 Straw, 3,868 Nails, 1,936 Glue, 773 Cobblestone, 33 Fabric → 774 Timber, 580 Straw, 387 Nails, 194 Glue, 77 Cobblestone, 3 Fabric"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "collectablecurrencycommontimber"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

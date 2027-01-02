@@ -1,0 +1,901 @@
+{
+  "version": "417.02",
+  "previousVersion": "411.12",
+  "seenAt": "2020-07-23T10:32:15.000Z",
+  "builtAt": "2020-07-23",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 120,
+    "changed": 153,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "2 new build items",
+    "points": [
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Castle gate",
+        "text": "",
+        "factIds": [
+          "building:new:castle-gate"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New commander look",
+        "text": "",
+        "factIds": [
+          "look:new:commander"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "packages:changed:shop-offer",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "Shop offer changed",
+      "name": "Shop offer",
+      "weight": 70,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Silver pieces: 25 → 10",
+        "Silver pieces: 50 → 25",
+        "Silver pieces: 100 → 50",
+        "Silver pieces: 300 → 75",
+        "Silver pieces: 350 → 100",
+        "Silver pieces: 400 → 150",
+        "Silver pieces: 500 → 200",
+        "Gold pieces: 60,000 → 25,000",
+        "Gold pieces: 30,000 → 20,000",
+        "Gold pieces: 60,000 → 35,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "millbuildingpiratemill",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirates' mill",
+            "lead": "+200 public order",
+            "effects": [
+              "+200 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Since naysayers claim that grog alone is insufficient nourishment...",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "millbuildingpiratemill",
+            "note": "Unique",
+            "art": "constructionitempiratemill"
+          },
+          {
+            "name": "Pirates' bakery",
+            "lead": "+200 public order",
+            "effects": [
+              "+200 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Bakes sturdy hardtack suitable for long ocean voyages.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingpiratebakery",
+            "note": "Unique",
+            "art": "constructionitempiratebakery"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Pirates' mill (Unique)",
+        "Pirates' bakery (Unique)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "6 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingtriumphalarchpride",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Triumph of pride",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "650"
+              },
+              {
+                "label": "Fusion level",
+                "value": "305"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtriumphalarchpride"
+          },
+          {
+            "name": "Triumph of courage",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "650"
+              },
+              {
+                "label": "Fusion level",
+                "value": "330"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtriumphalarchcourage"
+          },
+          {
+            "name": "Triumph of bravery",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "650"
+              },
+              {
+                "label": "Fusion level",
+                "value": "355"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtriumphalarchbrave"
+          },
+          {
+            "name": "Triumph of loyalty",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "650"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtriumphalarchloyal"
+          },
+          {
+            "name": "Lord of the deep",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "700"
+              },
+              {
+                "label": "Fusion level",
+                "value": "230"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingoctopusgardenviolet"
+          },
+          {
+            "name": "Spectre of the deep",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "700"
+              },
+              {
+                "label": "Fusion level",
+                "value": "280"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingoctopusgardenblack"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Triumph of pride",
+        "Triumph of courage",
+        "Triumph of bravery",
+        "Triumph of loyalty",
+        "Lord of the deep",
+        "Spectre of the deep"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:castle-gate",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Castle gate (level 6)",
+      "name": "Castle gate",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Castle gate",
+            "note": "Level 6",
+            "art": null,
+            "lead": "+125 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "125"
+              },
+              {
+                "label": "Might",
+                "value": "130"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 4"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:castle-moat",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Castle moat (level 3)",
+      "name": "Castle moat",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Castle moat",
+            "note": "Level 3",
+            "art": null,
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "412"
+              },
+              {
+                "label": "Size",
+                "value": "0 × 0"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:castle-wall",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Castle wall (level 6)",
+      "name": "Castle wall",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Castle wall",
+            "note": "Level 6",
+            "art": null,
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "0 × 0"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:guard",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Guard (level 6)",
+      "name": "Guard",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Guard",
+            "note": "Level 6",
+            "art": null,
+            "lead": "+50 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "50"
+              },
+              {
+                "label": "Might",
+                "value": "80"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 2"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:moat",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Moat (level 3)",
+      "name": "Moat",
+      "weight": 60,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Moat",
+            "note": "Level 3",
+            "art": null,
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "200"
+              },
+              {
+                "label": "Size",
+                "value": "0 × 0"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-trade-district",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic trade district (levels 1 to 13)",
+      "name": "Relic trade district",
+      "weight": 60,
+      "isMinor": false,
+      "art": "tradedistrictbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic trade district",
+            "note": "Levels 1 to 13",
+            "art": "tradedistrictbuildinglevel1",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "455"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Elephant idol",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique838",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Elephant idol",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique838"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "7 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique692",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Building block of an empire",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique692"
+          },
+          {
+            "name": "Bucket of endless sands",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique693"
+          },
+          {
+            "name": "Lost anchor",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique733"
+          },
+          {
+            "name": "Protector of tombs",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique740"
+          },
+          {
+            "name": "Flower Bracelet",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique741"
+          },
+          {
+            "name": "Beer barrel",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique742"
+          },
+          {
+            "name": "Emperor's chess set",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique750"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Building block of an empire",
+        "Bucket of endless sands",
+        "Lost anchor",
+        "Protector of tombs",
+        "Flower Bracelet",
+        "Beer barrel",
+        "Emperor's chess set"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (42 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "2 other rewards changed",
+      "name": "2 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "achievements:changed:achievements",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Achievements changed",
+      "name": "Achievements",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "the goal is different"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "allianceBattleGroundSettings:changed:beyond-the-horizon-settings",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Beyond the Horizon settings changed",
+      "name": "Beyond the Horizon settings",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Alliance Size: 20 → 22"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:relic-military-district",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic military district changed",
+      "name": "Relic military district",
+      "weight": 20,
+      "isMinor": true,
+      "art": "militarydistrictbuildinglevel1",
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Level 1, Only In Area Types: 1 / 12 → 1 / 4 / 12",
+        "Level 2, Only In Area Types: 1 / 12 → 1 / 4 / 12",
+        "Level 3, Only In Area Types: 1 / 12 → 1 / 4 / 12",
+        "Level 4, Only In Area Types: 1 / 12 → 1 / 4 / 12",
+        "Level 5, Only In Area Types: 1 / 12 → 1 / 4 / 12",
+        "Level 6, Only In Area Types: 1 / 12 → 1 / 4 / 12",
+        "Level 7, Only In Area Types: 1 / 12 → 1 / 4 / 12",
+        "Level 8, Only In Area Types: 1 / 12 → 1 / 4 / 12",
+        "Level 9, Only In Area Types: 1 / 12 → 1 / 4 / 12",
+        "Level 10, Only In Area Types: 1 / 12 → 1 / 4 / 12",
+        "Level 11, Only In Area Types: 1 / 12 → 1 / 4 / 12"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "crestsymbols:changed:internal-entries-crestsymbols",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (crestsymbols) changed",
+      "name": "Internal entries (crestsymbols)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "added +4% glory points earned when attacking",
+        "added Bonus to wood production in castle: 2",
+        "added Bonus to stone production in castle: 2",
+        "added +2% food production increase",
+        "added +10% chance of finding more powerful equipment",
+        "added +7% glory points earned when attacking",
+        "added Bonus to wood production in castle: 5",
+        "added Bonus to stone production in castle: 5",
+        "added +4% food production increase",
+        "added +20% chance of finding more powerful equipment",
+        "added +10% glory points earned when attacking",
+        "added Bonus to wood production in castle: 10",
+        "added Bonus to stone production in castle: 10",
+        "added +8% food production increase",
+        "added +30% chance of finding more powerful equipment",
+        "added +13% glory points earned when attacking",
+        "added Bonus to wood production in castle: 15",
+        "added Bonus to stone production in castle: 15",
+        "added +11% food production increase",
+        "added +50% chance of finding more powerful equipment"
+      ],
+      "hiddenLines": 12
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "millbuildingpiratemill"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

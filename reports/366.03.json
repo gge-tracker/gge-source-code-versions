@@ -1,0 +1,64 @@
+{
+  "version": "366.03",
+  "previousVersion": "366.02",
+  "seenAt": "2019-10-11T08:06:31.000Z",
+  "builtAt": "2019-10-10",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 52,
+    "changed": 0,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 1 small technical change",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "37 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Deathly horror (2 offers)",
+        "Demon horror (2 offers)",
+        "Veteran composite bowman (1 offer)",
+        "Veteran flame bearer (1 offer)",
+        "Veteran deathly horror (1 offer)",
+        "Veteran demon horror (1 offer)",
+        "Tree trunk ladder (1 offer)",
+        "Khan chest (2 offers)",
+        "Rolling shield (1 offer)",
+        "Rage banner (1 offer)",
+        "Fire cart (1 offer)",
+        "Plunderer's chest (1 offer)",
+        "Folding ladder (1 offer)",
+        "Case of samurai tokens (2 offers)",
+        "Swiveling shield (1 offer)",
+        "Gate stormer (1 offer)",
+        "Reputation booster (1 offer)",
+        "The claw (1 offer)",
+        "Golden reputation booster (1 offer)",
+        "Invader ladder (1 offer)"
+      ],
+      "hiddenLines": 17
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

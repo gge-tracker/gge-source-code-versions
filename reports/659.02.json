@@ -1,0 +1,108 @@
+{
+  "version": "659.02",
+  "previousVersion": "659.01",
+  "seenAt": "2023-11-24T12:04:41.000Z",
+  "builtAt": "2023-11-17",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 12,
+    "changed": 0,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "2 new decorations",
+    "points": [
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "2 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingtimelesskingattackcombat",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Exalted timeless king",
+            "lead": "+5% flank unit limit when attacking",
+            "effects": [
+              "+5% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingtimelesskingattackcombat"
+          },
+          {
+            "name": "Exalted beehive meadow",
+            "lead": "+60% mead production bonus",
+            "effects": [
+              "+60% mead production bonus"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingbeehivemeadowhoneymead"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Exalted timeless king (level 1)",
+        "Exalted beehive meadow (level 1)"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "decobuildingtimelesskingattackcombat"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

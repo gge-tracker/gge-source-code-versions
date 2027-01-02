@@ -1,0 +1,658 @@
+{
+  "version": "646.02",
+  "previousVersion": "637.02",
+  "seenAt": "2023-10-06T12:48:35.000Z",
+  "builtAt": "2023-09-22",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 315,
+    "changed": 307,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New troop: Forlorn ranger (level 10)",
+    "points": [
+      {
+        "title": "Forlorn ranger",
+        "text": "",
+        "factIds": [
+          "unit:new:forlorn-ranger"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Forsaken maiden",
+        "text": "",
+        "factIds": [
+          "unit:new:forsaken-maiden"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build item with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gem",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "unit:new:forlorn-ranger",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Forlorn ranger (level 10)",
+      "name": "Forlorn ranger",
+      "weight": 85,
+      "isMinor": false,
+      "art": "barracksunitforlornranger",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged attacker",
+        "levels": "level 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "310",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "28",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "48",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "60",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:forsaken-maiden",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Forsaken maiden (level 10)",
+      "name": "Forsaken maiden",
+      "weight": 85,
+      "isMinor": false,
+      "art": "barracksunitforsakenmaiden",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee attacker",
+        "levels": "level 10",
+        "statsLevel": 10,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "325",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "41",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "15",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "63",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "Build item with new levels: Estate of cowardly spirits (Legendary)",
+      "name": "Build item with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "estatebuildingestateofcowardlyspirits",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Estate of cowardly spirits",
+            "lead": "+1,000 to troop capacity for final assault",
+            "effects": [
+              "+1,000 to troop capacity for final assault"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The lost souls of the Great Empire's gutless castle lords must spend eternity in the rotting estate of restless spirits.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingestateofcowardlyspirits",
+            "note": "Legendary",
+            "art": "constructionitemestateofcowardlyspirits"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "3 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "constructionitemrefineryboost",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic refinery production build item",
+            "lead": "+30% bonus output for refinery resources",
+            "effects": [
+              "+30% bonus output for refinery resources"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 30"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 30,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 1 to 30",
+            "art": "constructionitemrefineryboost"
+          },
+          {
+            "name": "Relic toolsmith production build item",
+            "lead": "+30% bonus output for toolsmith components",
+            "effects": [
+              "+30% bonus output for toolsmith components"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 30"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 30,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 1 to 30",
+            "art": "constructionitemtoolsmithboost"
+          },
+          {
+            "name": "Spooky Hunting Lodge",
+            "lead": "+150 unit limit on the wall",
+            "effects": [
+              "+150 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Terrible beasts stalk through the foggy autumn forests... only the most courageous hunters dare to face them.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hunterbuildinghalloweenhunter",
+            "note": "Legendary",
+            "art": "constructionitemhalloweenhunter"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Relic refinery production build item (levels 1 to 30)",
+        "Relic toolsmith production build item (levels 1 to 30)",
+        "Spooky Hunting Lodge (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "7 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildinghalloweensludgecrypt",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Defiled crypt",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "720"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinghalloweensludgecrypt"
+          },
+          {
+            "name": "Spooky crypt",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "400"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinghalloweencrypt"
+          },
+          {
+            "name": "Headsman's lair",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "740"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingheadsmanslair"
+          },
+          {
+            "name": "The Sleeper of R'lyeh",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "740"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinghalloween"
+          },
+          {
+            "name": "Hut of the infernal shaman",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinginfernalturtlehut"
+          },
+          {
+            "name": "Well of madness",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingwellofmadness"
+          },
+          {
+            "name": "Corrupted nature goddess",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingcorruptedgoddessofnature"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Defiled crypt (level 1)",
+        "Spooky crypt (level 1)",
+        "Headsman's lair (level 1)",
+        "The Sleeper of R'lyeh (level 1)",
+        "Hut of the infernal shaman (level 1)",
+        "Well of madness (level 1)",
+        "Corrupted nature goddess (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "4 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Bonus output for refinery resources",
+        "Bonus output for toolsmith components",
+        "Attack cooldown for samurai camps",
+        "Attack cooldown for Daimyo castles"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment pieces and gem: Ring of ruin",
+      "name": "New equipment pieces and gem",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique700",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Ring of ruin",
+            "lead": "+7% combat strength when defending the courtyard",
+            "effects": [
+              "+7% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique700"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Oktober Long-Term Point Event Shop - 2023 (48 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "273 other rewards changed",
+      "name": "273 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:grand-nobility-prize-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Grand Nobility Prize point rewards changed",
+      "name": "Grand Nobility Prize point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Rewards: Transylvanian bakery → 1 Sasaki's Offering to Beatrice, 1 Sasaki's Offering to Beatrice",
+        "Rewards: Spooky guardhouse → 1 Sasaki's Offering to Beatrice, Spooky Hunting Lodge"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "messageRestrictions:changed:internal-entries-message-restrictions",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (message restrictions) changed",
+      "name": "Internal entries (message restrictions)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Min Level Global Server: none → 1"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "barracksunitforlornranger"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

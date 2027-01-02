@@ -1,0 +1,500 @@
+{
+  "version": "385.14",
+  "previousVersion": "379.39",
+  "seenAt": "2019-12-12T08:22:34.000Z",
+  "builtAt": "2019-12-10",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 191,
+    "changed": 163,
+    "removed": 48
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Fortune teller",
+    "points": [
+      {
+        "title": "Fortune teller",
+        "text": "",
+        "factIds": [
+          "event:new:117"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decoration",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Fortune Teller",
+        "text": "",
+        "factIds": [
+          "building:new:fortune-teller"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gems",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:117",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Fortune teller",
+      "name": "Fortune teller",
+      "weight": 100,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "6"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "barracksbuildingwinterbarracks",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Winter barracks",
+            "lead": "+100 public order",
+            "effects": [
+              "+100 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Soldiers who train in the icy barracks are able to withstand the harshest conditions.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingwinterbarracks",
+            "note": "Unique",
+            "art": "constructionitemwinterbarracks"
+          },
+          {
+            "name": "Winter quarry",
+            "lead": "+100 public order",
+            "effects": [
+              "+100 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The additional ice layer on the stones not only increases their durability, but also provides an exquisite glaze.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendquarrybuildingwinterquarry",
+            "note": "Unique",
+            "art": "constructionitemwinterquarry"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Winter barracks (Unique)",
+        "Winter quarry (Unique)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New decoration: Taming of the wild",
+      "name": "New decoration",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingtamingofthewild",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Taming of the wild",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "100"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtamingofthewild"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:fortune-teller",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Fortune Teller",
+      "name": "Fortune Teller",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventbuildingfortuneteller",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fortune Teller",
+            "note": null,
+            "art": "eventbuildingfortuneteller",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "8 × 9"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "2 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Additional wave(s)",
+        "Burning Chance Bonus"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "3 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique752",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sundial of the gallant",
+            "lead": "+5 additional wave(s)",
+            "effects": [
+              "+5 additional wave(s)"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique752"
+          },
+          {
+            "name": "Sundial of the cunning",
+            "lead": "+3 additional wave(s)",
+            "effects": [
+              "+3 additional wave(s)",
+              "+25% flank unit limit when attacking",
+              "+25% unit limit on the front"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique757"
+          },
+          {
+            "name": "Sundial of the colossal",
+            "lead": "+3 additional wave(s)",
+            "effects": [
+              "+3 additional wave(s)",
+              "+25% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "7 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique762"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Sundial of the gallant",
+        "Sundial of the cunning",
+        "Sundial of the colossal"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:nomad-invasion-vendor",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Nomad invasion vendor changed",
+      "name": "Nomad invasion vendor",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Event Extension Unlock: none → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:war-of-the-realms-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "War of the Realms point rewards changed",
+      "name": "War of the Realms point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Sub Type: none → 1",
+        "Needed Points For Rewards: changed",
+        "some rewards are different"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "saleDaysLuckyWheelClasses:changed:internal-entries-sale-days-lucky-wheel-classes",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (sale days lucky wheel classes) changed",
+      "name": "Internal entries (sale days lucky wheel classes)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Normal Preview: 5,228 / 5,244 / 5,237 → 5,248 / 5,228 / 5,244 / 5,237",
+        "Normal Preview: 5,250 / 5,257 / 5,262 / 5,266 → 5,269 / 5,250 / 5,257 / 5,262 / 5,266",
+        "Normal Preview: 5,270 / 5,279 / 5,286 / 5,289 / 5,275 → 5,291 / 5,270 / 5,279 / 5,286 / 5,289 / 5,275",
+        "Normal Preview: 1 added",
+        "Normal Preview: changed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tempServerRankPoints:changed:internal-entries-temp-server-rank-points",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (temp server rank points) changed",
+      "name": "Internal entries (temp server rank points)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Max Rank: 40,001 → 45,001",
+        "Min Rank: 40,000 → 45,000",
+        "Max Rank: 30,001 → 40,001",
+        "Min Rank: 30,000 → 40,000",
+        "Max Rank: 25,001 → 35,001",
+        "Min Rank: 25,000 → 35,000",
+        "Max Rank: 20,001 → 30,001",
+        "Min Rank: 20,000 → 30,000",
+        "Max Rank: 17,501 → 25,001",
+        "Min Rank: 17,500 → 25,000",
+        "Max Rank: 15,001 → 20,001",
+        "Min Rank: 15,000 → 20,000",
+        "Max Rank: 12,501 → 15,001",
+        "Min Rank: 12,500 → 15,000",
+        "Max Rank: 6,001 → 6,501",
+        "Min Rank: 6,000 → 6,500",
+        "Max Rank: 5,001 → 6,001",
+        "Min Rank: 5,000 → 6,000",
+        "Max Rank: 4,501 → 5,751",
+        "Min Rank: 4,500 → 5,750"
+      ],
+      "hiddenLines": 59
+    },
+    {
+      "id": "leaguetypeevents:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 event point reward list removed",
+      "name": "1 event point reward list removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "War of the Realms point rewards, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 event level bracket removed",
+      "name": "1 event level bracket removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "tempServerRankRewards:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "46 internal entries (temp server rank rewards) removed",
+      "name": "46 internal entries (temp server rank rewards) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "barracksbuildingwinterbarracks"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,978 @@
+{
+  "version": "411.12",
+  "previousVersion": "408.03",
+  "seenAt": "2020-06-19T10:04:49.000Z",
+  "builtAt": "2020-06-19",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1305,
+    "changed": 107,
+    "removed": 354
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New troop: Shield-maiden",
+    "points": [
+      {
+        "title": "Shield-maiden",
+        "text": "",
+        "factIds": [
+          "unit:new:shield-maiden"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Valkyrie ranger",
+        "text": "",
+        "factIds": [
+          "unit:new:valkyrie-ranger"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Kill Global Effect",
+        "text": "",
+        "factIds": [
+          "event:removed:666"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "unit:new:shield-maiden",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Shield-maiden",
+      "name": "Shield-maiden",
+      "weight": 85,
+      "isMinor": false,
+      "art": "barracksunitmeadshieldmaiden",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee attacker",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "325",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "41",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "15",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "63",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:valkyrie-ranger",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Valkyrie ranger",
+      "name": "Valkyrie ranger",
+      "weight": 85,
+      "isMinor": false,
+      "art": "barracksunitmeadranger",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged attacker",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "310",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "28",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "48",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "60",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "11"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "event:removed:666",
+      "area": "Events",
+      "kind": "removed",
+      "title": "Event taken out of the files: Kill Global Effect",
+      "name": "Kill Global Effect",
+      "weight": 72,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "10"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Sceat",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencysceattoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sceat",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A rare and valuable coin. Can be used to unlock sovereign skills.",
+            "note": null,
+            "art": "collectablecurrencysceattoken"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "estatebuildingpirateestate",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirates' estate",
+            "lead": "+100 public order",
+            "effects": [
+              "+100 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "While not used frequently from pirates, their estates are filled with treasures.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingpirateestate",
+            "note": "Unique",
+            "art": "constructionitempirateestate"
+          },
+          {
+            "name": "Pirates' farmhouse",
+            "lead": "+100 public order",
+            "effects": [
+              "+100 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "No pirate would set sail without enough food and grog.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendfarmbuildingpiratefarm",
+            "note": "Unique",
+            "art": "constructionitempiratefarm"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Pirates' estate (Unique)",
+        "Pirates' farmhouse (Unique)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "6 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingagedtimelessking",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Aged timeless king",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "230"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingagedtimelessking"
+          },
+          {
+            "name": "Vitalised timeless king",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "280"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingvitalisedtimelessking"
+          },
+          {
+            "name": "Elephant's fountain",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "230"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingelephantsfountain"
+          },
+          {
+            "name": "Vitalised elephant's fountain",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "280"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingvitalisedelephantsfountain"
+          },
+          {
+            "name": "Virgo's park",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "700"
+              },
+              {
+                "label": "Fusion level",
+                "value": "230"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingvirgospark"
+          },
+          {
+            "name": "Virgo's nature",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "700"
+              },
+              {
+                "label": "Fusion level",
+                "value": "280"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingvirgosnature"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Aged timeless king",
+        "Vitalised timeless king",
+        "Elephant's fountain",
+        "Vitalised elephant's fountain",
+        "Virgo's park",
+        "Virgo's nature"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:barracks",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Barracks (levels 14 to 15)",
+      "name": "Barracks",
+      "weight": 60,
+      "isMinor": false,
+      "art": "barracksbuildinglevel8",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Barracks",
+            "note": "Levels 14 to 15",
+            "art": "barracksbuildinglevel8",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "200"
+              },
+              {
+                "label": "Size",
+                "value": "6 × 6"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:military-hospital",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Military hospital (level 11)",
+      "name": "Military hospital",
+      "weight": 60,
+      "isMinor": false,
+      "art": "hospitalbuildinglevel6",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Military hospital",
+            "note": "Level 11",
+            "art": "hospitalbuildinglevel6",
+            "lead": "+120 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "120"
+              },
+              {
+                "label": "Might",
+                "value": "255"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-apiary",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic apiary (levels 1 to 15)",
+      "name": "Relic apiary",
+      "weight": 60,
+      "isMinor": false,
+      "art": "relicbeekeeperbuildinglevel4",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic apiary",
+            "note": "Levels 1 to 15",
+            "art": "relicbeekeeperbuildinglevel4",
+            "lead": "+178 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "178"
+              },
+              {
+                "label": "Might",
+                "value": "57"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-brewery",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic brewery (levels 1 to 15)",
+      "name": "Relic brewery",
+      "weight": 60,
+      "isMinor": false,
+      "art": "relicbrewerybuildinglevel4",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic brewery",
+            "note": "Levels 1 to 15",
+            "art": "relicbrewerybuildinglevel4",
+            "lead": "+178 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "178"
+              },
+              {
+                "label": "Might",
+                "value": "57"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:storehouse",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Storehouse (level 8)",
+      "name": "Storehouse",
+      "weight": 60,
+      "isMinor": false,
+      "art": "storehousebuildinglevel8",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Storehouse",
+            "note": "Level 8",
+            "art": "storehousebuildinglevel8",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "75"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:the-keep",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: The Keep (level 6)",
+      "name": "The Keep",
+      "weight": 60,
+      "isMinor": false,
+      "art": "keepbuildinglevel6",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "The Keep",
+            "note": "Level 6",
+            "art": "keepbuildinglevel6",
+            "lead": "+150 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "150"
+              },
+              {
+                "label": "Might",
+                "value": "150"
+              },
+              {
+                "label": "Size",
+                "value": "12 × 12"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "New effect: Enable Buildings",
+      "name": "New effect",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:relic-axeman",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Relic axeman changed",
+      "name": "Relic axeman",
+      "weight": 55,
+      "isMinor": false,
+      "art": "barracksunitrelicaxe",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Coins",
+            "note": null,
+            "art": null,
+            "before": "2,060",
+            "after": "279",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Coins: 2,060 → 279"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:relic-hammerman",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Relic hammerman changed",
+      "name": "Relic hammerman",
+      "weight": 55,
+      "isMinor": false,
+      "art": "barracksunitrelichammer",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Coins",
+            "note": null,
+            "art": null,
+            "before": "1,942",
+            "after": "268",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Coins: 1,942 → 268"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:relic-longbowman",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Relic longbowman changed",
+      "name": "Relic longbowman",
+      "weight": 55,
+      "isMinor": false,
+      "art": "barracksunitreliclongbow",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Coins",
+            "note": null,
+            "art": null,
+            "before": "1,899",
+            "after": "244",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Coins: 1,899 → 244"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "units:changed:relic-shortbowman",
+      "area": "Troops and tools",
+      "kind": "changed",
+      "title": "Relic shortbowman changed",
+      "name": "Relic shortbowman",
+      "weight": 55,
+      "isMinor": false,
+      "art": "barracksunitrelicshortbow",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Coins",
+            "note": null,
+            "art": null,
+            "before": "2,070",
+            "after": "255",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Coins: 2,070 → 255"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Seashell",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique837",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Seashell",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique837"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (132 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "achievements:changed:achievements",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Achievements changed",
+      "name": "Achievements",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Hide Icon Text: none → 1",
+        "the goal is different"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:castle-garden",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Castle garden changed",
+      "name": "Castle garden",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingpark2",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Required Legend Level: none → 100"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:kingdom-s-league",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Kingdom's League changed",
+      "name": "Kingdom's League",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 10 → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:season-pass-prime-sale",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Season Pass Prime Sale changed",
+      "name": "Season Pass Prime Sale",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 10 → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "globalEffects:changed:internal-entries-global-effects",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (global effects) changed",
+      "name": "Internal entries (global effects)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "added -50% attack cooldown after defeating a kingdom NPC target",
+        "removed -50% attack cooldown after victory"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "legendskills:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "353 internal entries (legendskills) removed",
+      "name": "353 internal entries (legendskills) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "barracksunitmeadshieldmaiden"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

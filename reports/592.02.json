@@ -1,0 +1,112 @@
+{
+  "version": "592.02",
+  "previousVersion": "590.01",
+  "seenAt": "2023-02-09T09:30:00.000Z",
+  "builtAt": "2023-02-07",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 2,
+    "changed": 49,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Mobile Browser Shop Standard",
+    "points": [
+      {
+        "title": "Mobile Browser Shop Standard",
+        "text": "",
+        "factIds": [
+          "event:new:119"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Mobile Browser Shop Special",
+        "text": "",
+        "factIds": [
+          "event:new:120"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:119",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Mobile Browser Shop Standard",
+      "name": "Mobile Browser Shop Standard",
+      "weight": 100,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "20"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "event:new:120",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Mobile Browser Shop Special",
+      "name": "Mobile Browser Shop Special",
+      "weight": 100,
+      "isMinor": false,
+      "art": null,
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "20"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generalAbilityEffects:changed:internal-entries-general-ability-effects",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (general ability effects) changed",
+      "name": "Internal entries (general ability effects)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Vengence: 0.1 → Vengence: 0.3",
+        "Vengence: 0.13 → Vengence: 0.5",
+        "Vengence: 0.16 → Vengence: 0.7"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

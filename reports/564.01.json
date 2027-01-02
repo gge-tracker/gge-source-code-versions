@@ -1,0 +1,1157 @@
+{
+  "version": "564.01",
+  "previousVersion": "559.06",
+  "seenAt": "2022-07-01T09:36:59.000Z",
+  "builtAt": "2022-06-23",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 721,
+    "changed": 4979,
+    "removed": 3291
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "3 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build item",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New commander look",
+        "text": "",
+        "factIds": [
+          "look:new:commander"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gem",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "3 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "legendtemplebuildingtropicalsummerbananalegendtemple",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Jungle hall of legends",
+            "lead": "+300% recruitment speed",
+            "effects": [
+              "+300% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "What forgotten wisdoms may await in this hidden temple...",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendtemplebuildingtropicalsummerbananalegendtemple",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerbananalegendtemple"
+          },
+          {
+            "name": "Kiwi king barracks",
+            "lead": "+12% strength in courtyard when attacking",
+            "effects": [
+              "+12% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Sweet kiwis motivate your soldiers to train even harder.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingtropicalsummerkiwibarracks",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerkiwibarracks"
+          },
+          {
+            "name": "Jungle defense workshop",
+            "lead": "+12% flank unit limit when attacking",
+            "effects": [
+              "+12% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Thick foilage hides the workshop from enemy spies.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "dworkshopbuildingtropicalsummerdefensiveworkshop",
+            "note": "Legendary",
+            "art": "constructionitemtropicalsummerdefensiveworkshop"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Jungle hall of legends (Legendary)",
+        "Kiwi king barracks (Legendary)",
+        "Jungle defense workshop (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "5 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencylotusflowerltpetoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Lotus Token",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A rare token from far-eastern realms. Can be exchanged for rewards at the Master Blacksmith for a limited time.",
+            "note": null,
+            "art": "collectablecurrencylotusflowerltpetoken"
+          },
+          {
+            "name": "Common mystery key",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A common key that allows you to open a Mystery Box.",
+            "note": null,
+            "art": "collectablecurrencycommonmysteryboxkey"
+          },
+          {
+            "name": "Rare mystery key",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A rare key that allows you to draw from high-tier rewards. Can only be obtained through mystery boxes.",
+            "note": null,
+            "art": "collectablecurrencyraremysteryboxkey"
+          },
+          {
+            "name": "Epic mystery key",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A epic key that allows you to draw from high-tier rewards. Can only be obtained through mystery boxes.",
+            "note": null,
+            "art": "collectablecurrencyepicmysteryboxkey"
+          },
+          {
+            "name": "Legendary mystery key",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A legendary key that allows you to draw from high-tier rewards. Can only be obtained through mystery boxes.",
+            "note": null,
+            "art": "collectablecurrencylegendarymysteryboxkey"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Lotus Token",
+        "Common mystery key",
+        "Rare mystery key",
+        "Epic mystery key",
+        "Legendary mystery key"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Anniversary Estate (Legendary)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "estatebuildinganniversaryestate",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Anniversary Estate",
+            "lead": "+250 public order",
+            "effects": [
+              "+250 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Laughter and upbeat music surround this festive estate. Perfect timing, the celebration has just started.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildinganniversaryestate",
+            "note": "Legendary",
+            "art": "constructionitemanniversaryestate"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "16 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingthereapersthrone",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "The reaper's throne",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "880"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingthereapersthrone"
+          },
+          {
+            "name": "Crow's crypt",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "880"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingcrowscrypt"
+          },
+          {
+            "name": "Zen garden",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "880"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingzengarden"
+          },
+          {
+            "name": "Holy nomad hero turtle",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "880"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingholyturtle"
+          },
+          {
+            "name": "Bounty of the seas",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "750"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingabyssgold"
+          },
+          {
+            "name": "Treasure of the sunken city",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "750"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingabyssblue"
+          },
+          {
+            "name": "Anniversary Pavilion",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingpavilionballroom"
+          },
+          {
+            "name": "The warrior eagle",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "690"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingkhanshrine"
+          },
+          {
+            "name": "Jester's mask",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingjestersmask"
+          },
+          {
+            "name": "The fury forge",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "700"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingfurysforge"
+          },
+          {
+            "name": "The stone of rising fury",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "670"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingstoneofrisingfury"
+          },
+          {
+            "name": "Sacred elephant shrine",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingelephantmonument"
+          },
+          {
+            "name": "Sultan's secret retreat",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "380"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingwaterpavilion"
+          },
+          {
+            "name": "Octopus's garden",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "580"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingoctopusgarden"
+          },
+          {
+            "name": "Lord of the deep",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingoctopusgardenviolet"
+          },
+          {
+            "name": "Spectre of the deep",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "780"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingoctopusgardenblack"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "The reaper's throne (level 1)",
+        "Crow's crypt (level 1)",
+        "Zen garden (level 1)",
+        "Holy nomad hero turtle (level 1)",
+        "Bounty of the seas (level 1)",
+        "Treasure of the sunken city (level 1)",
+        "Anniversary Pavilion (level 1)",
+        "The warrior eagle",
+        "Jester's mask",
+        "The fury forge",
+        "The stone of rising fury",
+        "Sacred elephant shrine (level 1)",
+        "Sultan's secret retreat (level 1)",
+        "Octopus's garden",
+        "Lord of the deep",
+        "Spectre of the deep"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:berimond-barracks",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Berimond barracks changed",
+      "name": "Berimond barracks",
+      "weight": 60,
+      "isMinor": true,
+      "art": "constructionitemberimondbarracks",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 4, Removal cost (coins): none → 7,200"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "relicEffects:changed:relic-effects",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Relic effects changed",
+      "name": "Relic effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum Value: 11 → 5",
+        "Maximum Value: 55 → 35"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Royal delight",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1122",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Royal delight",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1122"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment pieces and gem: Tropical gold",
+      "name": "New equipment pieces and gem",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique1024",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tropical gold",
+            "lead": "+3% combat strength when attacking enemy courtyards",
+            "effects": [
+              "+3% combat strength when attacking enemy courtyards"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1024"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: India Long-Term Point Event Shop - July 2022 (30 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "2,117 other rewards changed",
+      "name": "2,117 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:mistwood-barracks",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Mistwood barracks changed",
+      "name": "Mistwood barracks",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemmistwoodbarracks",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Unboosted Mead Production: 1,400 → none",
+        "Level 2, Unboosted Mead Production: 1,600 → none",
+        "Level 3, Unboosted Mead Production: 1,800 → none",
+        "Level 4, Unboosted Mead Production: 2,000 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:rosewood-keep",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Rosewood keep changed",
+      "name": "Rosewood keep",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemrosekeep",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Unboosted Mead Production: 1,750 → none",
+        "Level 2, Unboosted Mead Production: 2,000 → none",
+        "Level 3, Unboosted Mead Production: 2,250 → none",
+        "Level 4, Unboosted Mead Production: 2,500 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:winter-barracks",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Winter barracks changed",
+      "name": "Winter barracks",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemwinterbarracks",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Unboosted Mead Production: 1,750 → none",
+        "Level 2, Unboosted Mead Production: 2,000 → none",
+        "Level 3, Unboosted Mead Production: 2,250 → none",
+        "Level 4, Unboosted Mead Production: 2,500 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:winter-flour-mill",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Winter flour mill changed",
+      "name": "Winter flour mill",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemwintermill",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Unboosted Honey Production: 625 → none",
+        "Level 2, Unboosted Honey Production: 750 → none",
+        "Level 3, Unboosted Honey Production: 875 → none",
+        "Level 4, Unboosted Honey Production: 1,000 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:winter-keep",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Winter keep changed",
+      "name": "Winter keep",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemwinterkeep",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Unboosted Mead Production: 1,750 → none",
+        "Level 2, Unboosted Mead Production: 2,000 → none",
+        "Level 3, Unboosted Mead Production: 2,250 → none",
+        "Level 4, Unboosted Mead Production: 2,500 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:winter-market",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Winter market changed",
+      "name": "Winter market",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemwintermarket",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Unboosted Honey Production: 625 → none",
+        "Level 2, Unboosted Honey Production: 750 → none",
+        "Level 3, Unboosted Honey Production: 875 → none",
+        "Level 4, Unboosted Honey Production: 1,000 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:winter-siege-workshop",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Winter siege workshop changed",
+      "name": "Winter siege workshop",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemwinterworkshop",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Unboosted Honey Production: 625 → none",
+        "Level 2, Unboosted Honey Production: 750 → none",
+        "Level 3, Unboosted Honey Production: 875 → none",
+        "Level 4, Unboosted Honey Production: 1,000 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:changed:winter-storehouse",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Winter storehouse changed",
+      "name": "Winter storehouse",
+      "weight": 20,
+      "isMinor": true,
+      "art": "constructionitemwinterstorehouse",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Unboosted Mead Production: 1,750 → none",
+        "Level 2, Unboosted Mead Production: 2,000 → none",
+        "Level 3, Unboosted Mead Production: 2,250 → none",
+        "Level 4, Unboosted Mead Production: 2,500 → none",
+        "Level 1, Unboosted Mead Production: 2,000 → none",
+        "Level 3, Unboosted Mead Production: 2,000 → none",
+        "Level 4, Unboosted Mead Production: 2,000 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencyClearCompensations:changed:compensations-for-leftover-currency",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Compensations for leftover currency changed",
+      "name": "Compensations for leftover currency",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Min Currency Amount: 24,850 → 24,840"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "eventAutoScalingLordEffects:changed:internal-entries-event-auto-scaling-lord-effects",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (event auto scaling lord effects) changed",
+      "name": "Internal entries (event auto scaling lord effects)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Min Value: 30 → 20",
+        "Max Value: 60 → 40",
+        "Min Value: 21 → 14",
+        "Max Value: 42 → 28",
+        "Min Value: 26 → 17",
+        "Max Value: 51 → 34",
+        "Min Value: 5 → 3",
+        "Max Value: 10 → 7",
+        "Min Value: 5 → 1",
+        "Max Value: 10 → 2",
+        "Min Value: 60 → 40",
+        "Max Value: 120 → 80",
+        "Min Value: 42 → 28",
+        "Max Value: 84 → 56",
+        "Min Value: 51 → 34",
+        "Max Value: 102 → 68",
+        "Min Value: 10 → 7",
+        "Max Value: 20 → 13",
+        "Min Value: 10 → 2",
+        "Max Value: 20 → 4"
+      ],
+      "hiddenLines": 85
+    },
+    {
+      "id": "leaguetypeevents:changed:bloodcrow-invasion-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bloodcrow invasion point rewards changed",
+      "name": "Bloodcrow invasion point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Difficulty I Dfor Max Points: 1 added",
+        "Difficulty Max Points: 2 added, 1 removed",
+        "Difficulty Scaling Needed Points For Rewards: 10 added, 1 removed",
+        "Difficulty Max Points: changed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:nomad-invasion-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Nomad Invasion point rewards changed",
+      "name": "Nomad Invasion point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Difficulty I Dfor Max Points: 1 added",
+        "Difficulty Max Points: changed",
+        "Difficulty Scaling Needed Points For Rewards: changed",
+        "Difficulty Scaling Needed Points For Rewards: 98 added, 89 removed",
+        "Difficulty Max Points: 3 added, 2 removed",
+        "Difficulty Scaling Needed Points For Rewards: 26 added, 17 removed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:samurai-invasion-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Samurai Invasion point rewards changed",
+      "name": "Samurai Invasion point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Difficulty I Dfor Max Points: 1 added",
+        "Difficulty Max Points: changed",
+        "Difficulty Scaling Needed Points For Rewards: changed",
+        "Difficulty Scaling Needed Points For Rewards: 98 added, 89 removed",
+        "Difficulty Max Points: 2 added, 1 removed",
+        "Difficulty Scaling Needed Points For Rewards: 10 added, 1 removed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:war-of-the-realms-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "War of the Realms point rewards changed",
+      "name": "War of the Realms point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Difficulty I Dfor Max Points: 1 added",
+        "Difficulty Max Points: 2 added, 1 removed",
+        "Difficulty Scaling Needed Points For Rewards: 10 added, 1 removed",
+        "Difficulty Max Points: changed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "eventAutoScalingToolPairings:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2,077 internal entries (event auto scaling tool pairings) removed",
+      "name": "2,077 internal entries (event auto scaling tool pairings) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "eventAutoScalingUnitPairings:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1,214 internal entries (event auto scaling unit pairings) removed",
+      "name": "1,214 internal entries (event auto scaling unit pairings) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "legendtemplebuildingtropicalsummerbananalegendtemple"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,45 @@
+{
+  "version": "603.02",
+  "previousVersion": "600.03",
+  "seenAt": "2023-04-12T08:23:20.000Z",
+  "builtAt": "2023-04-11",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 13,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 1 small technical change",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "packages:changed:master-blacksmith",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "master Blacksmith changed",
+      "name": "master Blacksmith",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Stock: 1 → 5"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

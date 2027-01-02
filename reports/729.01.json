@@ -1,0 +1,373 @@
+{
+  "version": "729.01",
+  "previousVersion": "728.01",
+  "seenAt": "2025-03-05T10:02:56.000Z",
+  "builtAt": "2025-02-27",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 269,
+    "changed": 10,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New general: Hasan",
+    "points": [
+      {
+        "title": "Hasan",
+        "text": "",
+        "factIds": [
+          "general:new:120"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Construction crane",
+        "text": "",
+        "factIds": [
+          "buildings:changed:construction-crane"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Builder's Quarters",
+        "text": "",
+        "factIds": [
+          "building:new:builder-s-quarters"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "general:new:120",
+      "area": "Generals",
+      "kind": "new",
+      "title": "New general: Hasan",
+      "name": "Hasan",
+      "weight": 95,
+      "isMinor": false,
+      "art": "generalportrait120",
+      "view": {
+        "type": "general",
+        "isEnemy": false,
+        "rarity": "rare",
+        "summary": "Masterful tactician and relentless siege specialist.",
+        "quote": "\"A siege is not a test of strength, it is a test of patience, precision, and inevitability.\"",
+        "story": "Long before Alice’s hands first grasped a wrench, before her mind began shaping the inventions that would turn the tides of war, there was Hasan, the master tactician whose very name could send defenders into a panic. The Great Empire’s most revered siege strategist, he has shattered more walls and outlasted more strongholds than history dares to count. A man of quiet wisdom and unshakable patience, Hasan does not rush to battle. He waits, he watches, and when the time is right, he strikes swift and decisive, like a blade cutting through silk. Where others see an impenetrable fortress, Hasan sees a puzzle with a thousand solutions.",
+        "stats": [
+          {
+            "label": "Rarity",
+            "value": "Rare"
+          },
+          {
+            "label": "Highest level",
+            "value": "100"
+          },
+          {
+            "label": "Highest star rating",
+            "value": "10"
+          }
+        ],
+        "tree": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:construction-crane",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Construction crane changed",
+      "name": "Construction crane",
+      "weight": 70,
+      "isMinor": false,
+      "art": "cranebuildinglevel2",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Construction Queue",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+1%",
+            "trend": "better"
+          },
+          {
+            "label": "Construction Queue",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+2%",
+            "trend": "better"
+          },
+          {
+            "label": "Construction Queue",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+1%",
+            "trend": "better"
+          },
+          {
+            "label": "Construction Queue",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+2%",
+            "trend": "better"
+          },
+          {
+            "label": "Construction Queue",
+            "note": "Level 1",
+            "art": null,
+            "before": null,
+            "after": "+1%",
+            "trend": "better"
+          },
+          {
+            "label": "Construction Queue",
+            "note": "Level 2",
+            "art": null,
+            "before": null,
+            "after": "+2%",
+            "trend": "better"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, Construction Slot Count: 1 → none",
+        "Level 1, Early Unlock Ice Sort Order: 2.3 → 2.4",
+        "Level 1, added +1% construction Queue",
+        "Level 2, Construction Slot Count: 2 → none",
+        "Level 2, added +2% construction Queue",
+        "Level 1, Early Unlock Ice Sort Order: 1.4 → 1.5",
+        "Level 2, Early Unlock Ice Sort Order: none → 1.4"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "3 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencytomalicetoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tom's and Alice's Offering to Ludwig",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Exchange with King Ludwig in the Generals' Inn to get very valuable rewards. Reward draws always includes shards for Tom or Alice. Exchanging Tom's and Alice's offering can only be done for a limited time!",
+            "note": null,
+            "art": "collectablecurrencytomalicetoken"
+          },
+          {
+            "name": "Tom's general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of Tom's determination. Can be used to unlock or upgrade the star rating of General Tom.",
+            "note": null,
+            "art": "collectablecurrencyshardtom"
+          },
+          {
+            "name": "Alice's general shard",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "A symbol of Alice's ingenuity. Can be used to unlock or upgrade the star rating of General Alice.",
+            "note": null,
+            "art": "collectablecurrencyshardalice"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Tom's and Alice's Offering to Ludwig",
+        "Tom's general shard",
+        "Alice's general shard"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:builder-s-quarters",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Builder's Quarters (level 1)",
+      "name": "Builder's Quarters",
+      "weight": 60,
+      "isMinor": false,
+      "art": "buildersquartersbuildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Builder's Quarters",
+            "note": "Level 1",
+            "art": "buildersquartersbuildinglevel1",
+            "lead": "+1% simultaneous Construction",
+            "effects": [
+              "+1% simultaneous Construction"
+            ],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "30"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:fatal-flora-trap",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Fatal Flora Trap (levels 227 to 251)",
+      "name": "Fatal Flora Trap",
+      "weight": 60,
+      "isMinor": false,
+      "art": "decodistrict2x2buildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Flora Trap",
+            "note": "Levels 227 to 251",
+            "art": "decodistrict2x2buildinglevel1",
+            "lead": "+3,500 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "3,500"
+              },
+              {
+                "label": "Might",
+                "value": "1,325,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "2 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Construction Queue",
+        "Simultaneous Construction"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:alice",
+      "area": "Generals",
+      "kind": "changed",
+      "title": "Alice changed",
+      "name": "Alice",
+      "weight": 55,
+      "isMinor": true,
+      "art": "generalportrait108",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Attack Slots: 101,081 / 101,082 / 101,083 → 101,081",
+        "Defense Slots: 101,086 / 101,087 / 101,088 → 101,086",
+        "Is Preview: yes → no"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "generals:changed:tom",
+      "area": "Generals",
+      "kind": "changed",
+      "title": "Tom changed",
+      "name": "Tom",
+      "weight": 55,
+      "isMinor": true,
+      "art": "generalportrait107",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Attack Slots: 101,071 / 101,072 / 101,073 → 101,071",
+        "Defense Slots: 101,076 / 101,077 / 101,078 → 101,076",
+        "Is Preview: yes → no"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "characters:changed:king-ludwig",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "King Ludwig changed",
+      "name": "King Ludwig",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Spin Rarities: 1 / 1 / 1 / 1 → 1 / 1 / 1 / 2",
+        "Reward pools: 1 added"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": "generalsbackground120",
+    "figure": "general120animated"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

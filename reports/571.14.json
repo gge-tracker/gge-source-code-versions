@@ -1,0 +1,579 @@
+{
+  "version": "571.14",
+  "previousVersion": "571.13",
+  "seenAt": "2022-10-07T07:09:35.000Z",
+  "builtAt": "2022-10-04",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 259,
+    "changed": 7,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "3 build items with new levels",
+    "points": [
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Guardhouse",
+        "text": "",
+        "factIds": [
+          "buildings:changed:guardhouse"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build item",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New commander look",
+        "text": "",
+        "factIds": [
+          "look:new:commander"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New equipment pieces and gem",
+        "text": "",
+        "factIds": [
+          "equipment:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "3 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "barracksbuildingblackleaguebarracks",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sword Brothers' barracks",
+            "lead": "+750% recruitment speed",
+            "effects": [
+              "+750% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "6 hours"
+              }
+            ],
+            "text": "The ancient order of the Sword Brothers trained both brutal warriors and skilled assassins.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingblackleaguebarracks",
+            "note": "Legendary",
+            "art": "constructionitemblackleaguebarracks"
+          },
+          {
+            "name": "Transylvanian bakery",
+            "lead": "+24% flank unit limit when attacking",
+            "effects": [
+              "+24% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Fearful whispers say that the bread baked here contains the ashes of the dead.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingtransylvanianbakery",
+            "note": "Legendary",
+            "art": "constructionitemtransylvanianbakery"
+          },
+          {
+            "name": "Spider storage",
+            "lead": "+100% recruitment speed",
+            "effects": [
+              "+100% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "For reasons unknown, people are using the storage less frequently since the spiders started to help out.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingspiderstorage",
+            "note": "Legendary",
+            "art": "constructionitemspiderstorage"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Sword Brothers' barracks (Legendary)",
+        "Transylvanian bakery (Legendary)",
+        "Spider storage (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:guardhouse",
+      "area": "Buildings and decorations",
+      "kind": "changed",
+      "title": "Guardhouse changed",
+      "name": "Guardhouse",
+      "weight": 70,
+      "isMinor": false,
+      "art": "guardpostbuildinglevel4",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+10",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 2",
+            "art": null,
+            "before": "+20",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 3",
+            "art": null,
+            "before": "+30",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 4",
+            "art": null,
+            "before": "+40",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 5",
+            "art": null,
+            "before": "+50",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 6",
+            "art": null,
+            "before": "+60",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity in courtyard defense",
+            "note": "Level 7",
+            "art": null,
+            "before": "+70",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, removed +10 to troop capacity in courtyard defense",
+        "Level 2, removed +20 to troop capacity in courtyard defense",
+        "Level 3, removed +30 to troop capacity in courtyard defense",
+        "Level 4, removed +40 to troop capacity in courtyard defense",
+        "Level 5, removed +50 to troop capacity in courtyard defense",
+        "Level 6, removed +60 to troop capacity in courtyard defense",
+        "Level 7, removed +70 to troop capacity in courtyard defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Spooky guardhouse (Legendary)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "guardpostbuildingspookyguardhouse",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Spooky guardhouse",
+            "lead": "+200 unit limit on the wall",
+            "effects": [
+              "+200 unit limit on the wall"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Ice-cold fog surrounds this guardhouse, and cries of pain and cruel laughter can be heard from miles away.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "guardpostbuildingspookyguardhouse",
+            "note": "Legendary",
+            "art": "constructionitemspookyguardhouse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "6 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingdeathmask",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Ancestral calavera altar",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingdeathmask"
+          },
+          {
+            "name": "Hunter's rest",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "760"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinghuntersrest"
+          },
+          {
+            "name": "Triumph of honor",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "180"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtriumphalarch1"
+          },
+          {
+            "name": "Triumph of strength",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "180"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtriumphalarch2"
+          },
+          {
+            "name": "Headsman's lair",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "440"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingheadsmanslair"
+          },
+          {
+            "name": "Putrid pumpkin plaza",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "440"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingpumpkinplaza"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Ancestral calavera altar (level 1)",
+        "Hunter's rest (level 1)",
+        "Triumph of honor",
+        "Triumph of strength",
+        "Headsman's lair (level 1)",
+        "Putrid pumpkin plaza (level 1)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Tainted brain",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1078",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Tainted brain",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1078"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New equipment pieces and gem: Ring of ruin",
+      "name": "New equipment pieces and gem",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique700",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Ring of ruin",
+            "lead": "+5% combat strength when defending the courtyard",
+            "effects": [
+              "+5% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique700"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Halloween Long-Term Point Event Shop - 2022 (36 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "barracksbuildingblackleaguebarracks"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

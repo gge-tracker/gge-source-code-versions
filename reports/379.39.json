@@ -1,0 +1,1341 @@
+{
+  "version": "379.39",
+  "previousVersion": "372.10",
+  "seenAt": "2019-11-25T10:05:47.000Z",
+  "builtAt": "2019-11-22",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 782,
+    "changed": 110,
+    "removed": 3
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Wheel of Unimaginable Affluence",
+    "points": [
+      {
+        "title": "Wheel of Unimaginable Affluence",
+        "text": "",
+        "factIds": [
+          "event:new:89"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Beyond the Horizon, ranking",
+        "text": "",
+        "factIds": [
+          "ranking-reward:changed:113-1"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decorations",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:89",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Wheel of Unimaginable Affluence",
+      "name": "Wheel of Unimaginable Affluence",
+      "weight": 100,
+      "isMinor": false,
+      "art": "collectablecurrencysaledaysluckywheelticket",
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "70"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "ranking-reward:changed:113-1",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "Ranking rewards changed: Beyond the Horizon (reward table 1)",
+      "name": "Beyond the Horizon, ranking",
+      "weight": 92,
+      "isMinor": false,
+      "art": "collectablecurrencycommontimber",
+      "view": {
+        "type": "rewards",
+        "rows": [
+          {
+            "label": "Rank 1",
+            "before": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×443,500"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×332,600"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×221,700"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×110,900"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×44,300"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×1,900"
+              }
+            ],
+            "after": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×399,150"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×299,340"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×199,530"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×11,090"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×4,430"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×190"
+              }
+            ]
+          },
+          {
+            "label": "Rank 2",
+            "before": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×266,100"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×199,560"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×133,020"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×66,540"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×26,580"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×1,140"
+              }
+            ],
+            "after": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×239,490"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×179,604"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×119,718"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×6,654"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×2,658"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×114"
+              }
+            ]
+          },
+          {
+            "label": "Rank 3",
+            "before": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×159,660"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×119,736"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×79,812"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×39,924"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×15,948"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×684"
+              }
+            ],
+            "after": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×143,694"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×107,762"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×71,831"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×3,992"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×1,595"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×68"
+              }
+            ]
+          },
+          {
+            "label": "Ranks 4 to 5",
+            "before": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×103,779"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×77,828"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×51,878"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×25,951"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×10,366"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×445"
+              }
+            ],
+            "after": [
+              {
+                "name": "Timber",
+                "art": "collectablecurrencycommontimber",
+                "detail": "×93,401"
+              },
+              {
+                "name": "Straw",
+                "art": "collectablecurrencycommonstraw",
+                "detail": "×70,045"
+              },
+              {
+                "name": "Nails",
+                "art": "collectablecurrencyrarenails",
+                "detail": "×46,690"
+              },
+              {
+                "name": "Glue",
+                "art": "collectablecurrencyrareglue",
+                "detail": "×2,595"
+              },
+              {
+                "name": "Cobblestone",
+                "art": "collectablecurrencyepiccobblestone",
+                "detail": "×1,037"
+              },
+              {
+                "name": "Fabric",
+                "art": "collectablecurrencylegendaryfabric",
+                "detail": "×45"
+              }
+            ]
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Rank 1: 443,500 Timber, 332,600 Straw, 221,700 Nails, 110,900 Glue, 44,300 Cobblestone, 1,900 Fabric → 399,150 Timber, 299,340 Straw, 199,530 Nails, 11,090 Glue, 4,430 Cobblestone, 190 Fabric",
+        "Rank 2: 266,100 Timber, 199,560 Straw, 133,020 Nails, 66,540 Glue, 26,580 Cobblestone, 1,140 Fabric → 239,490 Timber, 179,604 Straw, 119,718 Nails, 6,654 Glue, 2,658 Cobblestone, 114 Fabric",
+        "Rank 3: 159,660 Timber, 119,736 Straw, 79,812 Nails, 39,924 Glue, 15,948 Cobblestone, 684 Fabric → 143,694 Timber, 107,762 Straw, 71,831 Nails, 3,992 Glue, 1,595 Cobblestone, 68 Fabric",
+        "Ranks 4 to 5: 103,779 Timber, 77,828 Straw, 51,878 Nails, 25,951 Glue, 10,366 Cobblestone, 445 Fabric → 93,401 Timber, 70,045 Straw, 46,690 Nails, 2,595 Glue, 1,037 Cobblestone, 45 Fabric"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "constructionitembakerystorage",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Food storage build item",
+            "lead": "+175,000 food storage capacity",
+            "effects": [
+              "+175,000 food storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 20"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 20,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 16 to 20",
+            "art": "constructionitembakerystorage"
+          },
+          {
+            "name": "Base food production build item",
+            "lead": "+209 food production bonus",
+            "effects": [
+              "+209 food production bonus"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 25"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "legendary",
+              "level": 25,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 21 to 25",
+            "art": "constructionitemfoodproduction"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Food storage build item (levels 16 to 20)",
+        "Base food production build item (levels 21 to 25)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "9 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencysaledaysluckywheelticket",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Affluence tickets",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Affluence tickets can be used to spin the Wheel of Unimaginable Affluence outside your castle.",
+            "note": null,
+            "art": "collectablecurrencysaledaysluckywheelticket"
+          },
+          {
+            "name": "Spirit doubloon",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Can be used to activate temporary alliance boosts. Once gained, doubloons are directly credited to the alliance funds.",
+            "note": null,
+            "art": "collectablecurrencyspiritdoubloon"
+          },
+          {
+            "name": "Vigor doubloon",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Can be used to activate temporary alliance boosts. Once gained, doubloons are directly credited to the alliance funds.",
+            "note": null,
+            "art": "collectablecurrencyvigordoubloon"
+          },
+          {
+            "name": "Bastion doubloon",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Can be used to activate temporary alliance boosts. Once gained, doubloons are directly credited to the alliance funds.",
+            "note": null,
+            "art": "collectablecurrencybastiondoubloon"
+          },
+          {
+            "name": "Rampart doubloon",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Can be used to activate temporary alliance boosts. Once gained, doubloons are directly credited to the alliance funds.",
+            "note": null,
+            "art": "collectablecurrencyrampartdoubloon"
+          },
+          {
+            "name": "Deco Catalyst17",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst18",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst19",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          },
+          {
+            "name": "Deco Catalyst20",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": null,
+            "note": null,
+            "art": "collectablecurrencydecocatalyst"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Affluence tickets",
+        "Spirit doubloon",
+        "Vigor doubloon",
+        "Bastion doubloon",
+        "Rampart doubloon",
+        "Deco Catalyst17",
+        "Deco Catalyst18",
+        "Deco Catalyst19",
+        "Deco Catalyst20"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "hospitalbuildingwinterhospital",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Winter hospital",
+            "lead": "+100 public order",
+            "effects": [
+              "+100 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Doctor Bonebreaker's special spicy hot cocoa helps patients to fully recover in the cold season.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hospitalbuildingwinterhospital",
+            "note": "Unique",
+            "art": "constructionitemwinterhospital"
+          },
+          {
+            "name": "Winter market",
+            "lead": "+100 public order",
+            "effects": [
+              "+100 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Guards are on the lookout for a band of green-clad elves and a jolly bearded man hiding gift boxes in the market stalls.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "marketbuildingwintermarket",
+            "note": "Unique",
+            "art": "constructionitemwintermarket"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Winter hospital (Unique)",
+        "Winter market (Unique)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "9 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingsamuraitemple",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Temple of harmony",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "850"
+              },
+              {
+                "label": "Fusion level",
+                "value": "70"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingsamuraitemple"
+          },
+          {
+            "name": "Flight of the Nomad Princess",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "725"
+              },
+              {
+                "label": "Fusion level",
+                "value": "80"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingflightnomadprincess"
+          },
+          {
+            "name": "Crow's blood cavern",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "800"
+              },
+              {
+                "label": "Fusion level",
+                "value": "60"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingcrowbloodcavern"
+          },
+          {
+            "name": "The reaper's throne",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "800"
+              },
+              {
+                "label": "Fusion level",
+                "value": "60"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingthereapersthrone"
+          },
+          {
+            "name": "Hunter's rest",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "100"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildinghuntersrest"
+          },
+          {
+            "name": "Taming of the wild",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "400"
+              },
+              {
+                "label": "Fusion level",
+                "value": "60"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingtamingofthewild"
+          },
+          {
+            "name": "Throne of the blue house",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "650"
+              },
+              {
+                "label": "Fusion level",
+                "value": "40"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingthroneofcommunity2"
+          },
+          {
+            "name": "Throne of the black house",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "750"
+              },
+              {
+                "label": "Fusion level",
+                "value": "60"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingthroneofcommunity3"
+          },
+          {
+            "name": "Throne of the teal house",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "80"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingthroneofcommunity4"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Temple of harmony",
+        "Flight of the Nomad Princess",
+        "Crow's blood cavern",
+        "The reaper's throne",
+        "Hunter's rest (level 1)",
+        "Taming of the wild",
+        "Throne of the blue house",
+        "Throne of the black house",
+        "Throne of the teal house"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-conservatory",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic conservatory (levels 1 to 20)",
+      "name": "Relic conservatory",
+      "weight": 60,
+      "isMinor": false,
+      "art": "relicfarmgreenbuildinglevel3",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic conservatory",
+            "note": "Levels 1 to 20",
+            "art": "relicfarmgreenbuildinglevel3",
+            "lead": "+300 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "300"
+              },
+              {
+                "label": "Might",
+                "value": "2,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:sale-days-lucky-wheel",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Sale Days Lucky Wheel",
+      "name": "Sale Days Lucky Wheel",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventbuildingsaledaysluckywheel",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Sale Days Lucky Wheel",
+            "note": null,
+            "art": "eventbuildingsaledaysluckywheel",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "8 × 8"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "4 new effects",
+      "name": "New effects",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Combat strength bonus against Foreign and Bloodcrow castles",
+        "Combat strength bonus against Daimyo castles",
+        "Alliance Defense Boost Khan",
+        "Alliance Defense Boost Daimyo"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipments:changed:statuette-of-the-ancient-one",
+      "area": "Equipment",
+      "kind": "changed",
+      "title": "Statuette of the Ancient One changed",
+      "name": "Statuette of the Ancient One",
+      "weight": 55,
+      "isMinor": false,
+      "art": "itemunique746",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "Duration",
+            "note": null,
+            "art": null,
+            "before": "2,592,000",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Duration: 2,592,000 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Emperor's chess set",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialemperorschessset",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Emperor's chess set",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialemperorschessset"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Nutcracker's snow globe",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique751",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Nutcracker's snow globe",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique751"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (3 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "6 other rewards changed",
+      "name": "6 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "artifactsLeagues:changed:internal-entries-artifacts-leagues",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (artifacts leagues) changed",
+      "name": "Internal entries (artifacts leagues)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 18 → 6"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currencies:changed:copper-pieces",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Copper pieces changed",
+      "name": "Copper pieces",
+      "weight": 20,
+      "isMinor": true,
+      "art": "collectablecurrencybronzetoken",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Name: bronzeToken → BronzeToken"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:bulk:eventextensionunlock",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "1 event changed: Event Extension Unlock",
+      "name": "1 event changed: Event Extension Unlock",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Nomad Invasion, Event Extension Unlock: none → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:bulk:openwithlogin",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "13 events changed: Open With Login",
+      "name": "13 events changed: Open With Login",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Prime Sale, Open With Login: 1 → none",
+        "Prime Sale Expansion, Open With Login: 1 → none",
+        "Prime sale, Open With Login: 1 → none",
+        "Shopping cart prime day, Open With Login: 1 → none",
+        "Prime sale for boosters, Open With Login: 1 → none",
+        "Unit Prime Sale, Open With Login: 1 → none",
+        "Prime Day, Open With Login: 1 → none",
+        "Paymentreward, Open With Login: 1 → none",
+        "Hospital prime sale, Open With Login: 1 → none",
+        "Prime day special offer, Open With Login: 1 → none",
+        "Fusion Recharge Prime Sale, Open With Login: 1 → none",
+        "Premium Fusion Prime Sale, Open With Login: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "globalEffects:changed:internal-entries-global-effects",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (global effects) changed",
+      "name": "Internal entries (global effects)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Effect Value Keys: none → 602 / 608",
+        "Effect Value Keys: none → 603 / 607",
+        "Effect Value Keys: none → 22 / 23",
+        "Effect Value Keys: none → 781 / 782",
+        "Effect Value Keys: none → 686",
+        "Effect Value Keys: none → 687",
+        "Effect Value Keys: none → 723",
+        "Effect Value Keys: none → 722",
+        "Effect Value Keys: none → 11",
+        "Effect Value Keys: none → 12"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:berimond-invasion-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Berimond Invasion point rewards changed",
+      "name": "Berimond Invasion point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Needed Points For Rewards: 9 removed",
+        "some rewards are different",
+        "Needed Points For Rewards: 27 removed"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:bloodcrow-invasion-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Bloodcrow invasion point rewards changed",
+      "name": "Bloodcrow invasion point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "some rewards are different"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:samurai-invasion-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Samurai Invasion point rewards changed",
+      "name": "Samurai Invasion point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "some rewards are different"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:changed:war-of-the-realms-point-rewards",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "War of the Realms point rewards changed",
+      "name": "War of the Realms point rewards",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "some rewards are different"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:shop-offer",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shop offer changed",
+      "name": "Shop offer",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Price (rubies): 2,000 → 999",
+        "Price (rubies): 29,999 → 1,999",
+        "Relic Equipments: 1 added, 1 removed",
+        "Minimum level: 60 → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypeevents:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 event point reward list removed",
+      "name": "1 event point reward list removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Bloodcrow invasion point rewards, others stay"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "leaguetypes:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "2 event level brackets removed",
+      "name": "2 event level brackets removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "collectablecurrencysaledaysluckywheelticket"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

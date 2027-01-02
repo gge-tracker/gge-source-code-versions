@@ -1,0 +1,1572 @@
+{
+  "version": "723.04",
+  "previousVersion": "722.01",
+  "seenAt": "2024-12-17T10:04:51.000Z",
+  "builtAt": "2024-12-12",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 1200,
+    "changed": 636,
+    "removed": 11
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: The Enchanted Snowglobe",
+    "points": [
+      {
+        "title": "The Enchanted Snowglobe",
+        "text": "",
+        "factIds": [
+          "event:new:127"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currency",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Protector of the north",
+        "text": "",
+        "factIds": [
+          "unit:new:protector-of-the-north"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Valkyrie sniper",
+        "text": "",
+        "factIds": [
+          "unit:new:valkyrie-sniper"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:127",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: The Enchanted Snowglobe",
+      "name": "The Enchanted Snowglobe",
+      "weight": 100,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlechristmasgacha",
+      "view": {
+        "type": "event",
+        "text": "As winter’s chill settles across the Empire, a mysterious snowman emerges beneath the frozen bridge, brought to life by ancient magic. Clutching an Enchanted Snowglobe filled with treasures, he presents a daring task. To unlock the snowglobe’s gifts, he requires Frozen Carrots—magical items that restore his vitality and sustain his powers. Offer him these carrots, and he’ll reveal the treasures within. A ranking system tracks your progress, rewarding you based on your position. Additionally, the event features multiple levels—advance through them to increase your chances of securing the most prized rewards!",
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "10"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "14 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "bakerybuildingwinterbakery",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Winter bakery",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The King ordered to keep the bread fresh by any means necessary and this is the result of his order.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "bakerybuildingwinterbakery",
+            "note": "Unique",
+            "art": "constructionitemwinterbakery"
+          },
+          {
+            "name": "Winter barracks",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Soldiers who train in the icy barracks are able to withstand the harshest conditions.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingwinterbarracks",
+            "note": "Unique",
+            "art": "constructionitemwinterbarracks"
+          },
+          {
+            "name": "Winter estate",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "This icy estate offers a sanctuary for peaceful reflection during the biting winter season.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "estatebuildingwinterestate",
+            "note": "Unique",
+            "art": "constructionitemwinterestate"
+          },
+          {
+            "name": "Winter farm",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Produces food for your people during the brutal cold of winter.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "farmbuildingwinterfarm",
+            "note": "Unique",
+            "art": "constructionitemwinterfarm"
+          },
+          {
+            "name": "Winter hospital",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Doctor Bonebreaker's special spicy hot cocoa helps patients to fully recover in the cold season.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "hospitalbuildingwinterhospital",
+            "note": "Unique",
+            "art": "constructionitemwinterhospital"
+          },
+          {
+            "name": "Winter keep",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Staunch protection against the bitter bite of the empire's long winters.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingwinterkeep",
+            "note": "Unique",
+            "art": "constructionitemwinterkeep"
+          },
+          {
+            "name": "Winter market",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Guards are on the lookout for a band of green-clad elves and a jolly bearded man hiding gift boxes in the market stalls.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "marketbuildingwintermarket",
+            "note": "Unique",
+            "art": "constructionitemwintermarket"
+          },
+          {
+            "name": "Winter flour mill",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The winter may be harsh, but that doesn't mean your people should go hungry.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "millbuildingwintermill",
+            "note": "Unique",
+            "art": "constructionitemwintermill"
+          },
+          {
+            "name": "Winter quarry",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The additional ice layer on the stones not only increases their durability, but also provides an exquisite glaze.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendquarrybuildingwinterquarry",
+            "note": "Unique",
+            "art": "constructionitemwinterquarry"
+          },
+          {
+            "name": "Winter research tower",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "The cold and clear winter skies offer perfect conditions for the masters' astronomical research.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "researchtowerbuildingwinterresearchtower",
+            "note": "Unique",
+            "art": "constructionitemwinterresearchtower"
+          },
+          {
+            "name": "Winter siege workshop",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Massive snowfalls have forced the siege engineers to place the siege tools on skids.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "workshopbuildingwinterworkshop",
+            "note": "Unique",
+            "art": "constructionitemwinterworkshop"
+          },
+          {
+            "name": "Winter stonemason",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "A stonemason's work is never done, not even when the lands are engulfed by ice.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stonemasonbuildingwinterstonemason",
+            "note": "Unique",
+            "art": "constructionitemwinterstonemason"
+          },
+          {
+            "name": "Winter storehouse",
+            "lead": "+150 public order",
+            "effects": [
+              "+150 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Keeps your hard earned resources protected against the merciless chill of winter.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingwinterstorehouse",
+            "note": "Unique",
+            "art": "constructionitemwinterstorehouse"
+          },
+          {
+            "name": "Pirates' woodcutter",
+            "lead": "+250,000 glass storage capacity",
+            "effects": [
+              "+250,000 glass storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The woods used to craft a pirate's ship have long been destined for a life at sea.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "legendwoodcutterbuildingpirateswoodcutter",
+            "note": "Legendary",
+            "art": "constructionitempirateswoodcutter"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Winter bakery (Unique)",
+        "Winter barracks (Unique)",
+        "Winter estate (Unique)",
+        "Winter farm (Unique)",
+        "Winter hospital (Unique)",
+        "Winter keep (Unique)",
+        "Winter market (Unique)",
+        "Winter flour mill (Unique)",
+        "Winter quarry (Unique)",
+        "Winter research tower (Unique)",
+        "Winter siege workshop (Unique)",
+        "Winter stonemason (Unique)",
+        "Winter storehouse (Unique)",
+        "Pirates' woodcutter (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Frozen Carrot",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencyfrozencarrot",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Frozen Carrot",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Frozen Carrots, infused with ancient winter magic, sustain the mysterious snowman. Offer them during the Enchanted Snowglobe event to unlock amazing rewards!",
+            "note": null,
+            "art": "collectablecurrencyfrozencarrot"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:protector-of-the-north",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Protector of the north (level 11)",
+      "name": "Protector of the north",
+      "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitmeadmace",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee defender",
+        "levels": "level 11",
+        "statsLevel": 11,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "36",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "330",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "128",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "15"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:valkyrie-sniper",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a troop: Valkyrie sniper (level 11)",
+      "name": "Valkyrie sniper",
+      "weight": 70,
+      "isMinor": false,
+      "art": "barracksunitmeadbow",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged defender",
+        "levels": "level 11",
+        "statsLevel": 11,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "48",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "120",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "320",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "7",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "34"
+          },
+          {
+            "label": "Might",
+            "value": "15"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "3 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "relicwoodcutterbuildingchristmaswoodcutter",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Christmas Relic Woodcutter",
+            "lead": "+25% strength in courtyard when attacking",
+            "effects": [
+              "+25% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Woodcutters shape timber into festive decorations and sturdy tools, their hands busy crafting wonders for the season.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicwoodcutterbuildingchristmaswoodcutter",
+            "note": "Legendary",
+            "art": "constructionitemchristmaswoodcutter"
+          },
+          {
+            "name": "Christmas Greenhouse",
+            "lead": "+25% front unit limit when attacking",
+            "effects": [
+              "+25% front unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "Inside, soldiers bustle amid the rustle of fir branches and the clink of tools, preparing gifts and gathering trees.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "relicfarmgreenbuildingchristmasgreenhouse",
+            "note": "Legendary",
+            "art": "constructionitemchristmasgreenhouse"
+          },
+          {
+            "name": "Christmas Dwelling",
+            "lead": "+350% recruitment speed",
+            "effects": [
+              "+350% recruitment speed",
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "4 days"
+              }
+            ],
+            "text": "The warmth of crackling fires mingles with hushed laughter as guards share stories and ready festive decorations.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "pdwellingbuildingchristmasdwelling",
+            "note": "Legendary",
+            "art": "constructionitemchristmasdwelling"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Christmas Relic Woodcutter (Legendary)",
+        "Christmas Greenhouse (Legendary)",
+        "Christmas Dwelling (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "5 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingfataldevouringbeautypurple",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Devouring Beauty",
+            "lead": "+1 beef production per hour",
+            "effects": [
+              "+1 beef production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "200"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "2 × 2"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingfataldevouringbeautypurple"
+          },
+          {
+            "name": "Exalted Red Christmas Stall",
+            "lead": "+3% combat strength when defending the courtyard",
+            "effects": [
+              "+3% combat strength when defending the courtyard"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,100"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredchristmasstall"
+          },
+          {
+            "name": "Exalted Green Christmas Present Stash",
+            "lead": "+200 honey production per hour",
+            "effects": [
+              "+200 honey production per hour",
+              "+1,500 castle's honey storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,100"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingexaltedgreenchristmaspresentstash"
+          },
+          {
+            "name": "Exalted Purple Christmas Pyramid",
+            "lead": "+10% bonus production speed for all tools",
+            "effects": [
+              "+10% bonus production speed for all tools"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "4,100"
+              },
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedpurplechristmaspyramid"
+          },
+          {
+            "name": "Exalted Red Christmas Fountain",
+            "lead": "+12% combat strength when defending the courtyard",
+            "effects": [
+              "+12% combat strength when defending the courtyard",
+              "+40,000 to troop capacity in courtyard defense"
+            ],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "13,000"
+              },
+              {
+                "label": "Might",
+                "value": "8,000"
+              },
+              {
+                "label": "Size",
+                "value": "10 × 20"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingexaltedredchristmasfountain"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Fatal Devouring Beauty (level 1)",
+        "Exalted Red Christmas Stall",
+        "Exalted Green Christmas Present Stash (level 1)",
+        "Exalted Purple Christmas Pyramid",
+        "Exalted Red Christmas Fountain"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:fatal-flora-trap",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Fatal Flora Trap (levels 152 to 1001)",
+      "name": "Fatal Flora Trap",
+      "weight": 60,
+      "isMinor": false,
+      "art": "decodistrict2x2buildinglevel1",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Flora Trap",
+            "note": "Levels 152 to 1001",
+            "art": "decodistrict2x2buildinglevel1",
+            "lead": "+5,000 public order",
+            "effects": [],
+            "stats": [
+              {
+                "label": "Public order",
+                "value": "5,000"
+              },
+              {
+                "label": "Might",
+                "value": "3,950,000"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "chest:new",
+      "area": "Chests",
+      "kind": "new",
+      "title": "New chest reward pool: Fatal Flora Trap",
+      "name": "New chest reward pool",
+      "weight": 60,
+      "isMinor": false,
+      "art": "gachaeventmainanimationidlegachadeco2x2",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Fatal Flora Trap",
+            "items": {
+              "title": "Rarest rewards, pull 50+",
+              "list": [
+                {
+                  "name": "Christmas Greenhouse",
+                  "art": "relicfarmgreenbuildingchristmasgreenhouse",
+                  "detail": "0.70%"
+                },
+                {
+                  "name": "Nutcracker's snow globe",
+                  "art": "itemunique751",
+                  "detail": "1.40%"
+                },
+                {
+                  "name": "Giftwrapped Garrison",
+                  "art": "itemunique2014",
+                  "detail": "1.40%"
+                },
+                {
+                  "name": "Winter estate",
+                  "art": "estatebuildingwinterestate",
+                  "detail": "2.10%"
+                },
+                {
+                  "name": "Winter bakery",
+                  "art": "bakerybuildingwinterbakery",
+                  "detail": "2.10%"
+                },
+                {
+                  "name": "Winter barracks",
+                  "art": "barracksbuildingwinterbarracks",
+                  "detail": "2.10%"
+                },
+                {
+                  "name": "Relic splinters",
+                  "art": "collectablecurrencyrelicfragment",
+                  "detail": "2.20%"
+                },
+                {
+                  "name": "Winter market",
+                  "art": "marketbuildingwintermarket",
+                  "detail": "2.20%"
+                },
+                {
+                  "name": "Winter flour mill",
+                  "art": "millbuildingwintermill",
+                  "detail": "2.20%"
+                },
+                {
+                  "name": "Winter quarry",
+                  "art": "legendquarrybuildingwinterquarry",
+                  "detail": "2.20%"
+                },
+                {
+                  "name": "Winter research tower",
+                  "art": "researchtowerbuildingwinterresearchtower",
+                  "detail": "2.20%"
+                },
+                {
+                  "name": "Winter siege workshop",
+                  "art": "workshopbuildingwinterworkshop",
+                  "detail": "2.20%"
+                },
+                {
+                  "name": "Winter stonemason",
+                  "art": "stonemasonbuildingwinterstonemason",
+                  "detail": "2.20%"
+                },
+                {
+                  "name": "Winter storehouse",
+                  "art": "storehousebuildingwinterstorehouse",
+                  "detail": "2.20%"
+                },
+                {
+                  "name": "Winter farm",
+                  "art": "farmbuildingwinterfarm",
+                  "detail": "2.20%"
+                },
+                {
+                  "name": "Winter hospital",
+                  "art": "hospitalbuildingwinterhospital",
+                  "detail": "2.20%"
+                }
+              ]
+            },
+            "note": null,
+            "art": "gachaeventmainanimationidlegachadeco2x2"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Festive Candy Cane",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialfestivecandycane",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Festive Candy Cane",
+            "lead": "+45% combat strength when defending the courtyard",
+            "effects": [
+              "+45% combat strength when defending the courtyard",
+              "+25,000 food production in the castle where the equipped castellan is stationed"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialfestivecandycane"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:commander",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New commander look: Gingergbread Man Soul",
+      "name": "New commander look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "itemunique1205",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Gingergbread Man Soul",
+            "lead": "+8 additional wave(s)",
+            "effects": [
+              "+8 additional wave(s)",
+              "+25% combat strength when attacking enemy courtyards",
+              "+10% unit limit on the flanks"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "5 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique1205"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "4 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique751",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Nutcracker's snow globe",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique751"
+          },
+          {
+            "name": "Giftwrapped Garrison",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique2014"
+          },
+          {
+            "name": "Winter Wreath",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique960"
+          },
+          {
+            "name": "Candy Cane Crest",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique948"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Nutcracker's snow globe",
+        "Giftwrapped Garrison",
+        "Winter Wreath",
+        "Candy Cane Crest"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "11 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Slum trader, Food Prod (1 offer)",
+        "Slum trader, Coal Prod (1 offer)",
+        "Slum trader, Coal Storage (1 offer)",
+        "Slum trader, Iron Prod (1 offer)",
+        "Slum trader, Oil Prod (1 offer)",
+        "Slum trader, Oil Storage (1 offer)",
+        "Slum trader, Iron Storage (1 offer)",
+        "Slum trader, Glass Prod (1 offer)",
+        "Slum trader, Glass Storage (1 offer)",
+        "Shop offer (2 offers)",
+        "January  Long-Term Point Event Shop - 2025 (1 offer)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "126 other rewards changed",
+      "name": "126 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:wrath-of-the-nomads",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Wrath of the nomads changed",
+      "name": "Wrath of the nomads",
+      "weight": 20,
+      "isMinor": true,
+      "art": "decobuildingnomadhorsestatue",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Is Fusion Source: yes → no",
+        "Level 1, Is Fusion Target: yes → no"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "mightranks:changed:internal-entries-mightranks",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Internal entries (mightranks) changed",
+      "name": "Internal entries (mightranks)",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Reward ID: 678 → 8,512",
+        "Reward ID: 679 → 8,513",
+        "Reward ID: 680 → 8,514",
+        "Reward ID: 681 → 8,515",
+        "Reward ID: 682 → 8,516",
+        "Reward ID: 683 → 8,517",
+        "Reward ID: 684 → 8,518",
+        "Reward ID: 685 → 8,519",
+        "Reward ID: 686 → 8,520",
+        "Reward ID: 687 → 8,521",
+        "Reward ID: 688 → 8,522",
+        "Reward ID: 689 → 8,523",
+        "Reward ID: 690 → 8,524",
+        "Reward ID: 691 → 8,525",
+        "Reward ID: 692 → 8,526",
+        "Reward ID: 693 → 8,527",
+        "Reward ID: 694 → 8,528",
+        "Reward ID: 695 → 8,529",
+        "Reward ID: 696 → 8,530",
+        "Reward ID: 697 → 8,531"
+      ],
+      "hiddenLines": 5
+    },
+    {
+      "id": "packages:changed:master-blacksmith-sceat-shop",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "master Blacksmith - sceat shop changed",
+      "name": "master Blacksmith - sceat shop",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Min Legend Level: 650 → 45",
+        "Min Legend Level: 930 → 45"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:northern-protector-10",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Northern Protector 10 changed",
+      "name": "Northern Protector 10",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Min Legend Level: 650 → 45",
+        "Hidden Mead: none → 7,200",
+        "Minimum level: none → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:shield-maiden-10",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Shield Maiden 10 changed",
+      "name": "Shield Maiden 10",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Min Legend Level: 650 → 45",
+        "Hidden Mead: none → 7,200",
+        "Minimum level: none → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:valkyrie-ranger-10",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Valkyrie Ranger 10 changed",
+      "name": "Valkyrie Ranger 10",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Min Legend Level: 650 → 45",
+        "Hidden Mead: none → 7,200",
+        "Minimum level: none → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:valkyrie-sniper-10",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Valkyrie Sniper 10 changed",
+      "name": "Valkyrie Sniper 10",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Min Legend Level: 650 → 45",
+        "Hidden Mead: none → 7,200",
+        "Minimum level: none → 70"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "titles:changed:berimond-titles",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Berimond titles changed",
+      "name": "Berimond titles",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Points needed: 5,000 → 10,000",
+        "added -10% Resource transport costs: Everwinter Glacier",
+        "no longer unlocks Imperial guardsman",
+        "Points needed: 7,500 → 15,000",
+        "added +50% recruitment speed",
+        "removed +75% recruitment speed",
+        "Points needed: 10,000 → 25,000",
+        "added -10% Resource transport costs: Burning Sands",
+        "no longer unlocks Imperial bowman",
+        "Points needed: 15,000 → 35,000",
+        "Points needed: 25,000 → 37,500",
+        "Food Production Boost Kingdoms: 20 → Food Production Boost Kingdoms: 10",
+        "Points needed: 35,000 → 40,000",
+        "added -10% Resource transport costs: Fire Peaks",
+        "no longer unlocks Imperial knight",
+        "Points needed: 37,500 → 45,000",
+        "added +75% recruitment speed",
+        "removed +150% recruitment speed",
+        "Points needed: 40,000 → 95,000",
+        "added Bonus to food production in a Great Empire castle: 20"
+      ],
+      "hiddenLines": 9
+    },
+    {
+      "id": "titles:changed:glory-titles",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Glory titles changed",
+      "name": "Glory titles",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Points needed: 20 → 4,444",
+        "Points needed: 110 → 7,778",
+        "Points needed: 870 → 10,000",
+        "Points needed: 1,480 → 71,111",
+        "Points needed: 2,260 → 230,429",
+        "added +5% glory points earned when attacking",
+        "removed Recruitment Cost Decrease: 30",
+        "Points needed: 3,440 → 283,903",
+        "added +5% honor points earned in battle",
+        "Points needed: 5,230 → 349,788",
+        "Points needed: 7,960 → 430,962",
+        "Points needed: 12,110 → 530,973",
+        "Points needed: 18,440 → 654,195",
+        "Points needed: 28,060 → 806,011",
+        "Points needed: 42,710 → 993,059",
+        "Points needed: 65,000 → 1,223,515",
+        "Points needed: 87,500 → 1,507,451",
+        "Points needed: 110,200 → 1,844,454",
+        "Points needed: 133,300 → 1,857,280",
+        "added -10% Resource transport costs: Everwinter Glacier"
+      ],
+      "hiddenLines": 78
+    },
+    {
+      "id": "rewards:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "5 rewards removed",
+      "name": "5 rewards removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "slums:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "6 internal entries (slums) removed",
+      "name": "6 internal entries (slums) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "gachaeventmainanimationidlechristmasgacha"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

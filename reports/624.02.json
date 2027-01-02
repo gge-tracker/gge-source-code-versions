@@ -1,0 +1,1243 @@
+{
+  "version": "624.02",
+  "previousVersion": "619.03",
+  "seenAt": "2023-06-29T08:29:20.000Z",
+  "builtAt": "2023-06-26",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 228,
+    "changed": 205,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Mobile Browser Shop Tempserver Standard",
+    "points": [
+      {
+        "title": "Mobile Browser Shop Tempserver Standard",
+        "text": "",
+        "factIds": [
+          "event:new:121"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Mobile Browser Shop Tempserver Special",
+        "text": "",
+        "factIds": [
+          "event:new:122"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Star-Spangled Veteran deathly horror",
+        "text": "",
+        "factIds": [
+          "unit:new:star-spangled-veteran-deathly-horror"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Star-Spangled Veteran demon horror",
+        "text": "",
+        "factIds": [
+          "unit:new:star-spangled-veteran-demon-horror"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build item",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:121",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Mobile Browser Shop Tempserver Standard",
+      "name": "Mobile Browser Shop Tempserver Standard",
+      "weight": 100,
+      "isMinor": false,
+      "art": "collectablecurrencypiratesltpetoken",
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "11"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "event:new:122",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Mobile Browser Shop Tempserver Special",
+      "name": "Mobile Browser Shop Tempserver Special",
+      "weight": 100,
+      "isMinor": false,
+      "art": "collectablecurrencypiratesltpetoken",
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "11"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:star-spangled-veteran-deathly-horror",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Star-Spangled Veteran deathly horror",
+      "name": "Star-Spangled Veteran deathly horror",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunituniteliterankrewardrangeusa",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful ranged attacker. Ideal against melee defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Ranged attack",
+            "value": "175",
+            "art": "effectgroupiconoffensiverangedbonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "17",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "26",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "50",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          },
+          {
+            "label": "Might",
+            "value": "8"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "unit:new:star-spangled-veteran-demon-horror",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New troop: Star-Spangled Veteran demon horror",
+      "name": "Star-Spangled Veteran demon horror",
+      "weight": 85,
+      "isMinor": false,
+      "art": "eventunituniteliterankrewardmeleeusa",
+      "view": {
+        "type": "unit",
+        "text": "Extremely powerful melee attacker. Ideal against ranged defenders.",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Melee attack",
+            "value": "200",
+            "art": "effectgroupiconoffensivemeleebonusgroup"
+          },
+          {
+            "label": "Melee defense",
+            "value": "21",
+            "art": "effectgroupiconmeleegroup"
+          },
+          {
+            "label": "Ranged defense",
+            "value": "6",
+            "art": "effectgroupiconrangegroup"
+          },
+          {
+            "label": "Loot",
+            "value": "45",
+            "art": "effecticon111"
+          },
+          {
+            "label": "Speed",
+            "value": "30"
+          },
+          {
+            "label": "Might",
+            "value": "9"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "7 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "constructionitembakerystorage",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Food storage build item",
+            "lead": "+67,500 food storage capacity",
+            "effects": [
+              "+67,500 food storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 25"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 25,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 11 to 25",
+            "art": "constructionitembakerystorage"
+          },
+          {
+            "name": "Food production build item",
+            "lead": "+4,000 food production per hour",
+            "effects": [
+              "+4,000 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 30"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 30,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 21 to 30",
+            "art": "constructionitemunboostedfoodproduction"
+          },
+          {
+            "name": "Winter barracks",
+            "lead": "+10,000 mead production per hour",
+            "effects": [
+              "+10,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Ordinary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": "Soldiers who train in the icy barracks are able to withstand the harshest conditions.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "common",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "barracksbuildingwinterbarracks",
+            "note": "Ordinary",
+            "art": "constructionitemwinterbarracks"
+          },
+          {
+            "name": "Winter keep",
+            "lead": "+12,500 mead production per hour",
+            "effects": [
+              "+12,500 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Ordinary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": "Staunch protection against the bitter bite of the empire's long winters.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "common",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingwinterkeep",
+            "note": "Ordinary",
+            "art": "constructionitemwinterkeep"
+          },
+          {
+            "name": "Winter storehouse",
+            "lead": "+15,000 mead production per hour",
+            "effects": [
+              "+15,000 mead production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Ordinary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "1 day"
+              }
+            ],
+            "text": "Keeps your hard earned resources protected against the merciless chill of winter.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "common",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "storehousebuildingwinterstorehouse",
+            "note": "Ordinary",
+            "art": "constructionitemwinterstorehouse"
+          },
+          {
+            "name": "Pirates' keep",
+            "lead": "+24% strength in courtyard when attacking",
+            "effects": [
+              "+24% strength in courtyard when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "The captain never leaves his ship even if it is grounded.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "keepbuildingpirateskeep",
+            "note": "Legendary",
+            "art": "constructionitempirateskeep"
+          },
+          {
+            "name": "Pirates' stable",
+            "lead": "+24% flank unit limit when attacking",
+            "effects": [
+              "+24% flank unit limit when attacking"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Peg legs aren't ideal for long distance treks, which is why pirates favor horse back.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildingpiratesstable",
+            "note": "Legendary",
+            "art": "constructionitempiratesstable"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Food storage build item (levels 11 to 25)",
+        "Food production build item (levels 21 to 30)",
+        "Winter barracks (Ordinary)",
+        "Winter keep (Ordinary)",
+        "Winter storehouse (Ordinary)",
+        "Pirates' keep (Legendary)",
+        "Pirates' stable (Legendary)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "New currency: Jolly Roger tokens",
+      "name": "New currency",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencypiratesltpetoken",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Jolly Roger tokens",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "These golden skull tokens were minted from pirates' loot. Can be exchanged for rewards at the Master Blacksmith for a limited time.",
+            "note": null,
+            "art": "collectablecurrencypiratesltpetoken"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Pirates Mill (Legendary)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "millbuildingpiratesmill",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirates Mill",
+            "lead": "+300% recruitment speed",
+            "effects": [
+              "+300% recruitment speed"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "28 days"
+              }
+            ],
+            "text": "Grain ships are always an easy target. Alyssa's crew used this improvised mill to process their nourishing loot.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "legendary",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "millbuildingpiratesmill",
+            "note": "Legendary",
+            "art": "constructionitempiratesmill"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "9 new decorations",
+      "name": "New decorations",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingnewkingtower",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Monument of the eternal empire",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingnewkingtower"
+          },
+          {
+            "name": "Sacred elephant shrine",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingelephantmonument"
+          },
+          {
+            "name": "Glorious crown court",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinganniversarycrown"
+          },
+          {
+            "name": "Taming of the wolves",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildinghoratiostatue"
+          },
+          {
+            "name": "Putrid pumpkin plaza",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingpumpkinplaza"
+          },
+          {
+            "name": "Snowflake lake",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "680"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingsnowflakelake"
+          },
+          {
+            "name": "Shipwreck Cove",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "460"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingshipwreckcove"
+          },
+          {
+            "name": "Frozen Cove",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "400"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": "Level 1",
+            "art": "decobuildingfrozenshipwreckcove"
+          },
+          {
+            "name": "Wings of freedom",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "1,000"
+              },
+              {
+                "label": "Fusion level",
+                "value": "420"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 5"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingfreedomeagle"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Monument of the eternal empire",
+        "Sacred elephant shrine",
+        "Glorious crown court",
+        "Taming of the wolves",
+        "Putrid pumpkin plaza",
+        "Snowflake lake",
+        "Shipwreck Cove (level 1)",
+        "Frozen Cove (level 1)",
+        "Wings of freedom"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:pirates-ltpe-camp",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New building: Pirates LTPE Camp",
+      "name": "Pirates LTPE Camp",
+      "weight": 60,
+      "isMinor": false,
+      "art": "eventbuildingpiratesltpecamp",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirates LTPE Camp",
+            "note": null,
+            "art": "eventbuildingpiratesltpecamp",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Size",
+                "value": "8 × 8"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "equipment:new",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "2 new equipment pieces and gems",
+      "name": "New equipment pieces and gems",
+      "weight": 45,
+      "isMinor": false,
+      "art": "itemunique733",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Lost anchor",
+            "lead": "+7% unit limit on the castle wall",
+            "effects": [
+              "+7% unit limit on the castle wall"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "14 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique733"
+          },
+          {
+            "name": "Sundial of the cunning",
+            "lead": "+4 additional wave(s)",
+            "effects": [
+              "+4 additional wave(s)",
+              "+40% flank unit limit when attacking",
+              "+40% unit limit on the front"
+            ],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Commander"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              },
+              {
+                "label": "Lasts",
+                "value": "2 days"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "itemunique757"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Lost anchor",
+        "Sundial of the cunning"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "35 shops with new offers",
+      "name": "Shops with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Shield Maiden 10 (1 offer)",
+        "Valkyrie Ranger 10 (1 offer)",
+        "Northern Protector 10 (1 offer)",
+        "Valkyrie Sniper 10 (1 offer)",
+        "Flamethrower (1 offer)",
+        "Catalyst 50 (1 offer)",
+        "Catalyst 60 (1 offer)",
+        "Catalyst 70 (1 offer)",
+        "Temporary build items (3 offers)",
+        "Green TCI booster (1 offer)",
+        "Purple TCI booster (1 offer)",
+        "Orange TCI booster (1 offer)",
+        "Food Production Increase L 25 (1 offer)",
+        "Food Production Increase L 30 (1 offer)",
+        "Food Storage Capacity L20 (1 offer)",
+        "Food Storage Capacity L25 (1 offer)",
+        "Food Storage Capacity L30 (1 offer)",
+        "Unit Amount Wall L25 (1 offer)",
+        "Unit Amount Wall L30 (1 offer)",
+        "bakeryStorage L15 (1 offer)"
+      ],
+      "hiddenLines": 15
+    },
+    {
+      "id": "unit:new:star-spangled-banner",
+      "area": "Troops and tools",
+      "kind": "new",
+      "title": "New version of a tool: Star-spangled banner",
+      "name": "Star-spangled banner",
+      "weight": 45,
+      "isMinor": false,
+      "art": "eventtoolunitbannerusa",
+      "view": {
+        "type": "unit",
+        "text": "Significantly increases the glory points received from battle",
+        "levels": "",
+        "statsLevel": null,
+        "stats": [
+          {
+            "label": "Speed",
+            "value": "28"
+          }
+        ],
+        "effects": []
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:costgoldtoken",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "6 shop offers changed: Gold pieces",
+      "name": "6 shop offers changed: Gold pieces",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Food Production Increase L 20, Gold pieces: 45,000 → 22,500",
+        "Unit Amount Wall L20, Gold pieces: 60,000 → 30,000",
+        "Military district, Gold pieces: 150,000 → 75,000",
+        "Trade district, Gold pieces: 150,000 → 75,000",
+        "BGBakery, Gold pieces: 175,000 → 60,000",
+        "BGStorehouse, Gold pieces: 125,000 → 45,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:costgoldtoken-maxlevel-minlevel",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "17 shop offers changed: Gold pieces, Maximum level, Minimum level",
+      "name": "17 shop offers changed: Gold pieces, Maximum level, Minimum level",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Artifacts of the Lotus King, Gold pieces: 10,000 → 5,000",
+        "Artifacts of the Lotus King, Maximum level: 99 → 69",
+        "Artifacts of the Lotus King, Minimum level: 60 → 20",
+        "Apparatus of the Summoner's Apprentice, Gold pieces: 15,000 → 7,500",
+        "Apparatus of the Summoner's Apprentice, Maximum level: 99 → 69",
+        "Apparatus of the Summoner's Apprentice, Minimum level: 60 → 20",
+        "Garments of the Shadow Sorcerer (Weak), Gold pieces: 20,000 → 10,000",
+        "Garments of the Shadow Sorcerer (Weak), Maximum level: 99 → 69",
+        "Garments of the Shadow Sorcerer (Weak), Minimum level: 60 → 20",
+        "Artifacts of the Phoenix Knight SR2/SL5, Gold pieces: 20,000 → 10,000",
+        "Artifacts of the Phoenix Knight SR2/SL5, Maximum level: 99 → 69",
+        "Artifacts of the Phoenix Knight SR2/SL5, Minimum level: 60 → 20",
+        "Artifacts of the Phoenix Knight SR2/SL1, Gold pieces: 15,000 → 7,500",
+        "Artifacts of the Phoenix Knight SR2/SL1, Maximum level: 99 → 69",
+        "Artifacts of the Phoenix Knight SR2/SL1, Minimum level: 60 → 20",
+        "Artifacts of the new bloom, Gold pieces: 10,000 → 5,000",
+        "Artifacts of the new bloom, Maximum level: 99 → 69",
+        "Artifacts of the new bloom, Minimum level: 60 → 20",
+        "Fortunes of the desert sands new, Gold pieces: 10,000 → 5,000",
+        "Fortunes of the desert sands new, Maximum level: 99 → 69"
+      ],
+      "hiddenLines": 25
+    },
+    {
+      "id": "packages:bulk:costsilvertoken",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "3 shop offers changed: Silver pieces",
+      "name": "3 shop offers changed: Silver pieces",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Fusion currency, Silver pieces: 50 → 25",
+        "Deco Dust, Silver pieces: 60 → 30",
+        "Source Deco (2100 PO), Silver pieces: 1,000 → 500"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:costsilvertoken-minlevel",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "3 shop offers changed: Silver pieces, Minimum level",
+      "name": "3 shop offers changed: Silver pieces, Minimum level",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Veteran composite bowman, Silver pieces: 180 → 160",
+        "Veteran composite bowman, Minimum level: 60 → 20",
+        "Veteran flame bearer, Silver pieces: 200 → 180",
+        "Veteran flame bearer, Minimum level: 60 → 20",
+        "Arrowthrower, Silver pieces: 160 → 140",
+        "Arrowthrower, Minimum level: 70 → 20"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:costsilvertoken-minlevel-stock",
+      "area": "Shops",
+      "kind": "changed",
+      "title": "2 shop offers changed: Silver pieces, Minimum level, Stock",
+      "name": "2 shop offers changed: Silver pieces, Minimum level, Stock",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Veteran deathly horror, Silver pieces: 160 → 140",
+        "Veteran deathly horror, Minimum level: 60 → 20",
+        "Veteran deathly horror, Stock: 10 → 15",
+        "Veteran demon horror, Silver pieces: 140 → 120",
+        "Veteran demon horror, Minimum level: 60 → 20",
+        "Veteran demon horror, Stock: 10 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:apprentice-token-vendor",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Apprentice Token Vendor changed",
+      "name": "Apprentice Token Vendor",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 50 → 20"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:maxbuyperclick",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "3 shop offers changed: Max Buy Per Click",
+      "name": "3 shop offers changed: Max Buy Per Click",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Nomad EDS Shop (2022) - Khan Medals, Max Buy Per Click: none → 100,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:maxlevel-minlevel",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "15 shop offers changed: Maximum level, Minimum level",
+      "name": "15 shop offers changed: Maximum level, Minimum level",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "VIP Points, Maximum level: none → 99",
+        "VIP Points, Minimum level: none → 20",
+        "Lucky Wheel Tickets, Maximum level: none → 99",
+        "Lucky Wheel Tickets, Minimum level: none → 20",
+        "Pegasus Tickets, Maximum level: none → 99",
+        "Pegasus Tickets, Minimum level: none → 20",
+        "30 Mins Skip, Maximum level: none → 99",
+        "30 Mins Skip, Minimum level: none → 20",
+        "60 Mins Skip, Maximum level: none → 99",
+        "60 Mins Skip, Minimum level: none → 20",
+        "5h Mins Skip, Maximum level: none → 99",
+        "5h Mins Skip, Minimum level: none → 20",
+        "24h Mins Skip, Maximum level: none → 99",
+        "24h Mins Skip, Minimum level: none → 20",
+        "Common 3, Maximum level: none → 99",
+        "Common 3, Minimum level: none → 60",
+        "Common 4, Maximum level: none → 99",
+        "Common 4, Minimum level: none → 60",
+        "Rare 3, Maximum level: none → 99",
+        "Rare 3, Minimum level: none → 60"
+      ],
+      "hiddenLines": 8
+    },
+    {
+      "id": "packages:bulk:maxlevel-minlevel-stock",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "1 shop offer changed: Maximum level, Minimum level, Stock",
+      "name": "1 shop offer changed: Maximum level, Minimum level, Stock",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "VIP Time, Maximum level: none → 99",
+        "VIP Time, Minimum level: none → 20",
+        "VIP Time, Stock: 5 → 15"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:minlevel",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "42 shop offers changed: Minimum level",
+      "name": "42 shop offers changed: Minimum level",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Khan chest, Minimum level: 60 → 30",
+        "Case of samurai tokens, Minimum level: 60 → 20",
+        "Trunkladder, Minimum level: 60 → 30",
+        "Rollingshields, Minimum level: 60 → 30",
+        "Fireram, Minimum level: 60 → 30",
+        "Folding ladder, Minimum level: 60 → 20",
+        "Swiveling shield, Minimum level: 60 → 20",
+        "Gate stormer, Minimum level: 60 → 20",
+        "Reputation booster, Minimum level: 60 → 50",
+        "The claw, Minimum level: 60 → 40",
+        "Golden reputation booster, Minimum level: 60 → 50",
+        "Invader ladder, Minimum level: 60 → 20",
+        "Invader mask, Minimum level: 60 → 20",
+        "Invader ram, Minimum level: 60 → 20",
+        "Banner of the foreign invaders, Minimum level: 60 → 20",
+        "Paw ladder, Minimum level: 60 → 40",
+        "Berimond shield, Minimum level: 60 → 40",
+        "The treasure of Berimond, Minimum level: 60 → 40",
+        "Horsetailbanner, Minimum level: 60 → 20",
+        "King's banner, Minimum level: 60 → 20"
+      ],
+      "hiddenLines": 14
+    },
+    {
+      "id": "packages:bulk:minlevel-stock",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "6 shop offers changed: Minimum level, Stock",
+      "name": "6 shop offers changed: Minimum level, Stock",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Deathly horror, Minimum level: 60 → 20",
+        "Deathly horror, Stock: 34 → 50",
+        "Demon horror, Minimum level: 60 → 20",
+        "Demon horror, Stock: 34 → 50",
+        "Khan chest, Minimum level: 60 → 30",
+        "Khan chest, Stock: 11 → 12",
+        "Case of samurai tokens, Minimum level: 60 → 20",
+        "Case of samurai tokens, Stock: 11 → 12",
+        "Elitebanner, Minimum level: 60 → 20",
+        "Elitebanner, Stock: 17 → 24",
+        "The splendor of Berimond, Minimum level: 60 → 40",
+        "The splendor of Berimond, Stock: 11 → 12"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:relicequipments",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "24 shop offers changed: Relic Equipments",
+      "name": "24 shop offers changed: Relic Equipments",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Relic General PvE Gem 80, Relic Equipments: 1 added, 1 removed",
+        "Relic Baron PvE Gem 80, Relic Equipments: 1 added, 1 removed",
+        "Relic General PvP Gem 80, Relic Equipments: 1 added, 1 removed",
+        "Relic Baron PvP Gem 80, Relic Equipments: 1 added, 1 removed",
+        "Relic General PvP Hero 80, Relic Equipments: 1 added, 1 removed",
+        "Relic Baron PvP Hero 80, Relic Equipments: 1 added, 1 removed",
+        "Relic Baron Hero MRC, Relic Equipments: 1 added, 1 removed",
+        "Relic Baron Gem MRC, Relic Equipments: 1 added, 1 removed",
+        "Relic Baron Armor MRC, Relic Equipments: 1 added, 1 removed",
+        "Relic Baron Weapon MRC, Relic Equipments: 1 added, 1 removed",
+        "Relic Baron Helmet MRC, Relic Equipments: 1 added, 1 removed",
+        "Relic Baron Artifact MRC, Relic Equipments: 1 added, 1 removed",
+        "Relic General Hero MRC, Relic Equipments: 1 added, 1 removed",
+        "Relic General Gem MRC, Relic Equipments: 1 added, 1 removed",
+        "Relic General Armor MRC, Relic Equipments: 1 added, 1 removed",
+        "Relic General Weapon MRC, Relic Equipments: 1 added, 1 removed",
+        "Relic General Helmet MRC, Relic Equipments: 1 added, 1 removed",
+        "Relic General Artifact MRC, Relic Equipments: 1 added, 1 removed"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "collectablecurrencypiratesltpetoken"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

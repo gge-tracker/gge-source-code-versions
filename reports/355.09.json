@@ -1,0 +1,570 @@
+{
+  "version": "355.09",
+  "previousVersion": "352.05",
+  "seenAt": "2019-08-29T06:36:51.000Z",
+  "builtAt": "2019-08-28",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": true,
+  "counts": {
+    "added": 97,
+    "changed": 130,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "New event: Reactivation Private Prime Time Event",
+    "points": [
+      {
+        "title": "Reactivation Private Prime Time Event",
+        "text": "",
+        "factIds": [
+          "event:new:115"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Build items with new levels",
+        "text": "",
+        "factIds": [
+          "build-item:levels"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New currencies",
+        "text": "",
+        "factIds": [
+          "currency:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New build item",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New decoration",
+        "text": "",
+        "factIds": [
+          "decoration:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "New castellan look",
+        "text": "",
+        "factIds": [
+          "look:new:castellan"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "event:new:115",
+      "area": "Events",
+      "kind": "new",
+      "title": "New event: Reactivation Private Prime Time Event",
+      "name": "Reactivation Private Prime Time Event",
+      "weight": 100,
+      "isMinor": false,
+      "art": "collectablecurrencycommonpurifiedwater",
+      "view": {
+        "type": "event",
+        "text": null,
+        "stats": [
+          {
+            "label": "Open from level",
+            "value": "6"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:levels",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 build items with new levels",
+      "name": "Build items with new levels",
+      "weight": 80,
+      "isMinor": false,
+      "art": "constructionitembakerystorage",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Food storage build item",
+            "lead": "+30,000 food storage capacity",
+            "effects": [
+              "+30,000 food storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 10"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 10,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 1 to 10",
+            "art": "constructionitembakerystorage"
+          },
+          {
+            "name": "Food production build item",
+            "lead": "+1,000 food production per hour",
+            "effects": [
+              "+1,000 food production per hour"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Legendary"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 10"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "legendary",
+              "level": 10,
+              "isPremium": false
+            },
+            "look": null,
+            "note": "Levels 1 to 10",
+            "art": "constructionitemunboostedfoodproduction"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Food storage build item (levels 1 to 10)",
+        "Food production build item (levels 1 to 10)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "currency:new",
+      "area": "Events",
+      "kind": "new",
+      "title": "12 new currencies",
+      "name": "New currencies",
+      "weight": 70,
+      "isMinor": false,
+      "art": "collectablecurrencycommonpurifiedwater",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Purified water",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Crafting materials are required to craft build items which can be used to improve your castle buildings. Materials can be purchased or earned as rewards.",
+            "note": null,
+            "art": "collectablecurrencycommonpurifiedwater"
+          },
+          {
+            "name": "Clay",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Crafting materials are required to craft build items which can be used to improve your castle buildings. Materials can be purchased or earned as rewards.",
+            "note": null,
+            "art": "collectablecurrencycommonclay"
+          },
+          {
+            "name": "Paint",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Crafting materials are required to craft build items which can be used to improve your castle buildings. Materials can be purchased or earned as rewards.",
+            "note": null,
+            "art": "collectablecurrencyrarepaint"
+          },
+          {
+            "name": "Rope",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Crafting materials are required to craft build items which can be used to improve your castle buildings. Materials can be purchased or earned as rewards.",
+            "note": null,
+            "art": "collectablecurrencyrarerope"
+          },
+          {
+            "name": "Precious metals",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Crafting materials are required to craft build items which can be used to improve your castle buildings. Materials can be purchased or earned as rewards.",
+            "note": null,
+            "art": "collectablecurrencyepicpreciousmetals"
+          },
+          {
+            "name": "Magma stone",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Crafting materials are required to craft build items which can be used to improve your castle buildings. Materials can be purchased or earned as rewards.",
+            "note": null,
+            "art": "collectablecurrencylegendarymagmastone"
+          },
+          {
+            "name": "Timber",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Crafting materials are required to craft build items which can be used to improve your castle buildings. Materials can be purchased or earned as rewards.",
+            "note": null,
+            "art": "collectablecurrencycommontimber"
+          },
+          {
+            "name": "Straw",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Crafting materials are required to craft build items which can be used to improve your castle buildings. Materials can be purchased or earned as rewards.",
+            "note": null,
+            "art": "collectablecurrencycommonstraw"
+          },
+          {
+            "name": "Nails",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Crafting materials are required to craft build items which can be used to improve your castle buildings. Materials can be purchased or earned as rewards.",
+            "note": null,
+            "art": "collectablecurrencyrarenails"
+          },
+          {
+            "name": "Glue",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Crafting materials are required to craft build items which can be used to improve your castle buildings. Materials can be purchased or earned as rewards.",
+            "note": null,
+            "art": "collectablecurrencyrareglue"
+          },
+          {
+            "name": "Cobblestone",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Crafting materials are required to craft build items which can be used to improve your castle buildings. Materials can be purchased or earned as rewards.",
+            "note": null,
+            "art": "collectablecurrencyepiccobblestone"
+          },
+          {
+            "name": "Fabric",
+            "lead": null,
+            "effects": [],
+            "stats": [],
+            "text": "Crafting materials are required to craft build items which can be used to improve your castle buildings. Materials can be purchased or earned as rewards.",
+            "note": null,
+            "art": "collectablecurrencylegendaryfabric"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Purified water",
+        "Clay",
+        "Paint",
+        "Rope",
+        "Precious metals",
+        "Magma stone",
+        "Timber",
+        "Straw",
+        "Nails",
+        "Glue",
+        "Cobblestone",
+        "Fabric"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "New build item: Pirates' stable (Unique)",
+      "name": "New build item",
+      "weight": 65,
+      "isMinor": false,
+      "art": "stablebuildingpiratesstable",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Pirates' stable",
+            "lead": "+20 public order",
+            "effects": [
+              "+20 public order"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Unique"
+              },
+              {
+                "label": "Slot",
+                "value": "Appearance slot"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": "Peg legs aren't ideal for long distance treks, which is why pirates favor horse back.",
+            "frame": {
+              "slot": "appearance",
+              "rarity": "unique",
+              "level": 1,
+              "isPremium": false
+            },
+            "look": "stablebuildingpiratesstable",
+            "note": "Unique",
+            "art": "constructionitempiratesstable"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "decoration:new",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New decoration: Beer pond",
+      "name": "New decoration",
+      "weight": 65,
+      "isMinor": false,
+      "art": "decobuildingbeerpool",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Beer pond",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "2"
+              },
+              {
+                "label": "Fusion level",
+                "value": "80"
+              },
+              {
+                "label": "Size",
+                "value": "5 × 10"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "decobuildingbeerpool"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effect:new",
+      "area": "Mechanics",
+      "kind": "new",
+      "title": "New effect: Glory points earned when attacking Foreign castles",
+      "name": "New effect",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "look:new:castellan",
+      "area": "Equipment",
+      "kind": "new",
+      "title": "New castellan look: Beer barrel",
+      "name": "New castellan look",
+      "weight": 50,
+      "isMinor": false,
+      "art": "castlemapobjectspecialbeerbarrel",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Beer barrel",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Worn by",
+                "value": "Castellan"
+              },
+              {
+                "label": "Type",
+                "value": "Look"
+              }
+            ],
+            "text": null,
+            "note": null,
+            "art": "castlemapobjectspecialbeerbarrel"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "shop:new",
+      "area": "Shops",
+      "kind": "new",
+      "title": "Shop with new offers: Shop offer (12 offers)",
+      "name": "Shop with new offers",
+      "weight": 45,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:coin-colossus",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Coin Colossus changed",
+      "name": "Coin Colossus",
+      "weight": 20,
+      "isMinor": true,
+      "art": "customdecobuildingcoincolossussize1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sale price (coins): 50,000 → 1,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:colossus",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Colossus changed",
+      "name": "Colossus",
+      "weight": 20,
+      "isMinor": true,
+      "art": "customdecobuildingcolossussize1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sale price (coins): 50,000 → 1,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "buildings:changed:colossus-rider",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Colossus Rider changed",
+      "name": "Colossus Rider",
+      "weight": 20,
+      "isMinor": true,
+      "art": "customdecobuildingcolossusridersize1",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Sale price (coins): 50,000 → 1,000"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:collector-event",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Collector Event changed",
+      "name": "Collector Event",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Area Types: none → 1 / 4"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:collector-shop",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Collector Shop changed",
+      "name": "Collector Shop",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": "Only internal numbers of the game changed here: no level, cost or reward.",
+      "lines": [
+        "Area Types: none → 1 / 4"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "collectablecurrencycommonpurifiedwater"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

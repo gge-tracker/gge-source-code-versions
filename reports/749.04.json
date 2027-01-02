@@ -1,0 +1,351 @@
+{
+  "version": "749.04",
+  "previousVersion": "748.02",
+  "seenAt": "2025-08-28T11:26:29.000Z",
+  "builtAt": "2025-08-28",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 80,
+    "changed": 560,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "2 new build items",
+    "points": [
+      {
+        "title": "New build items",
+        "text": "",
+        "factIds": [
+          "build-item:new"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      },
+      {
+        "title": "Relic Butcher Shop",
+        "text": "",
+        "factIds": [
+          "building:new:relic-butcher-shop"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "build-item:new",
+      "area": "Build items",
+      "kind": "new",
+      "title": "2 new build items",
+      "name": "New build items",
+      "weight": 65,
+      "isMinor": false,
+      "art": "constructionitembeefcapacityincrease",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Beef Capacity Increase",
+            "lead": "+125,000 beef storage capacity",
+            "effects": [
+              "+125,000 beef storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Epic"
+              },
+              {
+                "label": "Slot",
+                "value": "Primary slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 15"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "primary",
+              "rarity": "epic",
+              "level": 15,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 1 to 15",
+            "art": "constructionitembeefcapacityincrease"
+          },
+          {
+            "name": "Relic Beef Capacity Increase",
+            "lead": "+375,000 beef storage capacity",
+            "effects": [
+              "+375,000 beef storage capacity"
+            ],
+            "stats": [
+              {
+                "label": "Quality",
+                "value": "Epic"
+              },
+              {
+                "label": "Slot",
+                "value": "Relic slot"
+              },
+              {
+                "label": "Values shown for",
+                "value": "Level 15"
+              },
+              {
+                "label": "Lasts",
+                "value": "Until you remove it"
+              }
+            ],
+            "text": null,
+            "frame": {
+              "slot": "secondary",
+              "rarity": "epic",
+              "level": 15,
+              "isPremium": true
+            },
+            "look": null,
+            "note": "Levels 1 to 15",
+            "art": "constructionitemrelicbeefcapacityincrease"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Beef Capacity Increase (levels 1 to 15)",
+        "Relic Beef Capacity Increase (levels 1 to 15)"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "building:new:relic-butcher-shop",
+      "area": "Buildings and decorations",
+      "kind": "new",
+      "title": "New levels: Relic Butcher Shop (levels 1 to 10)",
+      "name": "Relic Butcher Shop",
+      "weight": 60,
+      "isMinor": false,
+      "art": "butchershopbuildinglevel5",
+      "view": {
+        "type": "gallery",
+        "entries": [
+          {
+            "name": "Relic Butcher Shop",
+            "note": "Levels 1 to 10",
+            "art": "butchershopbuildinglevel5",
+            "lead": null,
+            "effects": [],
+            "stats": [
+              {
+                "label": "Might",
+                "value": "2,000"
+              },
+              {
+                "label": "Size",
+                "value": "6 × 9"
+              }
+            ],
+            "text": null
+          }
+        ]
+      },
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:bulk:effects-surviveboost",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "4 build items changed: Effects, Survive Boost",
+      "name": "4 build items changed: Effects, Survive Boost",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Units lost build item, Level 1, added +1% more surviving Soldiers after Defense",
+        "Units lost build item, Level 1, Survive Boost: 1 → none",
+        "Units lost build item, Level 2, added +2% more surviving Soldiers after Defense",
+        "Units lost build item, Level 2, Survive Boost: 2 → none",
+        "Units lost build item, Level 3, added +3% more surviving Soldiers after Defense",
+        "Units lost build item, Level 3, Survive Boost: 3 → none",
+        "Units lost build item, Level 4, added +5% more surviving Soldiers after Defense",
+        "Units lost build item, Level 4, Survive Boost: 5 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "constructionItems:bulk:effects-unitwallcount",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "81 build items changed: Effects, Unit Wall Count",
+      "name": "81 build items changed: Effects, Unit Wall Count",
+      "weight": 40,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Wall capacity build item, Level 1, added +3 unit limit on the wall",
+        "Wall capacity build item, Level 1, Unit Wall Count: 3 → none",
+        "Wall capacity build item, Level 2, added +6 unit limit on the wall",
+        "Wall capacity build item, Level 2, Unit Wall Count: 6 → none",
+        "Wall capacity build item, Level 3, added +9 unit limit on the wall",
+        "Wall capacity build item, Level 3, Unit Wall Count: 9 → none",
+        "Wall capacity build item, Level 4, added +14 unit limit on the wall",
+        "Wall capacity build item, Level 4, Unit Wall Count: 14 → none",
+        "Wall capacity build item, Level 5, added +19 unit limit on the wall",
+        "Wall capacity build item, Level 5, Unit Wall Count: 19 → none",
+        "Wall capacity build item, Level 6, added +24 unit limit on the wall",
+        "Wall capacity build item, Level 6, Unit Wall Count: 24 → none",
+        "Wall capacity build item, Level 7, added +31 unit limit on the wall",
+        "Wall capacity build item, Level 7, Unit Wall Count: 31 → none",
+        "Wall capacity build item, Level 8, added +38 unit limit on the wall",
+        "Wall capacity build item, Level 8, Unit Wall Count: 38 → none",
+        "Wall capacity build item, Level 9, added +45 unit limit on the wall",
+        "Wall capacity build item, Level 9, Unit Wall Count: 45 → none",
+        "Wall capacity build item, Level 10, added +55 unit limit on the wall",
+        "Wall capacity build item, Level 10, Unit Wall Count: 55 → none"
+      ],
+      "hiddenLines": 130
+    },
+    {
+      "id": "buildings:changed:relic-cattle-farm",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Relic cattle farm changed",
+      "name": "Relic cattle farm",
+      "weight": 20,
+      "isMinor": true,
+      "art": "cattlefarmbuildinglevel5",
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 1, Only In Area Types: 1 → none",
+        "Level 2, Only In Area Types: 1 → none",
+        "Level 3, Only In Area Types: 1 → none",
+        "Level 4, Only In Area Types: 1 → none",
+        "Level 5, Only In Area Types: 1 → none",
+        "Level 6, Only In Area Types: 1 → none",
+        "Level 7, Only In Area Types: 1 → none",
+        "Level 8, Only In Area Types: 1 → none",
+        "Level 9, Only In Area Types: 1 → none",
+        "Level 10, Only In Area Types: 1 → none",
+        "Level 11, Only In Area Types: 1 → none",
+        "Level 12, Only In Area Types: 1 → none",
+        "Level 13, Only In Area Types: 1 → none",
+        "Level 14, Only In Area Types: 1 → none",
+        "Level 15, Only In Area Types: 1 → none",
+        "Level 16, Only In Area Types: 1 → none",
+        "Level 17, Only In Area Types: 1 → none",
+        "Level 18, Only In Area Types: 1 → none",
+        "Level 19, Only In Area Types: 1 → none",
+        "Level 20, Only In Area Types: 1 → none"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:daimyo-shop",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Daimyo shop changed",
+      "name": "Daimyo shop",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Minimum level: 70 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:nomad-invasion",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Nomad Invasion changed",
+      "name": "Nomad Invasion",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Event Extension Unlock: 70 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "events:changed:nomad-invasion-vendor",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Nomad invasion vendor changed",
+      "name": "Nomad invasion vendor",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Event Extension Unlock: 70 → 10"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:bulk:minlevel",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "431 shop offers changed: Minimum level",
+      "name": "431 shop offers changed: Minimum level",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "1 resourceVillageTokens - Normal, Minimum level: 18 → 10",
+        "1 resourceVillageTokens - Expensive, Minimum level: 18 → 10",
+        "500 apprentice tokens, Minimum level: 70 → 10",
+        "Nomad Totem, Minimum level: 20 → 10",
+        "Terracotta Soldiers, Minimum level: 40 → 10",
+        "Shop offer, Minimum level: 70 → 10",
+        "Tablet of the Warlord, Minimum level: 20 → 10",
+        "Lamellar armor, Minimum level: 20 → 10",
+        "Nomad helmet, Minimum level: 20 → 10",
+        "Armor of the Khan, Minimum level: 20 → 10",
+        "Helmet of the Khan, Minimum level: 20 → 10",
+        "Tablet of sovereignty, Minimum level: 20 → 10",
+        "Shop offer, Minimum level: 20 → 10",
+        "nomad hero, Minimum level: 20 → 10",
+        "9 Piece Baron Set, June/2017 Nomad Set, Armor, Minimum level: 20 → 10",
+        "9 Piece Baron Set, June/2017 Nomad Set, Weapon, Minimum level: 20 → 10",
+        "9 Piece Baron Set, June/2017 Nomad Set, Helmet, Minimum level: 20 → 10",
+        "9 Piece Baron Set, June/2017 Nomad Set, Artifact, Minimum level: 20 → 10",
+        "9 Piece Baron Set, June/2017 Nomad Set, Hero, Minimum level: 20 → 10",
+        "9 Piece Baron Set, June/2017 Nomad Set, Gem 1, Minimum level: 20 → 10"
+      ],
+      "hiddenLines": 130
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "constructionitembeefcapacityincrease"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

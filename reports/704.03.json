@@ -1,0 +1,128 @@
+{
+  "version": "704.03",
+  "previousVersion": "704.02",
+  "seenAt": "2024-04-22T13:29:55.000Z",
+  "builtAt": "2024-04-22",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 4,
+    "removed": 2
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Old tree farmhouse changed",
+    "points": [
+      {
+        "title": "Old tree farmhouse",
+        "text": "",
+        "factIds": [
+          "constructionItems:changed:old-tree-farmhouse"
+        ],
+        "officialLine": null,
+        "officialStatus": "unchecked"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "constructionItems:changed:old-tree-farmhouse",
+      "area": "Build items",
+      "kind": "changed",
+      "title": "Old tree farmhouse changed",
+      "name": "Old tree farmhouse",
+      "weight": 70,
+      "isMinor": false,
+      "art": "constructionitemelvenfarm",
+      "view": {
+        "type": "changes",
+        "rows": [
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 1",
+            "art": null,
+            "before": "+500%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "To troop capacity on wall defense",
+            "note": "Level 2",
+            "art": null,
+            "before": "+500%",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Wall defense troop capacity",
+            "note": "Level 3",
+            "art": null,
+            "before": "+1,000",
+            "after": null,
+            "trend": "worse"
+          },
+          {
+            "label": "Wall defense troop capacity",
+            "note": "Level 4",
+            "art": null,
+            "before": "+1,500",
+            "after": null,
+            "trend": "worse"
+          }
+        ]
+      },
+      "about": null,
+      "lines": [
+        "Level 1, removed +500% to troop capacity on wall defense",
+        "Level 1, Unit Wall Count: none → 500",
+        "Level 2, removed +500% to troop capacity on wall defense",
+        "Level 2, Unit Wall Count: none → 500",
+        "Level 3, removed +1,000 wall defense troop capacity",
+        "Level 3, Unit Wall Count: none → 1,000",
+        "Level 4, removed +1,500 wall defense troop capacity",
+        "Level 4, Unit Wall Count: none → 1,500"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effects:removed",
+      "area": "Mechanics",
+      "kind": "removed",
+      "title": "1 effect removed",
+      "name": "1 effect removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Troop capacity on wall defense"
+      ],
+      "hiddenLines": 0
+    },
+    {
+      "id": "effectCaps:removed",
+      "area": "Technical changes",
+      "kind": "removed",
+      "title": "1 internal entry (effect caps) removed",
+      "name": "1 internal entry (effect caps) removed",
+      "weight": 15,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": "constructionitemelvenfarm"
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

@@ -1,0 +1,59 @@
+{
+  "version": "705.03",
+  "previousVersion": "705.02",
+  "seenAt": "2024-04-29T13:35:24.000Z",
+  "builtAt": "2024-04-26",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 95,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 2 small technical changes",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "reward:changed",
+      "area": "Rewards",
+      "kind": "changed",
+      "title": "81 other rewards changed",
+      "name": "81 other rewards changed",
+      "weight": 25,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [],
+      "hiddenLines": 0
+    },
+    {
+      "id": "packages:changed:master-blacksmith-mystery-box-shop",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Master Blacksmith - Mystery Box Shop changed",
+      "name": "Master Blacksmith - Mystery Box Shop",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Min Legend Level: none → 950"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

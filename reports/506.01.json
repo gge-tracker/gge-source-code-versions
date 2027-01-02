@@ -1,0 +1,64 @@
+{
+  "version": "506.01",
+  "previousVersion": "500.13",
+  "seenAt": "2021-09-14T07:36:34.000Z",
+  "builtAt": "2021-09-13",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 19,
+    "removed": 264
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 1 small technical change",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "packages:removed",
+      "area": "Shops",
+      "kind": "removed",
+      "title": "264 shop offers removed",
+      "name": "264 shop offers removed",
+      "weight": 55,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Artifacts of the Lotus King, others stay",
+        "Lotus engraved body armor, others stay",
+        "Gilded zaghnal, others stay",
+        "Turban of the Lotus King, others stay",
+        "Lotus pearl, others stay",
+        "Guardian of the Lotus King, others stay",
+        "Fire lotus, others stay",
+        "Emerald lotus, others stay",
+        "Ice lotus, others stay",
+        "Amethyst lotus, others stay",
+        "Apparatus of the Summoner's Apprentice, others stay",
+        "Robe of dark rituals, others stay",
+        "Sacrificial blade, others stay",
+        "Summoner's mask, others stay",
+        "Book of the summoning, others stay",
+        "Apprentice summoner, others stay",
+        "Earth stone, others stay",
+        "Ice stone, others stay",
+        "Fire stone, others stay",
+        "Desert stone, others stay"
+      ],
+      "hiddenLines": 168
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}

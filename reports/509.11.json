@@ -1,0 +1,62 @@
+{
+  "version": "509.11",
+  "previousVersion": "509.06",
+  "seenAt": "2021-09-27T14:57:45.000Z",
+  "builtAt": "2021-09-27",
+  "official": null,
+  "areNotesChecked": true,
+  "isNotable": false,
+  "counts": {
+    "added": 0,
+    "changed": 295,
+    "removed": 0
+  },
+  "summary": {
+    "source": "rules",
+    "headline": "Only 1 small technical change",
+    "points": []
+  },
+  "facts": [
+    {
+      "id": "researches:changed:researches",
+      "area": "Technical changes",
+      "kind": "changed",
+      "title": "Researches changed",
+      "name": "Researches",
+      "weight": 20,
+      "isMinor": true,
+      "art": null,
+      "view": null,
+      "about": null,
+      "lines": [
+        "Level 6, Coins: 2,916,000 → 1,944,000",
+        "Level 7, Coins: 3,240,000 → 2,160,000",
+        "Level 8, Coins: 3,564,000 → 2,376,000",
+        "Level 9, Coins: 3,888,000 → 2,592,000",
+        "Level 10, Coins: 4,212,000 → 2,808,000",
+        "Level 1, now unlocks crafting recipes",
+        "Level 2, now unlocks crafting recipes",
+        "Level 5, now unlocks crafting recipes",
+        "Level 1, Coins: none → 1,296,000",
+        "Level 2, Coins: none → 1,620,000",
+        "Level 3, Coins: none → 1,944,000",
+        "Level 4, Coins: none → 2,268,000",
+        "Level 5, Coins: none → 2,592,000",
+        "Level 6, Coins: none → 4,374,000",
+        "Level 7, Coins: none → 4,860,000",
+        "Level 8, Coins: none → 5,346,000",
+        "Level 9, Coins: none → 5,832,000",
+        "Level 10, Coins: none → 6,318,000"
+      ],
+      "hiddenLines": 0
+    }
+  ],
+  "images": [],
+  "areImagesChecked": false,
+  "cover": {
+    "background": null,
+    "figure": null
+  },
+  "showcase": [],
+  "credit": "Game names, texts and images belong to Goodgame Studios. This is an unofficial fan report, not affiliated with Goodgame Studios."
+}
